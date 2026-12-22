@@ -1,7 +1,7 @@
 # Fork 与参考仓库索引 / Forks & references
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2716 个未被汽车 / 机器人关键词命中的 fork：有主语言的按语言分组，其余按首字母分组。上次更新：2026-12-22
+> 共收录 2730 个未被汽车 / 机器人关键词命中的公开仓库：2716 个 fork（有主语言的按语言分组，其余按首字母分组）+ 14 个原创仓库。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -2813,3 +2813,20 @@
 - [zsvirt](https://github.com/junyang0412/zsvirt) ⑂ — Core IaaS engine and cloud infrastructure foundation of ZSvirt
 - [zswag](https://github.com/junyang0412/zswag) ⑂ — Access/Serve zserio services via REST/OpenAPI 🌍.
 - [zvec](https://github.com/junyang0412/zvec) ⑂ — A lightweight, lightning-fast, in-process vector database
+
+## 原创仓库（未归类）（14）
+
+- [agent](https://github.com/junyang0412/agent) — —
+- [design-system](https://github.com/junyang0412/design-system) — Component library for Voxel design system
+- [flake-pilot](https://github.com/junyang0412/flake-pilot) — Registration/Control utility for applications launched through a runtime-engine, e.g containers
+- [ipc_codecomposer](https://github.com/junyang0412/ipc_codecomposer) — —
+- [junyang0412](https://github.com/junyang0412/junyang0412) — 个人主页 / GitHub profile README · 汽车与机器人项目索引
+- [linux](https://github.com/junyang0412/linux) — Mirror of https://source.codeaurora.org/external/autobsps32/linux/
+- [opensbt-core](https://github.com/junyang0412/opensbt-core) — OpenSBT is a Modular Framework for Search-based Testing of Automated Driving Systems. This repo is…
+- [openxilenv](https://github.com/junyang0412/openxilenv) — Eclipse OpenXilEnv repository
+- [SAInT](https://github.com/junyang0412/SAInT) — SAInT: An Interactive Tool for Sensitivity Analysis In The Loop
+- [skills-create-applications-with-the-copilot-cli](https://github.com/junyang0412/skills-create-applications-with-the-copilot-cli) — Exercise: Create Applications with the Copilot CLI
+- [SynTiSC](https://github.com/junyang0412/SynTiSC) — —
+- [testdemo](https://github.com/junyang0412/testdemo) — —
+- [wayve_avl](https://github.com/junyang0412/wayve_avl) — —
+- [xserver](https://github.com/junyang0412/xserver) — Is it difficult to develop C++ high-concurrency server applications? Come and use XServer
