@@ -1,29 +1,27 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2710 个未进入汽车 / 机器人索引的公开仓库（其中 2696 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-22
+> 收录 2676 个未进入汽车 / 机器人索引的公开仓库（其中 2662 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 356 |
+| 车载生态、SDV 与 V2X | 324 |
 | 仿真、渲染与 3D | 312 |
-| AI、LLM 与智能体 | 261 |
+| AI、LLM 与智能体 | 260 |
 | 嵌入式、内核与虚拟化 | 165 |
 | 通信与网络 | 71 |
 | 云原生、数据与基础设施 | 87 |
 | 编程语言与基础库 | 306 |
 | 数学、算法与建模 | 29 |
 | 前端、应用与工具链 | 193 |
-| 教程、数据集与学习资料 | 98 |
+| 教程、数据集与学习资料 | 97 |
 | 其他 / 未分类 | 832 |
 
-## 车载生态、SDV 与 V2X（356）
+## 车载生态、SDV 与 V2X（324）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
-- [aaos-sdv-demos](https://github.com/junyang0412/aaos-sdv-demos) ⑂ — —
-- [aaos-sdv-telemetry-simulator](https://github.com/junyang0412/aaos-sdv-telemetry-simulator) ⑂ — —
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
 - [acdc](https://github.com/junyang0412/acdc) ⑂ — Code Repository for the MOOC "Automated and Connected Driving Challenges" available on edX.
 - [acdc-research-projects](https://github.com/junyang0412/acdc-research-projects) ⑂ — Research Projects of the MOOC "Automated and Connected Driving Challenges"
@@ -97,7 +95,6 @@
 - [Battery-Pack-Diagnostics-for-Electric-Vehicles](https://github.com/junyang0412/Battery-Pack-Diagnostics-for-Electric-Vehicles) ⑂ — Mit diesem Tool können die aus Fahrzeuglevel pOCV Kurven, sowohl DVA, als auch ICA Kurven abgeleite…
 - [Bench2Drive](https://github.com/junyang0412/Bench2Drive) ⑂ — Closed-loop multi-ability evaluation of end-to-end autonomous driving algorithms
 - [BLUE](https://github.com/junyang0412/BLUE) ⑂ — BLUE: Toward Better Language Use in Efficient Vision-Language-Action Models for Autonomous Driving
-- [blueprints-website](https://github.com/junyang0412/blueprints-website) ⑂ — Website for the Eclipse SDV Blueprints Project
 - [c1t2x-emulator](https://github.com/junyang0412/c1t2x-emulator) ⑂ — Repository for code related to the CARMA 1tenth's V2X (C1T2X) radio, which emulates the operation o…
 - [CARD-SDK](https://github.com/junyang0412/CARD-SDK) ⑂ — SDK for CARD dataset (Driving Dataset For Challenging Road Topographies)
 - [carma-analytics-fotda](https://github.com/junyang0412/carma-analytics-fotda) ⑂ — CARMA Analytics is a secure, scalable and cloud agnostic data architecture to enable research analy…
@@ -113,18 +110,14 @@
 - [casestudy_ISO26262_extension_connected_driving](https://github.com/junyang0412/casestudy_ISO26262_extension_connected_driving) ⑂ — This is accompanying data for the paper "A Functional Safety Assessment Method for Cooperative Auto…
 - [challenge-maestro](https://github.com/junyang0412/challenge-maestro) ⑂ — Do you want to be the next maestro of the next generation of vehicle software? The time is now! Joi…
 - [challenge-play-by-wire](https://github.com/junyang0412/challenge-play-by-wire) ⑂ — The idea of the 'Play by Wire' use case is that the driver or/and a passenger can play with each ot…
-- [challenge-sdv-coding-companion](https://github.com/junyang0412/challenge-sdv-coding-companion) ⑂ — —
-- [challenge-threadx-and-beyond](https://github.com/junyang0412/challenge-threadx-and-beyond) ⑂ — Eclipse ThreadX is the first and only open source Real-Time Operating System (RTOS) certified for s…
 - [ChatSim](https://github.com/junyang0412/ChatSim) ⑂ — ChatSim: Editable Scene Simulation for Autonomous Driving via LLM-Agent Collaboration
 - [CM_Apollo_Project](https://github.com/junyang0412/CM_Apollo_Project) ⑂ — —
 - [com.unity.simviz](https://github.com/junyang0412/com.unity.simviz) ⑂ — SimViz contains tools and resources for authoring and executing autonomous vehicle simulations on r…
 - [CommandLM](https://github.com/junyang0412/CommandLM) ⑂ — CommandLM: Data driven behavior level descriptor for ego vehicles
-- [commercial-sdv-stack](https://github.com/junyang0412/commercial-sdv-stack) ⑂ — This blueprint is to become an engagement opportunity for identifying, aligning on and collaborativ…
 - [commercial-vehicle-information-specifications](https://github.com/junyang0412/commercial-vehicle-information-specifications) ⑂ — —
 - [commercial-vehicles](https://github.com/junyang0412/commercial-vehicles) ⑂ — —
 - [commonroad-crime](https://github.com/junyang0412/commonroad-crime) ⑂ — 🚧 🚔 ⚠ Toolbox to compute Criticality Measures for Automated Vehicles
 - [commonroad-reactive-planner](https://github.com/junyang0412/commonroad-reactive-planner) ⑂ — A sampling-based motion planner for autonomous vehicles using quintic polynomials in a Frenet frame
-- [companion-application](https://github.com/junyang0412/companion-application) ⑂ — The companion application is an example to showcase how to create a vehicle application which sense…
 - [CompoSIA](https://github.com/junyang0412/CompoSIA) ⑂ — CompoSIA is a powerful simulator for synthesizing rare driving scenes
 - [crgeo](https://github.com/junyang0412/crgeo) ⑂ — Graph neural networks for autonomous driving
 - [criticality-metrics](https://github.com/junyang0412/criticality-metrics) ⑂ — A knowledge base on criticality metrics for automated vehicles
@@ -158,15 +151,12 @@
 - [DrivingGaussian](https://github.com/junyang0412/DrivingGaussian) ⑂ — [CVPR 2024] DrivingGaussian: Composite Gaussian Splatting for Surrounding Dynamic Autonomous Drivin…
 - [DrivingGen](https://github.com/junyang0412/DrivingGen) ⑂ — [ICLR 2026] DrivingGen: A Comprehensive Benchmark for Generative Video World Models in Autonomous D…
 - [DrivingSphere](https://github.com/junyang0412/DrivingSphere) ⑂ — —
-- [eclipse-sdv-e2e-demo-blueprint](https://github.com/junyang0412/eclipse-sdv-e2e-demo-blueprint) ⑂ — —
-- [eclipse-sdv-projects-landscape2](https://github.com/junyang0412/eclipse-sdv-projects-landscape2) ⑂ — Eclipse SDV Projects laid out using the Landscape2 project
 - [emqx](https://github.com/junyang0412/emqx) ⑂ — The most scalable open-source MQTT broker for IoT, IIoT, and connected vehicles
 - [End-to-end-Autonomous-Driving](https://github.com/junyang0412/End-to-end-Autonomous-Driving) ⑂ — All you need for End-to-end Autonomous Driving
 - [eqasim-java](https://github.com/junyang0412/eqasim-java) ⑂ — The eqasim framework features an integrated transport simulation environment. It is based on the ag…
 - [evidence_accumulation_in_gap_acceptance](https://github.com/junyang0412/evidence_accumulation_in_gap_acceptance) ⑂ — Code for the driving simulator experiment, data analysis, and modeling
 - [F1TENTH-lab_ws](https://github.com/junyang0412/F1TENTH-lab_ws) ⑂ — This repository contains a fully functioning image of all packages necessary for the practical cour…
 - [fail2drive](https://github.com/junyang0412/fail2drive) ⑂ — Fail2Drive: Benchmarking Closed-Loop Driving Generalization
-- [forza-udp-databroker-proxy](https://github.com/junyang0412/forza-udp-databroker-proxy) ⑂ — Sample for publishing Forza telemetry to kuksa.val databroker
 - [gasp](https://github.com/junyang0412/gasp) ⑂ — GASP: Unifying Geometric and Semantic Self-Supervised Pre-training for Autonomous Driving
 - [GauSim](https://github.com/junyang0412/GauSim) ⑂ — A real-world autonomous driving simulator based on 3D Gaussian Splatting for scene augmentation
 - [GaussianDWM](https://github.com/junyang0412/GaussianDWM) ⑂ — [CVPR 2026] GaussianDWM: 3D Gaussian Driving World Model for Unified Scene Understanding and Multi-…
@@ -179,7 +169,6 @@
 - [HERMES](https://github.com/junyang0412/HERMES) ⑂ — HERMES: A Unified Self-Driving World Model for Simultaneous 3D Scene Understanding and Generation
 - [HighwayEnv](https://github.com/junyang0412/HighwayEnv) ⑂ — A minimalist environment for decision-making in autonomous driving
 - [Holistic-Electric-Powertrain-Component-Design](https://github.com/junyang0412/Holistic-Electric-Powertrain-Component-Design) ⑂ — Holistic Electric Powertrain Component Design for Battery Electric Vehicles in an early Development…
-- [horizon-sdv](https://github.com/junyang0412/horizon-sdv) ⑂ — —
 - [HUGSIM](https://github.com/junyang0412/HUGSIM) ⑂ — Official implementation of the paper "HUGSIM: A Real-Time, Photo-Realistic and Closed-Loop Simulato…
 - [Hybrid-electric-vehicle](https://github.com/junyang0412/Hybrid-electric-vehicle) ⑂ — —
 - [i4Driving-OpenSourceLibaryDataMining](https://github.com/junyang0412/i4Driving-OpenSourceLibaryDataMining) ⑂ — A selection of Open-source library for data mining techniques are linked in this repository.
@@ -192,17 +181,7 @@
 - [jsprit](https://github.com/junyang0412/jsprit) ⑂ — jsprit is a java based, open source toolkit for solving rich vehicle routing problems
 - [juno](https://github.com/junyang0412/juno) ⑂ — A dataflow-based distributed autonomous driving framework.
 - [kitscenes](https://github.com/junyang0412/kitscenes) ⑂ — KITScenes Python API, a multimodal autonomous driving dataset
-- [kuksa-can-provider](https://github.com/junyang0412/kuksa-can-provider) ⑂ — —
-- [kuksa-common](https://github.com/junyang0412/kuksa-common) ⑂ — Common files and tools for different KUKSA components
-- [kuksa-databroker](https://github.com/junyang0412/kuksa-databroker) ⑂ — —
-- [kuksa-gps-provider](https://github.com/junyang0412/kuksa-gps-provider) ⑂ — —
-- [kuksa-incubation](https://github.com/junyang0412/kuksa-incubation) ⑂ — Proof-of-Concepts, Demonstrators and other contributions
-- [kuksa.val](https://github.com/junyang0412/kuksa.val) ⑂ — kuksa.val
-- [kuksa.val.feeders](https://github.com/junyang0412/kuksa.val.feeders) ⑂ — kuksa.val.feeders
-- [kuksa.val.services](https://github.com/junyang0412/kuksa.val.services) ⑂ — Repository for Vehicle Service Related implementations for Eclipse SDV
 - [Lanelet2](https://github.com/junyang0412/Lanelet2) ⑂ — Map handling framework for automated driving
-- [leda](https://github.com/junyang0412/leda) ⑂ — Documentation - Eclipse Leda provides a Yocto-based build setup for SDV.EDGE components
-- [leda-example-applications](https://github.com/junyang0412/leda-example-applications) ⑂ — Vehicle application examples and use cases for Eclipse Leda, Velocitas, Kuksa
 - [lets-drive](https://github.com/junyang0412/lets-drive) ⑂ — Code repo for the LeTS-Drive algorithgm from our paper: "Closing the Planning-Learning Loop with Ap…
 - [LingoQA](https://github.com/junyang0412/LingoQA) ⑂ — [ECCV 2024] Official GitHub repository for the paper "LingoQA: Visual Question Answering for Autono…
 - [LMDrive](https://github.com/junyang0412/LMDrive) ⑂ — LMDrive: Closed-Loop End-to-End Driving with Large Language Models
@@ -234,7 +213,6 @@
 - [monodrive-documentation](https://github.com/junyang0412/monodrive-documentation) ⑂ — monoDrive autonomous vehicle client
 - [MORAI-DriveExample_UDP](https://github.com/junyang0412/MORAI-DriveExample_UDP) ⑂ — MORAI Simulator OpenSource Example - Autonomous Driving with UDP communication
 - [MultiSim](https://github.com/junyang0412/MultiSim) ⑂ — Replication Package for the Paper "Simulator Ensembles for Trustworthy Autonomous Driving Systems T…
-- [nanomq](https://github.com/junyang0412/nanomq) ⑂ — An ultra-lightweight and blazing-fast Messaging broker/bus for IoT edge & SDV
 - [Naturalistic-and-Adversarial-Driving-Environment](https://github.com/junyang0412/Naturalistic-and-Adversarial-Driving-Environment) ⑂ — This repo contains the code for paper "Intelligent driving intelligence test for autonomous vehicle…
 - [nature-stack](https://github.com/junyang0412/nature-stack) ⑂ — Autonomy stack for off-road navigation
 - [navigation](https://github.com/junyang0412/navigation) ⑂ — —
@@ -244,7 +222,6 @@
 - [NeuRAD](https://github.com/junyang0412/NeuRAD) ⑂ — NeuRAD: Neural Rendering for Autonomous Driving
 - [NeuralNetwork_for_VehicleDynamicsModeling](https://github.com/junyang0412/NeuralNetwork_for_VehicleDynamicsModeling) ⑂ — —
 - [neuro-ncap](https://github.com/junyang0412/neuro-ncap) ⑂ — NeuroNCAP benchmark for end-to-end autonomous driving
-- [nexus-sdv](https://github.com/junyang0412/nexus-sdv) ⑂ — —
 - [o3de-vehicle-dynamics-gem](https://github.com/junyang0412/o3de-vehicle-dynamics-gem) ⑂ — Vehicle Dynamics Gem for O3DE
 - [OADF](https://github.com/junyang0412/OADF) ⑂ — Open Automated Driving Framwork
 - [oadrive](https://github.com/junyang0412/oadrive) ⑂ — Open Autonomous Driving Library (CDDL License)
@@ -292,12 +269,6 @@
 - [Safe-Renderer](https://github.com/junyang0412/Safe-Renderer) ⑂ — Luxoft Automotive HMI Safe Renderer
 - [safeg-auto](https://github.com/junyang0412/safeg-auto) ⑂ — Hypervisor for Automotive Control Systems
 - [SanDRA](https://github.com/junyang0412/SanDRA) ⑂ — Safe LLM-Based Decision Making for Automated Vehicles Using Reachability Analysis
-- [SDV](https://github.com/junyang0412/SDV) ⑂ — —
-- [sdv-ivi-cpd-app](https://github.com/junyang0412/sdv-ivi-cpd-app) ⑂ — Open-source web-based IVI application for child presence detection using VSS for standardized vehic…
-- [sdv-lvl](https://github.com/junyang0412/sdv-lvl) ⑂ — Main repository of the SDV Level project.
-- [SDV-oridori](https://github.com/junyang0412/SDV-oridori) ⑂ — —
-- [sdv-runtime](https://github.com/junyang0412/sdv-runtime) ⑂ — —
-- [sdv_lab](https://github.com/junyang0412/sdv_lab) ⑂ — Simulate a realistic, modular, and cyber-physical Software-Defined Vehicle (SDV) development enviro…
 - [service-to-signal](https://github.com/junyang0412/service-to-signal) ⑂ — The service-to-signal blueprint is an example to showcase how to use the Eclipse uProtocol (https:/…
 - [SimGen](https://github.com/junyang0412/SimGen) ⑂ — Simulator-conditioned Driving Scene Generation
 - [Simple-Vehicle-Road-Noise-Simulator](https://github.com/junyang0412/Simple-Vehicle-Road-Noise-Simulator) ⑂ — A simple but realistic simulator of vehicle air noise and road noise on flat road with the consider…
@@ -309,7 +280,6 @@
 - [SPIDER](https://github.com/junyang0412/SPIDER) ⑂ — SPIDER: Self-driving Planning and Intelligent Decision-making Engine with Reusability
 - [ssam](https://github.com/junyang0412/ssam) ⑂ — SSAM is a solution developed to enable fast execution of container-native apps and continuous runti…
 - [Stm32-vcu](https://github.com/junyang0412/Stm32-vcu) ⑂ — A Vehicle Control Unit for Electric Vehicle Conversion Projects based on an STM32F107. Software bas…
-- [taktflow-eclipsesdv-testing](https://github.com/junyang0412/taktflow-eclipsesdv-testing) ⑂ — Eclipse SDV testing framework for Taktflow Systems - QNX-based Pi platform testing with Eclipse SDV…
 - [terrain-navigation2](https://github.com/junyang0412/terrain-navigation2) ⑂ — Implementation for safe low altitude navigation in steep terrain for fixed-wing Aerial Vehicles
 - [the-automotive-collection](https://github.com/junyang0412/the-automotive-collection) ⑂ — Collection of automotive OSS projects
 - [Tonic](https://github.com/junyang0412/Tonic) ⑂ — An autonomous vehicle written in python
@@ -332,7 +302,6 @@
 - [V2X_E2E_Simulator___](https://github.com/junyang0412/V2X_E2E_Simulator___) ⑂ — —
 - [v2x_etsi_asn1](https://github.com/junyang0412/v2x_etsi_asn1) ⑂ — Transmitting UPER ASN.1 encoded ETSI messages over AMQP connections
 - [VAD](https://github.com/junyang0412/VAD) ⑂ — [ICCV 2023] VAD: Vectorized Scene Representation for Efficient Autonomous Driving
-- [valiants_TracingAndDebugging](https://github.com/junyang0412/valiants_TracingAndDebugging) ⑂ — team repository for tracing and debugging SDV Hackathon Challenge
 - [VASEM](https://github.com/junyang0412/VASEM) ⑂ — Vehicle concept development for Autonomous, Shared and Electric Mobility
 - [vasp](https://github.com/junyang0412/vasp) ⑂ — VASP is a framework to simulate attacks on V2X networks. It works on top of the VEINS simulator.
 - [vavim-vavam](https://github.com/junyang0412/vavim-vavam) ⑂ — VaViM and VaVAM: Autonomous Driving through Video Generative Modeling.
@@ -362,7 +331,6 @@
 - [vista](https://github.com/junyang0412/vista) ⑂ — Data-driven simulation for training and evaluating full-scale autonomous vehicles.
 - [vista-evaluation](https://github.com/junyang0412/vista-evaluation) ⑂ — Evaluating Steering Models using VISTA Driving Simulator
 - [Vista2](https://github.com/junyang0412/Vista2) ⑂ — [NeurIPS 2024] A Generalizable World Model for Autonomous Driving
-- [vll-can-provider](https://github.com/junyang0412/vll-can-provider) ⑂ — DSL-based CAN provider for Eclipse KUKSA: write CAN-to-VSS mapping rules in VLL (VSS Logic Language…
 - [VLM-RL](https://github.com/junyang0412/VLM-RL) ⑂ — VLM-RL: A Unified Vision Language Models and Reinforcement Learning Framework for Safe Autonomous D…
 - [VPilot](https://github.com/junyang0412/VPilot) ⑂ — Scripts and tools to easily communicate with DeepGTAV. In the future a self-driving agent will be i…
 - [vss-tools](https://github.com/junyang0412/vss-tools) ⑂ — Software for working with VSS (https://github.com/COVESA/vehicle_signal_specification)
@@ -693,7 +661,7 @@
 - [ZeroEngine](https://github.com/junyang0412/ZeroEngine) ⑂ — Renderer based on DX12 from zero.
 - [zpc](https://github.com/junyang0412/zpc) ⑂ — zenus parallel computing library for zenus physics-based simulations
 
-## AI、LLM 与智能体（261）
+## AI、LLM 与智能体（260）
 
 - [ADSafetyPilot](https://github.com/junyang0412/ADSafetyPilot) ⑂ — AI-Powered AD Safety Engineering Copilot — FuSa + SOTIF + CyberSec + China Standards + DFM Data
 - [ag-ui](https://github.com/junyang0412/ag-ui) ⑂ — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
@@ -832,7 +800,6 @@
 - [langwatch](https://github.com/junyang0412/langwatch) ⑂ — The platform for LLM evaluations and AI agent testing
 - [launch-your-agent](https://github.com/junyang0412/launch-your-agent) ⑂ — Claude Code skills that take a founder from idea to a live Claude Managed Agent: interview, scope a…
 - [learn-claude-code](https://github.com/junyang0412/learn-claude-code) ⑂ — Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1
-- [leda-contrib-self-update-agent](https://github.com/junyang0412/leda-contrib-self-update-agent) ⑂ — Eclipse Leda - Self Update Agent (SUA)
 - [llama.cpp](https://github.com/junyang0412/llama.cpp) ⑂ — LLM inference in C/C++
 - [llama_index](https://github.com/junyang0412/llama_index) ⑂ — LlamaIndex is the leading document agent and OCR platform
 - [LLM-Agent-Based-Modeling-and-Simulation](https://github.com/junyang0412/LLM-Agent-Based-Modeling-and-Simulation) ⑂ — —
@@ -1826,7 +1793,7 @@
 - [ZenUml](https://github.com/junyang0412/ZenUml) ⑂ — ZenUml is an online tool turning TEXT into UML sequence diagrams. This repository is used to track…
 - [zs-editor-imgui](https://github.com/junyang0412/zs-editor-imgui) ⑂ — —
 
-## 教程、数据集与学习资料（98）
+## 教程、数据集与学习资料（97）
 
 - [ai-hub-models](https://github.com/junyang0412/ai-hub-models) ⑂ — The Qualcomm® AI Hub Models are a collection of state-of-the-art machine learning models optimized…
 - [aimrt_samples](https://github.com/junyang0412/aimrt_samples) ⑂ — —
@@ -1867,7 +1834,6 @@
 - [Ilum](https://github.com/junyang0412/Ilum) ⑂ — Ilum graphics playground for learning
 - [IROS24_Workshop](https://github.com/junyang0412/IROS24_Workshop) ⑂ — —
 - [ISO26262](https://github.com/junyang0412/ISO26262) ⑂ — ISO 26262 notes
-- [leda-utils](https://github.com/junyang0412/leda-utils) ⑂ — Convenience scripts for Eclipse Leda quickstart tutorials
 - [lxd-io](https://github.com/junyang0412/lxd-io) ⑂ — Read leveLXData datasets without boilerplate code
 - [Mcity-octane-examples](https://github.com/junyang0412/Mcity-octane-examples) ⑂ — Example scripts for working with Mcity's implementation of OCTANE as a client.
 - [mempalace](https://github.com/junyang0412/mempalace) ⑂ — The best-benchmarked open-source AI memory system. And it's free.

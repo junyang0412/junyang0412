@@ -1,11 +1,11 @@
 # 机器人相关仓库索引 / Robotics index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 318 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
+> 收录 317 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
-## ROS 2 与智能体（143）
+## ROS 2 与智能体（142）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -77,7 +77,6 @@
 | [moveit_task_constructor](https://github.com/junyang0412/moveit_task_constructor) ⑂ | A hierarchical multi-stage manipulation planner |
 | [mqtt_client](https://github.com/junyang0412/mqtt_client) ⑂ | ROS / ROS 2 C++ Node for bi-directionally bridging messages between ROS and MQTT |
 | [mros2](https://github.com/junyang0412/mros2) ⑂ | agent-less and lightweight communication library compatible with rclcpp for embedded devices |
-| [muto-multi-agent-racer](https://github.com/junyang0412/muto-multi-agent-racer) ⑂ | ROS Racers SDV Blueprint challenge to orchestrate and manage the f1tenth.org multi-agent race |
 | [navigation2](https://github.com/junyang0412/navigation2) ⑂ | ROS 2 Navigation Framework and System |
 | [opgateway](https://github.com/junyang0412/opgateway) ⑂ | OpenPilot to ROS communication node with UDP Relay for GCS |
 | [pal_statistics](https://github.com/junyang0412/pal_statistics) ⑂ | A way of gathering, aggregating, storing and visualizing statistics from arbitrary sources in a flexible and real-time… |

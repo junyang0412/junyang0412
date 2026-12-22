@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 923 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
+> 收录 958 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -560,7 +560,7 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## 中间件与电子电气架构（130）
+## 中间件与电子电气架构（168）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -572,6 +572,8 @@
 | [s-core-poc](https://github.com/junyang0412/s-core-poc) | Integration PoC between S-CORE modules and Pullpiri/Timpani |
 | [someip-video-streaming-app](https://github.com/junyang0412/someip-video-streaming-app) | Stream videos from webcams between two someip apps |
 | [TIMPANI](https://github.com/junyang0412/TIMPANI) | Time Triggered workload Scheduler |
+| [aaos-sdv-demos](https://github.com/junyang0412/aaos-sdv-demos) ⑂ | — |
+| [aaos-sdv-telemetry-simulator](https://github.com/junyang0412/aaos-sdv-telemetry-simulator) ⑂ | — |
 | [Adaptive-AUTOSAR](https://github.com/junyang0412/Adaptive-AUTOSAR) ⑂ | Adaptive Runtime AUTOSAR Linux Simulator |
 | [agnocast](https://github.com/junyang0412/agnocast) ⑂ | True Zero Copy Communication Middleware for Unsized ROS 2 Message Types. |
 | [automotive-claude-code-agents](https://github.com/junyang0412/automotive-claude-code-agents) ⑂ | Automotive software engineering is one of the most complex and regulated domains in the world. Engineers juggle **ISO 2… |
@@ -584,6 +586,7 @@
 | [autosarfactory](https://github.com/junyang0412/autosarfactory) ⑂ | AutosarFactory is a python package which helps user to read/create/modify AUTOSAR standard arxml files. |
 | [awesome-canbus](https://github.com/junyang0412/awesome-canbus) ⑂ | :articulated_lorry: Awesome CAN bus tools, hardware and resources for Cyber Security Researchers, Reverse Engineers, an… |
 | [axiom-recorder](https://github.com/junyang0412/axiom-recorder) ⑂ | Software to record moving images from Apertus° AXIOM cameras via USB3 or ethernet |
+| [blueprints-website](https://github.com/junyang0412/blueprints-website) ⑂ | Website for the Eclipse SDV Blueprints Project |
 | [body-ecu](https://github.com/junyang0412/body-ecu) ⑂ | Body ECU firmware on Zephyr RTOS — hexagonal architecture, CAN gateway, UDS diagnostics, SOME/IP, Renode simulation |
 | [CANdb](https://github.com/junyang0412/CANdb) ⑂ | Library for parsing CAN bus database description formats |
 | [CANdevStudio](https://github.com/junyang0412/CANdevStudio) ⑂ | Development tool for CAN bus simulation |
@@ -591,8 +594,12 @@
 | [cantools](https://github.com/junyang0412/cantools) ⑂ | CAN bus tools. |
 | [capicxx-someip-runtime](https://github.com/junyang0412/capicxx-someip-runtime) ⑂ | Common API C++ SOMEIP runtime |
 | [capicxx-someip-tools](https://github.com/junyang0412/capicxx-someip-tools) ⑂ | Common API C++ SOMEIP tooling |
+| [challenge-sdv-coding-companion](https://github.com/junyang0412/challenge-sdv-coding-companion) ⑂ | — |
 | [challenge-shift-to-sdv](https://github.com/junyang0412/challenge-shift-to-sdv) ⑂ | Forget the conventional-shift to SDV: Treat a vehicle as an innovative software platform enabling features via third-pa… |
+| [challenge-threadx-and-beyond](https://github.com/junyang0412/challenge-threadx-and-beyond) ⑂ | Eclipse ThreadX is the first and only open source Real-Time Operating System (RTOS) certified for safety-critical appli… |
 | [classic-platform](https://github.com/junyang0412/classic-platform) ⑂ | Open source AUTOSAR classic platform forked from the Arctic Core |
+| [commercial-sdv-stack](https://github.com/junyang0412/commercial-sdv-stack) ⑂ | This blueprint is to become an engagement opportunity for identifying, aligning on and collaboratively implementing Com… |
+| [companion-application](https://github.com/junyang0412/companion-application) ⑂ | The companion application is an example to showcase how to create a vehicle application which senses and actuates signa… |
 | [core2](https://github.com/junyang0412/core2) ⑂ | Autonomous driving middleware publish subscribe system |
 | [cpp-bindings](https://github.com/junyang0412/cpp-bindings) ⑂ | C++ libs which provide APIs as well as corresponding binding implementations to be used by applications for communicati… |
 | [cyclonedds](https://github.com/junyang0412/cyclonedds) ⑂ | Eclipse Cyclone DDS project |
@@ -603,7 +610,10 @@
 | [DDS-SECURITY-Replay-Attack-POC](https://github.com/junyang0412/DDS-SECURITY-Replay-Attack-POC) ⑂ | Proof-of-Concept of a replay and Denial-of-Service (DOS) attack against DDS security, as discovered in the paper 'Data… |
 | [dds-tsn](https://github.com/junyang0412/dds-tsn) ⑂ | Example project of DDS-TSN integration |
 | [dust-dds](https://github.com/junyang0412/dust-dds) ⑂ | Rust implementation of the Data Distribution Service (DDS) |
+| [e2e-vehicle-signals](https://github.com/junyang0412/e2e-vehicle-signals) ⑂ | This is a blueprint for an end-to-end Software Defined Vehicle flow that connects in-vehicle edge devices to fleet back… |
 | [ecal](https://github.com/junyang0412/ecal) ⑂ | eCAL - enhanced Communication Abstraction Layer. A fast publish-subscribe cross-plattform middleware using Shared Memor… |
+| [eclipse-sdv-e2e-demo-blueprint](https://github.com/junyang0412/eclipse-sdv-e2e-demo-blueprint) ⑂ | — |
+| [eclipse-sdv-projects-landscape2](https://github.com/junyang0412/eclipse-sdv-projects-landscape2) ⑂ | Eclipse SDV Projects laid out using the Landscape2 project |
 | [edms-examples2](https://github.com/junyang0412/edms-examples2) ⑂ | This repository contains tutorials to help you get started with the ETAS Deterministic Middleware Solution. |
 | [embeddedRTPS](https://github.com/junyang0412/embeddedRTPS) ⑂ | Portable implementation of the RTPS/DDS protocol for embedded devices. |
 | [eth-scapy-someip](https://github.com/junyang0412/eth-scapy-someip) ⑂ | Automotive Ethernet SOME/IP-SD Scapy protocol |
@@ -613,22 +623,40 @@
 | [fastdds-visualizer-plugin](https://github.com/junyang0412/fastdds-visualizer-plugin) ⑂ | Plot Juggler plugin for Fast DDS |
 | [FibexConverter](https://github.com/junyang0412/FibexConverter) ⑂ | Convert SOME/IP config in FIBEX 4 to different configuration formats (e.g. Wireshark). |
 | [FIWARE-DDS-Enabler](https://github.com/junyang0412/FIWARE-DDS-Enabler) ⑂ | — |
+| [fleet-management2](https://github.com/junyang0412/fleet-management2) ⑂ | Extend the Eclipse SDV Blueprint on fleet management |
+| [forza-udp-databroker-proxy](https://github.com/junyang0412/forza-udp-databroker-proxy) ⑂ | Sample for publishing Forza telemetry to kuksa.val databroker |
 | [FOTA-and-Remote-Diagnostics](https://github.com/junyang0412/FOTA-and-Remote-Diagnostics) ⑂ | Enhancing Autosar-Based Firmware Over-the-Air updates in Automotive Industry: Implementing Delta Updating and Security… |
 | [franca_ara_tools](https://github.com/junyang0412/franca_ara_tools) ⑂ | Translation between Franca Interface Description Language and AUTOSAR XML interface description language |
 | [GenAVB_TSN](https://github.com/junyang0412/GenAVB_TSN) ⑂ | NXP AVB/TSN stack |
 | [greenstone-dds](https://github.com/junyang0412/greenstone-dds) ⑂ | Evaluation software repos for Greenstone Soft Co., Ltd., greenstonesoft.com |
+| [horizon-sdv](https://github.com/junyang0412/horizon-sdv) ⑂ | — |
 | [iceoryx](https://github.com/junyang0412/iceoryx) ⑂ | Eclipse iceoryx™ - true zero-copy inter-process-communication |
 | [iceoryx-automotive-soa](https://github.com/junyang0412/iceoryx-automotive-soa) ⑂ | Example that shows how a service-oriented communication API can be implemented on top of iceoryx |
 | [iceoryx-gateway-dds](https://github.com/junyang0412/iceoryx-gateway-dds) ⑂ | — |
 | [iceoryx2](https://github.com/junyang0412/iceoryx2) ⑂ | Eclipse iceoryx2™ - true zero-copy inter-process-communication in pure Rust |
 | [iceoryx2-csharp](https://github.com/junyang0412/iceoryx2-csharp) ⑂ | C-Sharp Language Binding for Eclipse iceoryx2™ |
 | [ITI-AUTOSAR-RTE-Configuration-Parser](https://github.com/junyang0412/ITI-AUTOSAR-RTE-Configuration-Parser) ⑂ | a configuration tool for Rte and OS mapping for creation of Rte module files |
+| [kuksa-can-provider](https://github.com/junyang0412/kuksa-can-provider) ⑂ | — |
+| [kuksa-common](https://github.com/junyang0412/kuksa-common) ⑂ | Common files and tools for different KUKSA components |
+| [kuksa-databroker](https://github.com/junyang0412/kuksa-databroker) ⑂ | — |
 | [kuksa-dds-provider](https://github.com/junyang0412/kuksa-dds-provider) ⑂ | — |
+| [kuksa-gps-provider](https://github.com/junyang0412/kuksa-gps-provider) ⑂ | — |
+| [kuksa-incubation](https://github.com/junyang0412/kuksa-incubation) ⑂ | Proof-of-Concepts, Demonstrators and other contributions |
 | [kuksa-someip-provider](https://github.com/junyang0412/kuksa-someip-provider) ⑂ | — |
+| [kuksa.val](https://github.com/junyang0412/kuksa.val) ⑂ | kuksa.val |
+| [kuksa.val.feeders](https://github.com/junyang0412/kuksa.val.feeders) ⑂ | kuksa.val.feeders |
+| [kuksa.val.services](https://github.com/junyang0412/kuksa.val.services) ⑂ | Repository for Vehicle Service Related implementations for Eclipse SDV |
+| [leda](https://github.com/junyang0412/leda) ⑂ | Documentation - Eclipse Leda provides a Yocto-based build setup for SDV.EDGE components |
+| [leda-contrib-self-update-agent](https://github.com/junyang0412/leda-contrib-self-update-agent) ⑂ | Eclipse Leda - Self Update Agent (SUA) |
+| [leda-example-applications](https://github.com/junyang0412/leda-example-applications) ⑂ | Vehicle application examples and use cases for Eclipse Leda, Velocitas, Kuksa |
+| [leda-utils](https://github.com/junyang0412/leda-utils) ⑂ | Convenience scripts for Eclipse Leda quickstart tutorials |
 | [lg-someip](https://github.com/junyang0412/lg-someip) ⑂ | — |
 | [Masonry](https://github.com/junyang0412/Masonry) ⑂ | Multibody simulation of masonry structures using Chono::Engine middleware |
 | [meta-aa-integration](https://github.com/junyang0412/meta-aa-integration) ⑂ | Adaptive Autosar R19-11 in NXP Auto Linux BSP Yocto Project Layer |
 | [micro-ROS-Agent](https://github.com/junyang0412/micro-ROS-Agent) ⑂ | ROS 2 package using Micro XRCE-DDS Agent. |
+| [muto-multi-agent-racer](https://github.com/junyang0412/muto-multi-agent-racer) ⑂ | ROS Racers SDV Blueprint challenge to orchestrate and manage the f1tenth.org multi-agent race |
+| [nanomq](https://github.com/junyang0412/nanomq) ⑂ | An ultra-lightweight and blazing-fast Messaging broker/bus for IoT edge & SDV |
+| [nexus-sdv](https://github.com/junyang0412/nexus-sdv) ⑂ | — |
 | [OMNeT_TSNkit](https://github.com/junyang0412/OMNeT_TSNkit) ⑂ | Using TSNkit and OMNeT for TSN network scheduling and simulation |
 | [openAUTOSAR](https://github.com/junyang0412/openAUTOSAR) ⑂ | This repository contains the contribution of an "AUTOSAR Classic Playground" from Da Vinci Engineering GmbH to the open… |
 | [OpenAvnu](https://github.com/junyang0412/OpenAvnu) ⑂ | OpenAvnu - an Avnu sponsored repository for Time Sensitive Network (TSN and AVB) technology |
@@ -653,6 +681,13 @@
 | [rticonnextdds-connector-py](https://github.com/junyang0412/rticonnextdds-connector-py) ⑂ | RTI Connector for Connext DDS is a lightweight technology that enables DDS data to be accessed with Python. |
 | [rticonnextdds-examples](https://github.com/junyang0412/rticonnextdds-examples) ⑂ | This repository includes examples on how to use specific features of RTI Connext DDS. |
 | [rticonnextdds-simulink-ddsblockset](https://github.com/junyang0412/rticonnextdds-simulink-ddsblockset) ⑂ | GitHub repository for the RTI Connext toolbox for Simulink DDS Blockset. |
+| [SDV](https://github.com/junyang0412/SDV) ⑂ | — |
+| [sdv-ivi-cpd-app](https://github.com/junyang0412/sdv-ivi-cpd-app) ⑂ | Open-source web-based IVI application for child presence detection using VSS for standardized vehicle data access and s… |
+| [sdv-lvl](https://github.com/junyang0412/sdv-lvl) ⑂ | Main repository of the SDV Level project. |
+| [SDV-oridori](https://github.com/junyang0412/SDV-oridori) ⑂ | — |
+| [sdv-ota-platform](https://github.com/junyang0412/sdv-ota-platform) ⑂ | Cloud-Based Automotive OTA Framework with Virtual ECU Simulation on Linux |
+| [sdv-runtime](https://github.com/junyang0412/sdv-runtime) ⑂ | — |
+| [sdv_lab](https://github.com/junyang0412/sdv_lab) ⑂ | Simulate a realistic, modular, and cyber-physical Software-Defined Vehicle (SDV) development environment where teams ca… |
 | [simple_someip](https://github.com/junyang0412/simple_someip) ⑂ | Crate for sending and receiving generic SOME/IP, SOME/IP-SD, and SOME/IP-TP  messages |
 | [someip-mqtt-gateway](https://github.com/junyang0412/someip-mqtt-gateway) ⑂ | — |
 | [someip_cyclone_dds_bridge](https://github.com/junyang0412/someip_cyclone_dds_bridge) ⑂ | Brain dump on how to implement a some ip eclipse cyclone DDS bride |
@@ -660,6 +695,7 @@
 | [ssas-public](https://github.com/junyang0412/ssas-public) ⑂ | Simple AUTOSAR Basic Software |
 | [STM32_AUTOSAR](https://github.com/junyang0412/STM32_AUTOSAR) ⑂ | STM32F407 AUTOSAR CAN Communication Stack Demo with DBC Generator and UDS Diagnostics |
 | [stoetzms-can2x](https://github.com/junyang0412/stoetzms-can2x) ⑂ | can2x is a simple utility for connecting a CAN bus bidirectional with one or multiple CAN busses over the network using… |
+| [taktflow-eclipsesdv-testing](https://github.com/junyang0412/taktflow-eclipsesdv-testing) ⑂ | Eclipse SDV testing framework for Taktflow Systems - QNX-based Pi platform testing with Eclipse SDV toolchain |
 | [Time-Sensitive-Network-Verification-via-TTTech-Evaluation-Board](https://github.com/junyang0412/Time-Sensitive-Network-Verification-via-TTTech-Evaluation-Board) ⑂ | A real testbed for TSN |
 | [timpani26](https://github.com/junyang0412/timpani26) ⑂ | Eclipse timpani provides Distributed real-time scheduling system with time-triggered execution capabilities  with AI Wo… |
 | [trampoline](https://github.com/junyang0412/trampoline) ⑂ | Trampoline is a static RTOS for small embedded systems. Its API is aligned with OSEK/VDX OS and AUTOSAR OS 4.2 standard… |
@@ -672,9 +708,11 @@
 | [up-vsomeip-helloworld](https://github.com/junyang0412/up-vsomeip-helloworld) ⑂ | COVESA/uServices HelloWorld example for mechatronics hello world uService and client using vsomeip |
 | [up-zenoh-example-cpp](https://github.com/junyang0412/up-zenoh-example-cpp) ⑂ | C++ Example application and service that utilizes up-client-zenoh-cpp |
 | [uprotocol-platform-linux-zenoh](https://github.com/junyang0412/uprotocol-platform-linux-zenoh) ⑂ | Linux uPlatform that is based off the Zenoh uTransport |
+| [valiants_TracingAndDebugging](https://github.com/junyang0412/valiants_TracingAndDebugging) ⑂ | team repository for tracing and debugging SDV Hackathon Challenge |
 | [vdds](https://github.com/junyang0412/vdds) ⑂ | VDDS - The Virtio Ring Buffer & Shared Memory based DDS |
 | [vdds2](https://github.com/junyang0412/vdds2) ⑂ | Highly-optimized intra-process PubSub library with DDS-like interface |
 | [vision_pilot_model_recipes](https://github.com/junyang0412/vision_pilot_model_recipes) ⑂ | Inference, containerization and middleware recipes for Vision Pilot related AI models |
+| [vll-can-provider](https://github.com/junyang0412/vll-can-provider) ⑂ | DSL-based CAN provider for Eclipse KUKSA: write CAN-to-VSS mapping rules in VLL (VSS Logic Language) on VSS overlays an… |
 | [vsomeip](https://github.com/junyang0412/vsomeip) ⑂ | An implementation of Scalable service-Oriented MiddlewarE over IP |
 | [vsomeip_py](https://github.com/junyang0412/vsomeip_py) ⑂ | Python module to leverage COVESA / vsomeip stack. |
 | [wifi-someip-app](https://github.com/junyang0412/wifi-someip-app) ⑂ | — |
@@ -695,7 +733,7 @@
 | [zenohex](https://github.com/junyang0412/zenohex) ⑂ | Elixir API for Zenoh |
 | [zsomeip](https://github.com/junyang0412/zsomeip) ⑂ | Zserio services and publish-subscribe over SOME/IP |
 
-## 标准与工具链（95）
+## 标准与工具链（94）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -778,7 +816,6 @@
 | [reflection_study](https://github.com/junyang0412/reflection_study) ⑂ | NSGAII-DT replication study results from "Reflections on Surrogate-Assisted Search-Based Testing: A Taxonomy and Two Re… |
 | [remotivelabs-remotive-car](https://github.com/junyang0412/remotivelabs-remotive-car) ⑂ | RemotiveCar: a larger RemotiveTopology example with 14 ECUs, Android, an instrument cluster, a 3D car and Jupyter. |
 | [rumoca](https://github.com/junyang0412/rumoca) ⑂ | a rust-native Modelica compiler for fast, composable, scientific computing |
-| [sdv-ota-platform](https://github.com/junyang0412/sdv-ota-platform) ⑂ | Cloud-Based Automotive OTA Framework with Virtual ECU Simulation on Linux |
 | [simulink-agentic-toolkit](https://github.com/junyang0412/simulink-agentic-toolkit) ⑂ | The Simulink Agentic Toolkit gives your AI agent both the tools and the expertise to work effectively with Simulink and… |
 | [simulink-exporter](https://github.com/junyang0412/simulink-exporter) ⑂ | Automate Simulink model to C Code Conversion. |
 | [SOFCPoliMi](https://github.com/junyang0412/SOFCPoliMi) ⑂ | Modelica models of Solid Oxyde Fuel Cells developed at Politecnico di Milano |
@@ -942,7 +979,7 @@
 | [zed-open-capture](https://github.com/junyang0412/zed-open-capture) ⑂ | Low level Linux camera driver for the ZED USB3 stereo cameras. API docs available here: |
 | [ZF-4DRadar-Dataset](https://github.com/junyang0412/ZF-4DRadar-Dataset) ⑂ | ZF 4D Radar Dataset for Autonomous Driving |
 
-## 出行应用原型（16）
+## 出行应用原型（14）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -950,11 +987,9 @@
 | [erzmobil-driver-app](https://github.com/junyang0412/erzmobil-driver-app) | — |
 | [ad_fleet_mgmt](https://github.com/junyang0412/ad_fleet_mgmt) ⑂ | Dies ist ein Open-Source-Flottenmanagementsystem für autonome Mobilität zur Visualisierung von Fahrzeugdaten und zum Se… |
 | [dsV2Gshark](https://github.com/junyang0412/dsV2Gshark) ⑂ | Free Wireshark plugin to analyze ISO15118 V2G communication between electric vehicles (EV) and charging stations (EVSE). |
-| [e2e-vehicle-signals](https://github.com/junyang0412/e2e-vehicle-signals) ⑂ | This is a blueprint for an end-to-end Software Defined Vehicle flow that connects in-vehicle edge devices to fleet back… |
 | [evcc](https://github.com/junyang0412/evcc) ⑂ | solar charging ☀️🚘 |
 | [EVerest](https://github.com/junyang0412/EVerest) ⑂ | Main Repository of EVerest - an EV charging software stack |
 | [fleet-management](https://github.com/junyang0412/fleet-management) ⑂ | — |
-| [fleet-management2](https://github.com/junyang0412/fleet-management2) ⑂ | Extend the Eclipse SDV Blueprint on fleet management |
 | [FleetPy](https://github.com/junyang0412/FleetPy) ⑂ | Simulation framework to model and control the tasks of vehicle fleets (routing, user-assignment, charging, ...) |
 | [matsim-drs](https://github.com/junyang0412/matsim-drs) ⑂ | Dynamic Ride-Sharing (DRS) for MATSim |
 | [orca](https://github.com/junyang0412/orca) ⑂ | Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with your own subscription. Available… |
