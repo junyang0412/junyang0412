@@ -29,27 +29,34 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Build index
+      - name: Build index and push
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: junyang0412
-        run: python scripts/build_index.py
-
-      - name: Update README stats
-        run: python scripts/update_readme_stats.py
-
-      - name: Commit changes
         run: |
+          set -uo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A index README.md
-          if git diff --staged --quiet; then
-            echo "nothing changed"
-            exit 0
-          fi
-          git commit -m "chore: 自动更新仓库索引 / auto-update repo index"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          for i in 1 2 3; do
+            python scripts/build_index.py || exit 1
+            python scripts/update_readme_stats.py || exit 1
+            git add -A index README.md
+            if git diff --staged --quiet; then
+              echo "nothing changed"
+              exit 0
+            fi
+            git reset --soft HEAD~0 2>/dev/null || true
+            git commit -m "chore: 自动更新仓库索引 / auto-update repo index" --allow-empty || true
+            if git push origin HEAD:main; then
+              echo "pushed on attempt $i"
+              exit 0
+            fi
+            echo "push rejected, rebase onto latest and retry ($i)"
+            git fetch origin main
+            git reset --hard origin/main
+          done
+          echo "push failed after retries"
+          exit 1
 
       - name: Report failure to issue
         if: failure()
