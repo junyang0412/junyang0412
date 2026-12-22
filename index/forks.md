@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2676 个未进入汽车 / 机器人索引的公开仓库（其中 2662 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-22
+> 收录 2668 个未进入汽车 / 机器人索引的公开仓库（其中 2654 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -9,15 +9,15 @@
 | --- | --- |
 | 车载生态、SDV 与 V2X | 324 |
 | 仿真、渲染与 3D | 312 |
-| AI、LLM 与智能体 | 260 |
-| 嵌入式、内核与虚拟化 | 165 |
+| AI、LLM 与智能体 | 259 |
+| 嵌入式、内核与虚拟化 | 164 |
 | 通信与网络 | 71 |
 | 云原生、数据与基础设施 | 87 |
-| 编程语言与基础库 | 306 |
+| 编程语言与基础库 | 305 |
 | 数学、算法与建模 | 29 |
 | 前端、应用与工具链 | 193 |
-| 教程、数据集与学习资料 | 97 |
-| 其他 / 未分类 | 832 |
+| 教程、数据集与学习资料 | 95 |
+| 其他 / 未分类 | 829 |
 
 ## 车载生态、SDV 与 V2X（324）
 
@@ -661,7 +661,7 @@
 - [ZeroEngine](https://github.com/junyang0412/ZeroEngine) ⑂ — Renderer based on DX12 from zero.
 - [zpc](https://github.com/junyang0412/zpc) ⑂ — zenus parallel computing library for zenus physics-based simulations
 
-## AI、LLM 与智能体（260）
+## AI、LLM 与智能体（259）
 
 - [ADSafetyPilot](https://github.com/junyang0412/ADSafetyPilot) ⑂ — AI-Powered AD Safety Engineering Copilot — FuSa + SOTIF + CyberSec + China Standards + DFM Data
 - [ag-ui](https://github.com/junyang0412/ag-ui) ⑂ — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
@@ -884,7 +884,6 @@
 - [rea](https://github.com/junyang0412/rea) ⑂ — Reverse engineer anything with agents, from app behavior down to native binaries.
 - [renumics-rag](https://github.com/junyang0412/renumics-rag) ⑂ — Visualization for a Retrieval-Augmented Generation (RAG) Assistant  🤖❤️📚
 - [ruflo](https://github.com/junyang0412/ruflo) ⑂ — 🌊 The leading agent meta-harness. Deploy intelligent multi-player swarms, coordinate autonomous wor…
-- [s-core_bot](https://github.com/junyang0412/s-core_bot) ⑂ — Chat bot for S-Core
 - [sbi](https://github.com/junyang0412/sbi) ⑂ — Simulation-based inference toolkit
 - [SceneTransformer](https://github.com/junyang0412/SceneTransformer) ⑂ — [ICLR 2022] Scene Transformer: A Unified Architecture for Predicting Multiple Agent Trajectories
 - [semantic-kernel](https://github.com/junyang0412/semantic-kernel) ⑂ — Integrate cutting-edge LLM technology quickly and easily into your apps
@@ -924,7 +923,7 @@
 - [Xinference](https://github.com/junyang0412/Xinference) ⑂ — Swap GPT for any LLM by changing a single line of code. Xinference lets you run open-source, speech…
 - [zonggeAgent](https://github.com/junyang0412/zonggeAgent) ⑂ — 基于 **.NET 9 + Semantic Kernel** 的通用型 AI 智能体桌面应用。聚合 OpenAI / DeepSeek / Claude 等多模型，支持插件热加载、SubAgent…
 
-## 嵌入式、内核与虚拟化（165）
+## 嵌入式、内核与虚拟化（164）
 
 - [a653rs](https://github.com/junyang0412/a653rs) ⑂ — Arinc653 abstraction library for hypervisor independent partition programming
 - [a653rs-linux](https://github.com/junyang0412/a653rs-linux) ⑂ — —
@@ -1068,7 +1067,6 @@
 - [rt-thread](https://github.com/junyang0412/rt-thread) ⑂ — RT-Thread is an open source IoT Real-Time Operating System (RTOS).
 - [rtos-docs](https://github.com/junyang0412/rtos-docs) ⑂ — —
 - [rtshyper](https://github.com/junyang0412/rtshyper) ⑂ — An embedded hypervisor for mixed-critical system based on Rust
-- [score_virtualization](https://github.com/junyang0412/score_virtualization) ⑂ — QEMU for S-CORE
 - [sddf](https://github.com/junyang0412/sddf) ⑂ — A collection of interfaces, libraries and tools for writing device drivers for seL4 that allow acce…
 - [seL4](https://github.com/junyang0412/seL4) ⑂ — The seL4 microkernel
 - [seL4-nix-utils](https://github.com/junyang0412/seL4-nix-utils) ⑂ — Nix tooling for the seL4 microkernel & ecosystem
@@ -1256,7 +1254,7 @@
 - [zsvirt](https://github.com/junyang0412/zsvirt) ⑂ — Core IaaS engine and cloud infrastructure foundation of ZSvirt
 - [zvec](https://github.com/junyang0412/zvec) ⑂ — A lightweight, lightning-fast, in-process vector database
 
-## 编程语言与基础库（306）
+## 编程语言与基础库（305）
 
 - [abp](https://github.com/junyang0412/abp) ⑂ — Open Source Web Application Framework for ASP.NET Core. Offers an opinionated architecture to build…
 - [ACMSimPy](https://github.com/junyang0412/ACMSimPy) ⑂ — AC Machine Simulation in Python
@@ -1410,7 +1408,6 @@
 - [libvcpu](https://github.com/junyang0412/libvcpu) ⑂ — Library with convenience function to work with vCPUs on L4Re
 - [linear](https://github.com/junyang0412/linear) ⑂ — Tools, SDK's and plugins for Linear
 - [liteparse](https://github.com/junyang0412/liteparse) ⑂ — A fast, helpful, and open-source document parser
-- [LLM4Onto](https://github.com/junyang0412/LLM4Onto) ⑂ — LLM4Onto is a framework for preparing and evaluating ontology datasets for large language model tra…
 - [loci](https://github.com/junyang0412/loci) ⑂ — The Loci framework is a sophisticated auto-parallelizing framework that simplifies the task of cons…
 - [logicng-rs](https://github.com/junyang0412/logicng-rs) ⑂ — LogicNG for Rust
 - [lpp](https://github.com/junyang0412/lpp) ⑂ — A header-only logging library that standardizes logging output at compile time.
@@ -1793,7 +1790,7 @@
 - [ZenUml](https://github.com/junyang0412/ZenUml) ⑂ — ZenUml is an online tool turning TEXT into UML sequence diagrams. This repository is used to track…
 - [zs-editor-imgui](https://github.com/junyang0412/zs-editor-imgui) ⑂ — —
 
-## 教程、数据集与学习资料（97）
+## 教程、数据集与学习资料（95）
 
 - [ai-hub-models](https://github.com/junyang0412/ai-hub-models) ⑂ — The Qualcomm® AI Hub Models are a collection of state-of-the-art machine learning models optimized…
 - [aimrt_samples](https://github.com/junyang0412/aimrt_samples) ⑂ — —
@@ -1816,7 +1813,6 @@
 - [CVPR2024-Papers-with-Code](https://github.com/junyang0412/CVPR2024-Papers-with-Code) ⑂ — CVPR 2024 论文和开源项目合集
 - [d2rl](https://github.com/junyang0412/d2rl) ⑂ — Code for the paper "D2RL: Deep Dense Architectures for Reinforcement Learning"
 - [dco-hack-challenge](https://github.com/junyang0412/dco-hack-challenge) ⑂ — —
-- [docs-as-code](https://github.com/junyang0412/docs-as-code) ⑂ — Docs-as-code tooling for Eclipse S-CORE
 - [drake-external-examples](https://github.com/junyang0412/drake-external-examples) ⑂ — Examples of how to use Drake in your own project.
 - [DTaaS-examples](https://github.com/junyang0412/DTaaS-examples) ⑂ — Examples to demonstrate the features of DTaaS software
 - [eb-guide-examples](https://github.com/junyang0412/eb-guide-examples) ⑂ — Code examples for EB GUIDE
@@ -1856,7 +1852,6 @@
 - [PufferLib](https://github.com/junyang0412/PufferLib) ⑂ — Puffing up reinforcement learning
 - [qml-coreui](https://github.com/junyang0412/qml-coreui) ⑂ — A guide for scaling QML driven projects using Qt5 and the Qt5 Auto components
 - [reference-system](https://github.com/junyang0412/reference-system) ⑂ — A reference system that simulates real-world systems in order to more fairly compare various config…
-- [reference_integration](https://github.com/junyang0412/reference_integration) ⑂ — Score project integration repository
 - [Reinforcement-Learning-for-Sequential-Decision-and-Optimal-Control](https://github.com/junyang0412/Reinforcement-Learning-for-Sequential-Decision-and-Optimal-Control) ⑂ — Source Code for "Reinforcement Learning for Sequential Decision and Optimal Control" by Shengbo Ebe…
 - [remotivelabs-samples](https://github.com/junyang0412/remotivelabs-samples) ⑂ — Open source, samples and other good stuff
 - [remotivelabs-topology-examples](https://github.com/junyang0412/remotivelabs-topology-examples) ⑂ — —
@@ -1893,7 +1888,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（832）
+## 其他 / 未分类（829）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -2550,7 +2545,6 @@
 - [sarsop](https://github.com/junyang0412/sarsop) ⑂ — Efficient Point-Based POMDP Planning by Approximating
 - [scaleupROM](https://github.com/junyang0412/scaleupROM) ⑂ — Scalable Reduced Order Model with Discontinuous Galerkin Domain Decomposition
 - [scilab](https://github.com/junyang0412/scilab) ⑂ — Read only copy of https://gitlab.com/scilab/scilab
-- [score](https://github.com/junyang0412/score) ⑂ — Score project main repository
 - [SDM_KITModelViewer](https://github.com/junyang0412/SDM_KITModelViewer) ⑂ — SDM_KITModelViewer
 - [SDV4EE-demo](https://github.com/junyang0412/SDV4EE-demo) ⑂ — —
 - [SDVenturers](https://github.com/junyang0412/SDVenturers) ⑂ — —
@@ -2626,7 +2620,6 @@
 - [target-bench](https://github.com/junyang0412/target-bench) ⑂ — [ECCV'26] Official repo for Target-Bench: Can Video World Models Achieve Mapless Path Planning with…
 - [taskflow](https://github.com/junyang0412/taskflow) ⑂ — A General-purpose Parallel and Heterogeneous Task Programming System
 - [tasmas-symaware-base](https://github.com/junyang0412/tasmas-symaware-base) ⑂ — —
-- [TCK](https://github.com/junyang0412/TCK) ⑂ — Eclipse S-CORE Verified - Technology Compatibily Kit (TCK)
 - [tekUI](https://github.com/junyang0412/tekUI) ⑂ — Clone of tekUI project at http://hg.neoscientists.org/tekui
 - [TeleSculptor](https://github.com/junyang0412/TeleSculptor) ⑂ — TeleSculptor: Aerial Photogrammetry Application powered by KWIVER
 - [TeraSim](https://github.com/junyang0412/TeraSim) ⑂ — Discover Unknown Unsafe Events via Generative Simulation
@@ -2645,7 +2638,6 @@
 - [TITAN-Next](https://github.com/junyang0412/TITAN-Next) ⑂ — —
 - [tock-ci](https://github.com/junyang0412/tock-ci) ⑂ — Continuous integration testing for TockOS
 - [tod_common](https://github.com/junyang0412/tod_common) ⑂ — —
-- [tooling](https://github.com/junyang0412/tooling) ⑂ — Tooling for Eclipse S-CORE
 - [Torque3D2](https://github.com/junyang0412/Torque3D2) ⑂ — —
 - [tps-location-quick-start-native](https://github.com/junyang0412/tps-location-quick-start-native) ⑂ — —
 - [tracecompass](https://github.com/junyang0412/tracecompass) ⑂ — Archived Mirror of the main Trace Compass git repository: https://github.com/eclipse-tracecompass

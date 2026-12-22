@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 958 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
+> 收录 966 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -560,7 +560,7 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## 中间件与电子电气架构（168）
+## 中间件与电子电气架构（176）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -609,6 +609,7 @@
 | [DDS-Record-Replay](https://github.com/junyang0412/DDS-Record-Replay) ⑂ | eProsima DDS Record & Replay is an end-user software application that efficiently saves DDS data published into a DDS e… |
 | [DDS-SECURITY-Replay-Attack-POC](https://github.com/junyang0412/DDS-SECURITY-Replay-Attack-POC) ⑂ | Proof-of-Concept of a replay and Denial-of-Service (DOS) attack against DDS security, as discovered in the paper 'Data… |
 | [dds-tsn](https://github.com/junyang0412/dds-tsn) ⑂ | Example project of DDS-TSN integration |
+| [docs-as-code](https://github.com/junyang0412/docs-as-code) ⑂ | Docs-as-code tooling for Eclipse S-CORE |
 | [dust-dds](https://github.com/junyang0412/dust-dds) ⑂ | Rust implementation of the Data Distribution Service (DDS) |
 | [e2e-vehicle-signals](https://github.com/junyang0412/e2e-vehicle-signals) ⑂ | This is a blueprint for an end-to-end Software Defined Vehicle flow that connects in-vehicle edge devices to fleet back… |
 | [ecal](https://github.com/junyang0412/ecal) ⑂ | eCAL - enhanced Communication Abstraction Layer. A fast publish-subscribe cross-plattform middleware using Shared Memor… |
@@ -651,6 +652,7 @@
 | [leda-example-applications](https://github.com/junyang0412/leda-example-applications) ⑂ | Vehicle application examples and use cases for Eclipse Leda, Velocitas, Kuksa |
 | [leda-utils](https://github.com/junyang0412/leda-utils) ⑂ | Convenience scripts for Eclipse Leda quickstart tutorials |
 | [lg-someip](https://github.com/junyang0412/lg-someip) ⑂ | — |
+| [LLM4Onto](https://github.com/junyang0412/LLM4Onto) ⑂ | LLM4Onto is a framework for preparing and evaluating ontology datasets for large language model training. It provides t… |
 | [Masonry](https://github.com/junyang0412/Masonry) ⑂ | Multibody simulation of masonry structures using Chono::Engine middleware |
 | [meta-aa-integration](https://github.com/junyang0412/meta-aa-integration) ⑂ | Adaptive Autosar R19-11 in NXP Auto Linux BSP Yocto Project Layer |
 | [micro-ROS-Agent](https://github.com/junyang0412/micro-ROS-Agent) ⑂ | ROS 2 package using Micro XRCE-DDS Agent. |
@@ -668,6 +670,7 @@
 | [pysomeip](https://github.com/junyang0412/pysomeip) ⑂ | basic python implementation of SOME/IP |
 | [qemu](https://github.com/junyang0412/qemu) ⑂ | qemu versatilepb and virt AUTOSAR demo |
 | [QuantumLog](https://github.com/junyang0412/QuantumLog) ⑂ | A high-performance, multithreaded telemetry and logging system written in modern C++17. Designed for scalability, clari… |
+| [reference_integration](https://github.com/junyang0412/reference_integration) ⑂ | Score project integration repository |
 | [rmw_ecal](https://github.com/junyang0412/rmw_ecal) ⑂ | ROS2 middleware based on eCAL |
 | [rmw_fastrtps](https://github.com/junyang0412/rmw_fastrtps) ⑂ | Implementation of the ROS Middleware (rmw) Interface using eProsima's Fast RTPS. |
 | [rmw_iceoryx](https://github.com/junyang0412/rmw_iceoryx) ⑂ | rmw implementation for iceoryx |
@@ -681,6 +684,9 @@
 | [rticonnextdds-connector-py](https://github.com/junyang0412/rticonnextdds-connector-py) ⑂ | RTI Connector for Connext DDS is a lightweight technology that enables DDS data to be accessed with Python. |
 | [rticonnextdds-examples](https://github.com/junyang0412/rticonnextdds-examples) ⑂ | This repository includes examples on how to use specific features of RTI Connext DDS. |
 | [rticonnextdds-simulink-ddsblockset](https://github.com/junyang0412/rticonnextdds-simulink-ddsblockset) ⑂ | GitHub repository for the RTI Connext toolbox for Simulink DDS Blockset. |
+| [s-core_bot](https://github.com/junyang0412/s-core_bot) ⑂ | Chat bot for S-Core |
+| [score](https://github.com/junyang0412/score) ⑂ | Score project main repository |
+| [score_virtualization](https://github.com/junyang0412/score_virtualization) ⑂ | QEMU for S-CORE |
 | [SDV](https://github.com/junyang0412/SDV) ⑂ | — |
 | [sdv-ivi-cpd-app](https://github.com/junyang0412/sdv-ivi-cpd-app) ⑂ | Open-source web-based IVI application for child presence detection using VSS for standardized vehicle data access and s… |
 | [sdv-lvl](https://github.com/junyang0412/sdv-lvl) ⑂ | Main repository of the SDV Level project. |
@@ -696,8 +702,10 @@
 | [STM32_AUTOSAR](https://github.com/junyang0412/STM32_AUTOSAR) ⑂ | STM32F407 AUTOSAR CAN Communication Stack Demo with DBC Generator and UDS Diagnostics |
 | [stoetzms-can2x](https://github.com/junyang0412/stoetzms-can2x) ⑂ | can2x is a simple utility for connecting a CAN bus bidirectional with one or multiple CAN busses over the network using… |
 | [taktflow-eclipsesdv-testing](https://github.com/junyang0412/taktflow-eclipsesdv-testing) ⑂ | Eclipse SDV testing framework for Taktflow Systems - QNX-based Pi platform testing with Eclipse SDV toolchain |
+| [TCK](https://github.com/junyang0412/TCK) ⑂ | Eclipse S-CORE Verified - Technology Compatibily Kit (TCK) |
 | [Time-Sensitive-Network-Verification-via-TTTech-Evaluation-Board](https://github.com/junyang0412/Time-Sensitive-Network-Verification-via-TTTech-Evaluation-Board) ⑂ | A real testbed for TSN |
 | [timpani26](https://github.com/junyang0412/timpani26) ⑂ | Eclipse timpani provides Distributed real-time scheduling system with time-triggered execution capabilities  with AI Wo… |
+| [tooling](https://github.com/junyang0412/tooling) ⑂ | Tooling for Eclipse S-CORE |
 | [trampoline](https://github.com/junyang0412/trampoline) ⑂ | Trampoline is a static RTOS for small embedded systems. Its API is aligned with OSEK/VDX OS and AUTOSAR OS 4.2 standard… |
 | [trellis](https://github.com/junyang0412/trellis) ⑂ | General purpose middleware framework for distributed applications |
 | [TSNsched](https://github.com/junyang0412/TSNsched) ⑂ | Automated Schedule Generation for Time-Sensitive Networks (TSN). |
