@@ -40,6 +40,7 @@ AUTOMOTIVE: Dict[str, List[str]] = {
         "timpani", "tsn", "ethernet", "flexray", "idl2dds", "vsomeip", "iceoryx",
         "cyclonedds", "zenoh", "can bus", "lin bus", "sovd",
         "kuksa", "leda", "eclipse sdv", "sdv",
+        "s-core", "score",
     ],
     "标准与工具链": [
         "asam", "ods", "mcd", "a2l", "infofile", "ipg", "matlab", "simulink", "kalman",
