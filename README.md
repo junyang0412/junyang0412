@@ -11,7 +11,7 @@
 <!-- STATS:START -->
 | 索引 | 收录 | 覆盖主题 |
 | --- | --- | --- |
-| [汽车 / Automotive](index/automotive.md) | 989 | 仿真与 SIL/HIL、场景生成与传感器仿真、测试验证、中间件与 E/E 架构、标准与工具链、感知与融合、出行原型（7 组） |
+| [汽车 / Automotive](index/automotive.md) | 989 | 仿真与 SIL/HIL、场景生成与传感器仿真、测试验证、SDV 平台软件（14 个子类）、标准与工具链、感知与融合、出行原型（7 组） |
 | [机器人 / Robotics](index/robotics.md) | 317 | ROS 2 与智能体、运动控制、机器人软件框架、AI 与边缘基础设施（4 组） |
 | [其余 / Others](index/forks.md) | 2645 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
 | **合计** | **3951** | 全部公开仓库（含 fork），自动归类、每周重建 |
@@ -63,23 +63,27 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [SAInT](https://github.com/junyang0412/SAInT) | 在环灵敏度分析交互工具 | Interactive tool for sensitivity analysis in the loop |
 | [dssad-host](https://github.com/junyang0412/dssad-host) | GB 44497-2024 的 L3+ 自动驾驶数据记录系统（DSSAD）上位机 | Host tool for DSSAD per GB 44497-2024 |
 
-### 4. 中间件与电子电气架构 / Middleware & E/E architecture
+### 4. SDV 平台软件 / SDV platform software
+
+> 本节按《SDV平台软件综述》章节设二级子类，完整清单见 [汽车索引 · SDV 平台软件](index/automotive.md)。
+
+#### 4.1 中间件 · 应用层接口 / Application-layer APIs
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
 | [mifsa](https://github.com/junyang0412/mifsa) | 面向 SOA 的车载中间件框架 | Middleware framework for SOA-based automotive |
+
+#### 4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）/ Communication middleware
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
 | [someip-video-streaming-app](https://github.com/junyang0412/someip-video-streaming-app) | 基于 SOME/IP 的摄像头视频流示例 | Stream webcam video between two SOME/IP apps |
 | [IDL2DDS](https://github.com/junyang0412/IDL2DDS) | IDL 到 DDS 的接口转换 | IDL to DDS tooling |
-| [TIMPANI](https://github.com/junyang0412/TIMPANI) | 时间触发的工作负载调度器 | Time-triggered workload scheduler |
-| [edms-examples](https://github.com/junyang0412/edms-examples) | ETAS 确定性中间件（EDMS）入门示例 | Tutorials for the ETAS Deterministic Middleware Solution |
-| [ascet](https://github.com/junyang0412/ascet) | ASCET-DEVELOPER 社区资料 | ASCET-DEVELOPER community |
-| [ascet-workflows-demo](https://github.com/junyang0412/ascet-workflows-demo) | ASCET 在 CI/CD 流水线中的用法 | Using ASCET-DEVELOPER in a CI/CD pipeline |
-| [kuksa.val](https://github.com/junyang0412/kuksa.val) ⑂ | KUKSA.val：基于 VSS 的车辆信号数据代理 | KUKSA.val — VSS-based vehicle signal data broker |
-| [kuksa-databroker](https://github.com/junyang0412/kuksa-databroker) ⑂ | KUKSA databroker 服务 | KUKSA databroker service |
-| [kuksa-can-provider](https://github.com/junyang0412/kuksa-can-provider) ⑂ | CAN 信号到 KUKSA/VSS 的映射 | Maps CAN signals into KUKSA/VSS |
-| [leda](https://github.com/junyang0412/leda) ⑂ | Eclipse Leda：基于 Yocto 的 SDV.EDGE 发行版 | Eclipse Leda — Yocto-based SDV.EDGE image |
-| [leda-example-applications](https://github.com/junyang0412/leda-example-applications) ⑂ | Leda / Velocitas / Kuksa 的车载应用示例 | Vehicle app examples for Leda, Velocitas and Kuksa |
-| [eclipse-sdv-e2e-demo-blueprint](https://github.com/junyang0412/eclipse-sdv-e2e-demo-blueprint) ⑂ | Eclipse SDV 端到端演示蓝图 | Eclipse SDV end-to-end demo blueprint |
+
+#### 4.3 中间件 · S-CORE 软件栈 / Eclipse S-CORE stack
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
 | [s-core-poc](https://github.com/junyang0412/s-core-poc) | Eclipse S-CORE 模块与 Pullpiri/Timpani 集成 PoC | PoC integrating S-CORE modules with Pullpiri/Timpani |
 | [score](https://github.com/junyang0412/score) ⑂ | Eclipse S-CORE 主仓库（软件定义汽车的 Rust 核心栈） | Eclipse S-CORE main repository |
 | [reference_integration](https://github.com/junyang0412/reference_integration) ⑂ | S-CORE 参考集成仓库（各组件整合） | S-CORE reference integration repository |
@@ -88,6 +92,31 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [score_virtualization](https://github.com/junyang0412/score_virtualization) ⑂ | S-CORE 的 QEMU 虚拟化运行环境 | QEMU virtualization for S-CORE |
 | [TCK](https://github.com/junyang0412/TCK) ⑂ | S-CORE Verified 技术兼容性测试套件 | Eclipse S-CORE Verified — Technology Compatibility Kit |
 | [s-core_bot](https://github.com/junyang0412/s-core_bot) ⑂ | S-CORE 聊天机器人 | Chat bot for S-CORE |
+
+#### 4.4 中间件 · 数据抽象层（KUKSA / VSS）/ Data abstraction layer
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [kuksa.val](https://github.com/junyang0412/kuksa.val) ⑂ | KUKSA.val：基于 VSS 的车辆信号数据代理 | KUKSA.val — VSS-based vehicle signal data broker |
+| [kuksa-databroker](https://github.com/junyang0412/kuksa-databroker) ⑂ | KUKSA databroker 服务 | KUKSA databroker service |
+| [kuksa-can-provider](https://github.com/junyang0412/kuksa-can-provider) ⑂ | CAN 信号到 KUKSA/VSS 的映射 | Maps CAN signals into KUKSA/VSS |
+
+#### 4.5 中间件 · 运行时与编排 / Runtime & orchestration
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [TIMPANI](https://github.com/junyang0412/TIMPANI) | 时间触发的工作负载调度器 | Time-triggered workload scheduler |
+| [edms-examples](https://github.com/junyang0412/edms-examples) | ETAS 确定性中间件（EDMS）入门示例 | Tutorials for the ETAS Deterministic Middleware Solution |
+| [leda](https://github.com/junyang0412/leda) ⑂ | Eclipse Leda：基于 Yocto 的 SDV.EDGE 发行版 | Eclipse Leda — Yocto-based SDV.EDGE image |
+| [leda-example-applications](https://github.com/junyang0412/leda-example-applications) ⑂ | Leda / Velocitas / Kuksa 的车载应用示例 | Vehicle app examples for Leda, Velocitas and Kuksa |
+| [eclipse-sdv-e2e-demo-blueprint](https://github.com/junyang0412/eclipse-sdv-e2e-demo-blueprint) ⑂ | Eclipse SDV 端到端演示蓝图 | Eclipse SDV end-to-end demo blueprint |
+
+#### 4.6 MBSE 与建模 / MBSE & modeling
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [ascet](https://github.com/junyang0412/ascet) | ASCET-DEVELOPER 社区资料 | ASCET-DEVELOPER community |
+| [ascet-workflows-demo](https://github.com/junyang0412/ascet-workflows-demo) | ASCET 在 CI/CD 流水线中的用法 | Using ASCET-DEVELOPER in a CI/CD pipeline |
 
 ### 5. 标准、数据与工具链 / Standards, data & toolchain
 
@@ -163,7 +192,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 ## 关于分类 / About this index
 
 - 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 19 个重点 fork（SIL/HIL、SDV、S-CORE 与 E-E 方向）。
-- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 7 组、机器人 4 组、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
+- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 7 组（第 4 组「SDV平台软件」按《SDV平台软件综述》再分 14 个二级子类，另加「其他 SDV 资源」）、机器人 4 组、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
 - This page is a hand-curated list of 50 original projects plus 19 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
 - 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
 - 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
