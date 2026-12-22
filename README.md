@@ -3,7 +3,7 @@
 > 汽车电子 / 自动驾驶仿真测试 / 机器人软件
 > Automotive E/E · AD simulation & test · Robotics software
 
-主页只策展 **50 个原创仓库**（48 公开 + 2 私有）：汽车 36 · 机器人 7 · 工具与实验 7，另附 6 个与 SIL/HIL 直接相关的 fork。
+主页只策展 **50 个原创仓库**（48 公开 + 2 私有）：汽车 36 · 机器人 7 · 工具与实验 7，另附 12 个重点 fork（SIL/HIL、SDV 与 E-E 方向）。
 其余全部公开仓库由脚本按主题自动归类，三份索引每周一自动重建：
 
 > 🗂 [汽车索引](index/automotive.md) · [机器人索引](index/robotics.md) · [其余仓库索引](index/forks.md) · 生成脚本 [scripts/build_index.py](scripts/build_index.py)
@@ -75,6 +75,12 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [edms-examples](https://github.com/junyang0412/edms-examples) | ETAS 确定性中间件（EDMS）入门示例 | Tutorials for the ETAS Deterministic Middleware Solution |
 | [ascet](https://github.com/junyang0412/ascet) | ASCET-DEVELOPER 社区资料 | ASCET-DEVELOPER community |
 | [ascet-workflows-demo](https://github.com/junyang0412/ascet-workflows-demo) | ASCET 在 CI/CD 流水线中的用法 | Using ASCET-DEVELOPER in a CI/CD pipeline |
+| [kuksa.val](https://github.com/junyang0412/kuksa.val) ⑂ | KUKSA.val：基于 VSS 的车辆信号数据代理 | KUKSA.val — VSS-based vehicle signal data broker |
+| [kuksa-databroker](https://github.com/junyang0412/kuksa-databroker) ⑂ | KUKSA databroker 服务 | KUKSA databroker service |
+| [kuksa-can-provider](https://github.com/junyang0412/kuksa-can-provider) ⑂ | CAN 信号到 KUKSA/VSS 的映射 | Maps CAN signals into KUKSA/VSS |
+| [leda](https://github.com/junyang0412/leda) ⑂ | Eclipse Leda：基于 Yocto 的 SDV.EDGE 发行版 | Eclipse Leda — Yocto-based SDV.EDGE image |
+| [leda-example-applications](https://github.com/junyang0412/leda-example-applications) ⑂ | Leda / Velocitas / Kuksa 的车载应用示例 | Vehicle app examples for Leda, Velocitas and Kuksa |
+| [eclipse-sdv-e2e-demo-blueprint](https://github.com/junyang0412/eclipse-sdv-e2e-demo-blueprint) ⑂ | Eclipse SDV 端到端演示蓝图 | Eclipse SDV end-to-end demo blueprint |
 
 ### 5. 标准、数据与工具链 / Standards, data & toolchain
 
@@ -149,9 +155,9 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ## 关于分类 / About this index
 
-- 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外在「仿真与 SIL/HIL 平台」一节附了 6 个重点 fork。
+- 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 12 个重点 fork（SIL/HIL 与 SDV / E-E 方向）。
 - 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 7 组、机器人 4 组、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
-- This page is a hand-curated list of 50 original projects plus 6 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
+- This page is a hand-curated list of 50 original projects plus 12 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
 - 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
 - 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
 - To reclassify, edit the keyword tables in the script; the next workflow run rebuilds the index and the stats above.
