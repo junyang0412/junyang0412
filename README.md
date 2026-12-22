@@ -3,7 +3,7 @@
 > 汽车电子 / 自动驾驶仿真测试 / 机器人软件
 > Automotive E/E · AD simulation & test · Robotics software
 
-主页只策展 **50 个原创仓库**（48 公开 + 2 私有）：汽车 36 · 机器人 7 · 工具与实验 7，另附 12 个重点 fork（SIL/HIL、SDV 与 E-E 方向）。
+主页只策展 **50 个原创仓库**（48 公开 + 2 私有）：汽车 36 · 机器人 7 · 工具与实验 7，另附 19 个重点 fork（SIL/HIL、SDV、S-CORE 与 E-E 方向）。
 其余全部公开仓库由脚本按主题自动归类，三份索引每周一自动重建：
 
 > 🗂 [汽车索引](index/automotive.md) · [机器人索引](index/robotics.md) · [其余仓库索引](index/forks.md) · 生成脚本 [scripts/build_index.py](scripts/build_index.py)
@@ -38,7 +38,6 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [MSight](https://github.com/junyang0412/MSight) | MSight 各组件的集成仓库 | Umbrella repo bringing all MSight pieces together |
 | [sil-backend](https://github.com/junyang0412/sil-backend) | SIL 云端仿真后端（FastAPI + PostgreSQL + MinIO） | SIL cloud simulation backend (FastAPI + PostgreSQL + MinIO) |
 | [dongxin-sil-platform](https://github.com/junyang0412/dongxin-sil-platform) | SIL 平台前端 | SIL platform front-end |
-| [s-core-poc](https://github.com/junyang0412/s-core-poc) | Eclipse S-CORE 模块与 Pullpiri/Timpani 集成 PoC | PoC integrating S-CORE modules with Pullpiri/Timpani |
 | [jumpstarter](https://github.com/junyang0412/jumpstarter) ⑂ | 硬件在环测试与刷写自动化框架（CNCF Sandbox） | Hardware-in-the-loop testing & flashing automation (CNCF Sandbox) |
 | [jumpstarter2](https://github.com/junyang0412/jumpstarter2) ⑂ | Jumpstarter 项目工作分支 | Jumpstarter project working copy |
 | [jumpstarter-lab-config](https://github.com/junyang0412/jumpstarter-lab-config) ⑂ | Jumpstarter 实验台配置 | Lab configuration for Jumpstarter |
@@ -81,6 +80,14 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [leda](https://github.com/junyang0412/leda) ⑂ | Eclipse Leda：基于 Yocto 的 SDV.EDGE 发行版 | Eclipse Leda — Yocto-based SDV.EDGE image |
 | [leda-example-applications](https://github.com/junyang0412/leda-example-applications) ⑂ | Leda / Velocitas / Kuksa 的车载应用示例 | Vehicle app examples for Leda, Velocitas and Kuksa |
 | [eclipse-sdv-e2e-demo-blueprint](https://github.com/junyang0412/eclipse-sdv-e2e-demo-blueprint) ⑂ | Eclipse SDV 端到端演示蓝图 | Eclipse SDV end-to-end demo blueprint |
+| [s-core-poc](https://github.com/junyang0412/s-core-poc) | Eclipse S-CORE 模块与 Pullpiri/Timpani 集成 PoC | PoC integrating S-CORE modules with Pullpiri/Timpani |
+| [score](https://github.com/junyang0412/score) ⑂ | Eclipse S-CORE 主仓库（软件定义汽车的 Rust 核心栈） | Eclipse S-CORE main repository |
+| [reference_integration](https://github.com/junyang0412/reference_integration) ⑂ | S-CORE 参考集成仓库（各组件整合） | S-CORE reference integration repository |
+| [tooling](https://github.com/junyang0412/tooling) ⑂ | Eclipse S-CORE 工具链仓库 | Tooling for Eclipse S-CORE |
+| [docs-as-code](https://github.com/junyang0412/docs-as-code) ⑂ | Eclipse S-CORE 文档即代码工具 | Docs-as-code tooling for Eclipse S-CORE |
+| [score_virtualization](https://github.com/junyang0412/score_virtualization) ⑂ | S-CORE 的 QEMU 虚拟化运行环境 | QEMU virtualization for S-CORE |
+| [TCK](https://github.com/junyang0412/TCK) ⑂ | S-CORE Verified 技术兼容性测试套件 | Eclipse S-CORE Verified — Technology Compatibility Kit |
+| [s-core_bot](https://github.com/junyang0412/s-core_bot) ⑂ | S-CORE 聊天机器人 | Chat bot for S-CORE |
 
 ### 5. 标准、数据与工具链 / Standards, data & toolchain
 
@@ -155,9 +162,9 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ## 关于分类 / About this index
 
-- 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 12 个重点 fork（SIL/HIL 与 SDV / E-E 方向）。
+- 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 19 个重点 fork（SIL/HIL、SDV、S-CORE 与 E-E 方向）。
 - 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 7 组、机器人 4 组、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
-- This page is a hand-curated list of 50 original projects plus 12 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
+- This page is a hand-curated list of 50 original projects plus 19 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
 - 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
 - 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
 - To reclassify, edit the keyword tables in the script; the next workflow run rebuilds the index and the stats above.
