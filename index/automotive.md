@@ -1,11 +1,11 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 916 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
+> 收录 922 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（287）
+## 仿真与 SIL/HIL 平台（293）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -38,6 +38,7 @@
 | [Aslan-CarMaker](https://github.com/junyang0412/Aslan-CarMaker) ⑂ | Integration of CarMaker with project ASLAN, open-source autonomous software for low-speed applications. |
 | [assuremappingtools](https://github.com/junyang0412/assuremappingtools) ⑂ | Desktop based tool for viewing, editing and saving road network maps for autonomous vehicle platforms such as Autoware. |
 | [AutoDriving-Planning-Control-Algorithm-Simulation-Carla](https://github.com/junyang0412/AutoDriving-Planning-Control-Algorithm-Simulation-Carla) ⑂ | AutoDriving-Planning-Control-Algorithm-Simulation-Carla |
+| [autosd-rpi4-jumpstarter](https://github.com/junyang0412/autosd-rpi4-jumpstarter) ⑂ | Automates flashing and testing AutoSD on Raspberry Pi 4 using Jumpstarter |
 | [Autoware-Actuation-Demo-Guide](https://github.com/junyang0412/Autoware-Actuation-Demo-Guide) ⑂ | — |
 | [autoware-safety-island](https://github.com/junyang0412/autoware-safety-island) ⑂ | Autoware Safety Island Implementation based on ARM SoCs |
 | [Autoware.AI-CarMaker-Bridge](https://github.com/junyang0412/Autoware.AI-CarMaker-Bridge) ⑂ | Simulating the Virtual Environment for Autoware based Automated Driving Vehicle in IPG CarMaker |
@@ -163,6 +164,9 @@
 | [IsaacSim](https://github.com/junyang0412/IsaacSim) ⑂ | NVIDIA Isaac Sim™ is an open-source application on NVIDIA Omniverse for developing, simulating, and testing AI-driven r… |
 | [IsaacSim-ros_workspaces](https://github.com/junyang0412/IsaacSim-ros_workspaces) ⑂ | Isaac Sim ROS Workspaces |
 | [IsaacSimZMQ](https://github.com/junyang0412/IsaacSimZMQ) ⑂ | Isaac SIM extension for communication with external application via ZMQ |
+| [jumpstarter](https://github.com/junyang0412/jumpstarter) ⑂ | — |
+| [jumpstarter-lab-config](https://github.com/junyang0412/jumpstarter-lab-config) ⑂ | — |
+| [jumpstarter2](https://github.com/junyang0412/jumpstarter2) ⑂ | Jumpstarter project |
 | [kria_depth_demo](https://github.com/junyang0412/kria_depth_demo) ⑂ | HIL test for KRIA kr260 board. |
 | [lanelet2_to_sumo](https://github.com/junyang0412/lanelet2_to_sumo) ⑂ | — |
 | [lead](https://github.com/junyang0412/lead) ⑂ | A research framework for autonomous driving in CARLA, features TransFuser v6. Accompanies the paper "LEAD: Minimizing L… |
@@ -196,6 +200,8 @@
 | [openadsim](https://github.com/junyang0412/openadsim) ⑂ | Simulation environment for testing OpenADStack with CARLA or SUMO |
 | [OpenCDA](https://github.com/junyang0412/OpenCDA) ⑂ | A generalized framework for prototyping full-stack cooperative driving automation applications under CARLA+SUMO. |
 | [opendss-typhoon-hil-interface](https://github.com/junyang0412/opendss-typhoon-hil-interface) ⑂ | OpenDSS to Typhoon interface library |
+| [opendut](https://github.com/junyang0412/opendut) ⑂ | Test Electronic Control Units around the world in a transparent network. |
+| [openDuT-playground](https://github.com/junyang0412/openDuT-playground) ⑂ | — |
 | [OpenROAD](https://github.com/junyang0412/OpenROAD) ⑂ | OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/lat… |
 | [OpenRoadEd](https://github.com/junyang0412/OpenRoadEd) ⑂ | OpenRoadEd is a simple application designed to create both logical (OpenDRIVE standard) and geometrical (OpenSceneGraph… |
 | [openx-assets](https://github.com/junyang0412/openx-assets) ⑂ | Vehicle and traffic simulation assets using ASAM OpenX standards |

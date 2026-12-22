@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2716 个未进入汽车 / 机器人索引的公开仓库（其中 2702 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-22
+> 收录 2710 个未进入汽车 / 机器人索引的公开仓库（其中 2696 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -11,13 +11,13 @@
 | 仿真、渲染与 3D | 312 |
 | AI、LLM 与智能体 | 261 |
 | 嵌入式、内核与虚拟化 | 165 |
-| 通信与网络 | 72 |
+| 通信与网络 | 71 |
 | 云原生、数据与基础设施 | 87 |
 | 编程语言与基础库 | 306 |
 | 数学、算法与建模 | 29 |
 | 前端、应用与工具链 | 193 |
 | 教程、数据集与学习资料 | 98 |
-| 其他 / 未分类 | 837 |
+| 其他 / 未分类 | 832 |
 
 ## 车载生态、SDV 与 V2X（356）
 
@@ -1125,7 +1125,7 @@
 - [zephyr-ci](https://github.com/junyang0412/zephyr-ci) ⑂ — Docker Image used to build the EtherCAT Master Stack Software EC-Master for Zephyr.
 - [zephyr-samples-builder](https://github.com/junyang0412/zephyr-samples-builder) ⑂ — —
 
-## 通信与网络（72）
+## 通信与网络（71）
 
 - [ADS](https://github.com/junyang0412/ADS) ⑂ — Beckhoff protocol to communicate with TwinCAT devices.
 - [Async-BSD-Socket-Lib](https://github.com/junyang0412/Async-BSD-Socket-Lib) ⑂ — Non-blocking BSD (POSIX) network socket library over TCP/IP for Liunx
@@ -1167,7 +1167,6 @@
 - [ns-3-flexRLM](https://github.com/junyang0412/ns-3-flexRLM) ⑂ — This ns-3 code is based on the work proposed in the paper: A. Ichkov, A. Schott, P. Mähönen and L.…
 - [open-dis-cpp](https://github.com/junyang0412/open-dis-cpp) ⑂ — C++ implementation of the IEEE-1278.1 Distributed Interactive Simulation (DIS) application protocol…
 - [Open1722](https://github.com/junyang0412/Open1722) ⑂ — Open-source implementation of the IEEE 1722 protocol, for streaming audio/video, tunneling CAN/LIN…
-- [opendut](https://github.com/junyang0412/opendut) ⑂ — Test Electronic Control Units around the world in a transparent network.
 - [OpenIGTLink](https://github.com/junyang0412/OpenIGTLink) ⑂ — Free, open-source network communication library for image-guided therapy
 - [openthread](https://github.com/junyang0412/openthread) ⑂ — OpenThread released by Google is an open-source implementation of the Thread networking protocol
 - [ordserv](https://github.com/junyang0412/ordserv) ⑂ — A tool for testing interprocess communication protocols.
@@ -1928,7 +1927,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（837）
+## 其他 / 未分类（832）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -1990,7 +1989,6 @@
 - [autonomous_platform](https://github.com/junyang0412/autonomous_platform) ⑂ — This is the repository for Autonomous Platform at Infotiv Technology Development. The new generatio…
 - [autonomy-research-testbed](https://github.com/junyang0412/autonomy-research-testbed) ⑂ — —
 - [autorally](https://github.com/junyang0412/autorally) ⑂ — Software for the AutoRally platform
-- [autosd-rpi4-jumpstarter](https://github.com/junyang0412/autosd-rpi4-jumpstarter) ⑂ — Automates flashing and testing AutoSD on Raspberry Pi 4 using Jumpstarter
 - [autowrx](https://github.com/junyang0412/autowrx) ⑂ — —
 - [avp64_sw](https://github.com/junyang0412/avp64_sw) ⑂ — Scripts to build avp64 target software
 - [AVS-PI](https://github.com/junyang0412/AVS-PI) ⑂ — AVS prototype implementation on Raspberry Pi 5
@@ -2307,9 +2305,6 @@
 - [JKI-VI-Tester](https://github.com/junyang0412/JKI-VI-Tester) ⑂ — JKI VI Tester for LabVIEW
 - [JRC-FSM](https://github.com/junyang0412/JRC-FSM) ⑂ — —
 - [json](https://github.com/junyang0412/json) ⑂ — JSON for Modern C++
-- [jumpstarter](https://github.com/junyang0412/jumpstarter) ⑂ — —
-- [jumpstarter-lab-config](https://github.com/junyang0412/jumpstarter-lab-config) ⑂ — —
-- [jumpstarter2](https://github.com/junyang0412/jumpstarter2) ⑂ — Jumpstarter project
 - [junyang0412](https://github.com/junyang0412/junyang0412) — 个人主页 / GitHub profile README · 汽车与机器人项目索引
 - [kairos](https://github.com/junyang0412/kairos) ⑂ — Official code for world model Kairos
 - [kanto](https://github.com/junyang0412/kanto) ⑂ — Kanto
@@ -2447,7 +2442,6 @@
 - [OpenDaVINCI](https://github.com/junyang0412/OpenDaVINCI) ⑂ — OpenDaVINCI
 - [OpenDDW](https://github.com/junyang0412/OpenDDW) ⑂ — —
 - [OpenDS-CTS](https://github.com/junyang0412/OpenDS-CTS) ⑂ — —
-- [openDuT-playground](https://github.com/junyang0412/openDuT-playground) ⑂ — —
 - [opendw](https://github.com/junyang0412/opendw) ⑂ — An Open-Source World Model for Action-Conditioned Embodied Intelligence.
 - [OpenEMMA](https://github.com/junyang0412/OpenEMMA) ⑂ — OpenEMMA, a permissively licensed open source reproduction of Waymo’s EMMA model.
 - [openISP](https://github.com/junyang0412/openISP) ⑂ — Image Signal Processor
