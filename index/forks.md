@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2643 个未进入汽车 / 机器人索引的公开仓库（其中 2630 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-22
+> 收录 2636 个未进入汽车 / 机器人索引的公开仓库（其中 2623 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -10,14 +10,14 @@
 | 车载生态、SDV 与 V2X | 320 |
 | 仿真、渲染与 3D | 311 |
 | AI、LLM 与智能体 | 257 |
-| 嵌入式、内核与虚拟化 | 162 |
+| 嵌入式、内核与虚拟化 | 160 |
 | 通信与网络 | 71 |
 | 云原生、数据与基础设施 | 85 |
 | 编程语言与基础库 | 302 |
 | 数学、算法与建模 | 29 |
-| 前端、应用与工具链 | 192 |
-| 教程、数据集与学习资料 | 95 |
-| 其他 / 未分类 | 819 |
+| 前端、应用与工具链 | 191 |
+| 教程、数据集与学习资料 | 93 |
+| 其他 / 未分类 | 817 |
 
 ## 车载生态、SDV 与 V2X（320）
 
@@ -916,7 +916,7 @@
 - [Xinference](https://github.com/junyang0412/Xinference) ⑂ — Swap GPT for any LLM by changing a single line of code. Xinference lets you run open-source, speech…
 - [zonggeAgent](https://github.com/junyang0412/zonggeAgent) ⑂ — 基于 **.NET 9 + Semantic Kernel** 的通用型 AI 智能体桌面应用。聚合 OpenAI / DeepSeek / Claude 等多模型，支持插件热加载、SubAgent…
 
-## 嵌入式、内核与虚拟化（162）
+## 嵌入式、内核与虚拟化（160）
 
 - [a653rs](https://github.com/junyang0412/a653rs) ⑂ — Arinc653 abstraction library for hypervisor independent partition programming
 - [a653rs-linux](https://github.com/junyang0412/a653rs-linux) ⑂ — —
@@ -1044,8 +1044,6 @@
 - [rauc](https://github.com/junyang0412/rauc) ⑂ — Safe and secure software updates for embedded Linux
 - [reactor-uc](https://github.com/junyang0412/reactor-uc) ⑂ — A lightweight reactor runtime targeted at distributed resource-constrained embedded systems
 - [real-time-edge-linux](https://github.com/junyang0412/real-time-edge-linux) ⑂ — PREEMPT_RT Linux for Real-time Edge Software
-- [remotive-broker-android-client-protos](https://github.com/junyang0412/remotive-broker-android-client-protos) ⑂ — —
-- [remotivelabs-android-vhal](https://github.com/junyang0412/remotivelabs-android-vhal) ⑂ — Android AAOS VHAL integration
 - [renode](https://github.com/junyang0412/renode) ⑂ — Renode - Antmicro's open source simulation and virtual development framework for complex embedded s…
 - [rexgen-linux-stream](https://github.com/junyang0412/rexgen-linux-stream) ⑂ — ReXgen Stream for linux
 - [rexgen-socketcan](https://github.com/junyang0412/rexgen-socketcan) ⑂ — ReXgen socketcan kernel module
@@ -1580,7 +1578,7 @@
 - [Tire_Parameter_and_Uncertainty_Estimation](https://github.com/junyang0412/Tire_Parameter_and_Uncertainty_Estimation) ⑂ — Tire Parameter and Uncertainty Estimation for Real-World Data with Bayesian Optimization
 - [WelSimAutoTests](https://github.com/junyang0412/WelSimAutoTests) ⑂ — Regression test cases for WELSIM
 
-## 前端、应用与工具链（192）
+## 前端、应用与工具链（191）
 
 - [algorithm-visualizer](https://github.com/junyang0412/algorithm-visualizer) ⑂ — :fireworks:Interactive Online Platform that Visualizes Algorithms from Code
 - [allure3](https://github.com/junyang0412/allure3) ⑂ — Allure Report is a flexible multi-language test report tool to show you a detailed representation o…
@@ -1651,7 +1649,6 @@
 - [inviwo](https://github.com/junyang0412/inviwo) ⑂ — Inviwo - Interactive Visualization Workshop
 - [jsbsimcommander](https://github.com/junyang0412/jsbsimcommander) ⑂ — JSBSim Commander is a GUI front-end for the development of aircraft flight models for the JSBSim fl…
 - [koviz](https://github.com/junyang0412/koviz) ⑂ — Koviz is a Trick simulation data plotting, visualization and analysis tool
-- [kvaser-remotivebus-plugin](https://github.com/junyang0412/kvaser-remotivebus-plugin) ⑂ — Remotivebus plugin for Kvaser hydra devices
 - [labgrid-lxatac](https://github.com/junyang0412/labgrid-lxatac) ⑂ — Labgrid test suite for the LXA TAC
 - [labstreaminglayer](https://github.com/junyang0412/labstreaminglayer) ⑂ — LabStreamingLayer super repository comprising submodules for LSL and associated apps.
 - [labview-2023-icon-editor-source-code](https://github.com/junyang0412/labview-2023-icon-editor-source-code) ⑂ — Source code for NI LabVIEW 2023 Q1 Icon Editor
@@ -1775,7 +1772,7 @@
 - [ZenUml](https://github.com/junyang0412/ZenUml) ⑂ — ZenUml is an online tool turning TEXT into UML sequence diagrams. This repository is used to track…
 - [zs-editor-imgui](https://github.com/junyang0412/zs-editor-imgui) ⑂ — —
 
-## 教程、数据集与学习资料（95）
+## 教程、数据集与学习资料（93）
 
 - [ai-hub-models](https://github.com/junyang0412/ai-hub-models) ⑂ — The Qualcomm® AI Hub Models are a collection of state-of-the-art machine learning models optimized…
 - [aimrt_samples](https://github.com/junyang0412/aimrt_samples) ⑂ — —
@@ -1838,8 +1835,6 @@
 - [qml-coreui](https://github.com/junyang0412/qml-coreui) ⑂ — A guide for scaling QML driven projects using Qt5 and the Qt5 Auto components
 - [reference-system](https://github.com/junyang0412/reference-system) ⑂ — A reference system that simulates real-world systems in order to more fairly compare various config…
 - [Reinforcement-Learning-for-Sequential-Decision-and-Optimal-Control](https://github.com/junyang0412/Reinforcement-Learning-for-Sequential-Decision-and-Optimal-Control) ⑂ — Source Code for "Reinforcement Learning for Sequential Decision and Optimal Control" by Shengbo Ebe…
-- [remotivelabs-samples](https://github.com/junyang0412/remotivelabs-samples) ⑂ — Open source, samples and other good stuff
-- [remotivelabs-topology-examples](https://github.com/junyang0412/remotivelabs-topology-examples) ⑂ — —
 - [RLinf](https://github.com/junyang0412/RLinf) ⑂ — RLinf: Reinforcement Learning Infrastructure for Embodied and Agentic AI
 - [road-barlow-twins](https://github.com/junyang0412/road-barlow-twins) ⑂ — Self-supervised learning method for motion prediction
 - [ros2labview_lvprograms](https://github.com/junyang0412/ros2labview_lvprograms) ⑂ — Labview Programs for the ros2labview guide
@@ -1873,7 +1868,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（819）
+## 其他 / 未分类（817）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -2489,8 +2484,6 @@
 - [ReconDrive](https://github.com/junyang0412/ReconDrive) ⑂ — —
 - [recycle](https://github.com/junyang0412/recycle) ⑂ — Simple resource pool for recycling resources in C++
 - [redges](https://github.com/junyang0412/redges) ⑂ — Radial Edge data structure
-- [remotivelabs-apis](https://github.com/junyang0412/remotivelabs-apis) ⑂ — All available RemotiveLabs APIs.
-- [remotivelabs-protopie](https://github.com/junyang0412/remotivelabs-protopie) ⑂ — RemotiveBroker integration using Protopie connect
 - [renode-infrastructure](https://github.com/junyang0412/renode-infrastructure) ⑂ — —
 - [Resource2Skill](https://github.com/junyang0412/Resource2Skill) ⑂ — —
 - [RFlySimSafe](https://github.com/junyang0412/RFlySimSafe) ⑂ — —

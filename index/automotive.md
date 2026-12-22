@@ -1,11 +1,11 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 991 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
+> 收录 998 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（296）
+## 仿真与 SIL/HIL 平台（305）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -170,6 +170,7 @@
 | [jumpstarter-lab-config](https://github.com/junyang0412/jumpstarter-lab-config) ⑂ | — |
 | [jumpstarter2](https://github.com/junyang0412/jumpstarter2) ⑂ | Jumpstarter project |
 | [kria_depth_demo](https://github.com/junyang0412/kria_depth_demo) ⑂ | HIL test for KRIA kr260 board. |
+| [kvaser-remotivebus-plugin](https://github.com/junyang0412/kvaser-remotivebus-plugin) ⑂ | Remotivebus plugin for Kvaser hydra devices |
 | [lanelet2_to_sumo](https://github.com/junyang0412/lanelet2_to_sumo) ⑂ | — |
 | [lead](https://github.com/junyang0412/lead) ⑂ | A research framework for autonomous driving in CARLA, features TransFuser v6. Accompanies the paper "LEAD: Minimizing L… |
 | [libcosim](https://github.com/junyang0412/libcosim) ⑂ | OSP C++ co-simulation library |
@@ -224,6 +225,14 @@
 | [raven2_sim](https://github.com/junyang0412/raven2_sim) ⑂ | A RAVEN II Simulator (works with no robotic hardware) |
 | [RealisticBicycleDynamicsModel](https://github.com/junyang0412/RealisticBicycleDynamicsModel) ⑂ | The Realistic Bicycle Dynamics Model for the "Simulation of Urban MObility" (SUMO) simulator is based on real-world bic… |
 | [reinforcement-learning-sumo](https://github.com/junyang0412/reinforcement-learning-sumo) ⑂ | Reinforcement Learning + traffic microsimulation (via SUMO). Uses Ray RLLIB and forces SUMO into the OpenAI Gym Framewo… |
+| [remotive-broker-android-client-protos](https://github.com/junyang0412/remotive-broker-android-client-protos) ⑂ | — |
+| [remotivelabs-android-emulator](https://github.com/junyang0412/remotivelabs-android-emulator) ⑂ | Android AAOS Emulator integration, VHAL GNSS and SENSORS |
+| [remotivelabs-android-vhal](https://github.com/junyang0412/remotivelabs-android-vhal) ⑂ | Android AAOS VHAL integration |
+| [remotivelabs-apis](https://github.com/junyang0412/remotivelabs-apis) ⑂ | All available RemotiveLabs APIs. |
+| [remotivelabs-protopie](https://github.com/junyang0412/remotivelabs-protopie) ⑂ | RemotiveBroker integration using Protopie connect |
+| [remotivelabs-remotive-car](https://github.com/junyang0412/remotivelabs-remotive-car) ⑂ | RemotiveCar: a larger RemotiveTopology example with 14 ECUs, Android, an instrument cluster, a 3D car and Jupyter. |
+| [remotivelabs-samples](https://github.com/junyang0412/remotivelabs-samples) ⑂ | Open source, samples and other good stuff |
+| [remotivelabs-topology-examples](https://github.com/junyang0412/remotivelabs-topology-examples) ⑂ | — |
 | [riscv-isa-sim](https://github.com/junyang0412/riscv-isa-sim) ⑂ | Spike, a RISC-V ISA Simulator |
 | [rise-carla-runner](https://github.com/junyang0412/rise-carla-runner) ⑂ | Carla runner for parametrized scenario generation from recorded real-world scenes |
 | [RoboFlywheel-Sim](https://github.com/junyang0412/RoboFlywheel-Sim) ⑂ | — |
@@ -306,7 +315,7 @@
 | [xyce-typhoon-hil-interface](https://github.com/junyang0412/xyce-typhoon-hil-interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |
 
-## 场景生成与传感器仿真（231）
+## 场景生成与传感器仿真（230）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -464,7 +473,6 @@
 | [rai2](https://github.com/junyang0412/rai2) ⑂ | RAI is a multi-vendor agent framework for robotics, utilizing Langchain and ROS 2 tools to perform complex actions, def… |
 | [Real-Driving-Data-Driven-Vehicle-Dynamics-and-Powertrain-Analysis-based-on-ECU-Signals](https://github.com/junyang0412/Real-Driving-Data-Driven-Vehicle-Dynamics-and-Powertrain-Analysis-based-on-ECU-Signals) ⑂ | This presentsn an automated data analysis tool for the analysis of vehicle dynamics and electric powertrain efficiency.… |
 | [Reflection-Based-Radar-Object-Model](https://github.com/junyang0412/Reflection-Based-Radar-Object-Model) ⑂ | All issues, discussions etc. on mirror: https://gitlab.com/tuda-fzd/perception-sensor-modeling/reflection-based-radar-o… |
-| [remotivelabs-android-emulator](https://github.com/junyang0412/remotivelabs-android-emulator) ⑂ | Android AAOS Emulator integration, VHAL GNSS and SENSORS |
 | [RESCO](https://github.com/junyang0412/RESCO) ⑂ | Reinforcement Learning Benchmarks for Traffic Signal Control (RESCO) |
 | [rmf_simulation](https://github.com/junyang0412/rmf_simulation) ⑂ | Support plugins for simulating RMF scenarios |
 | [rmf_traffic_editor](https://github.com/junyang0412/rmf_traffic_editor) ⑂ | GUI, CLI, and ROS 2 messages for robot traffic flows in buildings |
@@ -856,7 +864,7 @@ _暂无_
 | [TSNsched](https://github.com/junyang0412/TSNsched) ⑂ | Automated Schedule Generation for Time-Sensitive Networks (TSN). |
 | [XCPlite](https://github.com/junyang0412/XCPlite) ⑂ | Simple implementation of the ASAM XCP on Ethernet (UDP) protocol |
 
-## 标准与工具链（92）
+## 标准与工具链（91）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -936,7 +944,6 @@ _暂无_
 | [react-ui](https://github.com/junyang0412/react-ui) ⑂ | Library of React UI components for use in web apps developed by IPG UK |
 | [rednose](https://github.com/junyang0412/rednose) ⑂ | Kalman filter library |
 | [reflection_study](https://github.com/junyang0412/reflection_study) ⑂ | NSGAII-DT replication study results from "Reflections on Surrogate-Assisted Search-Based Testing: A Taxonomy and Two Re… |
-| [remotivelabs-remotive-car](https://github.com/junyang0412/remotivelabs-remotive-car) ⑂ | RemotiveCar: a larger RemotiveTopology example with 14 ECUs, Android, an instrument cluster, a 3D car and Jupyter. |
 | [rumoca](https://github.com/junyang0412/rumoca) ⑂ | a rust-native Modelica compiler for fast, composable, scientific computing |
 | [simulink-agentic-toolkit](https://github.com/junyang0412/simulink-agentic-toolkit) ⑂ | The Simulink Agentic Toolkit gives your AI agent both the tools and the expertise to work effectively with Simulink and… |
 | [simulink-exporter](https://github.com/junyang0412/simulink-exporter) ⑂ | Automate Simulink model to C Code Conversion. |
