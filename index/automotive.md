@@ -1,11 +1,11 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 989 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
+> 收录 991 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（294）
+## 仿真与 SIL/HIL 平台（296）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -16,6 +16,7 @@
 | [FMIKit-Simulink_fork_CarMaker](https://github.com/junyang0412/FMIKit-Simulink_fork_CarMaker) | — |
 | [MSight](https://github.com/junyang0412/MSight) | The official repository that brings all pieces of MSight together. |
 | [openroadsim](https://github.com/junyang0412/openroadsim) | A modular, open-source simulation framework for automotive infotainment and signal-level testing. |
+| [openxilenv](https://github.com/junyang0412/openxilenv) | Eclipse OpenXilEnv repository |
 | [procedure-world-sim](https://github.com/junyang0412/procedure-world-sim) | — |
 | [sil-backend](https://github.com/junyang0412/sil-backend) | SIL cloud simulation backend (FastAPI + PostgreSQL + MinIO) |
 | [SodaSimProto](https://github.com/junyang0412/SodaSimProto) | — |
@@ -206,6 +207,7 @@
 | [OpenROAD](https://github.com/junyang0412/OpenROAD) ⑂ | OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/lat… |
 | [OpenRoadEd](https://github.com/junyang0412/OpenRoadEd) ⑂ | OpenRoadEd is a simple application designed to create both logical (OpenDRIVE standard) and geometrical (OpenSceneGraph… |
 | [openx-assets](https://github.com/junyang0412/openx-assets) ⑂ | Vehicle and traffic simulation assets using ASAM OpenX standards |
+| [openxilenv-2](https://github.com/junyang0412/openxilenv-2) ⑂ | openxilenv |
 | [orbit](https://github.com/junyang0412/orbit) ⑂ | Unified framework for robot learning built on NVIDIA Isaac Sim |
 | [orca_sim](https://github.com/junyang0412/orca_sim) ⑂ | Simulation Environment for the ORCA hand |
 | [osi-sensor-model-packaging](https://github.com/junyang0412/osi-sensor-model-packaging) ⑂ | This document specifies the ways in which sensor models are to be packaged for use in simulation environments with FMI… |

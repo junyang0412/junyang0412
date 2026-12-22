@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2645 个未进入汽车 / 机器人索引的公开仓库（其中 2631 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-22
+> 收录 2643 个未进入汽车 / 机器人索引的公开仓库（其中 2630 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -17,7 +17,7 @@
 | 数学、算法与建模 | 29 |
 | 前端、应用与工具链 | 192 |
 | 教程、数据集与学习资料 | 95 |
-| 其他 / 未分类 | 821 |
+| 其他 / 未分类 | 819 |
 
 ## 车载生态、SDV 与 V2X（320）
 
@@ -1873,7 +1873,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（821）
+## 其他 / 未分类（819）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -2406,8 +2406,6 @@
 - [opentosca-vintner-sofdcar-demo](https://github.com/junyang0412/opentosca-vintner-sofdcar-demo) ⑂ — This repository contains the TOSCA4Cars demonstration for the SofDCar closing event.
 - [OpenUSD](https://github.com/junyang0412/OpenUSD) ⑂ — Universal Scene Description
 - [openworker](https://github.com/junyang0412/openworker) ⑂ — —
-- [openxilenv](https://github.com/junyang0412/openxilenv) — Eclipse OpenXilEnv repository
-- [openxilenv-2](https://github.com/junyang0412/openxilenv-2) ⑂ — openxilenv
 - [orbis](https://github.com/junyang0412/orbis) ⑂ — —
 - [orbis2](https://github.com/junyang0412/orbis2) ⑂ — Source code for the Orbis2 model.
 - [OrcaGym](https://github.com/junyang0412/OrcaGym) ⑂ — —
