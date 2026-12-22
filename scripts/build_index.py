@@ -186,7 +186,9 @@ def bucket_key(repo: dict) -> str:
 
 
 def build_forks(repos: List[dict], assigned: Dict[str, Tuple[str, str]]) -> int:
-    others = [r for r in repos if r.get("fork") and r["name"] not in assigned]
+    unmatched = [r for r in repos if r["name"] not in assigned]
+    others = [r for r in unmatched if r.get("fork")]
+    originals = [r for r in unmatched if not r.get("fork")]
     groups: Dict[str, List[dict]] = {}
     for r in others:
         groups.setdefault(bucket_key(r), []).append(r)
@@ -200,7 +202,7 @@ def build_forks(repos: List[dict], assigned: Dict[str, Tuple[str, str]]) -> int:
         "# Fork 与参考仓库索引 / Forks & references",
         "",
         "> 由 `scripts/build_index.py` 自动生成，请勿手工编辑。",
-        f"> 收录 {len(others)} 个未被汽车 / 机器人关键词命中的 fork：有主语言的按语言分组，其余按首字母分组。上次更新：{stamp}",
+        f"> 共收录 {len(unmatched)} 个未被汽车 / 机器人关键词命中的公开仓库：{len(others)} 个 fork（有主语言的按语言分组，其余按首字母分组）+ {len(originals)} 个原创仓库。上次更新：{stamp}",
         "",
         "[← 返回主页 / Back to profile](../README.md)",
         "",
@@ -210,8 +212,13 @@ def build_forks(repos: List[dict], assigned: Dict[str, Tuple[str, str]]) -> int:
         lines += [f"## {key}（{len(items)}）", ""]
         lines += [f"- {link(r)} — {clean_desc(r, 100)}" for r in items]
         lines.append("")
+    if originals:
+        originals.sort(key=lambda r: (r.get("name") or "").lower())
+        lines += [f"## 原创仓库（未归类）（{len(originals)}）", ""]
+        lines += [f"- {link(r)} — {clean_desc(r, 100)}" for r in originals]
+        lines.append("")
     write(os.path.join(OUT_DIR, "forks.md"), lines)
-    return len(others)
+    return len(unmatched)
 
 
 def main() -> None:
