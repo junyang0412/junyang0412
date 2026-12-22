@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 966 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
+> 收录 965 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -560,7 +560,7 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## 中间件与电子电气架构（176）
+## 中间件与电子电气架构（175）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -652,7 +652,6 @@
 | [leda-example-applications](https://github.com/junyang0412/leda-example-applications) ⑂ | Vehicle application examples and use cases for Eclipse Leda, Velocitas, Kuksa |
 | [leda-utils](https://github.com/junyang0412/leda-utils) ⑂ | Convenience scripts for Eclipse Leda quickstart tutorials |
 | [lg-someip](https://github.com/junyang0412/lg-someip) ⑂ | — |
-| [LLM4Onto](https://github.com/junyang0412/LLM4Onto) ⑂ | LLM4Onto is a framework for preparing and evaluating ontology datasets for large language model training. It provides t… |
 | [Masonry](https://github.com/junyang0412/Masonry) ⑂ | Multibody simulation of masonry structures using Chono::Engine middleware |
 | [meta-aa-integration](https://github.com/junyang0412/meta-aa-integration) ⑂ | Adaptive Autosar R19-11 in NXP Auto Linux BSP Yocto Project Layer |
 | [micro-ROS-Agent](https://github.com/junyang0412/micro-ROS-Agent) ⑂ | ROS 2 package using Micro XRCE-DDS Agent. |

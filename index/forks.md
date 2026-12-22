@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2668 个未进入汽车 / 机器人索引的公开仓库（其中 2654 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-22
+> 收录 2669 个未进入汽车 / 机器人索引的公开仓库（其中 2655 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -13,7 +13,7 @@
 | 嵌入式、内核与虚拟化 | 164 |
 | 通信与网络 | 71 |
 | 云原生、数据与基础设施 | 87 |
-| 编程语言与基础库 | 305 |
+| 编程语言与基础库 | 306 |
 | 数学、算法与建模 | 29 |
 | 前端、应用与工具链 | 193 |
 | 教程、数据集与学习资料 | 95 |
@@ -1254,7 +1254,7 @@
 - [zsvirt](https://github.com/junyang0412/zsvirt) ⑂ — Core IaaS engine and cloud infrastructure foundation of ZSvirt
 - [zvec](https://github.com/junyang0412/zvec) ⑂ — A lightweight, lightning-fast, in-process vector database
 
-## 编程语言与基础库（305）
+## 编程语言与基础库（306）
 
 - [abp](https://github.com/junyang0412/abp) ⑂ — Open Source Web Application Framework for ASP.NET Core. Offers an opinionated architecture to build…
 - [ACMSimPy](https://github.com/junyang0412/ACMSimPy) ⑂ — AC Machine Simulation in Python
@@ -1408,6 +1408,7 @@
 - [libvcpu](https://github.com/junyang0412/libvcpu) ⑂ — Library with convenience function to work with vCPUs on L4Re
 - [linear](https://github.com/junyang0412/linear) ⑂ — Tools, SDK's and plugins for Linear
 - [liteparse](https://github.com/junyang0412/liteparse) ⑂ — A fast, helpful, and open-source document parser
+- [LLM4Onto](https://github.com/junyang0412/LLM4Onto) ⑂ — LLM4Onto is a framework for preparing and evaluating ontology datasets for large language model tra…
 - [loci](https://github.com/junyang0412/loci) ⑂ — The Loci framework is a sophisticated auto-parallelizing framework that simplifies the task of cons…
 - [logicng-rs](https://github.com/junyang0412/logicng-rs) ⑂ — LogicNG for Rust
 - [lpp](https://github.com/junyang0412/lpp) ⑂ — A header-only logging library that standardizes logging output at compile time.
