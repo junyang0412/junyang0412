@@ -25,25 +25,40 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ### 1. 仿真与 SIL/HIL 平台 / Simulation & SIL-HIL platforms
 
+> 本节按《基于VECU的SIL开发综述》《HIL Farm》的章节设二级子类，完整清单见 [汽车索引 · 仿真与 SIL/HIL 平台](index/automotive.md)。
+
+#### 1.1 SIL 平台 / Software-in-the-loop platforms
+
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
-| [esmini](https://github.com/junyang0412/esmini) | OpenX（OpenDRIVE/OpenSCENARIO）场景仿真的封装 | Wrapper around esmini for OpenX scenario simulation |
-| [openxilenv](https://github.com/junyang0412/openxilenv) | Eclipse OpenXilEnv 的 XIL 环境 | Eclipse OpenXilEnv (XIL) workspace |
+| [openxilenv](https://github.com/junyang0412/openxilenv) | Eclipse OpenXilEnv 的 XIL 环境（vECU + 残余总线仿真） | Eclipse OpenXilEnv (XIL) workspace for vECU / residual-bus simulation |
+| [openxilenv-2](https://github.com/junyang0412/openxilenv-2) ⑂ | OpenXilEnv 工作分支 | OpenXilEnv working copy |
 | [veos-cosim-client](https://github.com/junyang0412/veos-cosim-client) | dSPACE VEOS 联合仿真客户端库 | Shared library for dSPACE VEOS co-simulation clients |
-| [FMIKit-Simulink_fork_CarMaker](https://github.com/junyang0412/FMIKit-Simulink_fork_CarMaker) | Simulink FMI 与 CarMaker 联仿的定制分支 | FMIKit-Simulink fork for CarMaker co-simulation |
-| [carla-RGL](https://github.com/junyang0412/carla-RGL) | CARLA 接入 RGL 渲染器 | CARLA with the RGL renderer |
-| [carla_autoware_bridge](https://github.com/junyang0412/carla_autoware_bridge) | Autoware.ai 与 CARLA 的桥接 | Integration of Autoware.ai with CARLA |
-| [openroadsim](https://github.com/junyang0412/openroadsim) | 车载信息娱乐与信号级测试的模块化仿真框架 | Modular simulation framework for automotive infotainment and signal-level testing |
-| [SodaSimProto](https://github.com/junyang0412/SodaSimProto) | SodaSim 仿真的接口定义（proto） | Protobuf interfaces for SodaSim |
-| [MSight](https://github.com/junyang0412/MSight) | MSight 各组件的集成仓库 | Umbrella repo bringing all MSight pieces together |
 | [sil-backend](https://github.com/junyang0412/sil-backend) | SIL 云端仿真后端（FastAPI + PostgreSQL + MinIO） | SIL cloud simulation backend (FastAPI + PostgreSQL + MinIO) |
 | [dongxin-sil-platform](https://github.com/junyang0412/dongxin-sil-platform) | SIL 平台前端 | SIL platform front-end |
+
+#### 1.2 HIL 平台 / Hardware-in-the-loop platforms
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
 | [jumpstarter](https://github.com/junyang0412/jumpstarter) ⑂ | 硬件在环测试与刷写自动化框架（CNCF Sandbox） | Hardware-in-the-loop testing & flashing automation (CNCF Sandbox) |
 | [jumpstarter2](https://github.com/junyang0412/jumpstarter2) ⑂ | Jumpstarter 项目工作分支 | Jumpstarter project working copy |
 | [jumpstarter-lab-config](https://github.com/junyang0412/jumpstarter-lab-config) ⑂ | Jumpstarter 实验台配置 | Lab configuration for Jumpstarter |
 | [autosd-rpi4-jumpstarter](https://github.com/junyang0412/autosd-rpi4-jumpstarter) ⑂ | 用 Jumpstarter 在树莓派 4 上刷写与测试 AutoSD | Flashing & testing AutoSD on Raspberry Pi 4 with Jumpstarter |
 | [opendut](https://github.com/junyang0412/opendut) ⑂ | Eclipse openDuT：跨网络透明测试 ECU | Eclipse openDuT — test ECUs across networks transparently |
 | [openDuT-playground](https://github.com/junyang0412/openDuT-playground) ⑂ | openDuT 试验场 | openDuT playground |
+
+#### 1.3 其他仿真与场景工具 / Simulation & scenario tools
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [esmini](https://github.com/junyang0412/esmini) | OpenX（OpenDRIVE/OpenSCENARIO）场景仿真的封装 | Wrapper around esmini for OpenX scenario simulation |
+| [FMIKit-Simulink_fork_CarMaker](https://github.com/junyang0412/FMIKit-Simulink_fork_CarMaker) | Simulink FMI 与 CarMaker 联仿的定制分支 | FMIKit-Simulink fork for CarMaker co-simulation |
+| [carla-RGL](https://github.com/junyang0412/carla-RGL) | CARLA 接入 RGL 渲染器 | CARLA with the RGL renderer |
+| [carla_autoware_bridge](https://github.com/junyang0412/carla_autoware_bridge) | Autoware.ai 与 CARLA 的桥接 | Integration of Autoware.ai with CARLA |
+| [openroadsim](https://github.com/junyang0412/openroadsim) | 车载信息娱乐与信号级测试的模块化仿真框架 | Modular simulation framework for automotive infotainment and signal-level testing |
+| [SodaSimProto](https://github.com/junyang0412/SodaSimProto) | SodaSim 仿真的接口定义（proto） | Protobuf interfaces for SodaSim |
+| [MSight](https://github.com/junyang0412/MSight) | MSight 各组件的集成仓库 | Umbrella repo bringing all MSight pieces together |
 
 ### 2. 场景生成与传感器仿真 / Scenario generation & sensor simulation
 
@@ -192,7 +207,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 ## 关于分类 / About this index
 
 - 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 19 个重点 fork（SIL/HIL、SDV、S-CORE 与 E-E 方向）。
-- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 7 组（第 4 组「SDV平台软件」按《SDV平台软件综述》再分 14 个二级子类，另加「其他 SDV 资源」）、机器人 4 组、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
+- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 7 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 14 个二级子类，另加「其他 SDV 资源」）、机器人 4 组、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
 - This page is a hand-curated list of 50 original projects plus 19 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
 - 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
 - 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
