@@ -1,36 +1,34 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2669 个未进入汽车 / 机器人索引的公开仓库（其中 2655 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-22
+> 收录 2645 个未进入汽车 / 机器人索引的公开仓库（其中 2631 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 324 |
-| 仿真、渲染与 3D | 312 |
-| AI、LLM 与智能体 | 259 |
-| 嵌入式、内核与虚拟化 | 164 |
+| 车载生态、SDV 与 V2X | 320 |
+| 仿真、渲染与 3D | 311 |
+| AI、LLM 与智能体 | 257 |
+| 嵌入式、内核与虚拟化 | 162 |
 | 通信与网络 | 71 |
-| 云原生、数据与基础设施 | 87 |
-| 编程语言与基础库 | 306 |
+| 云原生、数据与基础设施 | 85 |
+| 编程语言与基础库 | 302 |
 | 数学、算法与建模 | 29 |
-| 前端、应用与工具链 | 193 |
+| 前端、应用与工具链 | 192 |
 | 教程、数据集与学习资料 | 95 |
-| 其他 / 未分类 | 829 |
+| 其他 / 未分类 | 821 |
 
-## 车载生态、SDV 与 V2X（324）
+## 车载生态、SDV 与 V2X（320）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
 - [acdc](https://github.com/junyang0412/acdc) ⑂ — Code Repository for the MOOC "Automated and Connected Driving Challenges" available on edX.
 - [acdc-research-projects](https://github.com/junyang0412/acdc-research-projects) ⑂ — Research Projects of the MOOC "Automated and Connected Driving Challenges"
-- [ace](https://github.com/junyang0412/ace) ⑂ — Automotive Communication Engine
 - [ad-rss-lib](https://github.com/junyang0412/ad-rss-lib) ⑂ — Library implementing the Responsibility Sensitive Safety model (RSS) for Autonomous Vehicles
 - [adas-arxiv-daily](https://github.com/junyang0412/adas-arxiv-daily) ⑂ — —
 - [adas-pro-sivic](https://github.com/junyang0412/adas-pro-sivic) ⑂ — Search-based software testing of a pedestrian detection system using ESI Pro-SiVIC
 - [adas-validation-agent](https://github.com/junyang0412/adas-validation-agent) ⑂ — SOTIF-style validation of a learned SAE Level 2 ACC in simulation: acceptance criteria fixed before…
-- [adlt](https://github.com/junyang0412/adlt) ⑂ — Library and tools to handle automotive DLT (diagnostic log- and trace-) files in Rust.
 - [adore](https://github.com/junyang0412/adore) ⑂ — Adore project
 - [adore_cli](https://github.com/junyang0412/adore_cli) ⑂ — —
 - [adore_dynamics](https://github.com/junyang0412/adore_dynamics) ⑂ — —
@@ -278,7 +276,6 @@
 - [smirk](https://github.com/junyang0412/smirk) ⑂ — SMIRK is an experimental pedestrian emergency breaking ADAS facilitating research on quality assura…
 - [Spectral-Reflectance-Data-Plotter](https://github.com/junyang0412/Spectral-Reflectance-Data-Plotter) ⑂ — Jupyter Notebook to plot data from Virtual Vehicle Spectral Reflectance Database
 - [SPIDER](https://github.com/junyang0412/SPIDER) ⑂ — SPIDER: Self-driving Planning and Intelligent Decision-making Engine with Reusability
-- [ssam](https://github.com/junyang0412/ssam) ⑂ — SSAM is a solution developed to enable fast execution of container-native apps and continuous runti…
 - [Stm32-vcu](https://github.com/junyang0412/Stm32-vcu) ⑂ — A Vehicle Control Unit for Electric Vehicle Conversion Projects based on an STM32F107. Software bas…
 - [terrain-navigation2](https://github.com/junyang0412/terrain-navigation2) ⑂ — Implementation for safe low altitude navigation in steep terrain for fixed-wing Aerial Vehicles
 - [the-automotive-collection](https://github.com/junyang0412/the-automotive-collection) ⑂ — Collection of automotive OSS projects
@@ -309,7 +306,6 @@
 - [veecle-pxros](https://github.com/junyang0412/veecle-pxros) ⑂ — A runtime for writing automotive and industrial Rust on top of HighTec's safety kernel for the Infi…
 - [veh_passenger](https://github.com/junyang0412/veh_passenger) ⑂ — TUM Roborace Team Software Stack - Example Vehicle
 - [vehicle-agent-protocol](https://github.com/junyang0412/vehicle-agent-protocol) ⑂ — An open protocol for communication between vehicle agents.
-- [vehicle-api](https://github.com/junyang0412/vehicle-api) ⑂ — —
 - [vehicle-api-JAR](https://github.com/junyang0412/vehicle-api-JAR) ⑂ — —
 - [vehicle-app-cpp-sdk](https://github.com/junyang0412/vehicle-app-cpp-sdk) ⑂ — vehicle-app-cpp-sdk
 - [vehicle-app-cpp-template](https://github.com/junyang0412/vehicle-app-cpp-template) ⑂ — Vehicle App template for C++
@@ -346,7 +342,7 @@
 - [xrslam_c-](https://github.com/junyang0412/xrslam_c-) ⑂ — OpenXRLab Visual-inertial SLAM Toolbox and Benchmark
 - [YabLoc](https://github.com/junyang0412/YabLoc) ⑂ — Open source visual localization for self-driving vehicles
 
-## 仿真、渲染与 3D（312）
+## 仿真、渲染与 3D（311）
 
 - [3d-road-geometry-coupling](https://github.com/junyang0412/3d-road-geometry-coupling) ⑂ — Tool zur Modellierung von Fahrdynamik auf dreidimensionalen Strassen mit zweidimensionalen Fahrdyna…
 - [3d-tiles-tools](https://github.com/junyang0412/3d-tiles-tools) ⑂ — —
@@ -373,7 +369,6 @@
 - [awesome-vulkan](https://github.com/junyang0412/awesome-vulkan) ⑂ — Awesome Vulkan ecosystem
 - [BeamNG-FMU](https://github.com/junyang0412/BeamNG-FMU) ⑂ — —
 - [beddem_simulator](https://github.com/junyang0412/beddem_simulator) ⑂ — —
-- [bevy](https://github.com/junyang0412/bevy) ⑂ — A refreshingly simple data-driven game engine built in Rust
 - [bgfx](https://github.com/junyang0412/bgfx) ⑂ — Cross-platform, graphics API agnostic, "Bring Your Own Engine/Framework" style rendering library.
 - [Blender-FLIP-Fluids](https://github.com/junyang0412/Blender-FLIP-Fluids) ⑂ — The FLIP Fluids addon is a tool that helps you set up, run, and render high quality liquid fluid ef…
 - [BlenderNeuralangelo](https://github.com/junyang0412/BlenderNeuralangelo) ⑂ — Blender addon to inspect and preprocess COLMAP data for Neuralangelo (CVPR 2023)
@@ -661,7 +656,7 @@
 - [ZeroEngine](https://github.com/junyang0412/ZeroEngine) ⑂ — Renderer based on DX12 from zero.
 - [zpc](https://github.com/junyang0412/zpc) ⑂ — zenus parallel computing library for zenus physics-based simulations
 
-## AI、LLM 与智能体（259）
+## AI、LLM 与智能体（257）
 
 - [ADSafetyPilot](https://github.com/junyang0412/ADSafetyPilot) ⑂ — AI-Powered AD Safety Engineering Copilot — FuSa + SOTIF + CyberSec + China Standards + DFM Data
 - [ag-ui](https://github.com/junyang0412/ag-ui) ⑂ — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
@@ -746,7 +741,6 @@
 - [cr-dv3](https://github.com/junyang0412/cr-dv3) ⑂ — DreamerV3 implementation of Curious Replay, a method for prioritizing experience replay that is tai…
 - [crewAI](https://github.com/junyang0412/crewAI) ⑂ — Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intellig…
 - [cua](https://github.com/junyang0412/cua) ⑂ — Open-source infrastructure for Computer-Use Agents. Sandboxes, SDKs, and benchmarks to train and ev…
-- [CyberLLM](https://github.com/junyang0412/CyberLLM) ⑂ — LLM Agents for Cybersecurity
 - [darwin-skill](https://github.com/junyang0412/darwin-skill) ⑂ — 达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 \| Autoresearch-inspired autonomous skill optimizatio…
 - [Data-Insight-Agent-With-Ontology](https://github.com/junyang0412/Data-Insight-Agent-With-Ontology) ⑂ — Ontology-driven data agent. An OWL business ontology (Owlready2) resolves business meaning, read-on…
 - [deepagents](https://github.com/junyang0412/deepagents) ⑂ — The batteries-included agent harness.
@@ -759,7 +753,6 @@
 - [dse.agents](https://github.com/junyang0412/dse.agents) ⑂ — Agentic tools and MCP servers of the Dynamic Simulation Environment (DSE) Core Platform.
 - [dspy](https://github.com/junyang0412/dspy) ⑂ — DSPy: The framework for programming—not prompting—language models
 - [ecal-mcp](https://github.com/junyang0412/ecal-mcp) ⑂ — A local MCP server that exposes Eclipse eCAL to LLM clients.
-- [enclave](https://github.com/junyang0412/enclave) ⑂ — Sandbox for running AI coding agents autonomously: isolated, network-restricted, host-safe
 - [esp32-to-iphone](https://github.com/junyang0412/esp32-to-iphone) ⑂ — 低成本 iPhone 自动化：AI Agent 通过 MCP、ESP32-S3 USB HID 与 AirPlay 控制真实手机。支持 Codex 等视觉 Agent 看图、点击、滑动、中文输入；无…
 - [eve](https://github.com/junyang0412/eve) ⑂ — The Framework for Building Agents
 - [everything-claude-code](https://github.com/junyang0412/everything-claude-code) ⑂ — The agent harness performance optimization system. Skills, instincts, memory, security, and researc…
@@ -923,7 +916,7 @@
 - [Xinference](https://github.com/junyang0412/Xinference) ⑂ — Swap GPT for any LLM by changing a single line of code. Xinference lets you run open-source, speech…
 - [zonggeAgent](https://github.com/junyang0412/zonggeAgent) ⑂ — 基于 **.NET 9 + Semantic Kernel** 的通用型 AI 智能体桌面应用。聚合 OpenAI / DeepSeek / Claude 等多模型，支持插件热加载、SubAgent…
 
-## 嵌入式、内核与虚拟化（164）
+## 嵌入式、内核与虚拟化（162）
 
 - [a653rs](https://github.com/junyang0412/a653rs) ⑂ — Arinc653 abstraction library for hypervisor independent partition programming
 - [a653rs-linux](https://github.com/junyang0412/a653rs-linux) ⑂ — —
@@ -938,7 +931,6 @@
 - [bcm2835-mbox-driver](https://github.com/junyang0412/bcm2835-mbox-driver) ⑂ — Driver for the bcm2835 mailbox which can be found on Raspberry Pi 4.
 - [binwalk](https://github.com/junyang0412/binwalk) ⑂ — Firmware Analysis Tool
 - [bldc](https://github.com/junyang0412/bldc) ⑂ — The VESC motor control firmware
-- [bw-r-drivers-tc37x](https://github.com/junyang0412/bw-r-drivers-tc37x) ⑂ — —
 - [Camomile](https://github.com/junyang0412/Camomile) ⑂ — An audio plugin with Pure Data embedded that allows to load and to control patches
 - [can-tests](https://github.com/junyang0412/can-tests) ⑂ — Linux-CAN / SocketCAN testing applications
 - [can-utils](https://github.com/junyang0412/can-utils) ⑂ — Linux-CAN / SocketCAN user space applications
@@ -1075,7 +1067,6 @@
 - [slimbootloader](https://github.com/junyang0412/slimbootloader) ⑂ — Visit http://slimbootloader.github.io for documentation
 - [Super-Simple-Tasker](https://github.com/junyang0412/Super-Simple-Tasker) ⑂ — Event-driven, preemptive, priority-based, hardware RTOS for ARM Cortex-M.
 - [swupdate](https://github.com/junyang0412/swupdate) ⑂ — Software Update for Embedded Systems
-- [taktflow-embedded-production](https://github.com/junyang0412/taktflow-embedded-production) ⑂ — Taktflow Embedded Production — ARXML architecture, codegen tooling, production configs
 - [tap-windows6](https://github.com/junyang0412/tap-windows6) ⑂ — Windows TAP driver (NDIS 6)
 - [tart](https://github.com/junyang0412/tart) ⑂ — macOS and Linux VMs on Apple Silicon to use in CI and other automations
 - [threadx](https://github.com/junyang0412/threadx) ⑂ — Azure RTOS ThreadX is an advanced real-time operating system (RTOS) designed specifically for deepl…
@@ -1164,15 +1155,13 @@
 - [xviz](https://github.com/junyang0412/xviz) ⑂ — A protocol for real-time transfer and visualization of autonomy data
 - [ZLMediaKit](https://github.com/junyang0412/ZLMediaKit) ⑂ — WebRTC/RTSP/RTMP/HTTP/HLS/HTTP-FLV/WebSocket-FLV/HTTP-TS/HTTP-fMP4/WebSocket-TS/WebSocket-fMP4/GB28…
 
-## 云原生、数据与基础设施（87）
+## 云原生、数据与基础设施（85）
 
 - [3dhd_devkit](https://github.com/junyang0412/3dhd_devkit) ⑂ — The DevKit of the 3DHD CityScenes dataset providing a deep learning pipeline for map element recogn…
-- [adaptive-apps](https://github.com/junyang0412/adaptive-apps) ⑂ — Apps that adaptive to different hosting environments like Azure, Azure Arc and K8s.
 - [anonymous_github](https://github.com/junyang0412/anonymous_github) ⑂ — Anonymous Github is a proxy server to support anonymous browsing of Github repositories for open-sc…
 - [aosp_vhal_server_mock](https://github.com/junyang0412/aosp_vhal_server_mock) ⑂ — —
 - [api-gateway](https://github.com/junyang0412/api-gateway) ⑂ — A Spring cloud gateway based API Gateway that serves as a single entry point for microservices
 - [appwrite](https://github.com/junyang0412/appwrite) ⑂ — Appwrite® - complete cloud infrastructure for your web, mobile and AI apps. Including Auth, Databas…
-- [attractor-software-factory](https://github.com/junyang0412/attractor-software-factory) ⑂ — Attractor software factory - clone of strongdm/attractor with implementation, 5 new DOT pipelines,…
 - [capella-dockerimages](https://github.com/junyang0412/capella-dockerimages) ⑂ — Collection of Docker images for MBSE. Most images are based on Eclipse Capella.
 - [CDash](https://github.com/junyang0412/CDash) ⑂ — An open source, web-based software testing server
 - [CppMicroServices](https://github.com/junyang0412/CppMicroServices) ⑂ — An OSGi-like C++ dynamic module system and service registry
@@ -1254,7 +1243,7 @@
 - [zsvirt](https://github.com/junyang0412/zsvirt) ⑂ — Core IaaS engine and cloud infrastructure foundation of ZSvirt
 - [zvec](https://github.com/junyang0412/zvec) ⑂ — A lightweight, lightning-fast, in-process vector database
 
-## 编程语言与基础库（306）
+## 编程语言与基础库（302）
 
 - [abp](https://github.com/junyang0412/abp) ⑂ — Open Source Web Application Framework for ASP.NET Core. Offers an opinionated architecture to build…
 - [ACMSimPy](https://github.com/junyang0412/ACMSimPy) ⑂ — AC Machine Simulation in Python
@@ -1270,7 +1259,6 @@
 - [aos_core_lib_cpp](https://github.com/junyang0412/aos_core_lib_cpp) ⑂ — Aos identity and access manager library
 - [aos_core_sm_cpp](https://github.com/junyang0412/aos_core_sm_cpp) ⑂ — —
 - [aosp-app-framework-standardizatiion](https://github.com/junyang0412/aosp-app-framework-standardizatiion) ⑂ — AOSP App Framework Standardization
-- [application-framework](https://github.com/junyang0412/application-framework) ⑂ — —
 - [application-framework-vector](https://github.com/junyang0412/application-framework-vector) ⑂ — Vector Application Framework
 - [ariel-os](https://github.com/junyang0412/ariel-os) ⑂ — Ariel OS is a library operating system for secure, memory-safe, low-power Internet of Things, writt…
 - [arrow-rs](https://github.com/junyang0412/arrow-rs) ⑂ — Official Rust implementation of Apache Arrow
@@ -1348,7 +1336,6 @@
 - [dse.modelc](https://github.com/junyang0412/dse.modelc) ⑂ — Model C Library of the Dynamic Simulation Environment Core Platform.
 - [easyrdma](https://github.com/junyang0412/easyrdma) ⑂ — An easy-to-use, cross-platform, MIT-licensed RDMA library from NI
 - [EBind](https://github.com/junyang0412/EBind) ⑂ — 🔵 .NET Data Binding we deserve: concise, fast, feature-rich
-- [egui](https://github.com/junyang0412/egui) ⑂ — egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native
 - [elmo_ethercat_sdk](https://github.com/junyang0412/elmo_ethercat_sdk) ⑂ — —
 - [energy-service-generics](https://github.com/junyang0412/energy-service-generics) ⑂ — A framework for the implementation of web-services that provide forecasting and optimization algori…
 - [fastapi](https://github.com/junyang0412/fastapi) ⑂ — FastAPI framework, high performance, easy to learn, fast to code, ready for production
@@ -1490,10 +1477,8 @@
 - [rtamt](https://github.com/junyang0412/rtamt) ⑂ — Specification-based real-time monitoring library
 - [RTEdbg](https://github.com/junyang0412/RTEdbg) ⑂ — Fast and flexible data logging/tracing toolkit for software testing and debugging. Minimally intrus…
 - [rule-monitoring](https://github.com/junyang0412/rule-monitoring) ⑂ — Runtime Verification of LTL Rules
-- [rune](https://github.com/junyang0412/rune) ⑂ — Rune: Native UI framework
 - [runtime](https://github.com/junyang0412/runtime) ⑂ — AnyDSL Runtime Library
 - [rust](https://github.com/junyang0412/rust) ⑂ — Empowering everyone to build reliable and efficient software.
-- [rust-bindgen](https://github.com/junyang0412/rust-bindgen) ⑂ — Automatically generates Rust FFI bindings to C (and some C++) libraries.
 - [rust-sel4](https://github.com/junyang0412/rust-sel4) ⑂ — Rust support for seL4 userspace
 - [RustDDS](https://github.com/junyang0412/RustDDS) ⑂ — Rust implementation of Data Distribution Service
 - [rustecal](https://github.com/junyang0412/rustecal) ⑂ — Idiomatic Rust bindings for eCAL.
@@ -1595,9 +1580,8 @@
 - [Tire_Parameter_and_Uncertainty_Estimation](https://github.com/junyang0412/Tire_Parameter_and_Uncertainty_Estimation) ⑂ — Tire Parameter and Uncertainty Estimation for Real-World Data with Bayesian Optimization
 - [WelSimAutoTests](https://github.com/junyang0412/WelSimAutoTests) ⑂ — Regression test cases for WELSIM
 
-## 前端、应用与工具链（193）
+## 前端、应用与工具链（192）
 
-- [adlc-discovery-tool](https://github.com/junyang0412/adlc-discovery-tool) ⑂ — DataArt's client-agnostic starter kit for AI SDLC discovery engagements — bootstrap once (/bootstra…
 - [algorithm-visualizer](https://github.com/junyang0412/algorithm-visualizer) ⑂ — :fireworks:Interactive Online Platform that Visualizes Algorithms from Code
 - [allure3](https://github.com/junyang0412/allure3) ⑂ — Allure Report is a flexible multi-language test report tool to show you a detailed representation o…
 - [analyze](https://github.com/junyang0412/analyze) ⑂ — NaiveSystems Analyze is a static analysis tool for code security and compliance.
@@ -1889,7 +1873,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（829）
+## 其他 / 未分类（821）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -1942,7 +1926,6 @@
 - [AStarShellMapSearch](https://github.com/junyang0412/AStarShellMapSearch) ⑂ — AStar algorithm open source code
 - [athrill](https://github.com/junyang0412/athrill) ⑂ — athrill(アスリル)開発プロジェクト
 - [atlas](https://github.com/junyang0412/atlas) ⑂ — real-time scheduling and video player infrastructure
-- [attractor](https://github.com/junyang0412/attractor) ⑂ — A Software Factory for AI-driven development, based on StrongDM's approach
 - [auto_speed](https://github.com/junyang0412/auto_speed) ⑂ — Open-source AI model for in-path objects detection
 - [AutoCC](https://github.com/junyang0412/AutoCC) ⑂ — Methodology that leverages FPV to automatically discover covert channels in hardware that is time-s…
 - [AutoDRRT](https://github.com/junyang0412/AutoDRRT) ⑂ — —
@@ -1999,7 +1982,6 @@
 - [capella-context-diagrams-demonstrator](https://github.com/junyang0412/capella-context-diagrams-demonstrator) ⑂ — —
 - [capella-model-explorer](https://github.com/junyang0412/capella-model-explorer) ⑂ — —
 - [capella-polarion](https://github.com/junyang0412/capella-polarion) ⑂ — Capella-Polarion Bridge - bi-directional integration of the 2 things based on REST API
-- [capi](https://github.com/junyang0412/capi) ⑂ — —
 - [capl_analysis](https://github.com/junyang0412/capl_analysis) ⑂ — Static analysis for capl code by translation to C
 - [caret_analyze](https://github.com/junyang0412/caret_analyze) ⑂ — Scripts for analyzing trace with CARET
 - [caret_report](https://github.com/junyang0412/caret_report) ⑂ — Scripts to create analysis report using CARET trace data
@@ -2148,7 +2130,6 @@
 - [edgar_digital_twin](https://github.com/junyang0412/edgar_digital_twin) ⑂ — —
 - [Efficiency_Models_of_Inverters_for_BMW_i3](https://github.com/junyang0412/Efficiency_Models_of_Inverters_for_BMW_i3) ⑂ — —
 - [egraphics](https://github.com/junyang0412/egraphics) ⑂ — —
-- [ELIV-presentation](https://github.com/junyang0412/ELIV-presentation) ⑂ — —
 - [elmerfem](https://github.com/junyang0412/elmerfem) ⑂ — Official git repository of Elmer FEM software
 - [elos_systemmonitoring](https://github.com/junyang0412/elos_systemmonitoring) ⑂ — —
 - [embdgen](https://github.com/junyang0412/embdgen) ⑂ — embdgen
@@ -2192,7 +2173,6 @@
 - [FMU4FOAM](https://github.com/junyang0412/FMU4FOAM) ⑂ — —
 - [fmusim](https://github.com/junyang0412/fmusim) ⑂ — Work with Functional Mock-up Units
 - [fog_simulation_DBF](https://github.com/junyang0412/fog_simulation_DBF) ⑂ — —
-- [forge-c](https://github.com/junyang0412/forge-c) ⑂ — —
 - [franca_ara_integration](https://github.com/junyang0412/franca_ara_integration) ⑂ — Franca to ARA interface integration and demo code
 - [FreeFem-sources](https://github.com/junyang0412/FreeFem-sources) ⑂ — FreeFEM source code
 - [Frenetix-Motion-Planner](https://github.com/junyang0412/Frenetix-Motion-Planner) ⑂ — —
@@ -2375,7 +2355,6 @@
 - [ocs2](https://github.com/junyang0412/ocs2) ⑂ — Optimal Control for Switched Systems
 - [OctCoder](https://github.com/junyang0412/OctCoder) ⑂ — Reimagine simulations: OctCoder, a Text-2-Simulation agentic system
 - [ocx](https://github.com/junyang0412/ocx) ⑂ — The OpenCpuX API
-- [ocx-fiftyshades](https://github.com/junyang0412/ocx-fiftyshades) ⑂ — OCX26 Fity
 - [odeint-v2](https://github.com/junyang0412/odeint-v2) ⑂ — odeint - solving ordinary differential equations in c++ v2
 - [ODrive](https://github.com/junyang0412/ODrive) ⑂ — High performance motor control
 - [odrviewer](https://github.com/junyang0412/odrviewer) ⑂ — —
@@ -2470,7 +2449,6 @@
 - [povray](https://github.com/junyang0412/povray) ⑂ — The Persistence of Vision Raytracer: http://www.povray.org/
 - [precursor-languages](https://github.com/junyang0412/precursor-languages) ⑂ — Artificial Programming Languages inspired by Pascal Wirth's Niki for teaching computation to engine…
 - [PrefDrive](https://github.com/junyang0412/PrefDrive) ⑂ — —
-- [Proposed-BuildingBlocks](https://github.com/junyang0412/Proposed-BuildingBlocks) ⑂ — Landing page for all proposed building blocks; use WIKI in this repo to describe BB
 - [ProtectedValue](https://github.com/junyang0412/ProtectedValue) ⑂ — —
 - [provider-services](https://github.com/junyang0412/provider-services) ⑂ — This repository contains all the services of the data providers, such as Asset Extractor and Extend…
 - [ProximityBasedDynamicCollisionAvoidance](https://github.com/junyang0412/ProximityBasedDynamicCollisionAvoidance) ⑂ — —
@@ -2606,7 +2584,6 @@
 - [sw360](https://github.com/junyang0412/sw360) ⑂ — SW360 project
 - [sw_arc_in_p](https://github.com/junyang0412/sw_arc_in_p) ⑂ — —
 - [Symmetri](https://github.com/junyang0412/Symmetri) ⑂ — Parses a Petri net and runs it
-- [symphony](https://github.com/junyang0412/symphony) ⑂ — Symphony project
 - [symphony2](https://github.com/junyang0412/symphony2) ⑂ — CI/CD for IaC on multiple orchestrators
 - [symuvia](https://github.com/junyang0412/symuvia) ⑂ — SymuVia Ecosystem → Let's discuss here!
 - [SynCAN](https://github.com/junyang0412/SynCAN) ⑂ — —
@@ -2681,7 +2658,6 @@
 - [vdms](https://github.com/junyang0412/vdms) ⑂ — VDMS: Your Favorite Visual Data Management System
 - [vdrift](https://github.com/junyang0412/vdrift) ⑂ — VDrift source code
 - [vEDGAR](https://github.com/junyang0412/vEDGAR) ⑂ — —
-- [veecle-os](https://github.com/junyang0412/veecle-os) ⑂ — Veecle Operating System for system development.
 - [vendor_infineon_chips_aurix_illd_tc4x_Libraries](https://github.com/junyang0412/vendor_infineon_chips_aurix_illd_tc4x_Libraries) ⑂ — —
 - [VIAME](https://github.com/junyang0412/VIAME) ⑂ — Video and Image Analytics for Multiple Environments
 - [Video-T1](https://github.com/junyang0412/Video-T1) ⑂ — [ICCV 2025] Video-T1: Test-Time Scaling for Video Generation
