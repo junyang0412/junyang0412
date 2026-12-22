@@ -1,11 +1,11 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 922 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
+> 收录 923 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（293）
+## 仿真与 SIL/HIL 平台（294）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -165,6 +165,7 @@
 | [IsaacSim-ros_workspaces](https://github.com/junyang0412/IsaacSim-ros_workspaces) ⑂ | Isaac Sim ROS Workspaces |
 | [IsaacSimZMQ](https://github.com/junyang0412/IsaacSimZMQ) ⑂ | Isaac SIM extension for communication with external application via ZMQ |
 | [jumpstarter](https://github.com/junyang0412/jumpstarter) ⑂ | — |
+| [jumpstarter-example-cluster](https://github.com/junyang0412/jumpstarter-example-cluster) ⑂ | An example Jumpstarter device lab on Kubernetes: virtual Android (Cuttlefish) and Linux (QEMU) devices, real devices be… |
 | [jumpstarter-lab-config](https://github.com/junyang0412/jumpstarter-lab-config) ⑂ | — |
 | [jumpstarter2](https://github.com/junyang0412/jumpstarter2) ⑂ | Jumpstarter project |
 | [kria_depth_demo](https://github.com/junyang0412/kria_depth_demo) ⑂ | HIL test for KRIA kr260 board. |
