@@ -1,0 +1,67 @@
+#!/usr/bin/env python3
+"""把 index/*.md 的实际收录数量写回 README 的 STATS 区块，避免主页数字与索引脱节。"""
+from __future__ import annotations
+
+import os
+import re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+README = os.path.join(ROOT, "README.md")
+START, END = "<!-- STATS:START -->", "<!-- STATS:END -->"
+
+FILES = [
+    (
+        "automotive.md",
+        "汽车 / Automotive",
+        "仿真与 SIL/HIL、场景生成与传感器仿真、测试验证、中间件与 E/E 架构、标准与工具链、感知与融合、出行原型（7 组）",
+    ),
+    (
+        "robotics.md",
+        "机器人 / Robotics",
+        "ROS 2 与智能体、运动控制、机器人软件框架、AI 与边缘基础设施（4 组）",
+    ),
+    (
+        "forks.md",
+        "其余 / Others",
+        "车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组）",
+    ),
+]
+
+
+def count(path: str) -> int:
+    if not os.path.exists(path):
+        return 0
+    with open(path, encoding="utf-8") as fh:
+        for line in fh:
+            m = re.match(r"> (?:共)?收录 (\d+)", line.strip())
+            if m:
+                return int(m.group(1))
+    return 0
+
+
+def main() -> None:
+    lines = ["| 索引 | 收录 | 覆盖主题 |", "| --- | --- | --- |"]
+    total = 0
+    for filename, name, note in FILES:
+        n = count(os.path.join(ROOT, "index", filename))
+        total += n
+        lines.append(f"| [{name}](index/{filename}) | {n} | {note} |")
+    lines.append(f"| **合计** | **{total}** | 全部公开仓库（含 fork），自动归类、每周重建 |")
+    block = START + "\n" + "\n".join(lines) + "\n" + END
+
+    with open(README, encoding="utf-8") as fh:
+        text = fh.read()
+    if START not in text or END not in text:
+        print("README 缺少 STATS 标记，跳过")
+        return
+    new = re.sub(re.escape(START) + r".*?" + re.escape(END), block, text, flags=re.S)
+    if new != text:
+        with open(README, "w", encoding="utf-8") as fh:
+            fh.write(new)
+        print(f"README 统计已更新：合计 {total}")
+    else:
+        print("README 统计无变化")
+
+
+if __name__ == "__main__":
+    main()
