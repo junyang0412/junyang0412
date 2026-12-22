@@ -4,11 +4,14 @@
 > Automotive E/E · AD simulation & test · Robotics software
 
 主页只策展 **50 个原创仓库**（48 公开 + 2 私有）：汽车 36 · 机器人 7 · 工具与实验 7。
-其余 **3950 个公开仓库**（含 3902 个 fork）由脚本按关键词自动归类，每周一自动重建：
+其余全部公开仓库由脚本按主题自动归类，三份索引每周一自动重建：
 
-> 🗂 **[汽车 911 / Automotive](index/automotive.md)** · **[机器人 309 / Robotics](index/robotics.md)** · **[其余 2730 / Others](index/forks.md)** · 生成脚本 [scripts/build_index.py](scripts/build_index.py)
+> 🗂 [汽车索引](index/automotive.md) · [机器人索引](index/robotics.md) · [其余仓库索引](index/forks.md) · 生成脚本 [scripts/build_index.py](scripts/build_index.py)
 
-This page curates the **50 original repos**; all 3950 public repos (incl. forks) are auto-indexed weekly under [index/](index/).
+<!-- STATS:START -->
+<!-- STATS:END -->
+
+This page curates the **50 original repos**; all remaining public repos (incl. forks) are auto-classified into the three index files above and rebuilt weekly.
 
 ---
 
@@ -134,9 +137,11 @@ This page curates the **50 original repos**; all 3950 public repos (incl. forks)
 
 ## 关于分类 / About this index
 
-- 本页是人工策展的原创项目清单；全部 3950 个公开仓库（含 fork）在 [`index/`](index/) 下由脚本自动归类：汽车 911 · 机器人 309 · 其余 2730（其中 14 个未命中关键词的原创仓库单列在 [`index/forks.md`](index/forks.md) 末尾）。fork 以 ⑂ 标记。
-- This page is a hand-curated list of original projects; all 3950 public repos (incl. forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py` — automotive 911, robotics 309, others 2730.
-- 改分类不需要手改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
-- To reclassify, edit the keyword tables in the script; the next workflow run rebuilds the index.
+- 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库）。
+- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 7 组、机器人 4 组、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
+- This page is a hand-curated list of 50 original projects. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
+- 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
+- 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
+- To reclassify, edit the keyword tables in the script; the next workflow run rebuilds the index and the stats above.
 
 _Last updated: 2026-12_
