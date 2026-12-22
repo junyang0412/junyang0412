@@ -5,7 +5,7 @@
 在 GitHub Actions 中由 .github/workflows/build-index.yml 调用，每周自动更新。
 
 归类规则：关键词命中（仓库名 / 描述 / topics），汽车优先于机器人，命中即不重复。
-「SDV 平台软件」组按《SDV平台软件综述》的章节再分二级子类，个别仓库用 SDV_FORCE 直接指定。
+「SDV平台软件」组按《SDV平台软件综述》的章节再分二级子类，个别仓库用 SDV_FORCE 直接指定。
 """
 from __future__ import annotations
 
@@ -41,7 +41,7 @@ AUTOMOTIVE: Dict[str, List[str]] = {
         "timpani", "tsn", "ethernet", "flexray", "idl2dds", "vsomeip", "iceoryx",
         "cyclonedds", "zenoh", "can bus", "lin bus", "sovd",
         "kuksa", "leda", "eclipse sdv", "sdv",
-        "s-core", "score project", "rust", "bevy", "egui", "bindgen", "veecle", "robius",
+        "s-core", "score project",
     ],
     "标准与工具链": [
         "asam", "ods", "mcd", "a2l", "infofile", "ipg", "matlab", "simulink", "kalman",
@@ -340,6 +340,14 @@ def repo_table(items: List[dict], limit: int = 120) -> List[str]:
     return lines
 
 
+def sub_buckets(items: List[dict]) -> Dict[str, List[dict]]:
+    subs: Dict[str, List[dict]] = {s: [] for s in SDV_SUB}
+    subs[SDV_FALLBACK] = []
+    for r in items:
+        subs[sdv_sub(r)].append(r)
+    return subs
+
+
 def build_domain(name: str, title: str, rules: Dict[str, List[str]], repos: List[dict],
                  assigned: Dict[str, Tuple[str, str]], domain: str) -> int:
     buckets: Dict[str, List[dict]] = {cat: [] for cat in rules}
@@ -376,14 +384,6 @@ def build_domain(name: str, title: str, rules: Dict[str, List[str]], repos: List
         lines.append("")
     write(os.path.join(OUT_DIR, f"{name}.md"), lines)
     return total
-
-
-def sub_buckets(items: List[dict]) -> Dict[str, List[dict]]:
-    subs: Dict[str, List[dict]] = {s: [] for s in SDV_SUB}
-    subs[SDV_FALLBACK] = []
-    for r in items:
-        subs[sdv_sub(r)].append(r)
-    return subs
 
 
 def fork_category(repo: dict) -> str:
