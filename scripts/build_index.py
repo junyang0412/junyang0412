@@ -6,6 +6,7 @@
 
 归类规则：关键词命中（仓库名 / 描述 / topics），汽车优先于机器人，命中即不重复。
 「SDV平台软件」组按《SDV平台软件综述》的章节再分二级子类，个别仓库用 SDV_FORCE 直接指定。
+「仿真与 SIL/HIL 平台」组按《基于VECU的SIL开发综述》《HIL Farm》再分二级子类。
 增量调整关键词可写到 scripts/keyword_overrides.json，不必改本文件。
 """
 from __future__ import annotations
@@ -168,6 +169,107 @@ SDV_FORCE: Dict[str, str] = {
     "ascet-workflows-demo": "4.14 MBSE 与建模",
 }
 
+SIM_CAT = "仿真与 SIL/HIL 平台"
+
+# 「仿真与 SIL/HIL 平台」组按《基于VECU的SIL开发综述》与《HIL Farm》再分二级子类
+SIM_SUB: Dict[str, List[str]] = {
+    "1.1 SIL 平台": [
+        # 综述第 1 章 完整 SIL 平台 / 虚拟仿真平台
+        "sil", "sil-kit", "silkit", "sil kit", "vda-sil", "xilenv", "openxilenv",
+        "vecu", "v-ecu", "virtual ecu", "v-drivetwin", "xverse", "x-verse", "helics",
+        "sil-backend", "sil platform", "cosim",
+        # 第 2 章 Hypervisor 与虚拟化
+        "hypervisor", "gunyah", "gzvm", "crosvm", "virtio", "hexagon-hypervisor", "jailhouse",
+        # 第 3 章 Android / AAOS 模拟器
+        "android emulator", "android-emulator", "android_world", "cuttlefish",
+        "docker-android", "aosp", "aaos", "vhal", "remotive", "remotivelabs", "artemis",
+        "emulator",
+        # 第 4 章 vECU / 处理器与 SoC 虚拟平台、波形与建模
+        "qemu", "qbox", "ocx", "cosim-gen", "renode", "simics", "gvsoc", "vpsim",
+        "dbt", "riscv-isa-sim", "gtkwave", "vcd-tracer", "systemc", "vcml",
+        # 第 4 章 vECU 上的 OTA / 启动链
+        "ota", "rauc", "barebox",
+    ],
+    "1.2 HIL 平台": [
+        # 《HIL Farm》第 1 章 开源 HIL 实现
+        "hil", "hardware-in-the-loop", "hil farm", "dutctl", "latchport", "labgrid",
+        "jumpstarter", "opendut", "open-dut",
+        # 硬件测试框架与台架
+        "openhtf", "testbench", "test bench", "test rig", "kvaser", "kria",
+        "radar test bench", "rtbessential",
+        # 第 1 章实时可视化 / 数据记录
+        "nominal", "instro", "daqiri",
+        # 第 3 章 RDMA 与远程 IO
+        "rdma", "metaroce", "open-rdma",
+    ],
+}
+SIM_FALLBACK = "1.3 其他仿真与场景工具"
+
+# 综述明确点名的仓库 → 直接指定二级子类
+SIM_FORCE: Dict[str, str] = {
+    "v-drivetwin-virtual-ecu-digital-twin-adas-software-in-the-loop-platform": "1.1 SIL 平台",
+    "level4-vecu": "1.1 SIL 平台",
+    "xverse": "1.1 SIL 平台",
+    "xverse-studio": "1.1 SIL 平台",
+    "xverse-platform": "1.1 SIL 平台",
+    "xverse-blueprints": "1.1 SIL 平台",
+    "helics": "1.1 SIL 平台",
+    "hexagon-hypervisor": "1.1 SIL 平台",
+    "qemu-gzvm": "1.1 SIL 平台",
+    "qemu-gunyah": "1.1 SIL 平台",
+    "cuttlefish-wearables": "1.1 SIL 平台",
+    "qemu-wearables": "1.1 SIL 平台",
+    "docker-android": "1.1 SIL 平台",
+    "artemis": "1.1 SIL 平台",
+    "vpsim": "1.1 SIL 平台",
+    "gvsoc": "1.1 SIL 平台",
+    "renode": "1.1 SIL 平台",
+    "renode-infrastructure": "1.1 SIL 平台",
+    "simics": "1.1 SIL 平台",
+    "qbox": "1.1 SIL 平台",
+    "qbox2": "1.1 SIL 平台",
+    "ocx": "1.1 SIL 平台",
+    "ocx-qemu-arm": "1.1 SIL 平台",
+    "cosim-gen": "1.1 SIL 平台",
+    "vcml": "1.1 SIL 平台",
+    "systemc": "1.1 SIL 平台",
+    "avp64": "1.1 SIL 平台",
+    "gui-vp_kit": "1.1 SIL 平台",
+    "dbt-rise-riscv": "1.1 SIL 平台",
+    "riscv-isa-sim": "1.1 SIL 平台",
+    "cpp-vcd-tracer": "1.1 SIL 平台",
+    "rauc": "1.1 SIL 平台",
+    "barebox": "1.1 SIL 平台",
+    "sdv-ota-platform": "1.1 SIL 平台",
+    "jumpstarter": "1.2 HIL 平台",
+    "jumpstarter2": "1.2 HIL 平台",
+    "jumpstarter-lab-config": "1.2 HIL 平台",
+    "jumpstarter-example-cluster": "1.2 HIL 平台",
+    "autosd-rpi4-jumpstarter": "1.2 HIL 平台",
+    "opendut": "1.2 HIL 平台",
+    "opendut-playground": "1.2 HIL 平台",
+    "labgrid": "1.2 HIL 平台",
+    "labgrid-lxatac": "1.2 HIL 平台",
+    "dutctl": "1.2 HIL 平台",
+    "latchport": "1.2 HIL 平台",
+    "openhtf": "1.2 HIL 平台",
+    "nominal-simulink": "1.2 HIL 平台",
+    "metaroce": "1.2 HIL 平台",
+    "daqiri": "1.2 HIL 平台",
+    "open-rdma": "1.2 HIL 平台",
+    "easyrdma": "1.2 HIL 平台",
+}
+
+# 某组内部再分二级子类的统一登记：组名 -> (子类规则, 兜底子类, 依据文档)
+SUB_GROUPS: Dict[str, Tuple[Dict[str, List[str]], str, str]] = {
+    SDV_CAT: (SDV_SUB, SDV_FALLBACK, "《SDV平台软件综述》章节"),
+    SIM_CAT: (SIM_SUB, SIM_FALLBACK, "《基于VECU的SIL开发综述》《HIL Farm》章节"),
+}
+SUB_FORCE: Dict[str, Dict[str, str]] = {SDV_CAT: SDV_FORCE, SIM_CAT: SIM_FORCE}
+
+# 关键词会误伤时，按仓库名精确排除（这些仓库不归入汽车/机器人，落回 forks 索引）
+EXCLUDE_AUTO: set = set()
+
 ROBOTICS: Dict[str, List[str]] = {
     "ROS 2 与智能体": [
         "ros", "ros2", "rclpy", "rclcpp", "micro-ros", "micro_ros", "nav2", "moveit", "gazebo",
@@ -258,8 +360,13 @@ def apply_overrides() -> None:
     _merge(ROBOTICS, data.get("robotics", {}))
     _merge(FORKS, data.get("forks", {}))
     _merge(SDV_SUB, data.get("sdv_sub", {}))
+    _merge(SIM_SUB, data.get("sim_sub", {}))
     for name, sub in (data.get("sdv_force") or {}).items():
         SDV_FORCE[(name or "").lower()] = sub
+    for name, sub in (data.get("sim_force") or {}).items():
+        SIM_FORCE[(name or "").lower()] = sub
+    for name in data.get("exclude_auto") or []:
+        EXCLUDE_AUTO.add((name or "").lower())
 
 
 def api_get(url: str) -> List[dict]:
@@ -312,23 +419,31 @@ def match_cat(repo: dict, rules: Dict[str, List[str]]) -> Optional[str]:
     return None
 
 
-def sdv_sub(repo: dict) -> str:
-    forced = SDV_FORCE.get((repo.get("name") or "").lower())
+def sub_of(repo: dict, cat: str) -> str:
+    """返回某仓库在指定组内的二级子类。"""
+    rules, fallback, _doc = SUB_GROUPS[cat]
+    forced = SUB_FORCE[cat].get((repo.get("name") or "").lower())
     if forced:
         return forced
     text = haystack(repo)
-    for sub, tokens in SDV_SUB.items():
+    for sub, tokens in rules.items():
         if any(hit(text, tok) for tok in tokens):
             return sub
-    return SDV_FALLBACK
+    return fallback
 
 
 def classify_all(repos: List[dict]) -> Dict[str, Tuple[str, str]]:
     """name -> (domain, category)，汽车优先，一个仓库只出现一次。"""
     out: Dict[str, Tuple[str, str]] = {}
     for r in repos:
-        if (r.get("name") or "").lower() in SDV_FORCE:
+        name = (r.get("name") or "").lower()
+        if name in SDV_FORCE:
             out[r["name"]] = ("auto", SDV_CAT)
+            continue
+        if name in SIM_FORCE:
+            out[r["name"]] = ("auto", SIM_CAT)
+            continue
+        if name in EXCLUDE_AUTO:
             continue
         cat = match_cat(r, AUTOMOTIVE)
         if cat:
@@ -365,11 +480,12 @@ def repo_table(items: List[dict], limit: int = 120) -> List[str]:
     return lines
 
 
-def sub_buckets(items: List[dict]) -> Dict[str, List[dict]]:
-    subs: Dict[str, List[dict]] = {s: [] for s in SDV_SUB}
-    subs[SDV_FALLBACK] = []
+def sub_buckets(items: List[dict], cat: str) -> Dict[str, List[dict]]:
+    rules, fallback, _doc = SUB_GROUPS[cat]
+    subs: Dict[str, List[dict]] = {s: [] for s in rules}
+    subs[fallback] = []
     for r in items:
-        subs[sdv_sub(r)].append(r)
+        subs[sub_of(r, cat)].append(r)
     return subs
 
 
@@ -394,9 +510,10 @@ def build_domain(name: str, title: str, rules: Dict[str, List[str]], repos: List
     for cat, items in buckets.items():
         items.sort(key=lambda r: (r.get("fork", False), (r.get("name") or "").lower()))
         lines += [f"## {cat}（{len(items)}）", ""]
-        if cat == SDV_CAT:
-            subs = sub_buckets(items)
-            lines += ["| 子类（按《SDV平台软件综述》章节） | 数量 |", "| --- | --- |"]
+        if cat in SUB_GROUPS:
+            subs = sub_buckets(items, cat)
+            doc = SUB_GROUPS[cat][2]
+            lines += [f"| 子类（按{doc}） | 数量 |", "| --- | --- |"]
             lines += [f"| {s} | {len(v)} |" for s, v in subs.items()]
             lines.append("")
             for s, v in subs.items():
