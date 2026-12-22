@@ -1,6 +1,12 @@
 {
   "_comment": "增量分类规则：只需改这个文件，下一次工作流运行自动生效。",
   "automotive": {
-    "仿真与 SIL/HIL 平台": ["xilenv", "openxilenv", "openxilenv-2"]
+    "仿真与 SIL/HIL 平台": [
+      "xilenv",
+      "openxilenv",
+      "openxilenv-2",
+      "remotive",
+      "remotivelabs"
+    ]
   }
 }
