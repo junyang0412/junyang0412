@@ -25,6 +25,7 @@ AUTOMOTIVE: Dict[str, List[str]] = {
         "sim", "sil", "hil", "xil", "carla", "esmini", "veos", "carmaker", "cosim", "co-sim",
         "fmi", "fmi2", "openx", "autoware", "msight", "sodasim", "openroad", "sumo", "prescan",
         "vtd", "carsim", "scenario_runner", "testbench", "test bench",
+        "jumpstarter", "opendut", "open-dut",
     ],
     "场景生成与传感器仿真": [
         "scenario", "scena", "weather", "sensor", "synthetic", "synth", "digital twin",
