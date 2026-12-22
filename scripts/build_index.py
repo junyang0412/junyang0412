@@ -6,6 +6,7 @@
 
 归类规则：关键词命中（仓库名 / 描述 / topics），汽车优先于机器人，命中即不重复。
 「SDV平台软件」组按《SDV平台软件综述》的章节再分二级子类，个别仓库用 SDV_FORCE 直接指定。
+增量调整关键词可写到 scripts/keyword_overrides.json，不必改本文件。
 """
 from __future__ import annotations
 
@@ -20,6 +21,7 @@ USER = os.environ.get("GH_USER", "junyang0412")
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_DIR = os.path.join(ROOT, "index")
+OVERRIDES_PATH = os.path.join(ROOT, "scripts", "keyword_overrides.json")
 
 AUTOMOTIVE: Dict[str, List[str]] = {
     "仿真与 SIL/HIL 平台": [
@@ -237,6 +239,29 @@ FORKS: Dict[str, List[str]] = {
 }
 
 
+def _merge(rules: Dict[str, List[str]], extra: Dict[str, List[str]]) -> None:
+    for group, tokens in (extra or {}).items():
+        cur = rules.setdefault(group, [])
+        for tok in tokens:
+            t = (tok or "").lower().strip()
+            if t and t not in cur:
+                cur.append(t)
+
+
+def apply_overrides() -> None:
+    """合并 scripts/keyword_overrides.json 里的增量关键词与强制归类。"""
+    if not os.path.exists(OVERRIDES_PATH):
+        return
+    with open(OVERRIDES_PATH, encoding="utf-8") as fh:
+        data = json.load(fh)
+    _merge(AUTOMOTIVE, data.get("automotive", {}))
+    _merge(ROBOTICS, data.get("robotics", {}))
+    _merge(FORKS, data.get("forks", {}))
+    _merge(SDV_SUB, data.get("sdv_sub", {}))
+    for name, sub in (data.get("sdv_force") or {}).items():
+        SDV_FORCE[(name or "").lower()] = sub
+
+
 def api_get(url: str) -> List[dict]:
     req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json"})
     if TOKEN:
@@ -428,6 +453,7 @@ def build_forks(repos: List[dict], assigned: Dict[str, Tuple[str, str]]) -> int:
 
 
 def main() -> None:
+    apply_overrides()
     repos = fetch_repos()
     assigned = classify_all(repos)
     n_auto = build_domain("automotive", "汽车相关仓库索引 / Automotive index", AUTOMOTIVE, repos, assigned, "auto")
