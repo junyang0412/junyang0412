@@ -5,6 +5,7 @@
 在 GitHub Actions 中由 .github/workflows/build-index.yml 调用，每周自动更新。
 
 归类规则：关键词命中（仓库名 / 描述 / topics），汽车优先于机器人，命中即不重复。
+「SDV 平台软件」组按《SDV平台软件综述》的章节再分二级子类，个别仓库用 SDV_FORCE 直接指定。
 """
 from __future__ import annotations
 
@@ -35,12 +36,12 @@ AUTOMOTIVE: Dict[str, List[str]] = {
         "dssad", "sbt", "fuzz", "fault injection", "dspace", "mdf", "coverage", "testcase",
         "adas test", "test drive", "measurement",
     ],
-    "中间件与电子电气架构": [
+    "SDV平台软件": [
         "someip", "some/ip", "dds", "autosar", "ara::", "soa", "middleware", "edms", "ascet",
         "timpani", "tsn", "ethernet", "flexray", "idl2dds", "vsomeip", "iceoryx",
         "cyclonedds", "zenoh", "can bus", "lin bus", "sovd",
         "kuksa", "leda", "eclipse sdv", "sdv",
-        "s-core", "score project",
+        "s-core", "score project", "rust", "bevy", "egui", "bindgen", "veecle", "robius",
     ],
     "标准与工具链": [
         "asam", "ods", "mcd", "a2l", "infofile", "ipg", "matlab", "simulink", "kalman",
@@ -53,6 +54,116 @@ AUTOMOTIVE: Dict[str, List[str]] = {
     "出行应用原型": [
         "erzmobil", "mobil", "ride", "fleet", "charging", "car sharing",
     ],
+}
+
+SDV_CAT = "SDV平台软件"
+
+# 《SDV平台软件综述》的章节 → 二级子类，顺序即优先级，最后一个为兵底项
+SDV_SUB: Dict[str, List[str]] = {
+    "4.1 中间件 · 应用层接口": [
+        "application-framework", "application framework", "vehicle api", "vehicle-api",
+        "ara::", "mifsa", "vlapi", "vhal",
+    ],
+    "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）": [
+        "someip", "some/ip", "dds", "autosar", "capi", "eliv", "idl2dds", "vsomeip",
+        "cyclonedds", "iceoryx", "zenoh", "nanomq", "ros", "canopen",
+    ],
+    "4.3 中间件 · S-CORE 软件栈": [
+        "s-core", "score project", "score verified", "eclipse score",
+    ],
+    "4.4 中间件 · 数据抽象层（KUKSA / VSS）": [
+        "kuksa", "vss", "databroker", "vehicle signal",
+    ],
+    "4.5 中间件 · 运行时与编排": [
+        "timpani", "edms", "leda", "yocto", "velocitas", "orchestrat", "runtime", "sysmgr",
+        "ota", "container", "mobis", "blueprint", "pullpiri",
+    ],
+    "4.6 SDV 虚拟验证平台": [
+        "taktflow", "v-drivetwin", "virtual ecu", "vecu", "hephaestus", "xverse", "x-verse",
+        "sil", "hil", "simulat",
+    ],
+    "4.7 基于 AI 的 Dark Factory": [
+        "attractor", "dark factory", "adlc", "software factory", "forge-c", "sw_fabric",
+        "agentic", "strongdm",
+    ],
+    "4.8 Rust 生态与车规 Rust": [
+        "rust", "bindgen", "bevy", "egui", "rune", "veecle", "tokio", "embassy", "robius", "ssam",
+    ],
+    "4.9 云端平台与 AI 编排": [
+        "symphony", "adaptive-apps", "enclave", "ocx", "aep", "cloud", "telemetry", "fleet management",
+    ],
+    "4.10 SDV 项目与参考栈": [
+        "sdv", "aaos", "horizon", "nexus", "agl", "automotive grade", "automotive-grade",
+        "challenge", "hackathon", "demo", "reference", "sdv_lab", "racer", "landscape",
+    ],
+    "4.11 商用车 SDV 平台": [
+        "vamus", "coretura", "traton", "commercial vehicle", "truck",
+    ],
+    "4.12 XaC · 一切都是代码": [
+        "xac", "confugami", "metaconfigurator", "meta-config", "sphinx", "cyberllm", "docs-as-code",
+    ],
+    "4.13 自动测试软件": [
+        "testrigor", "jelly", "testmanagement", "gtms", "test case", "testing", "tck",
+    ],
+    "4.14 MBSE 与建模": [
+        "mbse", "ascet", "osate", "visure", "sysml", "model-based",
+    ],
+}
+SDV_FALLBACK = "4.15 其他 SDV 资源"
+
+# 综述明确提到的仓库 → 直接指定子类（键为小写仓库名）
+SDV_FORCE: Dict[str, str] = {
+    "aaos-sdv-demos": "4.10 SDV 项目与参考栈",
+    "aaos-sdv-telemetry-simulator": "4.10 SDV 项目与参考栈",
+    "horizon-sdv": "4.10 SDV 项目与参考栈",
+    "nexus-sdv": "4.10 SDV 项目与参考栈",
+    "proposed-buildingblocks": "4.10 SDV 项目与参考栈",
+    "vehicle-api": "4.1 中间件 · 应用层接口",
+    "application-framework": "4.1 中间件 · 应用层接口",
+    "common-api-vhal": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "lg-someip": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "capi": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "eliv-presentation": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "s-core-poc": "4.3 中间件 · S-CORE 软件栈",
+    "score": "4.3 中间件 · S-CORE 软件栈",
+    "reference_integration": "4.3 中间件 · S-CORE 软件栈",
+    "tooling": "4.3 中间件 · S-CORE 软件栈",
+    "docs-as-code": "4.3 中间件 · S-CORE 软件栈",
+    "score_virtualization": "4.3 中间件 · S-CORE 软件栈",
+    "tck": "4.3 中间件 · S-CORE 软件栈",
+    "s-core_bot": "4.3 中间件 · S-CORE 软件栈",
+    "kuksa.val": "4.4 中间件 · 数据抽象层（KUKSA / VSS）",
+    "kuksa-databroker": "4.4 中间件 · 数据抽象层（KUKSA / VSS）",
+    "kuksa-can-provider": "4.4 中间件 · 数据抽象层（KUKSA / VSS）",
+    "timpani": "4.5 中间件 · 运行时与编排",
+    "edms-examples": "4.5 中间件 · 运行时与编排",
+    "leda": "4.5 中间件 · 运行时与编排",
+    "leda-example-applications": "4.5 中间件 · 运行时与编排",
+    "eclipse-sdv-e2e-demo-blueprint": "4.5 中间件 · 运行时与编排",
+    "taktflow-embedded-production": "4.6 SDV 虚拟验证平台",
+    "taktflow-eclipsesdv-testing": "4.6 SDV 虚拟验证平台",
+    "v-drivetwin-virtual-ecu-digital-twin-adas-software-in-the-loop-platform": "4.6 SDV 虚拟验证平台",
+    "attractor": "4.7 基于 AI 的 Dark Factory",
+    "attractor-software-factory": "4.7 基于 AI 的 Dark Factory",
+    "adlc-discovery-tool": "4.7 基于 AI 的 Dark Factory",
+    "forge-c": "4.7 基于 AI 的 Dark Factory",
+    "rust-bindgen": "4.8 Rust 生态与车规 Rust",
+    "egui": "4.8 Rust 生态与车规 Rust",
+    "bevy": "4.8 Rust 生态与车规 Rust",
+    "rune": "4.8 Rust 生态与车规 Rust",
+    "veecle-os": "4.8 Rust 生态与车规 Rust",
+    "uds_stack": "4.8 Rust 生态与车规 Rust",
+    "adlt": "4.8 Rust 生态与车规 Rust",
+    "bw-r-drivers-tc37x": "4.8 Rust 生态与车规 Rust",
+    "ace": "4.8 Rust 生态与车规 Rust",
+    "ssam": "4.8 Rust 生态与车规 Rust",
+    "symphony": "4.9 云端平台与 AI 编排",
+    "adaptive-apps": "4.9 云端平台与 AI 编排",
+    "enclave": "4.9 云端平台与 AI 编排",
+    "ocx-fiftyshades": "4.9 云端平台与 AI 编排",
+    "cyberllm": "4.12 XaC · 一切都是代码",
+    "ascet": "4.14 MBSE 与建模",
+    "ascet-workflows-demo": "4.14 MBSE 与建模",
 }
 
 ROBOTICS: Dict[str, List[str]] = {
@@ -176,10 +287,24 @@ def match_cat(repo: dict, rules: Dict[str, List[str]]) -> Optional[str]:
     return None
 
 
+def sdv_sub(repo: dict) -> str:
+    forced = SDV_FORCE.get((repo.get("name") or "").lower())
+    if forced:
+        return forced
+    text = haystack(repo)
+    for sub, tokens in SDV_SUB.items():
+        if any(hit(text, tok) for tok in tokens):
+            return sub
+    return SDV_FALLBACK
+
+
 def classify_all(repos: List[dict]) -> Dict[str, Tuple[str, str]]:
     """name -> (domain, category)，汽车优先，一个仓库只出现一次。"""
     out: Dict[str, Tuple[str, str]] = {}
     for r in repos:
+        if (r.get("name") or "").lower() in SDV_FORCE:
+            out[r["name"]] = ("auto", SDV_CAT)
+            continue
         cat = match_cat(r, AUTOMOTIVE)
         if cat:
             out[r["name"]] = ("auto", cat)
@@ -207,6 +332,14 @@ def write(path: str, lines: List[str]) -> None:
         fh.write("\n".join(lines).rstrip() + "\n")
 
 
+def repo_table(items: List[dict], limit: int = 120) -> List[str]:
+    if not items:
+        return ["_暂无_"]
+    lines = ["| 仓库 / Repo | 说明 |", "| --- | --- |"]
+    lines += [f"| {link(r)} | {clean_desc(r, limit)} |" for r in items]
+    return lines
+
+
 def build_domain(name: str, title: str, rules: Dict[str, List[str]], repos: List[dict],
                  assigned: Dict[str, Tuple[str, str]], domain: str) -> int:
     buckets: Dict[str, List[dict]] = {cat: [] for cat in rules}
@@ -228,14 +361,29 @@ def build_domain(name: str, title: str, rules: Dict[str, List[str]], repos: List
     for cat, items in buckets.items():
         items.sort(key=lambda r: (r.get("fork", False), (r.get("name") or "").lower()))
         lines += [f"## {cat}（{len(items)}）", ""]
-        if items:
-            lines += ["| 仓库 / Repo | 说明 |", "| --- | --- |"]
-            lines += [f"| {link(r)} | {clean_desc(r)} |" for r in items]
-        else:
-            lines.append("_暂无_")
+        if cat == SDV_CAT:
+            subs = sub_buckets(items)
+            lines += ["| 子类（按《SDV平台软件综述》章节） | 数量 |", "| --- | --- |"]
+            lines += [f"| {s} | {len(v)} |" for s, v in subs.items()]
+            lines.append("")
+            for s, v in subs.items():
+                v.sort(key=lambda r: (r.get("fork", False), (r.get("name") or "").lower()))
+                lines += [f"### {s}（{len(v)}）", ""]
+                lines += repo_table(v)
+                lines.append("")
+            continue
+        lines += repo_table(items)
         lines.append("")
     write(os.path.join(OUT_DIR, f"{name}.md"), lines)
     return total
+
+
+def sub_buckets(items: List[dict]) -> Dict[str, List[dict]]:
+    subs: Dict[str, List[dict]] = {s: [] for s in SDV_SUB}
+    subs[SDV_FALLBACK] = []
+    for r in items:
+        subs[sdv_sub(r)].append(r)
+    return subs
 
 
 def fork_category(repo: dict) -> str:
