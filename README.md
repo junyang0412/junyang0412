@@ -3,8 +3,12 @@
 > 汽车电子 / 自动驾驶仿真测试 / 机器人软件
 > Automotive E/E · AD simulation & test · Robotics software
 
-这里把 50 个仓库按主题归档：**汽车（36）**、**机器人（7）**、**工具与实验（7）**。
-Repositories are grouped into **Automotive (36)**, **Robotics (7)** and **Toolbox (7)**.
+主页只策展 **50 个原创仓库**：汽车 36 · 机器人 7 · 工具与实验 7。
+全部约 4000 个公开仓库（含约 3950 个 fork）由脚本按关键词自动归类，每周更新：
+
+> 🗂 **[汽车索引 / Automotive](index/automotive.md)** · **[机器人索引 / Robotics](index/robotics.md)** · **[Fork 与参考仓库 / Forks](index/forks.md)** · 生成脚本 [scripts/build_index.py](scripts/build_index.py)
+
+This page curates the **50 original repos**; all ~4000 public repos (incl. ~3950 forks) are auto-indexed weekly under [index/](index/).
 
 ---
 
@@ -130,9 +134,9 @@ Repositories are grouped into **Automotive (36)**, **Robotics (7)** and **Toolbo
 
 ## 关于分类 / About this index
 
-- 仓库按**主题**归类，而不是按创建时间；镜像、学习、派生类仓库同样放在最贴近的主题下。
-- Repos are grouped **by topic**, not by creation date; mirrors and learning repos sit under the closest topic.
-- 新仓库会追加到对应分组；跨领域内容（如 ROS 2 事件检测）按主要用途归入一侧。
-- New repos are appended to the matching group; cross-domain work goes to its primary use.
+- 本页是人工策展的原创项目清单；全部仓库（含 fork）在 [`index/`](index/) 下由脚本自动归类，fork 以 ⑂ 标记。
+- This page is a hand-curated list of original projects; all repos (incl. forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
+- 改分类不需要手改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
+- To reclassify, edit the keyword tables in the script; the next workflow run rebuilds the index.
 
 _Last updated: 2026-12_
