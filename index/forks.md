@@ -1,25 +1,25 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2636 个未进入汽车 / 机器人索引的公开仓库（其中 2623 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-22
+> 收录 2563 个未进入汽车 / 机器人索引的公开仓库（其中 2550 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 320 |
-| 仿真、渲染与 3D | 311 |
-| AI、LLM 与智能体 | 257 |
-| 嵌入式、内核与虚拟化 | 160 |
-| 通信与网络 | 71 |
-| 云原生、数据与基础设施 | 85 |
-| 编程语言与基础库 | 302 |
+| 车载生态、SDV 与 V2X | 319 |
+| 仿真、渲染与 3D | 295 |
+| AI、LLM 与智能体 | 256 |
+| 嵌入式、内核与虚拟化 | 131 |
+| 通信与网络 | 69 |
+| 云原生、数据与基础设施 | 84 |
+| 编程语言与基础库 | 295 |
 | 数学、算法与建模 | 29 |
-| 前端、应用与工具链 | 191 |
-| 教程、数据集与学习资料 | 93 |
-| 其他 / 未分类 | 817 |
+| 前端、应用与工具链 | 188 |
+| 教程、数据集与学习资料 | 92 |
+| 其他 / 未分类 | 805 |
 
-## 车载生态、SDV 与 V2X（320）
+## 车载生态、SDV 与 V2X（319）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -93,7 +93,7 @@
 - [Battery-Pack-Diagnostics-for-Electric-Vehicles](https://github.com/junyang0412/Battery-Pack-Diagnostics-for-Electric-Vehicles) ⑂ — Mit diesem Tool können die aus Fahrzeuglevel pOCV Kurven, sowohl DVA, als auch ICA Kurven abgeleite…
 - [Bench2Drive](https://github.com/junyang0412/Bench2Drive) ⑂ — Closed-loop multi-ability evaluation of end-to-end autonomous driving algorithms
 - [BLUE](https://github.com/junyang0412/BLUE) ⑂ — BLUE: Toward Better Language Use in Efficient Vision-Language-Action Models for Autonomous Driving
-- [c1t2x-emulator](https://github.com/junyang0412/c1t2x-emulator) ⑂ — Repository for code related to the CARMA 1tenth's V2X (C1T2X) radio, which emulates the operation o…
+- [body-ecu](https://github.com/junyang0412/body-ecu) ⑂ — Body ECU firmware on Zephyr RTOS — hexagonal architecture, CAN gateway, UDS diagnostics, SOME/IP, R…
 - [CARD-SDK](https://github.com/junyang0412/CARD-SDK) ⑂ — SDK for CARD dataset (Driving Dataset For Challenging Road Topographies)
 - [carma-analytics-fotda](https://github.com/junyang0412/carma-analytics-fotda) ⑂ — CARMA Analytics is a secure, scalable and cloud agnostic data architecture to enable research analy…
 - [carma-cloud](https://github.com/junyang0412/carma-cloud) ⑂ — Now available! Cloud-based open source software (OSS) that enables infrastructure cooperation with…
@@ -265,7 +265,6 @@
 - [S-Eye](https://github.com/junyang0412/S-Eye) ⑂ — Codebase of the BSc thesis by Linfeng Guo "Integrating Explainable AI and Semantic Segmentation For…
 - [S3Gaussian](https://github.com/junyang0412/S3Gaussian) ⑂ — Official Implementation of Self-Supervised Street Gaussians for Autonomous Driving
 - [Safe-Renderer](https://github.com/junyang0412/Safe-Renderer) ⑂ — Luxoft Automotive HMI Safe Renderer
-- [safeg-auto](https://github.com/junyang0412/safeg-auto) ⑂ — Hypervisor for Automotive Control Systems
 - [SanDRA](https://github.com/junyang0412/SanDRA) ⑂ — Safe LLM-Based Decision Making for Automated Vehicles Using Reachability Analysis
 - [service-to-signal](https://github.com/junyang0412/service-to-signal) ⑂ — The service-to-signal blueprint is an example to showcase how to use the Eclipse uProtocol (https:/…
 - [SimGen](https://github.com/junyang0412/SimGen) ⑂ — Simulator-conditioned Driving Scene Generation
@@ -342,7 +341,7 @@
 - [xrslam_c-](https://github.com/junyang0412/xrslam_c-) ⑂ — OpenXRLab Visual-inertial SLAM Toolbox and Benchmark
 - [YabLoc](https://github.com/junyang0412/YabLoc) ⑂ — Open source visual localization for self-driving vehicles
 
-## 仿真、渲染与 3D（311）
+## 仿真、渲染与 3D（295）
 
 - [3d-road-geometry-coupling](https://github.com/junyang0412/3d-road-geometry-coupling) ⑂ — Tool zur Modellierung von Fahrdynamik auf dreidimensionalen Strassen mit zweidimensionalen Fahrdyna…
 - [3d-tiles-tools](https://github.com/junyang0412/3d-tiles-tools) ⑂ — —
@@ -361,7 +360,6 @@
 - [assimp](https://github.com/junyang0412/assimp) ⑂ — The official Open-Asset-Importer-Library Repository. Loads 40+ 3D-file-formats into one unified and…
 - [async_grpc](https://github.com/junyang0412/async_grpc) ⑂ — Framework for building asynchronous, multi-threaded gRPC services
 - [atemsys](https://github.com/junyang0412/atemsys) ⑂ — Kernel module that grants direct access to hardware, improving the performance of the LinkLayers, u…
-- [avp64](https://github.com/junyang0412/avp64) ⑂ — An ARMv8 virtual platform based on QEMU and VCML
 - [awesome-3d-4d-world-models](https://github.com/junyang0412/awesome-3d-4d-world-models) ⑂ — [TPAMI 2026] 3D and 4D World Modeling: A Survey
 - [Awesome-3D-Scene-Generation](https://github.com/junyang0412/Awesome-3D-Scene-Generation) ⑂ — A curated list of awesome 3D scene generation papers. (IJCV 2026)
 - [awesome-blender](https://github.com/junyang0412/awesome-blender) ⑂ — 🪐 A curated list of awesome Blender addons, tools, tutorials; and 3D resources for everyone.
@@ -379,7 +377,6 @@
 - [Cal3dViewer](https://github.com/junyang0412/Cal3dViewer) ⑂ — This project is about an open source application to load and visualize Cal3d files in real time usi…
 - [car-integrated-service-mesh-architecture](https://github.com/junyang0412/car-integrated-service-mesh-architecture) ⑂ — —
 - [CarBehaviorTree](https://github.com/junyang0412/CarBehaviorTree) ⑂ — UE4 behavior tree implementation for cars.
-- [cci](https://github.com/junyang0412/cci) ⑂ — SystemC Configuration, Control and Inspection (CCI)
 - [centauro-simulator](https://github.com/junyang0412/centauro-simulator) ⑂ — CENTAURO model for simulation
 - [cesium-terrain-builder-docker](https://github.com/junyang0412/cesium-terrain-builder-docker) ⑂ — Dockerfile for the geo-data/cesium-terrain-builder app with quantized mesh support.
 - [cesium-unreal](https://github.com/junyang0412/cesium-unreal) ⑂ — Bringing the 3D geospatial ecosystem to Unreal Engine
@@ -393,7 +390,6 @@
 - [Crane3D-simple-visualization-ue4](https://github.com/junyang0412/Crane3D-simple-visualization-ue4) ⑂ — —
 - [CruzWay](https://github.com/junyang0412/CruzWay) ⑂ — CruzWay is a system for procedural generation of roads and behavior tree agents. This repository sh…
 - [CustomComputeExample](https://github.com/junyang0412/CustomComputeExample) ⑂ — A project demonstrating how to use the RDG to run compute shaders in UE4.27
-- [DBT-RISE-RISCV](https://github.com/junyang0412/DBT-RISE-RISCV) ⑂ — An instruction set simulator based on DBT-RISE implementing the RISC-V ISA
 - [Deformable-Mesh-Simulator](https://github.com/junyang0412/Deformable-Mesh-Simulator) ⑂ — A Simulation System for Physics-Based 3D Mesh Deformation
 - [DesignSPHysics](https://github.com/junyang0412/DesignSPHysics) ⑂ — Module for FreeCAD intended to use with DualSPHysics fluid simulator.
 - [DiligentEngine](https://github.com/junyang0412/DiligentEngine) ⑂ — A modern cross-platform low-level graphics library and rendering framework
@@ -412,6 +408,7 @@
 - [flightmare](https://github.com/junyang0412/flightmare) ⑂ — An Open Flexible Quadrotor Simulator
 - [FLIPViscosity3D](https://github.com/junyang0412/FLIPViscosity3D) ⑂ — A basic free-surface liquid FLIP fluid simulator with viscosity
 - [FloppyFloat](https://github.com/junyang0412/FloppyFloat) ⑂ — A floating point library for instruction set simulators
+- [FluidSystemComponents](https://github.com/junyang0412/FluidSystemComponents) ⑂ — Modelica lib. of basic components of fluid system, ex. pump, check-valve, piston-cylinder...
 - [fmi2rdf](https://github.com/junyang0412/fmi2rdf) ⑂ — Extract triples about Functional Mock-up Units (FMUs) in Resource Description Framework (RDF)
 - [FMPy](https://github.com/junyang0412/FMPy) ⑂ — Simulate Functional Mockup Units (FMUs) in Python
 - [FMU-bonsai-connector](https://github.com/junyang0412/FMU-bonsai-connector) ⑂ — A connector for integrating FMU models with Microsoft Project Bonsai.
@@ -438,7 +435,6 @@
 - [GPULightmass](https://github.com/junyang0412/GPULightmass) ⑂ — Luoshuang's GPULightmass for UE4
 - [graspit](https://github.com/junyang0412/graspit) ⑂ — The GraspIt! simulator
 - [GreenPipes](https://github.com/junyang0412/GreenPipes) ⑂ — An asynchronous pipe implementation for the Task Parallel Library
-- [GUI-VP_Kit](https://github.com/junyang0412/GUI-VP_Kit) ⑂ — Quick-to-create and easy-to-use platform for experimentation with Linux on the open-source SystemC…
 - [gym-chrono](https://github.com/junyang0412/gym-chrono) ⑂ — Custom OpenAI Gym environments based on PyChrono
 - [gym-chronoV2](https://github.com/junyang0412/gym-chronoV2) ⑂ — —
 - [harfang3d](https://github.com/junyang0412/harfang3d) ⑂ — HARFANG 3D source code public repository
@@ -512,7 +508,6 @@
 - [OpenViva-UE5](https://github.com/junyang0412/OpenViva-UE5) ⑂ — —
 - [OptiX_Apps](https://github.com/junyang0412/OptiX_Apps) ⑂ — Advanced Samples for the NVIDIA OptiX 7 Ray Tracing SDK
 - [or1kiss](https://github.com/junyang0412/or1kiss) ⑂ — An OpenRISC 1000 Instruction Set Simulator
-- [or1kmvp](https://github.com/junyang0412/or1kmvp) ⑂ — An OpenRISC 1000 multi-core virtual platform based on SystemC/TLM
 - [ospray](https://github.com/junyang0412/ospray) ⑂ — An Open, Scalable, Portable, Ray Tracing Based Rendering Engine for High-Fidelity Visualization
 - [ospray_studio](https://github.com/junyang0412/ospray_studio) ⑂ — An application to showcase OSPRay's rendering capabilities
 - [osre](https://github.com/junyang0412/osre) ⑂ — An open source render engine
@@ -537,7 +532,6 @@
 - [pycitysim](https://github.com/junyang0412/pycitysim) ⑂ — OpenCity \| City Simulator and OpenCity databases Python SDK
 - [PySimulator](https://github.com/junyang0412/PySimulator) ⑂ — Simulation and Analysis Environment in Python with Plugin Infrastructure
 - [pyvista](https://github.com/junyang0412/pyvista) ⑂ — 3D plotting and mesh analysis through a streamlined interface for the Visualization Toolkit (VTK)
-- [pyvp](https://github.com/junyang0412/pyvp) ⑂ — A Python framework to interact with VCML-based Virtual Platforms
 - [qFMU](https://github.com/junyang0412/qFMU) ⑂ — Generate standard form system FMUs through CLI.
 - [quadrants](https://github.com/junyang0412/quadrants) ⑂ — High-performance multi-platform compiler for physics simulation
 - [ramses](https://github.com/junyang0412/ramses) ⑂ — A distributed system for rendering 3D content with focus on bandwidth and resource efficiency
@@ -579,15 +573,10 @@
 - [summit](https://github.com/junyang0412/summit) ⑂ — The SUMMIT simulator
 - [surgical](https://github.com/junyang0412/surgical) ⑂ — An open-source simulator for surgical tools.
 - [svdsim](https://github.com/junyang0412/svdsim) ⑂ — A lightweight 2D simulator for autonomous racing development, designed for the Monaco Roboracer pro…
-- [SymSysC](https://github.com/junyang0412/SymSysC) ⑂ — Symbolic Execution of SystemC TLM Peripherals
-- [systemc](https://github.com/junyang0412/systemc) ⑂ — SystemC Reference Implementation
-- [systemc-2.3](https://github.com/junyang0412/systemc-2.3) ⑂ — New release of the systemc libraries
-- [systemc-common-practices](https://github.com/junyang0412/systemc-common-practices) ⑂ — SystemC Common Practices (SCP)
 - [tactics](https://github.com/junyang0412/tactics) ⑂ — TACTICS (The ACademic TeachIng Purpose Car Simulator)
 - [The-Eyes-Have-It](https://github.com/junyang0412/The-Eyes-Have-It) ⑂ — An intuitive approach for 3D Occupancy Detection
 - [thecherno_opengl](https://github.com/junyang0412/thecherno_opengl) ⑂ — My code-along on TheCherno opengl tutorial
 - [time-discrete-race-simulator](https://github.com/junyang0412/time-discrete-race-simulator) ⑂ — A time-discrete race simulator written in Rust
-- [TLMBoy](https://github.com/junyang0412/TLMBoy) ⑂ — A Game Boy emulator written in C++/SystemC TLM-2.0
 - [tokio](https://github.com/junyang0412/tokio) ⑂ — A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, sched…
 - [Torque3D](https://github.com/junyang0412/Torque3D) ⑂ — MIT Licensed Open Source version of Torque 3D from GarageGames (obsolete)
 - [Tribol](https://github.com/junyang0412/Tribol) ⑂ — Modular interface physics library featuring state-of-the-art contact physics methods.
@@ -617,15 +606,9 @@
 - [UnrealImageCapture](https://github.com/junyang0412/UnrealImageCapture) ⑂ — A small tutorial repository on capturing images with semantic annotation from UnrealEngine to disk.
 - [UrbanArchitect](https://github.com/junyang0412/UrbanArchitect) ⑂ — The official repository of our paper: "Urban Architect: Steerable 3D Urban Scene Generation with La…
 - [uvgComm](https://github.com/junyang0412/uvgComm) ⑂ — High performance P2P-Mesh video conferencing
-- [uvmc](https://github.com/junyang0412/uvmc) ⑂ — Connecting SystemC with SystemVerilog
 - [V-Max](https://github.com/junyang0412/V-Max) ⑂ — Plug-and-play extension of the Waymax simulator.
-- [vcml](https://github.com/junyang0412/vcml) ⑂ — A modeling library with virtual components for SystemC and TLM simulators
-- [vcml-cci](https://github.com/junyang0412/vcml-cci) ⑂ — SystemC-CCI Integration for VCML
-- [vcml-cci-example](https://github.com/junyang0412/vcml-cci-example) ⑂ — A small example on how to use SystemC CCI with VCML
-- [vcml-nvdla](https://github.com/junyang0412/vcml-nvdla) ⑂ — VCML integration of Nvidia's NVDLA SystemC model
 - [verilator](https://github.com/junyang0412/verilator) ⑂ — Verilator open-source SystemVerilog simulator and lint system
 - [vg-renderer](https://github.com/junyang0412/vg-renderer) ⑂ — A vector graphics renderer for bgfx, based on ideas from NanoVG and ImDrawList (Dear ImGUI)
-- [viper](https://github.com/junyang0412/viper) ⑂ — An Eclipse 4 RCP based GUI to interact with SystemC simulators
 - [visit](https://github.com/junyang0412/visit) ⑂ — VisIt - Visualization and Data Analysis for Mesh-based Scientific Data
 - [VisualSPHysics](https://github.com/junyang0412/VisualSPHysics) ⑂ — VisualSPHysics is an add-on for Blender that allows the user to render realistic images and animati…
 - [vitruvio](https://github.com/junyang0412/vitruvio) ⑂ — Vitruvio brings the powerful ArcGIS CityEngine procedural modeling capabilities to Unreal Engine.
@@ -656,7 +639,7 @@
 - [ZeroEngine](https://github.com/junyang0412/ZeroEngine) ⑂ — Renderer based on DX12 from zero.
 - [zpc](https://github.com/junyang0412/zpc) ⑂ — zenus parallel computing library for zenus physics-based simulations
 
-## AI、LLM 与智能体（257）
+## AI、LLM 与智能体（256）
 
 - [ADSafetyPilot](https://github.com/junyang0412/ADSafetyPilot) ⑂ — AI-Powered AD Safety Engineering Copilot — FuSa + SOTIF + CyberSec + China Standards + DFM Data
 - [ag-ui](https://github.com/junyang0412/ag-ui) ⑂ — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
@@ -699,7 +682,6 @@
 - [apm](https://github.com/junyang0412/apm) ⑂ — Agent Package Manager
 - [archestra](https://github.com/junyang0412/archestra) ⑂ — Enterprise AI Platform with guardrails, MCP registry, gateway & orchestrator
 - [archify](https://github.com/junyang0412/archify) ⑂ — Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle di…
-- [artemis](https://github.com/junyang0412/artemis) ⑂ — ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-e…
 - [AstrBot](https://github.com/junyang0412/AstrBot) ⑂ — AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and…
 - [astrid](https://github.com/junyang0412/astrid) ⑂ — An operating system for AI agents.
 - [astryx](https://github.com/junyang0412/astryx) ⑂ — An open source design system that's fully customizable and agent ready
@@ -916,18 +898,14 @@
 - [Xinference](https://github.com/junyang0412/Xinference) ⑂ — Swap GPT for any LLM by changing a single line of code. Xinference lets you run open-source, speech…
 - [zonggeAgent](https://github.com/junyang0412/zonggeAgent) ⑂ — 基于 **.NET 9 + Semantic Kernel** 的通用型 AI 智能体桌面应用。聚合 OpenAI / DeepSeek / Claude 等多模型，支持插件热加载、SubAgent…
 
-## 嵌入式、内核与虚拟化（160）
+## 嵌入式、内核与虚拟化（131）
 
-- [a653rs](https://github.com/junyang0412/a653rs) ⑂ — Arinc653 abstraction library for hypervisor independent partition programming
 - [a653rs-linux](https://github.com/junyang0412/a653rs-linux) ⑂ — —
-- [acrn-hypervisor](https://github.com/junyang0412/acrn-hypervisor) ⑂ — Project ACRN hypervisor
 - [android-kernel-common](https://github.com/junyang0412/android-kernel-common) ⑂ — —
 - [android-kernel-common-modules-virtual-device](https://github.com/junyang0412/android-kernel-common-modules-virtual-device) ⑂ — —
 - [aos-miosix](https://github.com/junyang0412/aos-miosix) ⑂ — AOS course: embedded and real-time OS examples with Miosix
 - [aos_core_zephyr](https://github.com/junyang0412/aos_core_zephyr) ⑂ — Aos core application for Zephyr RTOS
 - [Avalonia](https://github.com/junyang0412/Avalonia) ⑂ — Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The most popular .NET Foun…
-- [bao-hypervisor](https://github.com/junyang0412/bao-hypervisor) ⑂ — Bao, a Lightweight Static Partitioning Hypervisor
-- [barebox](https://github.com/junyang0412/barebox) ⑂ — The barebox bootloader - Official Github Mirror
 - [bcm2835-mbox-driver](https://github.com/junyang0412/bcm2835-mbox-driver) ⑂ — Driver for the bcm2835 mailbox which can be found on Raspberry Pi 4.
 - [binwalk](https://github.com/junyang0412/binwalk) ⑂ — Firmware Analysis Tool
 - [bldc](https://github.com/junyang0412/bldc) ⑂ — The VESC motor control firmware
@@ -942,13 +920,11 @@
 - [cpp-ipc](https://github.com/junyang0412/cpp-ipc) ⑂ — C++ IPC Library: A high-performance inter-process communication using shared memory on Linux/Window…
 - [cpp-tbox](https://github.com/junyang0412/cpp-tbox) ⑂ — A complete Linux application software development tool library and runtime framework, aim at make C…
 - [cube](https://github.com/junyang0412/cube) ⑂ — 📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics
-- [cuttlefish-wearables](https://github.com/junyang0412/cuttlefish-wearables) ⑂ — Patches and tools for running Android's Cuttlefish natively on macOS and Apple silicon.
 - [cva6](https://github.com/junyang0412/cva6) ⑂ — The CORE-V CVA6 is an Application class 6-stage RISC-V CPU capable of booting Linux
 - [DBC-for-embedded-C](https://github.com/junyang0412/DBC-for-embedded-C) ⑂ — Design By Contract (DBC) for embedded C and C++
 - [demos-sched](https://github.com/junyang0412/demos-sched) ⑂ — Scheduler for simulation of avionics multi-core workloads on Linux
 - [dma_ip_drivers](https://github.com/junyang0412/dma_ip_drivers) ⑂ — Xilinx QDMA IP Drivers
 - [DMD-Driver-Monitoring-Dataset](https://github.com/junyang0412/DMD-Driver-Monitoring-Dataset) ⑂ — DMD - Driver Monitoring Dataset
-- [docker-android](https://github.com/junyang0412/docker-android) ⑂ — Android in docker solution with noVNC supported and video recording
 - [DriveGuard-AI](https://github.com/junyang0412/DriveGuard-AI) ⑂ — DriveGuard AI is a real-time AI-powered driver monitoring system designed to detect signs of driver…
 - [Easy-Reactor](https://github.com/junyang0412/Easy-Reactor) ⑂ — Easy-Reactor是一个Linux C++高性能TCP服务框架，基于Reactor模式，支持单线程、多线程Reactor，也支持UDP服务
 - [ebcl_build_tools](https://github.com/junyang0412/ebcl_build_tools) ⑂ — EB corbos Linux SDK image build tools
@@ -979,20 +955,12 @@
 - [generic_can_driver](https://github.com/junyang0412/generic_can_driver) ⑂ — —
 - [golioth-firmware-sdk](https://github.com/junyang0412/golioth-firmware-sdk) ⑂ — Firmware SDK enabling any IoT device to connect to Golioth - the Universal Connector for IoT
 - [grpc-device](https://github.com/junyang0412/grpc-device) ⑂ — gRPC server providing remote access to NI device driver APIs.
-- [gunyah-c-runtime](https://github.com/junyang0412/gunyah-c-runtime) ⑂ — A small C runtime for bare-metal VMs on the Gunyah Hypervisor.
-- [gunyah-hypervisor](https://github.com/junyang0412/gunyah-hypervisor) ⑂ — Gunyah is a Type-1 hypervisor designed for strong security, performance and modularity.
-- [gunyah-resource-manager](https://github.com/junyang0412/gunyah-resource-manager) ⑂ — A Root VM supporting virtualization with the Gunyah Hypervisor.
-- [hexagon-hypervisor](https://github.com/junyang0412/hexagon-hypervisor) ⑂ — Hexagon Hypervisor (AKA h2) is a light weight OS / Hypervisor for the Qualcomm Hexagon processor fa…
-- [hvisor](https://github.com/junyang0412/hvisor) ⑂ — minimal type-1 Rust Hypervisor for edge devices
 - [hyperlight](https://github.com/junyang0412/hyperlight) ⑂ — Hyperlight is a lightweight Virtual Machine Manager (VMM) designed to be embedded within applicatio…
 - [imperas-riscv-tests](https://github.com/junyang0412/imperas-riscv-tests) ⑂ — —
 - [ipc-shm](https://github.com/junyang0412/ipc-shm) ⑂ — Linux Inter-process(or) Communication over shared memory drive
 - [ivi-homescreen](https://github.com/junyang0412/ivi-homescreen) ⑂ — Embedded Flutter runtime targeting Embedded Linux with Wayland
-- [jailhouse](https://github.com/junyang0412/jailhouse) ⑂ — Linux-based partitioning hypervisor
 - [KernelWiki](https://github.com/junyang0412/KernelWiki) ⑂ — —
-- [labgrid](https://github.com/junyang0412/labgrid) ⑂ — Embedded systems control library for development, testing and installation
 - [lancedb](https://github.com/junyang0412/lancedb) ⑂ — Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.
-- [lib-coqoshv-smevent](https://github.com/junyang0412/lib-coqoshv-smevent) ⑂ — COQOS Hypervisor State Manager Event Library
 - [libmetal](https://github.com/junyang0412/libmetal) ⑂ — An abstraction layer across RTOS, baremetal, and user-space Linux environments
 - [lima](https://github.com/junyang0412/lima) ⑂ — Linux virtual machines, with a focus on running containers
 - [linux](https://github.com/junyang0412/linux) — Mirror of https://source.codeaurora.org/external/autobsps32/linux/
@@ -1014,11 +982,8 @@
 - [Nancy](https://github.com/junyang0412/Nancy) ⑂ — Nancy是采用C++11编写的轻量Linux网络库。基于事件，扩展性强，可灵活定制，对TCP协议支持良好。
 - [netxduo](https://github.com/junyang0412/netxduo) ⑂ — Eclipse ThreadX - NetXDuo is an advanced, industrial-grade TCP/IP network stack designed specifical…
 - [ni-python-driver-community-examples](https://github.com/junyang0412/ni-python-driver-community-examples) ⑂ — This repo contains additional python examples for NI instrument drivers.
-- [NOVA](https://github.com/junyang0412/NOVA) ⑂ — NOVA Microhypervisor
 - [nrf-hal](https://github.com/junyang0412/nrf-hal) ⑂ — A Rust HAL for the nRF family of devices
 - [nuttx](https://github.com/junyang0412/nuttx) ⑂ — Apache NuttX is a mature, real-time embedded operating system (RTOS)
-- [OBD-II-Emulator](https://github.com/junyang0412/OBD-II-Emulator) ⑂ — Linux ODB-II Emulator to interact with OBD2 Scanners via CAN
-- [ocx-qemu-arm](https://github.com/junyang0412/ocx-qemu-arm) ⑂ — OpenCpuX wrapper for a Unicorn/QEMU ARM core ISS
 - [OOP-in-C](https://github.com/junyang0412/OOP-in-C) ⑂ — Simple and efficient implementation of OOP in C suitable for real-time embedded systems.
 - [open-amp](https://github.com/junyang0412/open-amp) ⑂ — The main OpenAMP library implementing RPMSG, Virtio, and Remoteproc for RTOS etc
 - [openocd](https://github.com/junyang0412/openocd) ⑂ — Official OpenOCD Read-Only Mirror (no pull requests)
@@ -1030,21 +995,12 @@
 - [phoenix-rtos-kernel](https://github.com/junyang0412/phoenix-rtos-kernel) ⑂ — Phoenix-RTOS microkernel repository
 - [plo](https://github.com/junyang0412/plo) ⑂ — Phoenix-RTOS loader
 - [pytest-embedded](https://github.com/junyang0412/pytest-embedded) ⑂ — A pytest plugin that designed for embedded testing
-- [qbox2](https://github.com/junyang0412/qbox2) ⑂ — NVDLA modifications for GreenSocs qbox (https://git.greensocs.com/qemu/qbox)
-- [qemu-gzvm](https://github.com/junyang0412/qemu-gzvm) ⑂ — MediaTek GenieZone Hypervisor for QEMU
-- [qemu-qmp-machines](https://github.com/junyang0412/qemu-qmp-machines) ⑂ — Testing QAPI/QMP build of QEMU machine.
-- [qemu-tricore-patches](https://github.com/junyang0412/qemu-tricore-patches) ⑂ — This is a fork of the official QEMU repository with Infineon TriCore specific improvements
-- [qemu-wearables](https://github.com/junyang0412/qemu-wearables) ⑂ — A QEMU fork hosting patches to support emulation of Meta Wearables devices.
-- [qemu1](https://github.com/junyang0412/qemu1) ⑂ — Official QEMU mirror. Please see https://www.qemu.org/contribute/ for how to submit changes to QEMU…
-- [qemu_edu_driver](https://github.com/junyang0412/qemu_edu_driver) ⑂ — —
 - [qpc](https://github.com/junyang0412/qpc) ⑂ — QP/C real-time embedded framework/RTOS for embedded systems based on active objects (actors) and hi…
 - [qpcpp](https://github.com/junyang0412/qpcpp) ⑂ — QP/C++ real-time embedded framework/RTOS for embedded systems based on active objects (actors) and…
 - [qpcpp-zephyr-app](https://github.com/junyang0412/qpcpp-zephyr-app) ⑂ — Example project and starting point for creating QP/C++-Zephyr applications.
 - [quickemu](https://github.com/junyang0412/quickemu) ⑂ — Quickly create and run optimised Windows, macOS and Linux virtual machines
-- [rauc](https://github.com/junyang0412/rauc) ⑂ — Safe and secure software updates for embedded Linux
 - [reactor-uc](https://github.com/junyang0412/reactor-uc) ⑂ — A lightweight reactor runtime targeted at distributed resource-constrained embedded systems
 - [real-time-edge-linux](https://github.com/junyang0412/real-time-edge-linux) ⑂ — PREEMPT_RT Linux for Real-time Edge Software
-- [renode](https://github.com/junyang0412/renode) ⑂ — Renode - Antmicro's open source simulation and virtual development framework for complex embedded s…
 - [rexgen-linux-stream](https://github.com/junyang0412/rexgen-linux-stream) ⑂ — ReXgen Stream for linux
 - [rexgen-socketcan](https://github.com/junyang0412/rexgen-socketcan) ⑂ — ReXgen socketcan kernel module
 - [riscv-etrace](https://github.com/junyang0412/riscv-etrace) ⑂ — Decoder and tracer for RISC-V efficient instruction tracing.
@@ -1056,7 +1012,6 @@
 - [RoboRacer-3DLiDAR](https://github.com/junyang0412/RoboRacer-3DLiDAR) ⑂ — This repository contains the drivers to directly include the Livox MID-360 into the existing RoboRa…
 - [rt-thread](https://github.com/junyang0412/rt-thread) ⑂ — RT-Thread is an open source IoT Real-Time Operating System (RTOS).
 - [rtos-docs](https://github.com/junyang0412/rtos-docs) ⑂ — —
-- [rtshyper](https://github.com/junyang0412/rtshyper) ⑂ — An embedded hypervisor for mixed-critical system based on Rust
 - [sddf](https://github.com/junyang0412/sddf) ⑂ — A collection of interfaces, libraries and tools for writing device drivers for seL4 that allow acce…
 - [seL4](https://github.com/junyang0412/seL4) ⑂ — The seL4 microkernel
 - [seL4-nix-utils](https://github.com/junyang0412/seL4-nix-utils) ⑂ — Nix tooling for the seL4 microkernel & ecosystem
@@ -1070,16 +1025,14 @@
 - [threadx](https://github.com/junyang0412/threadx) ⑂ — Azure RTOS ThreadX is an advanced real-time operating system (RTOS) designed specifically for deepl…
 - [tock-bootloader](https://github.com/junyang0412/tock-bootloader) ⑂ — Software bootloader for boards running Tock.
 - [uC-OS3](https://github.com/junyang0412/uC-OS3) ⑂ — µC/OS-III is a preemptive, highly portable, and scalable real-time kernel. Designed for ease of use…
-- [unicorn](https://github.com/junyang0412/unicorn) ⑂ — Unicorn CPU emulator framework (ARM, AArch64, M68K, Mips, Sparc, PowerPC, RiscV, S390x, TriCore, X8…
 - [wg-osep](https://github.com/junyang0412/wg-osep) ⑂ — The Open-Source Engineering Process WG examines how software engineering processes can be used to f…
 - [winboat](https://github.com/junyang0412/winboat) ⑂ — Run Windows apps on 🐧 Linux with ✨ seamless integration
-- [xen](https://github.com/junyang0412/xen) ⑂ — Xen Hypervisor
 - [Xilinx-FPGA-PCIe-XDMA-Tutorial](https://github.com/junyang0412/Xilinx-FPGA-PCIe-XDMA-Tutorial) ⑂ — Xilinx FPGA PCIe 保姆级教程 ——基于 PCIe XDMA IP核
 - [zephyr](https://github.com/junyang0412/zephyr) ⑂ — Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, sec…
 - [zephyr-ci](https://github.com/junyang0412/zephyr-ci) ⑂ — Docker Image used to build the EtherCAT Master Stack Software EC-Master for Zephyr.
 - [zephyr-samples-builder](https://github.com/junyang0412/zephyr-samples-builder) ⑂ — —
 
-## 通信与网络（71）
+## 通信与网络（69）
 
 - [ADS](https://github.com/junyang0412/ADS) ⑂ — Beckhoff protocol to communicate with TwinCAT devices.
 - [Async-BSD-Socket-Lib](https://github.com/junyang0412/Async-BSD-Socket-Lib) ⑂ — Non-blocking BSD (POSIX) network socket library over TCP/IP for Liunx
@@ -1099,7 +1052,6 @@
 - [insomnia](https://github.com/junyang0412/insomnia) ⑂ — The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud,…
 - [iso15118](https://github.com/junyang0412/iso15118) ⑂ — Implementation of the ISO 15118 Communication Protocol (-2, -20, -8)
 - [joynr](https://github.com/junyang0412/joynr) ⑂ — A transport protocol agnostic (MQTT, HTTP, WebSockets etc.) Franca IDL based communication framewor…
-- [l4_virtio-net-switch](https://github.com/junyang0412/l4_virtio-net-switch) ⑂ — Virtual network switch for multiple VIRTIO network devices.
 - [libavtp](https://github.com/junyang0412/libavtp) ⑂ — Open source implementation of Audio Video Transport Protocol (AVTP) specified in IEEE 1722-2016 spe…
 - [liblsl](https://github.com/junyang0412/liblsl) ⑂ — C++ lsl library for multi-modal time-synched data transmission over the local network
 - [libsourcey](https://github.com/junyang0412/libsourcey) ⑂ — C++14 evented IO libraries for high performance networking and media based applications
@@ -1108,7 +1060,6 @@
 - [lssdp-cpp](https://github.com/junyang0412/lssdp-cpp) ⑂ — cxx variant of the Lightweight Simple Service Discovery Protocol (lssdp)
 - [lttng-tools](https://github.com/junyang0412/lttng-tools) ⑂ — The lttng-tools project provides a session daemon (lttng-sessiond) that acts as a tracing registry,…
 - [MapDatasetGenerator](https://github.com/junyang0412/MapDatasetGenerator) ⑂ — Generate and load dataset of road network maps.
-- [metaroce](https://github.com/junyang0412/metaroce) ⑂ — Home of the MetaRoCE protocol specification and software implementation.
 - [mito](https://github.com/junyang0412/mito) ⑂ — Microscopic Transportation Orchestrator
 - [MORAI_UDP_NetworkModule](https://github.com/junyang0412/MORAI_UDP_NetworkModule) ⑂ — —
 - [moss-benchmark](https://github.com/junyang0412/moss-benchmark) ⑂ — [NeurIPS 2024 Dataset and Benchmark] Transportation System Optimization using MOSS
@@ -1153,11 +1104,10 @@
 - [xviz](https://github.com/junyang0412/xviz) ⑂ — A protocol for real-time transfer and visualization of autonomy data
 - [ZLMediaKit](https://github.com/junyang0412/ZLMediaKit) ⑂ — WebRTC/RTSP/RTMP/HTTP/HLS/HTTP-FLV/WebSocket-FLV/HTTP-TS/HTTP-fMP4/WebSocket-TS/WebSocket-fMP4/GB28…
 
-## 云原生、数据与基础设施（85）
+## 云原生、数据与基础设施（84）
 
 - [3dhd_devkit](https://github.com/junyang0412/3dhd_devkit) ⑂ — The DevKit of the 3DHD CityScenes dataset providing a deep learning pipeline for map element recogn…
 - [anonymous_github](https://github.com/junyang0412/anonymous_github) ⑂ — Anonymous Github is a proxy server to support anonymous browsing of Github repositories for open-sc…
-- [aosp_vhal_server_mock](https://github.com/junyang0412/aosp_vhal_server_mock) ⑂ — —
 - [api-gateway](https://github.com/junyang0412/api-gateway) ⑂ — A Spring cloud gateway based API Gateway that serves as a single entry point for microservices
 - [appwrite](https://github.com/junyang0412/appwrite) ⑂ — Appwrite® - complete cloud infrastructure for your web, mobile and AI apps. Including Auth, Databas…
 - [capella-dockerimages](https://github.com/junyang0412/capella-dockerimages) ⑂ — Collection of Docker images for MBSE. Most images are based on Eclipse Capella.
@@ -1241,7 +1191,7 @@
 - [zsvirt](https://github.com/junyang0412/zsvirt) ⑂ — Core IaaS engine and cloud infrastructure foundation of ZSvirt
 - [zvec](https://github.com/junyang0412/zvec) ⑂ — A lightweight, lightning-fast, in-process vector database
 
-## 编程语言与基础库（302）
+## 编程语言与基础库（295）
 
 - [abp](https://github.com/junyang0412/abp) ⑂ — Open Source Web Application Framework for ASP.NET Core. Offers an opinionated architecture to build…
 - [ACMSimPy](https://github.com/junyang0412/ACMSimPy) ⑂ — AC Machine Simulation in Python
@@ -1256,7 +1206,6 @@
 - [aos_core_cpp](https://github.com/junyang0412/aos_core_cpp) ⑂ — —
 - [aos_core_lib_cpp](https://github.com/junyang0412/aos_core_lib_cpp) ⑂ — Aos identity and access manager library
 - [aos_core_sm_cpp](https://github.com/junyang0412/aos_core_sm_cpp) ⑂ — —
-- [aosp-app-framework-standardizatiion](https://github.com/junyang0412/aosp-app-framework-standardizatiion) ⑂ — AOSP App Framework Standardization
 - [application-framework-vector](https://github.com/junyang0412/application-framework-vector) ⑂ — Vector Application Framework
 - [ariel-os](https://github.com/junyang0412/ariel-os) ⑂ — Ariel OS is a library operating system for secure, memory-safe, low-power Internet of Things, writt…
 - [arrow-rs](https://github.com/junyang0412/arrow-rs) ⑂ — Official Rust implementation of Apache Arrow
@@ -1306,10 +1255,8 @@
 - [Coral](https://github.com/junyang0412/Coral) ⑂ — Coral is a C++/C# wrapper around the .NET CoreCLR library, the purpose of Coral is to provide a nat…
 - [coreai-models](https://github.com/junyang0412/coreai-models) ⑂ — Model export recipes, Python primitives, and Swift runtime utilities for on-device AI
 - [cosmos-av-sample-toolkits](https://github.com/junyang0412/cosmos-av-sample-toolkits) ⑂ — Cosmos-Transfer1-7B-Sample-AV Toolkits
-- [covesa-aosp-sdk](https://github.com/junyang0412/covesa-aosp-sdk) ⑂ — —
 - [cparser](https://github.com/junyang0412/cparser) ⑂ — C parser writen in Python
 - [cpp](https://github.com/junyang0412/cpp) ⑂ — Upload hardware test data to TofuPilot from C++.
-- [cpp-vcd-tracer](https://github.com/junyang0412/cpp-vcd-tracer) ⑂ — VCD  (Value Change Dump) Tracing for C++
 - [CPP_Optimizations_Diary](https://github.com/junyang0412/CPP_Optimizations_Diary) ⑂ — Tips and tricks to optimize your C++ code
 - [cpp_template](https://github.com/junyang0412/cpp_template) ⑂ — —
 - [cpython](https://github.com/junyang0412/cpython) ⑂ — The Python programming language
@@ -1332,7 +1279,6 @@
 - [dscom](https://github.com/junyang0412/dscom) ⑂ — dscom, a toolkit for creating and registering type libraries (tlb) and additional interop helper me…
 - [dse.clib](https://github.com/junyang0412/dse.clib) ⑂ — C Library of the Dynamic Simulation Environment Core Platform.
 - [dse.modelc](https://github.com/junyang0412/dse.modelc) ⑂ — Model C Library of the Dynamic Simulation Environment Core Platform.
-- [easyrdma](https://github.com/junyang0412/easyrdma) ⑂ — An easy-to-use, cross-platform, MIT-licensed RDMA library from NI
 - [EBind](https://github.com/junyang0412/EBind) ⑂ — 🔵 .NET Data Binding we deserve: concise, fast, feature-rich
 - [elmo_ethercat_sdk](https://github.com/junyang0412/elmo_ethercat_sdk) ⑂ — —
 - [energy-service-generics](https://github.com/junyang0412/energy-service-generics) ⑂ — A framework for the implementation of web-services that provide forecasting and optimization algori…
@@ -1373,7 +1319,6 @@
 - [idl_ifw_capi](https://github.com/junyang0412/idl_ifw_capi) ⑂ — C API for Instruction Framework Instrument Design Library
 - [imviz](https://github.com/junyang0412/imviz) ⑂ — Pythonic bindings of imgui/implot for visualization
 - [inc_mw_com](https://github.com/junyang0412/inc_mw_com) ⑂ — Incubation repository for interprocess communication framework
-- [instro](https://github.com/junyang0412/instro) ⑂ — An open-source library for hardware test instrumentation
 - [interlocking](https://github.com/junyang0412/interlocking) ⑂ — python implementation of interlocking logic
 - [invertedai](https://github.com/junyang0412/invertedai) ⑂ — Python interface to Inverted AI API
 - [iodme](https://github.com/junyang0412/iodme) ⑂ — IODME (IO Data Mover Engine) is a library, and some tools, for optimizing typical IO operations tha…
@@ -1397,7 +1342,6 @@
 - [loci](https://github.com/junyang0412/loci) ⑂ — The Loci framework is a sophisticated auto-parallelizing framework that simplifies the task of cons…
 - [logicng-rs](https://github.com/junyang0412/logicng-rs) ⑂ — LogicNG for Rust
 - [lpp](https://github.com/junyang0412/lpp) ⑂ — A header-only logging library that standardizes logging output at compile time.
-- [m5threads](https://github.com/junyang0412/m5threads) ⑂ — Light weight threading library for gem5 syscall emulator (git mirror)
 - [macan](https://github.com/junyang0412/macan) ⑂ — Message Authenticated CAN library & tools written in C
 - [mantaflow](https://github.com/junyang0412/mantaflow) ⑂ — mantaflow is an open-source framework targeted at fluid simulation research in Computer Graphics an…
 - [map](https://github.com/junyang0412/map) ⑂ — AD Map access library
@@ -1429,7 +1373,6 @@
 - [openfsm](https://github.com/junyang0412/openfsm) ⑂ — OpenFSM is an easy-to-use C++ finite state machine library.
 - [OpenG-Numeric-Library](https://github.com/junyang0412/OpenG-Numeric-Library) ⑂ — —
 - [OpenGenerativeUI](https://github.com/junyang0412/OpenGenerativeUI) ⑂ — Open-Source Generative UI Framework
-- [openhtf](https://github.com/junyang0412/openhtf) ⑂ — The open-source hardware testing framework.
 - [openmct](https://github.com/junyang0412/openmct) ⑂ — A web based mission control framework.
 - [openpgl](https://github.com/junyang0412/openpgl) ⑂ — Intel(R) Open Path Guiding Library
 - [OpenpilotToolkit](https://github.com/junyang0412/OpenpilotToolkit) ⑂ — —
@@ -1578,7 +1521,7 @@
 - [Tire_Parameter_and_Uncertainty_Estimation](https://github.com/junyang0412/Tire_Parameter_and_Uncertainty_Estimation) ⑂ — Tire Parameter and Uncertainty Estimation for Real-World Data with Bayesian Optimization
 - [WelSimAutoTests](https://github.com/junyang0412/WelSimAutoTests) ⑂ — Regression test cases for WELSIM
 
-## 前端、应用与工具链（191）
+## 前端、应用与工具链（188）
 
 - [algorithm-visualizer](https://github.com/junyang0412/algorithm-visualizer) ⑂ — :fireworks:Interactive Online Platform that Visualizes Algorithms from Code
 - [allure3](https://github.com/junyang0412/allure3) ⑂ — Allure Report is a flexible multi-language test report tool to show you a detailed representation o…
@@ -1649,7 +1592,6 @@
 - [inviwo](https://github.com/junyang0412/inviwo) ⑂ — Inviwo - Interactive Visualization Workshop
 - [jsbsimcommander](https://github.com/junyang0412/jsbsimcommander) ⑂ — JSBSim Commander is a GUI front-end for the development of aircraft flight models for the JSBSim fl…
 - [koviz](https://github.com/junyang0412/koviz) ⑂ — Koviz is a Trick simulation data plotting, visualization and analysis tool
-- [labgrid-lxatac](https://github.com/junyang0412/labgrid-lxatac) ⑂ — Labgrid test suite for the LXA TAC
 - [labstreaminglayer](https://github.com/junyang0412/labstreaminglayer) ⑂ — LabStreamingLayer super repository comprising submodules for LSL and associated apps.
 - [labview-2023-icon-editor-source-code](https://github.com/junyang0412/labview-2023-icon-editor-source-code) ⑂ — Source code for NI LabVIEW 2023 Q1 Icon Editor
 - [libtock-c](https://github.com/junyang0412/libtock-c) ⑂ — Userland apps for Tock written in C and C++
@@ -1762,17 +1704,15 @@
 - [vesc_tool](https://github.com/junyang0412/vesc_tool) ⑂ — The source code for VESC Tool. See vesc-project.com
 - [visualization](https://github.com/junyang0412/visualization) ⑂ — —
 - [vphone-cli](https://github.com/junyang0412/vphone-cli) ⑂ — Run a virtual iPhone on an Apple Silicon Mac.
-- [VPSim](https://github.com/junyang0412/VPSim) ⑂ — VPSim is a digital architecture design environment used to speed up design space exploration (DSE)…
 - [vss-gui-tool](https://github.com/junyang0412/vss-gui-tool) ⑂ — —
 - [VVC_visualizer](https://github.com/junyang0412/VVC_visualizer) ⑂ — A visualizer for VVC intra encoders
 - [webviz](https://github.com/junyang0412/webviz) ⑂ — web-based visualization libraries
 - [WelSim-Apps](https://github.com/junyang0412/WelSim-Apps) ⑂ — WELSIM is the #1 engineering simulation software for the open-source community.
 - [whole_body_state_rviz_plugin](https://github.com/junyang0412/whole_body_state_rviz_plugin) ⑂ — Rviz plugins to display whole-body states and trajectories
-- [xverse-studio](https://github.com/junyang0412/xverse-studio) ⑂ — User friendly tool to operate X-verse
 - [ZenUml](https://github.com/junyang0412/ZenUml) ⑂ — ZenUml is an online tool turning TEXT into UML sequence diagrams. This repository is used to track…
 - [zs-editor-imgui](https://github.com/junyang0412/zs-editor-imgui) ⑂ — —
 
-## 教程、数据集与学习资料（93）
+## 教程、数据集与学习资料（92）
 
 - [ai-hub-models](https://github.com/junyang0412/ai-hub-models) ⑂ — The Qualcomm® AI Hub Models are a collection of state-of-the-art machine learning models optimized…
 - [aimrt_samples](https://github.com/junyang0412/aimrt_samples) ⑂ — —
@@ -1826,7 +1766,6 @@
 - [nvpro_core](https://github.com/junyang0412/nvpro_core) ⑂ — shared source code and resources needed for the samples to run
 - [oasis-engineering-data-management](https://github.com/junyang0412/oasis-engineering-data-management) ⑂ — Hands-on guides and resources for engineering data management in the age of AI
 - [open-ad-kit-docs](https://github.com/junyang0412/open-ad-kit-docs) ⑂ — Repository to store mkdocs based documentation for the Open AD Kit
-- [open-rdma](https://github.com/junyang0412/open-rdma) ⑂ — Get Started From Here. The main repo for the whole open-rdma project. Including introduction, hands…
 - [openamp-system-reference](https://github.com/junyang0412/openamp-system-reference) ⑂ — End-to-end system reference material showcasing all the different aspects of OpenAMP, on multiple v…
 - [OpenUSD-Code-Samples](https://github.com/junyang0412/OpenUSD-Code-Samples) ⑂ — Common code snippets for OpenUSD
 - [openwrt](https://github.com/junyang0412/openwrt) ⑂ — This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only…
@@ -1868,7 +1807,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（817）
+## 其他 / 未分类（805）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -1907,7 +1846,6 @@
 - [anything_in_anyscene](https://github.com/junyang0412/anything_in_anyscene) ⑂ — —
 - [AOS](https://github.com/junyang0412/AOS) ⑂ — Advanced Operating Systems project
 - [aos_updatemanager](https://github.com/junyang0412/aos_updatemanager) ⑂ — —
-- [aosp_device_covesa_emulator](https://github.com/junyang0412/aosp_device_covesa_emulator) ⑂ — —
 - [APACRace-Code](https://github.com/junyang0412/APACRace-Code) ⑂ — —
 - [ApplicationDataObjectManagement](https://github.com/junyang0412/ApplicationDataObjectManagement) ⑂ — —
 - [APT](https://github.com/junyang0412/APT) ⑂ — —
@@ -1954,7 +1892,6 @@
 - [BMAD-METHOD](https://github.com/junyang0412/BMAD-METHOD) ⑂ — Breakthrough Method for Agile Ai Driven Development
 - [BMBF-MOSAIK](https://github.com/junyang0412/BMBF-MOSAIK) ⑂ — https://mosaikprojekt.de/
 - [BMWi-SmartMaaS](https://github.com/junyang0412/BMWi-SmartMaaS) ⑂ — https://smart-maas.eu/en/
-- [Bochs](https://github.com/junyang0412/Bochs) ⑂ — Bochs - Cross Platform x86 Emulator Project
 - [Bonxai](https://github.com/junyang0412/Bonxai) ⑂ — Fast, hierarchical, sparse Voxel Grid
 - [bss-platform](https://github.com/junyang0412/bss-platform) ⑂ — —
 - [BSSD-Core](https://github.com/junyang0412/BSSD-Core) ⑂ — All issues, discussions etc. on mirror: https://gitlab.com/tuda-fzd/scenery-representations-and-map…
@@ -2107,7 +2044,6 @@
 - [dse.doc](https://github.com/junyang0412/dse.doc) ⑂ — Documentation of the Dynamic Simulation Environment Core Platform.
 - [dse.schemas](https://github.com/junyang0412/dse.schemas) ⑂ — Schemas of the Dynamic Simulation Environment Core Platform.
 - [dse.sdp](https://github.com/junyang0412/dse.sdp) ⑂ — Simulation Development Platform of the Dynamic Simulation Environment Core Platform.
-- [dutctl](https://github.com/junyang0412/dutctl) ⑂ — DUT Control is an abstraction layer for remote hardware access
 - [Dymola-resources](https://github.com/junyang0412/Dymola-resources) ⑂ — Documents, information, and other resources for the Dymola product.
 - [dynamic-obstacle-parking-env](https://github.com/junyang0412/dynamic-obstacle-parking-env) ⑂ — —
 - [DynamicCity](https://github.com/junyang0412/DynamicCity) ⑂ — [ICLR 2025 Spotlight] Official implementation for "DynamicCity: Large-Scale 4D Occupancy Generation…
@@ -2194,7 +2130,6 @@
 - [GuidedResearch](https://github.com/junyang0412/GuidedResearch) ⑂ — This repository holds my work for my Guided Research at TUM.
 - [guider](https://github.com/junyang0412/guider) ⑂ — A Practically Applicable Performance Analyzer for Real Product Development
 - [GUMP](https://github.com/junyang0412/GUMP) ⑂ — Generative model for Unified Motion Planning tasks
-- [gvsoc](https://github.com/junyang0412/gvsoc) ⑂ — —
 - [hakoniwa-bridge](https://github.com/junyang0412/hakoniwa-bridge) ⑂ — —
 - [hakoniwa-digital-twin](https://github.com/junyang0412/hakoniwa-digital-twin) ⑂ — —
 - [hashmap.c](https://github.com/junyang0412/hashmap.c) ⑂ — hashmap.c
@@ -2349,7 +2284,6 @@
 - [ocean-node](https://github.com/junyang0412/ocean-node) ⑂ — —
 - [ocs2](https://github.com/junyang0412/ocs2) ⑂ — Optimal Control for Switched Systems
 - [OctCoder](https://github.com/junyang0412/OctCoder) ⑂ — Reimagine simulations: OctCoder, a Text-2-Simulation agentic system
-- [ocx](https://github.com/junyang0412/ocx) ⑂ — The OpenCpuX API
 - [odeint-v2](https://github.com/junyang0412/odeint-v2) ⑂ — odeint - solving ordinary differential equations in c++ v2
 - [ODrive](https://github.com/junyang0412/ODrive) ⑂ — High performance motor control
 - [odrviewer](https://github.com/junyang0412/odrviewer) ⑂ — —
@@ -2415,7 +2349,6 @@
 - [ospp2025-openloong](https://github.com/junyang0412/ospp2025-openloong) ⑂ — ospp2025 dora openloong sample code
 - [ossec-hids](https://github.com/junyang0412/ossec-hids) ⑂ — OSSEC is an Open Source Host-based Intrusion Detection System that performs log analysis, file inte…
 - [OSTAR-Quickstart](https://github.com/junyang0412/OSTAR-Quickstart) ⑂ — —
-- [ota-client](https://github.com/junyang0412/ota-client) ⑂ — OTA client
 - [OVAL-Assets](https://github.com/junyang0412/OVAL-Assets) ⑂ — OVAL Marketplace
 - [p3com](https://github.com/junyang0412/p3com) ⑂ — p3com
 - [packages](https://github.com/junyang0412/packages) ⑂ — packages index repository for rt-thread
@@ -2453,7 +2386,6 @@
 - [pytorch-CycleGAN-and-pix2pix](https://github.com/junyang0412/pytorch-CycleGAN-and-pix2pix) ⑂ — Image-to-Image Translation in PyTorch
 - [pyvistaqt](https://github.com/junyang0412/pyvistaqt) ⑂ — Qt support for PyVista
 - [qaf](https://github.com/junyang0412/qaf) ⑂ — Qt应用程序的通用框架，插件式开发
-- [qbox](https://github.com/junyang0412/qbox) ⑂ — Qbox
 - [qc-otx](https://github.com/junyang0412/qc-otx) ⑂ — —
 - [qcue](https://github.com/junyang0412/qcue) ⑂ — Your second brain - capture your mind
 - [QGIS](https://github.com/junyang0412/QGIS) ⑂ — QGIS is a free, open source, cross platform (lin/win/mac) geographical information system (GIS)
@@ -2484,7 +2416,6 @@
 - [ReconDrive](https://github.com/junyang0412/ReconDrive) ⑂ — —
 - [recycle](https://github.com/junyang0412/recycle) ⑂ — Simple resource pool for recycling resources in C++
 - [redges](https://github.com/junyang0412/redges) ⑂ — Radial Edge data structure
-- [renode-infrastructure](https://github.com/junyang0412/renode-infrastructure) ⑂ — —
 - [Resource2Skill](https://github.com/junyang0412/Resource2Skill) ⑂ — —
 - [RFlySimSafe](https://github.com/junyang0412/RFlySimSafe) ⑂ — —
 - [ridiflo](https://github.com/junyang0412/ridiflo) ⑂ — —
@@ -2528,7 +2459,6 @@
 - [simaas-demo](https://github.com/junyang0412/simaas-demo) ⑂ — Implementation of use cases to demonstrate abilities and performance of the _simulation as a servic…
 - [SimBench](https://github.com/junyang0412/SimBench) ⑂ — —
 - [simcpp](https://github.com/junyang0412/simcpp) ⑂ — Discrete event simulation in C++ using Protothreads
-- [simics](https://github.com/junyang0412/simics) ⑂ — —
 - [SimLOD](https://github.com/junyang0412/SimLOD) ⑂ — —
 - [simmobility-prod](https://github.com/junyang0412/simmobility-prod) ⑂ — SimMobility production repository
 - [simready-central](https://github.com/junyang0412/simready-central) ⑂ — —
@@ -2660,7 +2590,6 @@
 - [voda](https://github.com/junyang0412/voda) ⑂ — Video over the Data Distribution Service Application (VoDA)
 - [vrx](https://github.com/junyang0412/vrx) ⑂ — Virtual RobotX (VRX) resources.
 - [VsDotnet](https://github.com/junyang0412/VsDotnet) ⑂ — —
-- [vsp](https://github.com/junyang0412/vsp) ⑂ — VCML Session C++ API
 - [wayve_avl](https://github.com/junyang0412/wayve_avl) — —
 - [we-count](https://github.com/junyang0412/we-count) ⑂ — data and documentation for the "we count" project with ADFC
 - [weblabel](https://github.com/junyang0412/weblabel) ⑂ — weblabel
@@ -2677,8 +2606,6 @@
 - [xkISP](https://github.com/junyang0412/xkISP) ⑂ — xkISP：Xinkai ISP IP Core (HLS)
 - [xrapi](https://github.com/junyang0412/xrapi) ⑂ — OpenXRLab XRAPI is an open-source implementation of the Google ARCore and Apple ARKit
 - [XtratuM](https://github.com/junyang0412/XtratuM) ⑂ — —
-- [xverse-blueprints](https://github.com/junyang0412/xverse-blueprints) ⑂ — —
-- [xverse-platform](https://github.com/junyang0412/xverse-platform) ⑂ — —
 - [yoriito](https://github.com/junyang0412/yoriito) ⑂ — —
 - [yulong-hids-archived](https://github.com/junyang0412/yulong-hids-archived) ⑂ — [archived] 一款实验性质的主机入侵检测系统
 - [z3](https://github.com/junyang0412/z3) ⑂ — The Z3 Theorem Prover

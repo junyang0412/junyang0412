@@ -1,7 +1,7 @@
 # 机器人相关仓库索引 / Robotics index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 317 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
+> 收录 316 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -300,7 +300,7 @@
 | [xronos](https://github.com/junyang0412/xronos) ⑂ | Xronos revolutionizes robotics software — enabling reproducible behavior, timing control, and rapid root cause analysis… |
 | [yarp](https://github.com/junyang0412/yarp) ⑂ | YARP - Yet Another Robot Platform |
 
-## AI 与边缘基础设施（37）
+## AI 与边缘基础设施（36）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -333,7 +333,6 @@
 | [raytracinginoneweekendincuda](https://github.com/junyang0412/raytracinginoneweekendincuda) ⑂ | The code for the ebook Ray Tracing in One Weekend by Peter Shirley translated to CUDA by Roger Allen.   This work is in… |
 | [RealMirror](https://github.com/junyang0412/RealMirror) ⑂ | RealMirror, a comprehensive, open-source embodied AI VLA platform. |
 | [realtime-vla-v2](https://github.com/junyang0412/realtime-vla-v2) ⑂ | — |
-| [remote-virtio-gpu](https://github.com/junyang0412/remote-virtio-gpu) ⑂ | A UnifiedHMI project to provide a client-server based rendering engine. |
 | [spirula-studio](https://github.com/junyang0412/spirula-studio) ⑂ | Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA. |
 | [TensorRT-Edge-LLM](https://github.com/junyang0412/TensorRT-Edge-LLM) ⑂ | High-performance, light-weight C++ LLM and VLM Inference Software for Physical AI |
 | [TensorRT-LLM](https://github.com/junyang0412/TensorRT-LLM) ⑂ | TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of… |
