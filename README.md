@@ -1,16 +1,138 @@
-## Hi there 👋
+# Jun Yang · junyang0412
 
-<!--
-**junyang0412/junyang0412** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> 汽车电子 / 自动驾驶仿真测试 / 机器人软件
+> Automotive E/E · AD simulation & test · Robotics software
 
-Here are some ideas to get you started:
+这里把 50 个仓库按主题归档：**汽车（36）**、**机器人（7）**、**工具与实验（7）**。
+Repositories are grouped into **Automotive (36)**, **Robotics (7)** and **Toolbox (7)**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚗 汽车 / Automotive
+
+### 1. 仿真与 SIL/HIL 平台 / Simulation & SIL-HIL platforms
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [esmini](https://github.com/junyang0412/esmini) | OpenX（OpenDRIVE/OpenSCENARIO）场景仿真的封装 | Wrapper around esmini for OpenX scenario simulation |
+| [openxilenv](https://github.com/junyang0412/openxilenv) | Eclipse OpenXilEnv 的 XIL 环境 | Eclipse OpenXilEnv (XIL) workspace |
+| [veos-cosim-client](https://github.com/junyang0412/veos-cosim-client) | dSPACE VEOS 联合仿真客户端库 | Shared library for dSPACE VEOS co-simulation clients |
+| [FMIKit-Simulink_fork_CarMaker](https://github.com/junyang0412/FMIKit-Simulink_fork_CarMaker) | Simulink FMI 与 CarMaker 联仿的定制分支 | FMIKit-Simulink fork for CarMaker co-simulation |
+| [carla-RGL](https://github.com/junyang0412/carla-RGL) | CARLA 接入 RGL 渲染器 | CARLA with the RGL renderer |
+| [carla_autoware_bridge](https://github.com/junyang0412/carla_autoware_bridge) | Autoware.ai 与 CARLA 的桥接 | Integration of Autoware.ai with CARLA |
+| [openroadsim](https://github.com/junyang0412/openroadsim) | 车载信息娱乐与信号级测试的模块化仿真框架 | Modular simulation framework for automotive infotainment and signal-level testing |
+| [SodaSimProto](https://github.com/junyang0412/SodaSimProto) | SodaSim 仿真的接口定义（proto） | Protobuf interfaces for SodaSim |
+| [MSight](https://github.com/junyang0412/MSight) | MSight 各组件的集成仓库 | Umbrella repo bringing all MSight pieces together |
+| [sil-backend](https://github.com/junyang0412/sil-backend) | SIL 云端仿真后端（FastAPI + PostgreSQL + MinIO） | SIL cloud simulation backend (FastAPI + PostgreSQL + MinIO) |
+| [dongxin-sil-platform](https://github.com/junyang0412/dongxin-sil-platform) | SIL 平台前端 | SIL platform front-end |
+| [s-core-poc](https://github.com/junyang0412/s-core-poc) | Eclipse S-CORE 模块与 Pullpiri/Timpani 集成 PoC | PoC integrating S-CORE modules with Pullpiri/Timpani |
+
+### 2. 场景生成与传感器仿真 / Scenario generation & sensor simulation
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [SynTiSC](https://github.com/junyang0412/SynTiSC) | 交通场景合成与生成实验 | Synthetic traffic scenario experiments |
+| [procedure-world-sim](https://github.com/junyang0412/procedure-world-sim) | 程序化生成世界/场景的仿真 | Procedural world simulation |
+| [FM-for-Scenario-Generation-Analysis](https://github.com/junyang0412/FM-for-Scenario-Generation-Analysis) | 自动驾驶场景生成与分析的大模型论文清单（持续更新） | Curated papers on foundation models for driving-scenario generation |
+| [Physics_Based_Weather_Models](https://github.com/junyang0412/Physics_Based_Weather_Models) | 物理驱动的天气模型（用于传感器仿真） | Physics-based weather models for sensor simulation |
+| [Physics_Based_Weather_Models2](https://github.com/junyang0412/Physics_Based_Weather_Models2) | 天气模型工作的续作 | Successor of the weather-model work |
+
+### 3. 测试验证与数据记录 / Validation & data recording
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [opensbt-core](https://github.com/junyang0412/opensbt-core) | 基于搜索的自动驾驶系统测试框架 | Search-based testing framework for automated driving |
+| [SAInT](https://github.com/junyang0412/SAInT) | 在环灵敏度分析交互工具 | Interactive tool for sensitivity analysis in the loop |
+| [dssad-host](https://github.com/junyang0412/dssad-host) | GB 44497-2024 的 L3+ 自动驾驶数据记录系统（DSSAD）上位机 | Host tool for DSSAD per GB 44497-2024 |
+
+### 4. 中间件与电子电气架构 / Middleware & E/E architecture
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [mifsa](https://github.com/junyang0412/mifsa) | 面向 SOA 的车载中间件框架 | Middleware framework for SOA-based automotive |
+| [someip-video-streaming-app](https://github.com/junyang0412/someip-video-streaming-app) | 基于 SOME/IP 的摄像头视频流示例 | Stream webcam video between two SOME/IP apps |
+| [IDL2DDS](https://github.com/junyang0412/IDL2DDS) | IDL 到 DDS 的接口转换 | IDL to DDS tooling |
+| [TIMPANI](https://github.com/junyang0412/TIMPANI) | 时间触发的工作负载调度器 | Time-triggered workload scheduler |
+| [edms-examples](https://github.com/junyang0412/edms-examples) | ETAS 确定性中间件（EDMS）入门示例 | Tutorials for the ETAS Deterministic Middleware Solution |
+| [ascet](https://github.com/junyang0412/ascet) | ASCET-DEVELOPER 社区资料 | ASCET-DEVELOPER community |
+| [ascet-workflows-demo](https://github.com/junyang0412/ascet-workflows-demo) | ASCET 在 CI/CD 流水线中的用法 | Using ASCET-DEVELOPER in a CI/CD pipeline |
+
+### 5. 标准、数据与工具链 / Standards, data & toolchain
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [ASAM-ODS-Interfaces](https://github.com/junyang0412/ASAM-ODS-Interfaces) | ASAM ODS 标准的 Protobuf 接口 | Protocol Buffer files from the ASAM ODS standard |
+| [infofile-utils](https://github.com/junyang0412/infofile-utils) | IPG infofile 的读写工具 | Reader/writer utilities for IPG Automotive infofiles |
+| [matlab-kalman-filters](https://github.com/junyang0412/matlab-kalman-filters) | 支持代码生成的 MATLAB 卡尔曼滤波实现 | Kalman filters in MATLAB with code generation |
+| [linux](https://github.com/junyang0412/linux) | 高通车载平台 Linux BSP 镜像 | Mirror of the Qualcomm automotive Linux BSP |
+
+### 6. 感知与融合 / Perception & fusion
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [cm_Camera_LiDAR_Fusion](https://github.com/junyang0412/cm_Camera_LiDAR_Fusion) | 相机–激光雷达融合（SKKU × IPG 项目） | Camera–LiDAR fusion (SKKU × IPG project) |
+| [CM_Camera_Radar_Fusion](https://github.com/junyang0412/CM_Camera_Radar_Fusion) | 相机–毫米波雷达融合（2022 Co-Deep） | Camera–radar fusion (2022 Co-Deep) |
+
+### 7. 出行应用原型 / Mobility app prototypes
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [erzmobil-directus](https://github.com/junyang0412/erzmobil-directus) | 出行服务的 Directus 内容后端 | Directus backend for the ErzMobil service |
+| [erzmobil-driver-app](https://github.com/junyang0412/erzmobil-driver-app) | 司机端应用 | Driver app |
+| [wayve_avl](https://github.com/junyang0412/wayve_avl) | Wayve 相关的自动驾驶实验 | Wayve-related autonomous driving experiments |
+
+---
+
+## 🤖 机器人 / Robotics
+
+### 1. ROS 2 与智能体 / ROS 2 & agents
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [rai](https://github.com/junyang0412/rai) | ROS 2 中的自然语言智能体：场景编排与实时控制 | Conversational agents in ROS 2 with scenario building and real-time control |
+| [event_detector](https://github.com/junyang0412/event_detector) | ROS 2 的模块化事件检测框架 | Modular event detection framework for ROS 2 |
+
+### 2. 运动控制 / Motion control
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [orogen-ctrl_lib](https://github.com/junyang0412/orogen-ctrl_lib) | Rock 框架下 WBC 控制器库的 orogen 接口 | Rock (orogen) interface for the WBC controller library |
+
+### 3. 机器人软件框架 / Robot software frameworks
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [meta-piccolo](https://github.com/junyang0412/meta-piccolo) | Piccolo 机器人软件框架的元仓库 | Meta repository for the Piccolo framework |
+| [Piccolo-Examples](https://github.com/junyang0412/Piccolo-Examples) | Piccolo 示例集合 | Piccolo examples |
+
+### 4. AI 与边缘基础设施 / AI & edge infrastructure
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [runai-samples](https://github.com/junyang0412/runai-samples) | Run:ai GPU 编排示例 | Run:ai GPU orchestration samples |
+| [xserver](https://github.com/junyang0412/xserver) | C++ 高并发服务器框架 | High-concurrency C++ server framework |
+
+---
+
+## 🧰 工具与实验 / Toolbox
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [work_ppt](https://github.com/junyang0412/work_ppt) | AI 生成 PPT 的 Web 应用 | AI PPT web app |
+| [design-system](https://github.com/junyang0412/design-system) | Voxel 设计系统的组件库 | Component library for the Voxel design system |
+| [rag-skill](https://github.com/junyang0412/rag-skill) | 基于 Obsidian 知识库的 RAG 技能实验 | RAG skill experiments over an Obsidian vault |
+| [skills-create-applications-with-the-copilot-cli](https://github.com/junyang0412/skills-create-applications-with-the-copilot-cli) | Copilot CLI 练习项目 | Exercise: apps with the Copilot CLI |
+| [flake-pilot](https://github.com/junyang0412/flake-pilot) | 容器化应用的运行时注册与控制工具 | Registration/control utility for apps launched by a runtime engine |
+| [testdemo](https://github.com/junyang0412/testdemo) | 早期 Web 实验 | Early web experiment |
+| [agent](https://github.com/junyang0412/agent) | Agent 方向草稿仓库 | Draft repo for agent experiments |
+
+---
+
+## 关于分类 / About this index
+
+- 仓库按**主题**归类，而不是按创建时间；镜像、学习、派生类仓库同样放在最贴近的主题下。
+- Repos are grouped **by topic**, not by creation date; mirrors and learning repos sit under the closest topic.
+- 新仓库会追加到对应分组；跨领域内容（如 ROS 2 事件检测）按主要用途归入一侧。
+- New repos are appended to the matching group; cross-domain work goes to its primary use.
+
+_Last updated: 2026-12_
