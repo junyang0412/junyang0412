@@ -1,4 +1,4 @@
-# Jun Yang · junyang0412
+# Jun Yang
 
 > 汽车电子 / 自动驾驶仿真测试 / 机器人软件
 > Automotive E/E · AD simulation & test · Robotics software
