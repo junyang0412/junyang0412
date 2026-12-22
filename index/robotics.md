@@ -1,7 +1,7 @@
 # 机器人相关仓库索引 / Robotics index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 309 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
+> 收录 318 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -123,6 +123,7 @@
 | [ROSConDemo](https://github.com/junyang0412/ROSConDemo) ⑂ | A robotic fruit picking demo project for O3DE with ROS 2 Gem |
 | [ROSEndEffector](https://github.com/junyang0412/ROSEndEffector) ⑂ | ROS End-Effector package: provides a ROS-based set of standard interfaces to command robotics end-effectors in an agnos… |
 | [rosidl](https://github.com/junyang0412/rosidl) ⑂ | Packages which provide the ROS IDL (.msg) definition and code generation. |
+| [ross-ai-assistant](https://github.com/junyang0412/ross-ai-assistant) ⑂ | — |
 | [rotors_simulator](https://github.com/junyang0412/rotors_simulator) ⑂ | RotorS is a UAV gazebo simulator |
 | [rslcpp](https://github.com/junyang0412/rslcpp) ⑂ | Deterministic Simulation using ROS 2 |
 | [rtamt4ros](https://github.com/junyang0412/rtamt4ros) ⑂ | Real-time monitoring tool for ROS applications that uses the rtamt library |
@@ -132,7 +133,6 @@
 | [shm_transport](https://github.com/junyang0412/shm_transport) ⑂ | An attempt to communicate with shared memory for ROS 1. |
 | [simulation_management_ros_tool](https://github.com/junyang0412/simulation_management_ros_tool) ⑂ | — |
 | [skiros2](https://github.com/junyang0412/skiros2) ⑂ | A skill-based platform for ROS v.2 |
-| [smartmicro_ros2_radars](https://github.com/junyang0412/smartmicro_ros2_radars) ⑂ | ROS2 support for smartmicro radars. |
 | [sofaros2plugin](https://github.com/junyang0412/sofaros2plugin) ⑂ | Plugin interface betwwen Sofa and ros2 |
 | [spdlog_ros](https://github.com/junyang0412/spdlog_ros) ⑂ | — |
 | [spot_ros2](https://github.com/junyang0412/spot_ros2) ⑂ | ROS 2 driver package for Boston Dynamics' Spot |
@@ -230,7 +230,7 @@
 | [video_to_data](https://github.com/junyang0412/video_to_data) ⑂ | Nvidia Isaac Video to Data Pipeline |
 | [wbc](https://github.com/junyang0412/wbc) ⑂ | C++ library for optimization-based control of redundant robots |
 
-## 机器人软件框架（58）
+## 机器人软件框架（66）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -241,6 +241,7 @@
 | [argus](https://github.com/junyang0412/argus) ⑂ | Argus is an open source dataset-and-format-agnostic harness for the densest annotation of robot learning data. |
 | [asimov-1](https://github.com/junyang0412/asimov-1) ⑂ | v1 of Asimov, an open-source humanoid robot |
 | [bullet3](https://github.com/junyang0412/bullet3) ⑂ | Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics,… |
+| [cactus](https://github.com/junyang0412/cactus) ⑂ | Quantization, kernels, runtime and inference engine for mobiles, wearables, smart home and robots. |
 | [choreonoid](https://github.com/junyang0412/choreonoid) ⑂ | An integrated graphical robotics application framework including a simulator, a motion editor, etc. |
 | [control-toolbox](https://github.com/junyang0412/control-toolbox) ⑂ | The Control Toolbox - An Open-Source C++ Library for Robotics, Optimal and Model Predictive Control |
 | [Cosmos2](https://github.com/junyang0412/Cosmos2) ⑂ | Cosmos is a world model development platform that consists of world foundation models, tokenizers and video processing… |
@@ -248,13 +249,16 @@
 | [dart](https://github.com/junyang0412/dart) ⑂ | DART: Dynamic Animation and Robotics Toolkit |
 | [decart-robotics](https://github.com/junyang0412/decart-robotics) ⑂ | SDK, RL example, and Colab notebook for Decart's Oasis 3 world model |
 | [deepen-grade](https://github.com/junyang0412/deepen-grade) ⑂ | Free local CLI to grade robot-learning datasets (rosbag/MCAP/LeRobot) — is your data training-grade? |
+| [designer](https://github.com/junyang0412/designer) ⑂ | Truevision Designer is a 3D tool to design roads, intersections and environments for testing and validating autonomous… |
 | [drake](https://github.com/junyang0412/drake) ⑂ | Model-based design and verification for robotics. |
 | [Eden](https://github.com/junyang0412/Eden) ⑂ | Agent native framework for robot learning with multi-physics |
 | [engineai_robot_simulation_runtime](https://github.com/junyang0412/engineai_robot_simulation_runtime) ⑂ | EngineAI Robotics Simulation Runtime |
 | [erdos](https://github.com/junyang0412/erdos) ⑂ | Dataflow system for building self-driving car and robotics applications. |
 | [franka_description](https://github.com/junyang0412/franka_description) ⑂ | Official models of Franka Robotics GmbH robots |
 | [Genesis](https://github.com/junyang0412/Genesis) ⑂ | A generative world for general-purpose robotics & embodied AI learning. |
+| [GRUtopia](https://github.com/junyang0412/GRUtopia) ⑂ | GRUtopia: Dream General Robots in a City at Scale |
 | [human-robot-gym](https://github.com/junyang0412/human-robot-gym) ⑂ | — |
+| [iGibson](https://github.com/junyang0412/iGibson) ⑂ | A Simulation Environment to train Robots in Large Realistic Interactive Scenes |
 | [lerobot](https://github.com/junyang0412/lerobot) ⑂ | 🤗 LeRobot: State-of-the-art Machine Learning for Real-World Robotics in Pytorch |
 | [low-fidelity-dynamic-models](https://github.com/junyang0412/low-fidelity-dynamic-models) ⑂ | A library of fast and accurate low fidelity dynamic models for applications in robotics |
 | [mcap](https://github.com/junyang0412/mcap) ⑂ | MCAP is a modular, performant, and serialization-agnostic container file format, useful for pub/sub and robotics applic… |
@@ -264,10 +268,13 @@
 | [motrixsim](https://github.com/junyang0412/motrixsim) ⑂ | A high-performance physics simulation engine designed for multibody dynamics and robotics simulation. |
 | [neural-robot-dynamics](https://github.com/junyang0412/neural-robot-dynamics) ⑂ | [CoRL 2025] Neural Robot Dynamics |
 | [o80_example](https://github.com/junyang0412/o80_example) ⑂ | Example on how to wrap o80 over a (dummy) robot |
+| [open_planner](https://github.com/junyang0412/open_planner) ⑂ | Integrated open source planner and related tools for autonomous navigation of autonomous vehicle and mobile robots |
 | [OpenBot](https://github.com/junyang0412/OpenBot) ⑂ | OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about… |
+| [OpenLoong-Dyn-Control](https://github.com/junyang0412/OpenLoong-Dyn-Control) ⑂ | Whole-Body Dynamics Control Software Package for Humanoid Robots |
 | [openrave](https://github.com/junyang0412/openrave) ⑂ | Open Robotics Automation Virtual Environment: An environment for testing, developing, and deploying robotics motion pla… |
 | [pam_interface](https://github.com/junyang0412/pam_interface) ⑂ | c++ driver, frontend and backend to pam robot |
 | [PICCOLO](https://github.com/junyang0412/PICCOLO) ⑂ | — |
+| [ProtoMotions](https://github.com/junyang0412/ProtoMotions) ⑂ | ProtoMotions is a GPU-accelerated simulation and learning framework for training physically simulated digital humans an… |
 | [PythonLibCore](https://github.com/junyang0412/PythonLibCore) ⑂ | Tools to ease creating larger test libraries for Robot Framework using Python |
 | [PythonRobotics](https://github.com/junyang0412/PythonRobotics) ⑂ | Python sample codes and textbook for robotics algorithms. |
 | [RAFCON](https://github.com/junyang0412/RAFCON) ⑂ | RAFCON (RMC advanced flow control) uses hierarchical state machines, featuring concurrent state execution, to represent… |
@@ -281,6 +288,7 @@
 | [RoboVerse](https://github.com/junyang0412/RoboVerse) ⑂ | RoboVerse: Towards a Unified Platform, Dataset and Benchmark for Scalable and Generalizable Robot Learning |
 | [ROSCon2023Demo](https://github.com/junyang0412/ROSCon2023Demo) ⑂ | Large-scale, multi-robot simulation of a teeming warehouse in Open 3D Engine (O3DE), to be presented at ROSCon2023 |
 | [SeleniumLibrary](https://github.com/junyang0412/SeleniumLibrary) ⑂ | Web testing library for Robot Framework |
+| [simbody](https://github.com/junyang0412/simbody) ⑂ | High-performance C++ multibody dynamics/physics library for simulating articulated biomechanical and mechanical systems… |
 | [skills-nvidia](https://github.com/junyang0412/skills-nvidia) ⑂ | Agent Skills for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotic… |
 | [streetscape.gl](https://github.com/junyang0412/streetscape.gl) ⑂ | Visualization framework for autonomy and robotics data encoded in XVIZ |
 | [studio](https://github.com/junyang0412/studio) ⑂ | Robotics visualization and debugging |
@@ -293,7 +301,7 @@
 | [xronos](https://github.com/junyang0412/xronos) ⑂ | Xronos revolutionizes robotics software — enabling reproducible behavior, timing control, and rapid root cause analysis… |
 | [yarp](https://github.com/junyang0412/yarp) ⑂ | YARP - Yet Another Robot Platform |
 
-## AI 与边缘基础设施（36）
+## AI 与边缘基础设施（37）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -302,9 +310,11 @@
 | [autoresearch](https://github.com/junyang0412/autoresearch) ⑂ | AI agents running research on single-GPU nanochat training automatically |
 | [Bekker_Wong_GPU](https://github.com/junyang0412/Bekker_Wong_GPU) ⑂ | A preliminary CUDA implementation of Bekker-Wong Deformable Soil Model on Flat Terrain |
 | [cccl](https://github.com/junyang0412/cccl) ⑂ | CUDA C++ Core Libraries |
+| [ComputeLibrary](https://github.com/junyang0412/ComputeLibrary) ⑂ | The Compute Library is a set of computer vision and machine learning functions optimised for both Arm CPUs and GPUs usi… |
 | [cuda-samples](https://github.com/junyang0412/cuda-samples) ⑂ | Samples for CUDA Developers which demonstrates features in CUDA Toolkit |
 | [DualSPHysics](https://github.com/junyang0412/DualSPHysics) ⑂ | C++/CUDA/OpenMP based Smoothed Particle Hydrodynamics (SPH) Solver |
 | [elevation_mapping_cupy](https://github.com/junyang0412/elevation_mapping_cupy) ⑂ | Elevation Mapping on GPU. |
+| [FluidX3D](https://github.com/junyang0412/FluidX3D) ⑂ | The fastest and most memory efficient lattice Boltzmann CFD software, running on all GPUs and CPUs via OpenCL. Free for… |
 | [GKM](https://github.com/junyang0412/GKM) ⑂ | GPU Kernel Manager Operator |
 | [gl_multicast](https://github.com/junyang0412/gl_multicast) ⑂ | OpenGL sample for the new GL_NVX_linked_gpu_multicast extension |
 | [gpusph](https://github.com/junyang0412/gpusph) ⑂ | The world's first CUDA implementation of Weakly-Compressible Smoothed Particle Hydrodynamics |
@@ -318,7 +328,6 @@
 | [OpenCL-Benchmark](https://github.com/junyang0412/OpenCL-Benchmark) ⑂ | A small OpenCL benchmark program to measure peak GPU/CPU performance. |
 | [PRayGround](https://github.com/junyang0412/PRayGround) ⑂ | GPU ray tracing framework using NVIDIA OptiX 7 |
 | [prime](https://github.com/junyang0412/prime) ⑂ | Official CLI and Python SDK for Prime Intellect - access GPU compute, remote sandboxes, RL environments, and distribute… |
-| [ProtoMotions](https://github.com/junyang0412/ProtoMotions) ⑂ | ProtoMotions is a GPU-accelerated simulation and learning framework for training physically simulated digital humans an… |
 | [pytorch](https://github.com/junyang0412/pytorch) ⑂ | Tensors and Dynamic neural networks in Python with strong GPU acceleration |
 | [Ray-Tracer-CUDA](https://github.com/junyang0412/Ray-Tracer-CUDA) ⑂ | A CUDA implementation of the Peter Shirley Ray Tracing Series (currently at The Next Week) |
 | [Raytrace](https://github.com/junyang0412/Raytrace) ⑂ | General purpose python ray tracing library implemented in on GPU in CUDA as a Cython extension |

@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 911 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
+> 收录 916 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -688,7 +688,7 @@
 | [zenohex](https://github.com/junyang0412/zenohex) ⑂ | Elixir API for Zenoh |
 | [zsomeip](https://github.com/junyang0412/zsomeip) ⑂ | Zserio services and publish-subscribe over SOME/IP |
 
-## 标准与工具链（93）
+## 标准与工具链（95）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -707,6 +707,7 @@
 | [BeamNG-Simulink_generic_interface](https://github.com/junyang0412/BeamNG-Simulink_generic_interface) ⑂ | — |
 | [calibration-framework](https://github.com/junyang0412/calibration-framework) ⑂ | The net:cal calibration framework is a Python 3 library for measuring and mitigating miscalibration of uncertainty esti… |
 | [casadi](https://github.com/junyang0412/casadi) ⑂ | CasADi is a symbolic framework for numeric optimization implementing automatic differentiation in forward and reverse m… |
+| [Common-API-VHAL](https://github.com/junyang0412/Common-API-VHAL) ⑂ | CommonAPI/SOME-IP bridge for Android Automotive 15 VHAL on Raspberry Pi 5. Solves C++ singleton duplication across shar… |
 | [coselica](https://github.com/junyang0412/coselica) ⑂ | Standard Modelica Library in Xcos |
 | [crml-compiler](https://github.com/junyang0412/crml-compiler) ⑂ | Implementation of the CRML to Modelica compiler supported by the ITEA3 EMBRACE project. |
 | [cymoca](https://github.com/junyang0412/cymoca) ⑂ | A Modelica compiler written in modern C++ with Python bindings. |
@@ -768,6 +769,7 @@
 | [react-ui](https://github.com/junyang0412/react-ui) ⑂ | Library of React UI components for use in web apps developed by IPG UK |
 | [rednose](https://github.com/junyang0412/rednose) ⑂ | Kalman filter library |
 | [reflection_study](https://github.com/junyang0412/reflection_study) ⑂ | NSGAII-DT replication study results from "Reflections on Surrogate-Assisted Search-Based Testing: A Taxonomy and Two Re… |
+| [remotivelabs-remotive-car](https://github.com/junyang0412/remotivelabs-remotive-car) ⑂ | RemotiveCar: a larger RemotiveTopology example with 14 ECUs, Android, an instrument cluster, a 3D car and Jupyter. |
 | [rumoca](https://github.com/junyang0412/rumoca) ⑂ | a rust-native Modelica compiler for fast, composable, scientific computing |
 | [sdv-ota-platform](https://github.com/junyang0412/sdv-ota-platform) ⑂ | Cloud-Based Automotive OTA Framework with Virtual ECU Simulation on Linux |
 | [simulink-agentic-toolkit](https://github.com/junyang0412/simulink-agentic-toolkit) ⑂ | The Simulink Agentic Toolkit gives your AI agent both the tools and the expertise to work effectively with Simulink and… |
@@ -786,7 +788,7 @@
 | [xcp-lite](https://github.com/junyang0412/xcp-lite) ⑂ | XCP for Rust |
 | [YALMIP](https://github.com/junyang0412/YALMIP) ⑂ | MATLAB toolbox for optimization modeling |
 
-## 感知与融合（139）
+## 感知与融合（142）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -836,6 +838,7 @@
 | [DrivingDiffusion](https://github.com/junyang0412/DrivingDiffusion) ⑂ | Layout-Guided multi-view driving scene video generation with latent diffusion model |
 | [Dynamic-LiDAR-Resimulation](https://github.com/junyang0412/Dynamic-LiDAR-Resimulation) ⑂ | [CVPR 2024, highlight] Dynamic LiDAR Re-simulation using Compositional Neural Fields |
 | [ecal-camera-samples](https://github.com/junyang0412/ecal-camera-samples) ⑂ | 👨‍🏫 eCAL Webcam publisher sample and Monitor plugin |
+| [Eco_Driving_Toolbox_for_BEVs](https://github.com/junyang0412/Eco_Driving_Toolbox_for_BEVs) ⑂ | Eco-driving toolbox for battery electric vehicles using detailed loss models |
 | [engineai_rl_lab](https://github.com/junyang0412/engineai_rl_lab) ⑂ | This project provides a set of reinforcement learning environments based on Isaac Lab. It currently supports EngineAI P… |
 | [event_detector1](https://github.com/junyang0412/event_detector1) ⑂ | Modular and generic event detection software framework for ROS 2 |
 | [event_detector_db_recording](https://github.com/junyang0412/event_detector_db_recording) ⑂ | Action plugin for the ROS 2 event detector framework that allows to write data from buffer to a database |
@@ -899,6 +902,7 @@
 | [radar_scenes](https://github.com/junyang0412/radar_scenes) ⑂ | Helper tools for the radar scenes data set. |
 | [radarays_gazebo_plugins](https://github.com/junyang0412/radarays_gazebo_plugins) ⑂ | Rotating FMCW Radar Simulation in Gazebo |
 | [radarays_ros](https://github.com/junyang0412/radarays_ros) ⑂ | Rotating FMCW radar simulation based on ray tracing |
+| [radarsimlib](https://github.com/junyang0412/radarsimlib) ⑂ | C wrapper for RadarSimX |
 | [radarsimpy](https://github.com/junyang0412/radarsimpy) ⑂ | Radar Simulator built with Python and C++ |
 | [RADDet](https://github.com/junyang0412/RADDet) ⑂ | Range-Azimuth-Doppler Based Radar Object Detection |
 | [RadHAR](https://github.com/junyang0412/RadHAR) ⑂ | Human Activity Recognition from Point Clouds Generated through a Millimeter-wave Radar |
@@ -911,6 +915,7 @@
 | [SemCity](https://github.com/junyang0412/SemCity) ⑂ | [CVPR 2024] The official implementation for "SemCity: Semantic Scene Generation with Triplane Diffusion" |
 | [simfusion](https://github.com/junyang0412/simfusion) ⑂ | Replication package of the paper "SimFusion: Multi-Fidelity Simulation-based Testing of Automated Driving Systems" (ICS… |
 | [simulated_lidar_scanner](https://github.com/junyang0412/simulated_lidar_scanner) ⑂ | ROS/PCL/VTK tool |
+| [smartmicro_ros2_radars](https://github.com/junyang0412/smartmicro_ros2_radars) ⑂ | ROS2 support for smartmicro radars. |
 | [splatad](https://github.com/junyang0412/splatad) ⑂ | SplatAD: Real-Time Lidar and Camera Rendering with 3D Gaussian Splatting for Autonomous Driving |
 | [stable-diffusion-webui](https://github.com/junyang0412/stable-diffusion-webui) ⑂ | Stable Diffusion web UI |
 | [street_crafter](https://github.com/junyang0412/street_crafter) ⑂ | [CVPR 2025] StreetCrafter: Street View Synthesis with Controllable Video Diffusion Models |
