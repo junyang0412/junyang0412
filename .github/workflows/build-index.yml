@@ -45,13 +45,12 @@ jobs:
               echo "nothing changed"
               exit 0
             fi
-            git reset --soft HEAD~0 2>/dev/null || true
-            git commit -m "chore: 自动更新仓库索引 / auto-update repo index" --allow-empty || true
+            git commit -m "chore: 自动更新仓库索引 / auto-update repo index"
             if git push origin HEAD:main; then
               echo "pushed on attempt $i"
               exit 0
             fi
-            echo "push rejected, rebase onto latest and retry ($i)"
+            echo "push rejected, rebuild on latest main and retry ($i)"
             git fetch origin main
             git reset --hard origin/main
           done
