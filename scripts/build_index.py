@@ -6,6 +6,7 @@
 
 归类规则：关键词命中（仓库名 / 描述 / topics），汽车优先于机器人，命中即不重复。
 「SDV平台软件」组按《SDV平台软件综述》的章节再分二级子类，个别仓库用 SDV_FORCE 直接指定。
+个别仓库需要强制归入指定汽车主分类时，用 overrides 中的 automotive_force（对应 AUTO_FORCE）。
 「仿真与 SIL/HIL 平台」组按《基于VECU的SIL开发综述》《HIL Farm》再分二级子类。
 增量调整关键词可写到 scripts/keyword_overrides.json，不必改本文件。
 """
@@ -267,6 +268,9 @@ SUB_GROUPS: Dict[str, Tuple[Dict[str, List[str]], str, str]] = {
 }
 SUB_FORCE: Dict[str, Dict[str, str]] = {SDV_CAT: SDV_FORCE, SIM_CAT: SIM_FORCE}
 
+# 按仓库名强制归入指定汽车主分类（优先级高于所有关键词匹配，避免被前序组抢先命中）
+AUTO_FORCE: Dict[str, str] = {}
+
 # 关键词会误伤时，按仓库名精确排除（这些仓库不归入汽车/机器人，落回 forks 索引）
 EXCLUDE_AUTO: set = set()
 
@@ -365,6 +369,8 @@ def apply_overrides() -> None:
         SDV_FORCE[(name or "").lower()] = sub
     for name, sub in (data.get("sim_force") or {}).items():
         SIM_FORCE[(name or "").lower()] = sub
+    for name, cat in (data.get("automotive_force") or {}).items():
+        AUTO_FORCE[(name or "").lower()] = cat
     for name in data.get("exclude_auto") or []:
         EXCLUDE_AUTO.add((name or "").lower())
 
@@ -437,6 +443,9 @@ def classify_all(repos: List[dict]) -> Dict[str, Tuple[str, str]]:
     out: Dict[str, Tuple[str, str]] = {}
     for r in repos:
         name = (r.get("name") or "").lower()
+        if name in AUTO_FORCE:
+            out[r["name"]] = ("auto", AUTO_FORCE[name])
+            continue
         if name in SDV_FORCE:
             out[r["name"]] = ("auto", SDV_CAT)
             continue

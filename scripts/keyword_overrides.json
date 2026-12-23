@@ -65,6 +65,10 @@
       "kria"
     ]
   },
+  "automotive_force": {
+    "ryxsim": "场景生成与传感器仿真",
+    "Vecosim": "场景生成与传感器仿真"
+  },
   "exclude_auto": [
     "FluidSystemComponents",
     "V2Xverse",
