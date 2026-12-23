@@ -69,6 +69,8 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [FM-for-Scenario-Generation-Analysis](https://github.com/junyang0412/FM-for-Scenario-Generation-Analysis) | 自动驾驶场景生成与分析的大模型论文清单（持续更新） | Curated papers on foundation models for driving-scenario generation |
 | [Physics_Based_Weather_Models](https://github.com/junyang0412/Physics_Based_Weather_Models) | 物理驱动的天气模型（用于传感器仿真） | Physics-based weather models for sensor simulation |
 | [Physics_Based_Weather_Models2](https://github.com/junyang0412/Physics_Based_Weather_Models2) | 天气模型工作的续作 | Successor of the weather-model work |
+| [ryxsim](https://github.com/junyang0412/ryxsim) ⑂ | 程序化地形与路网生成器（合成/真实 DEM 地形，输出 ASAM OpenDRIVE 1.8 与 Project Chrono 场景） | Procedural terrain & road network generator (synthetic/DEM → ASAM OpenDRIVE 1.8 + Project Chrono scenes) |
+| [Vecosim](https://github.com/junyang0412/Vecosim) ⑂ | 基于 ASAM OSI 的感知传感器联合仿真与可视化工具（含编排、激光雷达模型与 FMU 支持） | Open-source co-simulation & visualization tool for perception sensor models based on ASAM OSI |
 
 ### 3. 测试验证与数据记录 / Validation & data recording
 
