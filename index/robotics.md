@@ -1,7 +1,7 @@
 # 机器人相关仓库索引 / Robotics index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 316 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-23
+> 收录 317 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-23
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -300,7 +300,7 @@
 | [xronos](https://github.com/junyang0412/xronos) ⑂ | Xronos revolutionizes robotics software — enabling reproducible behavior, timing control, and rapid root cause analysis… |
 | [yarp](https://github.com/junyang0412/yarp) ⑂ | YARP - Yet Another Robot Platform |
 
-## AI 与边缘基础设施（36）
+## AI 与边缘基础设施（37）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -311,6 +311,7 @@
 | [cccl](https://github.com/junyang0412/cccl) ⑂ | CUDA C++ Core Libraries |
 | [ComputeLibrary](https://github.com/junyang0412/ComputeLibrary) ⑂ | The Compute Library is a set of computer vision and machine learning functions optimised for both Arm CPUs and GPUs usi… |
 | [cuda-samples](https://github.com/junyang0412/cuda-samples) ⑂ | Samples for CUDA Developers which demonstrates features in CUDA Toolkit |
+| [DEM-Engine](https://github.com/junyang0412/DEM-Engine) ⑂ | A dual-GPU DEM solver with complex grain geometry support |
 | [DualSPHysics](https://github.com/junyang0412/DualSPHysics) ⑂ | C++/CUDA/OpenMP based Smoothed Particle Hydrodynamics (SPH) Solver |
 | [elevation_mapping_cupy](https://github.com/junyang0412/elevation_mapping_cupy) ⑂ | Elevation Mapping on GPU. |
 | [FluidX3D](https://github.com/junyang0412/FluidX3D) ⑂ | The fastest and most memory efficient lattice Boltzmann CFD software, running on all GPUs and CPUs via OpenCL. Free for… |
