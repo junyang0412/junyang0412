@@ -6,7 +6,8 @@
 
 归类规则：关键词命中（仓库名 / 描述 / topics），汽车优先于机器人，命中即不重复。
 「SDV平台软件」组按《SDV平台软件综述》的章节再分二级子类，个别仓库用 SDV_FORCE 直接指定。
-个别仓库需要强制归入指定汽车主分类时，用 overrides 中的 automotive_force（对应 AUTO_FORCE）。
+「机器人」组按《机器人应用综述》的章节组织主分类与二级子类（域边界由 ROBO_DOMAIN 保持）；
+个别仓库需要强制归位时，用 overrides 中的 automotive_force / robotics_force。
 「仿真与 SIL/HIL 平台」组按《基于VECU的SIL开发综述》《HIL Farm》再分二级子类。
 增量调整关键词可写到 scripts/keyword_overrides.json，不必改本文件。
 """
@@ -261,12 +262,73 @@ SIM_FORCE: Dict[str, str] = {
     "easyrdma": "1.2 HIL 平台",
 }
 
+# 「1. 算法」组按《机器人应用综述》第 1 章再分二级子类
+ROBO_ALGO_SUB: Dict[str, List[str]] = {
+    "1.1 嵌入式 LINUX 与实时系统": [
+        "xenomai", "rt-linux", "realtime", "real-time", "ethercat", "rtos", "systemd",
+        "cactus-rt", "preempt", "soem", "igh", "kernel", "linux", "embedded",
+    ],
+    "1.2 中间件与 ROS 生态": [
+        "ros", "ros2", "rclpy", "rclcpp", "micro-ros", "nav2", "moveit", "dora",
+        "aimrt", "zenoh", "dds", "middleware", "k8s", "kubernetes", "bluechi",
+        "amqp", "ros package", "orocos", "orogen", "piccolo",
+    ],
+    "1.3 AI 与边缘基础设施": [
+        "cuda", "gpu", "tensorrt", "onnx", "vla", "diffusion", "runai", "pytorch",
+        "edge", "llm", "agent", "learning", "rl", "ai", "vision", "perception",
+    ],
+}
+ROBO_ALGO_FALLBACK = "1.4 其他算法"
+
+# 「3. 场景仿真」组按《机器人应用综述》第 3 章再分二级子类
+ROBO_SIM_SUB: Dict[str, List[str]] = {
+    "3.1 传统物理仿真平台": [
+        "gazebo", "bullet", "mujoco", "isaac", "drake", "dart", "openrave", "simbody",
+        "choreonoid", "igibson", "cloisim", "simulator", "physics", "pybullet",
+        "genesis", "motrixsim", "gym", "engineai_robot_simulation_runtime",
+    ],
+    "3.2 基于世界模型生成式仿真平台": [
+        "world model", "world-model", "cosmos", "genie", "diffusion", "video",
+        "decart", "gaussian", "generative",
+    ],
+    "3.3 传感器仿真": [
+        "lidar", "sensor sim", "rendering", "renderer", "render", "camera", "radar", "depth",
+    ],
+}
+ROBO_SIM_FALLBACK = "3.4 其他场景仿真"
+
+# 「4. 数据闭环」组按《机器人应用综述》第 4 章再分二级子类
+ROBO_DATA_SUB: Dict[str, List[str]] = {
+    "4.1 仿真训练部署平台": [
+        "rl", "learning", "training", "robosuite", "lerobot", "robomimic", "rlinf",
+        "mjlab", "unilab", "arena", "deploy", "sim2real", "sim-to-real",
+    ],
+    "4.2 数据层（标注与展示）": [
+        "annotation", "deepen-grade", "argus", "rerun", "labeling", "labelling",
+        "visualiz", "logging", "replay",
+    ],
+    "4.3 数据资产": [
+        "dataset", "simready", "capture", "isaaccapture", "mcap", "rosbag", "bag",
+        "recording", "teleop",
+    ],
+}
+ROBO_DATA_FALLBACK = "4.4 模型生成工具与其他"
+
 # 某组内部再分二级子类的统一登记：组名 -> (子类规则, 兜底子类, 依据文档)
 SUB_GROUPS: Dict[str, Tuple[Dict[str, List[str]], str, str]] = {
     SDV_CAT: (SDV_SUB, SDV_FALLBACK, "《SDV平台软件综述》章节"),
     SIM_CAT: (SIM_SUB, SIM_FALLBACK, "《基于VECU的SIL开发综述》《HIL Farm》章节"),
+    "1. 算法": (ROBO_ALGO_SUB, ROBO_ALGO_FALLBACK, "《机器人应用综述》第 1 章"),
+    "3. 场景仿真": (ROBO_SIM_SUB, ROBO_SIM_FALLBACK, "《机器人应用综述》第 3 章"),
+    "4. 数据闭环": (ROBO_DATA_SUB, ROBO_DATA_FALLBACK, "《机器人应用综述》第 4 章"),
 }
-SUB_FORCE: Dict[str, Dict[str, str]] = {SDV_CAT: SDV_FORCE, SIM_CAT: SIM_FORCE}
+SUB_FORCE: Dict[str, Dict[str, str]] = {
+    SDV_CAT: SDV_FORCE,
+    SIM_CAT: SIM_FORCE,
+    "1. 算法": {},
+    "3. 场景仿真": {},
+    "4. 数据闭环": {},
+}
 
 # 按仓库名强制归入指定汽车主分类（优先级高于所有关键词匹配，避免被前序组抢先命中）
 AUTO_FORCE: Dict[str, str] = {}
@@ -274,20 +336,63 @@ AUTO_FORCE: Dict[str, str] = {}
 # 关键词会误伤时，按仓库名精确排除（这些仓库不归入汽车/机器人，落回 forks 索引）
 EXCLUDE_AUTO: set = set()
 
+# 机器人域判定关键词（沿用原 4 组关键词合并，保证域边界不变）
+ROBO_DOMAIN: List[str] = [
+    "ros", "ros2", "rclpy", "rclcpp", "micro-ros", "micro_ros", "nav2", "moveit", "gazebo",
+    "controller", "wbc", "kinematic", "mujoco", "isaac", "pinocchio", "orocos", "orogen",
+    "whole body", "trajectory", "robot arm", "manipulat", "teleop", "urdf", "quadruped",
+    "piccolo", "robot", "robotics", "ros package", "rock framework",
+    "cuda", "gpu", "runai", "tensorrt", "onnx", "vla", "lerobot", "diffusion policy",
+]
+
+# 「机器人」组按《机器人应用综述》章节组织，顺序即优先级（具体→宽泛）
 ROBOTICS: Dict[str, List[str]] = {
-    "ROS 2 与智能体": [
-        "ros", "ros2", "rclpy", "rclcpp", "micro-ros", "micro_ros", "nav2", "moveit", "gazebo",
+    "5. 机器人功能安全": [
+        "functional safety", "safety-critical", "iso 13482", "iso 13849", "iso 10218",
+        "halos-outside-in-safety", "robot safety", "safety standard",
     ],
-    "运动控制": [
-        "controller", "wbc", "kinematic", "mujoco", "isaac", "pinocchio", "orocos", "orogen",
-        "whole body", "trajectory", "robot arm", "manipulat", "teleop", "urdf", "quadruped",
+    "7. 机器人电机": [
+        "motor control", "servo motor", "brushless", "bldc", "dynamixel", "robotis",
+        "odrive", "actuator", "motor driver", "joint motor", "servo drive",
     ],
-    "机器人软件框架": [
-        "piccolo", "robot", "robotics", "ros package", "rock framework",
+    "6. 机器人控制器": [
+        "controller", "ros2_control", "ros2-control", "whole body", "whole-body", "wbc",
+        "mpc", "kinematic", "trajectory", "impedance", "cartesian", "planner", "planning",
+        "control library", "control-lib", "dlqr", "lqr", "pid controller", "ros_control",
     ],
-    "AI 与边缘基础设施": [
-        "cuda", "gpu", "runai", "tensorrt", "onnx", "vla", "lerobot", "diffusion policy",
+    "4. 数据闭环": [
+        "dataset", "annotation", "deepen-grade", "argus", "rerun", "mcap", "rosbag",
+        "data flywheel", "data-flywheel", "data collection", "data pipeline",
+        "isaaccapture", "capture", "teleop", "lerobot", "robomimic", "recording",
+        "replay", "logging", "labeling", "labelling", "data loader", "bag",
     ],
+    "3. 场景仿真": [
+        "simulation", "simulator", "gazebo", "isaac", "mujoco", "genesis", "maniskill",
+        "robosuite", "gym", "cloisim", "bullet3", "drake", "openrave", "igibson",
+        "pybullet", "renderer", "rendering", "lidar", "sensor sim", "world model",
+        "world-model", "sim2real", "sim-to-real", "sim", "arena", "benchmark",
+        "cosmos", "motrixsim", "engineai_robot_simulation_runtime",
+    ],
+    "2. 机器人动力学仿真": [
+        "newton physics", "pinocchio", "rigid body", "multibody", "dynamics toolkit",
+        "dynamic animation", "robot dynamics", "simbody", "physics engine",
+        "sph", "physics backends", "multi-physics", "agx", "dart",
+    ],
+    "1. 算法": [
+        "ros", "rclpy", "rclcpp", "nav2", "moveit", "piccolo", "robot", "cuda", "gpu",
+        "runai", "tensorrt", "onnx", "vla", "diffusion", "orocos", "orogen", "urdf",
+        "quadruped", "manipulat", "ethercat", "xenomai", "rt-linux", "realtime",
+        "real-time", "dora", "agent", "behavior", "slam", "localization", "perception",
+        "grasp", "embodied", "ai", "learning", "rl", "llm", "skill", "framework",
+        "middleware", "systemd",
+    ],
+}
+ROBO_FORCE: Dict[str, str] = {
+    # 关键词易误伤，按仓库名精确归位
+    "bluechi": "1. 算法",
+    "cruise_control": "6. 机器人控制器",
+    "safe_drive": "1. 算法",
+    "spot_ros2": "1. 算法",
 }
 
 
@@ -371,6 +476,8 @@ def apply_overrides() -> None:
         SIM_FORCE[(name or "").lower()] = sub
     for name, cat in (data.get("automotive_force") or {}).items():
         AUTO_FORCE[(name or "").lower()] = cat
+    for name, cat in (data.get("robotics_force") or {}).items():
+        ROBO_FORCE[(name or "").lower()] = cat
     for name in data.get("exclude_auto") or []:
         EXCLUDE_AUTO.add((name or "").lower())
 
@@ -458,8 +565,13 @@ def classify_all(repos: List[dict]) -> Dict[str, Tuple[str, str]]:
         if cat:
             out[r["name"]] = ("auto", cat)
             continue
-        cat = match_cat(r, ROBOTICS)
-        if cat:
+        # 机器人域边界沿用 ROBO_DOMAIN（保持数量稳定），内部按《机器人应用综述》分章
+        if name in ROBO_FORCE:
+            out[r["name"]] = ("robo", ROBO_FORCE[name])
+            continue
+        text = haystack(r)
+        if any(hit(text, tok) for tok in ROBO_DOMAIN):
+            cat = match_cat(r, ROBOTICS) or "1. 算法"
             out[r["name"]] = ("robo", cat)
     return out
 
@@ -500,7 +612,13 @@ def sub_buckets(items: List[dict], cat: str) -> Dict[str, List[dict]]:
 
 def build_domain(name: str, title: str, rules: Dict[str, List[str]], repos: List[dict],
                  assigned: Dict[str, Tuple[str, str]], domain: str) -> int:
-    buckets: Dict[str, List[dict]] = {cat: [] for cat in rules}
+    # 展示按章节编号正序（无编号的保持原插入顺序），匹配优先级仍由 rules 插入顺序决定
+    pos = {cat: i for i, cat in enumerate(rules)}
+    def _order(cat: str):
+        head = cat.split(".", 1)[0]
+        return (0, int(head), pos[cat]) if head.isdigit() else (1, 0, pos[cat])
+    cats = sorted(rules, key=_order)
+    buckets: Dict[str, List[dict]] = {cat: [] for cat in cats}
     for r in repos:
         info = assigned.get(r["name"])
         if info and info[0] == domain:

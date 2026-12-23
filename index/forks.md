@@ -1,14 +1,14 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2567 个未进入汽车 / 机器人索引的公开仓库（其中 2554 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-23
+> 收录 2568 个未进入汽车 / 机器人索引的公开仓库（其中 2555 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-23
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
 | 车载生态、SDV 与 V2X | 320 |
-| 仿真、渲染与 3D | 296 |
+| 仿真、渲染与 3D | 297 |
 | AI、LLM 与智能体 | 256 |
 | 嵌入式、内核与虚拟化 | 131 |
 | 通信与网络 | 69 |
@@ -342,7 +342,7 @@
 - [xrslam_c-](https://github.com/junyang0412/xrslam_c-) ⑂ — OpenXRLab Visual-inertial SLAM Toolbox and Benchmark
 - [YabLoc](https://github.com/junyang0412/YabLoc) ⑂ — Open source visual localization for self-driving vehicles
 
-## 仿真、渲染与 3D（296）
+## 仿真、渲染与 3D（297）
 
 - [3d-road-geometry-coupling](https://github.com/junyang0412/3d-road-geometry-coupling) ⑂ — Tool zur Modellierung von Fahrdynamik auf dreidimensionalen Strassen mit zweidimensionalen Fahrdyna…
 - [3d-tiles-tools](https://github.com/junyang0412/3d-tiles-tools) ⑂ — —
@@ -384,6 +384,7 @@
 - [chrono](https://github.com/junyang0412/chrono) ⑂ — High-performance C++ library for multiphysics and multibody dynamics simulations
 - [chrono-collision](https://github.com/junyang0412/chrono-collision) ⑂ — —
 - [chrono-projects](https://github.com/junyang0412/chrono-projects) ⑂ — —
+- [chrono-rag](https://github.com/junyang0412/chrono-rag) ⑂ — Local code search and cited answers for Project Chrono and PyChrono, grounded in Chrono's own code,…
 - [chrono-unity](https://github.com/junyang0412/chrono-unity) ⑂ — Chrono-Unity integration
 - [chrono-unreal](https://github.com/junyang0412/chrono-unreal) ⑂ — Chrono - Unreal engine integration
 - [ChronoEdit](https://github.com/junyang0412/ChronoEdit) ⑂ — [ICLR 2026] ChronoEdit: Towards Temporal Reasoning for Image Editing and World Simulation
