@@ -1,17 +1,17 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1072 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-22
+> 收录 1073 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-23
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（387）
+## 仿真与 SIL/HIL 平台（388）
 
 | 子类（按《基于VECU的SIL开发综述》《HIL Farm》章节） | 数量 |
 | --- | --- |
 | 1.1 SIL 平台 | 104 |
 | 1.2 HIL 平台 | 28 |
-| 1.3 其他仿真与场景工具 | 255 |
+| 1.3 其他仿真与场景工具 | 256 |
 
 ### 1.1 SIL 平台（104）
 
@@ -155,7 +155,7 @@
 | [Virtual-HIL-Framework](https://github.com/junyang0412/Virtual-HIL-Framework) ⑂ | A Virtual Hardware-in-the-Loop (HIL) testing framework demonstrating automotive ECU testing with Robot Framework, UV, a… |
 | [xyce-typhoon-hil-interface](https://github.com/junyang0412/xyce-typhoon-hil-interface) ⑂ | — |
 
-### 1.3 其他仿真与场景工具（255）
+### 1.3 其他仿真与场景工具（256）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -411,6 +411,7 @@
 | [URP_example](https://github.com/junyang0412/URP_example) ⑂ | 2024년 동계방학 URP CarMaker_ROS2 |
 | [V2X-Sim](https://github.com/junyang0412/V2X-Sim) ⑂ | [RA-L2022] V2X-Sim Dataset and Benchmark |
 | [VDB-Project](https://github.com/junyang0412/VDB-Project) ⑂ | Basic ABS Implementation using LQR Control on Matlab, Simulink and IPG Carmaker. |
+| [Vecosim](https://github.com/junyang0412/Vecosim) ⑂ | Vehicle Co-Simulation Tool with Orchestration, Sensor Models and Visualization |
 | [Vehicle-Dynamic-Simulator](https://github.com/junyang0412/Vehicle-Dynamic-Simulator) ⑂ | A vehicle dynamic simulator based on Matlab Simulink and CarSim/TruckSim. |
 | [vtd_interface](https://github.com/junyang0412/vtd_interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |

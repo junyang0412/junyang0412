@@ -1,13 +1,13 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2563 个未进入汽车 / 机器人索引的公开仓库（其中 2550 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-22
+> 收录 2565 个未进入汽车 / 机器人索引的公开仓库（其中 2552 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-23
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 319 |
+| 车载生态、SDV 与 V2X | 320 |
 | 仿真、渲染与 3D | 295 |
 | AI、LLM 与智能体 | 256 |
 | 嵌入式、内核与虚拟化 | 131 |
@@ -17,9 +17,9 @@
 | 数学、算法与建模 | 29 |
 | 前端、应用与工具链 | 188 |
 | 教程、数据集与学习资料 | 92 |
-| 其他 / 未分类 | 805 |
+| 其他 / 未分类 | 806 |
 
-## 车载生态、SDV 与 V2X（319）
+## 车载生态、SDV 与 V2X（320）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -314,6 +314,7 @@
 - [vehicle-information-service](https://github.com/junyang0412/vehicle-information-service) ⑂ — This is an implementation of the W3C Vehicle Information Service standard.
 - [vehicle-information-service-specification](https://github.com/junyang0412/vehicle-information-service-specification) ⑂ — —
 - [vehicle-model-generator](https://github.com/junyang0412/vehicle-model-generator) ⑂ — vehicle-model-generator
+- [vehicle-models](https://github.com/junyang0412/vehicle-models) ⑂ — —
 - [vehicle_captain](https://github.com/junyang0412/vehicle_captain) ⑂ — Toolbox for V2X communication.
 - [vehicle_captain_its_asn1_specifications](https://github.com/junyang0412/vehicle_captain_its_asn1_specifications) ⑂ — ASN1 Library for ITS Messages
 - [vehicle_captain_its_lib_c_cxx](https://github.com/junyang0412/vehicle_captain_its_lib_c_cxx) ⑂ — Library for ETSI V2X messages
@@ -1807,7 +1808,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（805）
+## 其他 / 未分类（806）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -2439,6 +2440,7 @@
 - [RUMI](https://github.com/junyang0412/RUMI) ⑂ — Recursive Uncertainty Model Identification
 - [RvADS](https://github.com/junyang0412/RvADS) ⑂ — —
 - [RVVI](https://github.com/junyang0412/RVVI) ⑂ — RISC-V Verification Interface
+- [ryxsim](https://github.com/junyang0412/ryxsim) ⑂ — —
 - [SakuraEngine](https://github.com/junyang0412/SakuraEngine) ⑂ — 为高性能而生的游戏运行时与工具箱
 - [salt](https://github.com/junyang0412/salt) ⑂ — Software to automate the management and configuration of any infrastructure or application at scale…
 - [salt-clt](https://github.com/junyang0412/salt-clt) ⑂ — SaltStack CLT
