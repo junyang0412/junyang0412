@@ -1,17 +1,17 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1073 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-23
+> 收录 1074 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-23
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（388）
+## 仿真与 SIL/HIL 平台（387）
 
 | 子类（按《基于VECU的SIL开发综述》《HIL Farm》章节） | 数量 |
 | --- | --- |
 | 1.1 SIL 平台 | 104 |
 | 1.2 HIL 平台 | 28 |
-| 1.3 其他仿真与场景工具 | 256 |
+| 1.3 其他仿真与场景工具 | 255 |
 
 ### 1.1 SIL 平台（104）
 
@@ -155,7 +155,7 @@
 | [Virtual-HIL-Framework](https://github.com/junyang0412/Virtual-HIL-Framework) ⑂ | A Virtual Hardware-in-the-Loop (HIL) testing framework demonstrating automotive ECU testing with Robot Framework, UV, a… |
 | [xyce-typhoon-hil-interface](https://github.com/junyang0412/xyce-typhoon-hil-interface) ⑂ | — |
 
-### 1.3 其他仿真与场景工具（256）
+### 1.3 其他仿真与场景工具（255）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -411,12 +411,11 @@
 | [URP_example](https://github.com/junyang0412/URP_example) ⑂ | 2024년 동계방학 URP CarMaker_ROS2 |
 | [V2X-Sim](https://github.com/junyang0412/V2X-Sim) ⑂ | [RA-L2022] V2X-Sim Dataset and Benchmark |
 | [VDB-Project](https://github.com/junyang0412/VDB-Project) ⑂ | Basic ABS Implementation using LQR Control on Matlab, Simulink and IPG Carmaker. |
-| [Vecosim](https://github.com/junyang0412/Vecosim) ⑂ | Vehicle Co-Simulation Tool with Orchestration, Sensor Models and Visualization |
 | [Vehicle-Dynamic-Simulator](https://github.com/junyang0412/Vehicle-Dynamic-Simulator) ⑂ | A vehicle dynamic simulator based on Matlab Simulink and CarSim/TruckSim. |
 | [vtd_interface](https://github.com/junyang0412/vtd_interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |
 
-## 场景生成与传感器仿真（229）
+## 场景生成与传感器仿真（231）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -579,6 +578,7 @@
 | [ROAM](https://github.com/junyang0412/ROAM) ⑂ | RoboTaxi Operations Anomaly Management — Open-source incident database, scenario taxonomy & reference architecture for… |
 | [RROS](https://github.com/junyang0412/RROS) ⑂ | RROS is a dual-kernel OS for satellites or other scenarios that need both real-time and general-purpose abilities.  RRO… |
 | [rtron](https://github.com/junyang0412/rtron) ⑂ | r:trån is a road space model transformer library for OpenDRIVE, CityGML and beyond |
+| [ryxsim](https://github.com/junyang0412/ryxsim) ⑂ | — |
 | [SafeBench](https://github.com/junyang0412/SafeBench) ⑂ | A Benchmark for Evaluating Autonomous Vehicles in Safety-critical Scenarios |
 | [scenario](https://github.com/junyang0412/scenario) ⑂ | Agentic testing for agentic codebases |
 | [scenario-asset-example](https://github.com/junyang0412/scenario-asset-example) ⑂ | A sample Scenario asset for the ENVITED-X Data Space. |
@@ -640,6 +640,7 @@
 | [Unity_OpenDrive_SimEnv](https://github.com/junyang0412/Unity_OpenDrive_SimEnv) ⑂ | — |
 | [UNR157_Guided_WGAN_Scenario_Generation](https://github.com/junyang0412/UNR157_Guided_WGAN_Scenario_Generation) ⑂ | — |
 | [V2I-Traffic-Light-Demonstrator](https://github.com/junyang0412/V2I-Traffic-Light-Demonstrator) ⑂ | V2I Traffic Light Demonstrator (vehicle-to-infrastructure) |
+| [Vecosim](https://github.com/junyang0412/Vecosim) ⑂ | Vehicle Co-Simulation Tool with Orchestration, Sensor Models and Visualization |
 | [Vehicle-CV-ADAS](https://github.com/junyang0412/Vehicle-CV-ADAS) ⑂ | The project can achieve FCWS, LDWS, and LKAS functions solely using only visual sensors. using YOLOv5 / YOLOv5-lite / Y… |
 | [video-content-description-VCD](https://github.com/junyang0412/video-content-description-VCD) ⑂ | Video Content Description (VCD) is a schema, API and set of tools to produce semantically rich labels from multi-sensor… |
 | [Vision-Fusion-Early-Fusion](https://github.com/junyang0412/Vision-Fusion-Early-Fusion) ⑂ | In this project, the camera and LiDAR data are fused by early sensor fusion technique |

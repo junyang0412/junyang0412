@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2565 个未进入汽车 / 机器人索引的公开仓库（其中 2552 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-23
+> 收录 2566 个未进入汽车 / 机器人索引的公开仓库（其中 2553 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-23
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -15,7 +15,7 @@
 | 云原生、数据与基础设施 | 84 |
 | 编程语言与基础库 | 295 |
 | 数学、算法与建模 | 29 |
-| 前端、应用与工具链 | 188 |
+| 前端、应用与工具链 | 189 |
 | 教程、数据集与学习资料 | 92 |
 | 其他 / 未分类 | 806 |
 
@@ -1522,7 +1522,7 @@
 - [Tire_Parameter_and_Uncertainty_Estimation](https://github.com/junyang0412/Tire_Parameter_and_Uncertainty_Estimation) ⑂ — Tire Parameter and Uncertainty Estimation for Real-World Data with Bayesian Optimization
 - [WelSimAutoTests](https://github.com/junyang0412/WelSimAutoTests) ⑂ — Regression test cases for WELSIM
 
-## 前端、应用与工具链（188）
+## 前端、应用与工具链（189）
 
 - [algorithm-visualizer](https://github.com/junyang0412/algorithm-visualizer) ⑂ — :fireworks:Interactive Online Platform that Visualizes Algorithms from Code
 - [allure3](https://github.com/junyang0412/allure3) ⑂ — Allure Report is a flexible multi-language test report tool to show you a detailed representation o…
@@ -1634,6 +1634,7 @@
 - [OSC-Generator](https://github.com/junyang0412/OSC-Generator) ⑂ — —
 - [osgWebApp](https://github.com/junyang0412/osgWebApp) ⑂ — 在web平台上的车辆仿真场景渲染
 - [osi-validation](https://github.com/junyang0412/osi-validation) ⑂ — Tools around the OSI used to verify the content of messages and more.
+- [osithree](https://github.com/junyang0412/osithree) ⑂ — Visualize osi data in browser
 - [osmox](https://github.com/junyang0412/osmox) ⑂ — A tool for extracting facility locations and features from OpenStreetMap (OSM) data
 - [otterdog](https://github.com/junyang0412/otterdog) ⑂ — OtterDog is a tool to manage GitHub organizations at scale using a configuration as code approach.…
 - [ovis](https://github.com/junyang0412/ovis) ⑂ — OVIS/LDMS High Performance Computing monitoring, analysis, and visualization project.
@@ -2440,7 +2441,7 @@
 - [RUMI](https://github.com/junyang0412/RUMI) ⑂ — Recursive Uncertainty Model Identification
 - [RvADS](https://github.com/junyang0412/RvADS) ⑂ — —
 - [RVVI](https://github.com/junyang0412/RVVI) ⑂ — RISC-V Verification Interface
-- [ryxsim](https://github.com/junyang0412/ryxsim) ⑂ — —
+- [rybench](https://github.com/junyang0412/rybench) ⑂ — —
 - [SakuraEngine](https://github.com/junyang0412/SakuraEngine) ⑂ — 为高性能而生的游戏运行时与工具箱
 - [salt](https://github.com/junyang0412/salt) ⑂ — Software to automate the management and configuration of any infrastructure or application at scale…
 - [salt-clt](https://github.com/junyang0412/salt-clt) ⑂ — SaltStack CLT
