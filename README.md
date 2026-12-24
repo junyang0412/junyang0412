@@ -3,7 +3,7 @@
 > 汽车电子 / 自动驾驶仿真测试 / 机器人软件
 > Automotive E/E · AD simulation & test · Robotics software
 
-主页只策展 **50 个原创仓库**（48 公开 + 2 私有）：汽车 36 · 机器人 7 · 工具与实验 7，另附 21 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
+主页只策展 **50 个原创仓库**（48 公开 + 2 私有）：汽车 36 · 机器人 7 · 工具与实验 7，另附 23 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
 其余全部公开仓库由脚本按主题自动归类，三份索引每周一自动重建：
 
 > 🗂 [汽车索引](index/automotive.md) · [机器人索引](index/robotics.md) · [其余仓库索引](index/forks.md) · 生成脚本 [scripts/build_index.py](scripts/build_index.py)
@@ -11,9 +11,9 @@
 <!-- STATS:START -->
 | 索引 | 收录 | 覆盖主题 |
 | --- | --- | --- |
-| [汽车 / Automotive](index/automotive.md) | 1080 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真、测试验证、SDV 平台软件（14 个子类）、标准与工具链、感知与融合、出行原型（7 组） |
+| [汽车 / Automotive](index/automotive.md) | 1081 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真、测试验证、SDV 平台软件（14 个子类）、标准与工具链、感知与融合、出行原型（7 组） |
 | [机器人 / Robotics](index/robotics.md) | 319 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
-| [其余 / Others](index/forks.md) | 2576 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
+| [其余 / Others](index/forks.md) | 2575 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
 | **合计** | **3975** | 全部公开仓库（含 fork），自动归类、每周重建 |
 <!-- STATS:END -->
 
@@ -78,6 +78,8 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [SAInT](https://github.com/junyang0412/SAInT) | 在环灵敏度分析交互工具 | Interactive tool for sensitivity analysis in the loop |
 | [dssad-host](https://github.com/junyang0412/dssad-host) | GB 44497-2024 的 L3+ 自动驾驶数据记录系统（DSSAD）上位机 | Host tool for DSSAD per GB 44497-2024 |
 | [halos-safe](https://github.com/junyang0412/halos-safe) ⑂ | NVIDIA Halos SAFE：加速自动驾驶安全验证的安全评估框架 | NVIDIA Halos SAFE — safety evaluation framework that accelerates AV validation |
+| [halos-outside-in-safety](https://github.com/junyang0412/halos-outside-in-safety) ⑂ | NVIDIA Halos Outside-In Safety：用路侧 / 外部传感器扩展车端感知的安全蓝图 | NVIDIA Halos Outside-In Safety Blueprint — extends vehicle perception with external infrastructure sensors |
+| [halos-data-science](https://github.com/junyang0412/halos-data-science) ⑂ | NVIDIA Halos Data Science：把仿真与验证数据结合的统计分析工具 | NVIDIA Halos Data Science — statistical tools combining simulation and validation data |
 
 ### 4. SDV 平台软件 / SDV platform software
 
@@ -206,9 +208,9 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ## 关于分类 / About this index
 
-- 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 21 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
+- 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 23 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
 - 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 7 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 14 个二级子类，另加「其他 SDV 资源」）、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
-- This page is a hand-curated list of 50 original projects plus 21 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
+- This page is a hand-curated list of 50 original projects plus 23 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
 - 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
 - 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
 - To reclassify, edit the keyword tables in the script; the next workflow run rebuilds the index and the stats above.

@@ -68,7 +68,9 @@
   "automotive_force": {
     "ryxsim": "场景生成与传感器仿真",
     "Vecosim": "场景生成与传感器仿真",
-    "halos-safe": "测试验证与数据记录"
+    "halos-safe": "测试验证与数据记录",
+    "halos-outside-in-safety": "测试验证与数据记录",
+    "halos-data-science": "测试验证与数据记录"
   },
   "exclude_auto": [
     "FluidSystemComponents",
