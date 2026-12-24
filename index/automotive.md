@@ -1,19 +1,19 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1074 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-23
+> 收录 1079 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-24
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（387）
+## 仿真与 SIL/HIL 平台（389）
 
 | 子类（按《基于VECU的SIL开发综述》《HIL Farm》章节） | 数量 |
 | --- | --- |
-| 1.1 SIL 平台 | 104 |
+| 1.1 SIL 平台 | 106 |
 | 1.2 HIL 平台 | 28 |
 | 1.3 其他仿真与场景工具 | 255 |
 
-### 1.1 SIL 平台（104）
+### 1.1 SIL 平台（106）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -26,6 +26,7 @@
 | [aosp-app-framework-standardizatiion](https://github.com/junyang0412/aosp-app-framework-standardizatiion) ⑂ | AOSP App Framework Standardization |
 | [aosp_device_covesa_emulator](https://github.com/junyang0412/aosp_device_covesa_emulator) ⑂ | — |
 | [aosp_vhal_server_mock](https://github.com/junyang0412/aosp_vhal_server_mock) ⑂ | — |
+| [apksim](https://github.com/junyang0412/apksim) ⑂ | Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM. |
 | [artemis](https://github.com/junyang0412/artemis) ⑂ | ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captur… |
 | [avp64](https://github.com/junyang0412/avp64) ⑂ | An ARMv8 virtual platform based on QEMU and VCML |
 | [bao-hypervisor](https://github.com/junyang0412/bao-hypervisor) ⑂ | Bao, a Lightweight Static Partitioning Hypervisor |
@@ -54,6 +55,7 @@
 | [Level4-vECU](https://github.com/junyang0412/Level4-vECU) ⑂ | Virtual ECU with Renode |
 | [lib-coqoshv-smevent](https://github.com/junyang0412/lib-coqoshv-smevent) ⑂ | COQOS Hypervisor State Manager Event Library |
 | [m5threads](https://github.com/junyang0412/m5threads) ⑂ | Light weight threading library for gem5 syscall emulator (git mirror) |
+| [megler-w10m](https://github.com/junyang0412/megler-w10m) ⑂ | Megler: Android apps on Windows 10 Mobile / Desktop / Xbox - native ARM code, Google Play, Chromium WebView and drawing… |
 | [NOVA](https://github.com/junyang0412/NOVA) ⑂ | NOVA Microhypervisor |
 | [OBD-II-Emulator](https://github.com/junyang0412/OBD-II-Emulator) ⑂ | Linux ODB-II Emulator to interact with OBD2 Scanners via CAN |
 | [ocx](https://github.com/junyang0412/ocx) ⑂ | The OpenCpuX API |
@@ -415,7 +417,7 @@
 | [vtd_interface](https://github.com/junyang0412/vtd_interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |
 
-## 场景生成与传感器仿真（231）
+## 场景生成与传感器仿真（233）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -469,6 +471,7 @@
 | [DeepScenario](https://github.com/junyang0412/DeepScenario) ⑂ | DeepScenario: An Open Driving Scenario Dataset for Autonomous Driving System Testing |
 | [ditto-clients](https://github.com/junyang0412/ditto-clients) ⑂ | Eclipse Ditto™: Digital Twin framework - Client SDKs for Java and JavaScript |
 | [dora-benchmark](https://github.com/junyang0412/dora-benchmark) ⑂ | Benchmarking tool to evaluate dora-rs speed of communication witihin different scenarios  ⚡🚀💨🏃 |
+| [drawtonomy](https://github.com/junyang0412/drawtonomy) ⑂ | Whiteboard for Driving Scenarios🚗 |
 | [DReaM-Driver-Reaction-Model](https://github.com/junyang0412/DReaM-Driver-Reaction-Model) ⑂ | Find out more about DReaM at: https://driver-model.de: The Driver Reaction Model (DReaM) focuses on simulating "realist… |
 | [DriveSceneGen](https://github.com/junyang0412/DriveSceneGen) ⑂ | DriveSceneGen: Generating Diverse and Realistic Driving Scenarios from Scratch |
 | [dsc-toolkit](https://github.com/junyang0412/dsc-toolkit) ⑂ | A Python toolkit for working with DeepScenario data |
@@ -602,6 +605,7 @@
 | [SeeUnsafe](https://github.com/junyang0412/SeeUnsafe) ⑂ | Integrate language and vision for traffic accident identification, reasoning, and visual grounding |
 | [semantic-automotive-scenario-mining](https://github.com/junyang0412/semantic-automotive-scenario-mining) ⑂ | [IEEE IV 2026] Dataset and tools of the paper "Automotive Scenario Mining Using Semantic Graph Databases" |
 | [sensor-data-analyzer](https://github.com/junyang0412/sensor-data-analyzer) ⑂ | — |
+| [sensor_calib_tas](https://github.com/junyang0412/sensor_calib_tas) ⑂ | An Extrinsic Sensor Calibration Framework for Precise Probabilistic Joint Calibration of Camera, LiDAR, and Radar using… |
 | [SensorsCalibration](https://github.com/junyang0412/SensorsCalibration) ⑂ | OpenCalib: A Multi-sensor Calibration Toolbox for Autonomous Driving |
 | [sensorview](https://github.com/junyang0412/sensorview) ⑂ | Sensor data visualization tool. |
 | [SimDriver](https://github.com/junyang0412/SimDriver) ⑂ | A responsive driver model for traffic simulations to create exact and closed-loop microscopic traffic scenarios. |
@@ -1054,7 +1058,7 @@ _暂无_
 | [xcp-lite](https://github.com/junyang0412/xcp-lite) ⑂ | XCP for Rust |
 | [YALMIP](https://github.com/junyang0412/YALMIP) ⑂ | MATLAB toolbox for optimization modeling |
 
-## 感知与融合（142）
+## 感知与融合（143）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1119,6 +1123,7 @@ _暂无_
 | [Generalizable-BEV](https://github.com/junyang0412/Generalizable-BEV) ⑂ | — |
 | [GibsonEnv](https://github.com/junyang0412/GibsonEnv) ⑂ | Gibson Environments: Real-World Perception for Embodied Agents |
 | [glidar](https://github.com/junyang0412/glidar) ⑂ | GLIDAR: a simple OpenGL LIDAR simulator |
+| [GOLD-BEV](https://github.com/junyang0412/GOLD-BEV) ⑂ | — |
 | [inference_YOLO](https://github.com/junyang0412/inference_YOLO) ⑂ | High-performance Ultralytics YOLO inference in Rust with ONNX Runtime, GPU backends, CLI, and WebGPU/WASM. |
 | [interference_mitigation](https://github.com/junyang0412/interference_mitigation) ⑂ | Automotive Radar Interference Mitigation Using Adaptive Noise Canceller |
 | [ISP-pipeline-hdrplus](https://github.com/junyang0412/ISP-pipeline-hdrplus) ⑂ | Denoise,HDR,Isppipeline,Image-processing(图形处理),camera, Isp ,HDRplus |

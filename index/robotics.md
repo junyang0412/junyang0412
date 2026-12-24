@@ -1,17 +1,17 @@
 # 机器人相关仓库索引 / Robotics index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 317 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-23
+> 收录 319 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-24
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 1. 算法（187）
+## 1. 算法（188）
 
 | 子类（按《机器人应用综述》第 1 章） | 数量 |
 | --- | --- |
 | 1.1 嵌入式 LINUX 与实时系统 | 14 |
 | 1.2 中间件与 ROS 生态 | 108 |
-| 1.3 AI 与边缘基础设施 | 34 |
+| 1.3 AI 与边缘基础设施 | 35 |
 | 1.4 其他算法 | 31 |
 
 ### 1.1 嵌入式 LINUX 与实时系统（14）
@@ -146,11 +146,12 @@
 | [vulcanexus](https://github.com/junyang0412/vulcanexus) ⑂ | eProsima extended ROS 2 distribution |
 | [vxworks7-ros2-build](https://github.com/junyang0412/vxworks7-ros2-build) ⑂ | Build system to automate the build of VxWorks 7 and ROS2 |
 
-### 1.3 AI 与边缘基础设施（34）
+### 1.3 AI 与边缘基础设施（35）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [runai-samples](https://github.com/junyang0412/runai-samples) | — |
+| [alpamayo2-edge-robotics](https://github.com/junyang0412/alpamayo2-edge-robotics) ⑂ | NVIDIA Alpamayo 2 Edge for Robotics is a 2B-parameter reasoning vision-language-action model for spatial reasoning and… |
 | [aoce](https://github.com/junyang0412/aoce) ⑂ | android/window (GPU image processing)(multimedia) |
 | [autoresearch](https://github.com/junyang0412/autoresearch) ⑂ | AI agents running research on single-GPU nanochat training automatically |
 | [Bekker_Wong_GPU](https://github.com/junyang0412/Bekker_Wong_GPU) ⑂ | A preliminary CUDA implementation of Bekker-Wong Deformable Soil Model on Flat Terrain |
@@ -308,13 +309,13 @@ _暂无_
 | [skills-nvidia](https://github.com/junyang0412/skills-nvidia) ⑂ | Agent Skills for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotic… |
 | [timor-python](https://github.com/junyang0412/timor-python) ⑂ | The Toolbox for Industrial Modular Robotics (Timor) is a python library for model generation and simulation of modular… |
 
-## 4. 数据闭环（17）
+## 4. 数据闭环（18）
 
 | 子类（按《机器人应用综述》第 4 章） | 数量 |
 | --- | --- |
 | 4.1 仿真训练部署平台 | 6 |
 | 4.2 数据层（标注与展示） | 1 |
-| 4.3 数据资产 | 9 |
+| 4.3 数据资产 | 10 |
 | 4.4 模型生成工具与其他 | 1 |
 
 ### 4.1 仿真训练部署平台（6）
@@ -334,12 +335,13 @@ _暂无_
 | --- | --- |
 | [rerun](https://github.com/junyang0412/rerun) ⑂ | Visualize, query, and stream to train on multimodal robotics data. |
 
-### 4.3 数据资产（9）
+### 4.3 数据资产（10）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [a2d2_ros_preparer](https://github.com/junyang0412/a2d2_ros_preparer) ⑂ | Prepares the Audi Autonomous Driving Dataset (A2D2) for ROS |
 | [autonomy_datasets](https://github.com/junyang0412/autonomy_datasets) ⑂ | Unified ROS 2 Interface for automated driving datasets |
+| [bagzel](https://github.com/junyang0412/bagzel) ⑂ | Bagzel is a Bazel extension for efficient and reproducible construction of structured datasets from ROS 1 and ROS 2 bag… |
 | [img2bag](https://github.com/junyang0412/img2bag) ⑂ | Command-line utility for converting images to ROS2 bag files |
 | [IsaacCapture](https://github.com/junyang0412/IsaacCapture) ⑂ | Shared capture infrastructure for teleoperation and egocentric data. |
 | [kitti360_ros_player](https://github.com/junyang0412/kitti360_ros_player) ⑂ | ROS package to publish the KITTI-360 dataset. |

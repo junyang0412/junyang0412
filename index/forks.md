@@ -1,15 +1,15 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2568 个未进入汽车 / 机器人索引的公开仓库（其中 2555 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-23
+> 收录 2577 个未进入汽车 / 机器人索引的公开仓库（其中 2564 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-24
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 320 |
+| 车载生态、SDV 与 V2X | 324 |
 | 仿真、渲染与 3D | 297 |
-| AI、LLM 与智能体 | 256 |
+| AI、LLM 与智能体 | 259 |
 | 嵌入式、内核与虚拟化 | 131 |
 | 通信与网络 | 69 |
 | 云原生、数据与基础设施 | 84 |
@@ -17,9 +17,9 @@
 | 数学、算法与建模 | 29 |
 | 前端、应用与工具链 | 189 |
 | 教程、数据集与学习资料 | 92 |
-| 其他 / 未分类 | 806 |
+| 其他 / 未分类 | 808 |
 
-## 车载生态、SDV 与 V2X（320）
+## 车载生态、SDV 与 V2X（324）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -164,6 +164,8 @@
 - [GuidedWAM](https://github.com/junyang0412/GuidedWAM) ⑂ — GuidedWAM: Training-Free Energy Guidance for World Action Models in Autonomous Driving
 - [hack-the-car](https://github.com/junyang0412/hack-the-car) ⑂ — 👩‍💻 Hack an actual research vehicle 🚗💡
 - [hackchallenge-simulation](https://github.com/junyang0412/hackchallenge-simulation) ⑂ — Hack Challenge: Virtual Vehicle Application using telemetry data from Simulation
+- [halos-data-science](https://github.com/junyang0412/halos-data-science) ⑂ — NVIDIA Halos Data Science provides statistical tools that combine simulation and validation data to…
+- [halos-safe](https://github.com/junyang0412/halos-safe) ⑂ — NVIDIA Halos SAFE is a safety evaluation framework that accelerates autonomous vehicle validation w…
 - [HERMES](https://github.com/junyang0412/HERMES) ⑂ — HERMES: A Unified Self-Driving World Model for Simultaneous 3D Scene Understanding and Generation
 - [HighwayEnv](https://github.com/junyang0412/HighwayEnv) ⑂ — A minimalist environment for decision-making in autonomous driving
 - [Holistic-Electric-Powertrain-Component-Design](https://github.com/junyang0412/Holistic-Electric-Powertrain-Component-Design) ⑂ — Holistic Electric Powertrain Component Design for Battery Electric Vehicles in an early Development…
@@ -183,6 +185,7 @@
 - [lets-drive](https://github.com/junyang0412/lets-drive) ⑂ — Code repo for the LeTS-Drive algorithgm from our paper: "Closing the Planning-Learning Loop with Ap…
 - [LingoQA](https://github.com/junyang0412/LingoQA) ⑂ — [ECCV 2024] Official GitHub repository for the paper "LingoQA: Visual Question Answering for Autono…
 - [LMDrive](https://github.com/junyang0412/LMDrive) ⑂ — LMDrive: Closed-Loop End-to-End Driving with Large Language Models
+- [logistics-center-demo](https://github.com/junyang0412/logistics-center-demo) ⑂ — Simulating an autonomous driving application for  logistics center.
 - [M3CAD](https://github.com/junyang0412/M3CAD) ⑂ — Towards Generic Cooperative Autonomous Driving Benchmark
 - [MAD-World-Model-Code](https://github.com/junyang0412/MAD-World-Model-Code) ⑂ — Official implementation of MAD: Motion Appearance Decoupling for efficient Driving World Models.
 - [MagicDrive-V21](https://github.com/junyang0412/MagicDrive-V21) ⑂ — [ICCV 2025] Official implementation of the paper “MagicDrive-V2: High-Resolution Long Video Generat…
@@ -337,6 +340,7 @@
 - [WiLabV2Xsim](https://github.com/junyang0412/WiLabV2Xsim) ⑂ — V2X simulator
 - [WorldLens](https://github.com/junyang0412/WorldLens) ⑂ — [CVPR 2026 Oral] WorldLens: Full-Spectrum Evaluations of Driving World Models in Real World
 - [worldsplat](https://github.com/junyang0412/worldsplat) ⑂ — WorldSplat: Gaussian-Centric Feed-Forward 4D Scene Generation for Autonomous Driving
+- [x4val](https://github.com/junyang0412/x4val) ⑂ — X4Val is a statistical method for leveraging auxiliary validation evidence to reduce uncertainty in…
 - [x_multi_agent](https://github.com/junyang0412/x_multi_agent) ⑂ — Fork of x library for collaborative decentralized visual-inertial odometry
 - [XLD_code](https://github.com/junyang0412/XLD_code) ⑂ — XLD: A Cross-Lane Dataset for Benchmarking Novel Driving View Synthesis
 - [xrslam_c-](https://github.com/junyang0412/xrslam_c-) ⑂ — OpenXRLab Visual-inertial SLAM Toolbox and Benchmark
@@ -642,7 +646,7 @@
 - [ZeroEngine](https://github.com/junyang0412/ZeroEngine) ⑂ — Renderer based on DX12 from zero.
 - [zpc](https://github.com/junyang0412/zpc) ⑂ — zenus parallel computing library for zenus physics-based simulations
 
-## AI、LLM 与智能体（256）
+## AI、LLM 与智能体（259）
 
 - [ADSafetyPilot](https://github.com/junyang0412/ADSafetyPilot) ⑂ — AI-Powered AD Safety Engineering Copilot — FuSa + SOTIF + CyberSec + China Standards + DFM Data
 - [ag-ui](https://github.com/junyang0412/ag-ui) ⑂ — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
@@ -749,6 +753,7 @@
 - [freellmapi](https://github.com/junyang0412/freellmapi) ⑂ — OpenAI-compatible proxy that stacks the free tiers of 16 LLM providers (~1.7B tokens/month) behind…
 - [GeoNeMo](https://github.com/junyang0412/GeoNeMo) ⑂ — The GeoNeMo Toolkit turns general-purpose AI agents into Geospatial Agents. It gives them the skill…
 - [GeoRobust](https://github.com/junyang0412/GeoRobust) ⑂ — Towards Verifying the Geometric Robustness of Large-scale Neural Networks - AAAI 2023
+- [Girru](https://github.com/junyang0412/Girru) ⑂ — Open-source AI Bot — run local or remote LLMs with privacy-first design and zero setup required.
 - [goose](https://github.com/junyang0412/goose) ⑂ — an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and…
 - [graphify](https://github.com/junyang0412/graphify) ⑂ — AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and more). Turn any fo…
 - [grok-build](https://github.com/junyang0412/grok-build) ⑂ — SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.
@@ -811,6 +816,7 @@
 - [mistral-vibe](https://github.com/junyang0412/mistral-vibe) ⑂ — Minimal CLI coding agent by Mistral
 - [mlperf-automations](https://github.com/junyang0412/mlperf-automations) ⑂ — This repository contains automation scripts designed to run MLPerf Inference benchmarks. Originally…
 - [momaland](https://github.com/junyang0412/momaland) ⑂ — Benchmarks for Multi-Objective Multi-Agent Decision Making
+- [movo](https://github.com/junyang0412/movo) ⑂ — Turn DeepSeek Harness into a self-hosted enterprise Agent platform with knowledge, deep research, c…
 - [multica](https://github.com/junyang0412/multica) ⑂ — The open-source managed agents platform. Turn coding agents into real teammates — assign tasks, tra…
 - [N-Tester](https://github.com/junyang0412/N-Tester) ⑂ — N-Tester1.0架构升级版，UI升级版本，全新架构升级，基于Fastapi+vue3的高性能测试平台，企业级RBAC权限管理系统，接口自动化，UI自动化，性能测试，用例评审，AI生成，skil…
 - [nanoGPT](https://github.com/junyang0412/nanoGPT) ⑂ — The simplest, fastest repository for training/finetuning medium-sized GPTs.
@@ -825,6 +831,7 @@
 - [oh-my-pi](https://github.com/junyang0412/oh-my-pi) ⑂ — ⌥  AI Coding agent for the terminal — hash-anchored edits, optimized tool harness, LSP, Python, bro…
 - [olmocr](https://github.com/junyang0412/olmocr) ⑂ — Toolkit for linearizing PDFs for LLM datasets/training
 - [omlx](https://github.com/junyang0412/omlx) ⑂ — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the ma…
+- [ontobricks](https://github.com/junyang0412/ontobricks) ⑂ — Build, adjust and evolve your contexts — the Context Forge for Databricks data — using open standar…
 - [open-knowledge](https://github.com/junyang0412/open-knowledge) ⑂ — Beautiful, AI-native markdown editor and LLM Wiki
 - [OpenABLext](https://github.com/junyang0412/OpenABLext) ⑂ — An extension to OpenABL, a framework to generate high- performance code for agent-based simulations
 - [openai-cookbook](https://github.com/junyang0412/openai-cookbook) ⑂ — Examples and guides for using the OpenAI API
@@ -1811,7 +1818,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（806）
+## 其他 / 未分类（808）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -2198,6 +2205,7 @@
 - [Lab-Project-FreeRTOS-POSIX](https://github.com/junyang0412/Lab-Project-FreeRTOS-POSIX) ⑂ — This repository contains FreeRTOS+POSIX source code, which could be consumed as a submodule.
 - [labview-cyclonedx-sbom](https://github.com/junyang0412/labview-cyclonedx-sbom) ⑂ — VI Package for producing SBOMs for LabVIEW Code
 - [LabVIEW-Multiwork-Thread-Example](https://github.com/junyang0412/LabVIEW-Multiwork-Thread-Example) ⑂ — 启动多线程Worker的范例
+- [Lagrange](https://github.com/junyang0412/Lagrange) ⑂ — —
 - [LateralRollStabilityMPC](https://github.com/junyang0412/LateralRollStabilityMPC) ⑂ — —
 - [LAUFEN](https://github.com/junyang0412/LAUFEN) ⑂ — LAUFEN is an engine for automating the computation of security artifacts from safety artifacts.
 - [laya](https://github.com/junyang0412/laya) ⑂ — —
@@ -2485,6 +2493,7 @@
 - [software-orchestration](https://github.com/junyang0412/software-orchestration) ⑂ — —
 - [software-update](https://github.com/junyang0412/software-update) ⑂ — software-update
 - [SpaceDrive](https://github.com/junyang0412/SpaceDrive) ⑂ — —
+- [spacemit-ep](https://github.com/junyang0412/spacemit-ep) ⑂ — —
 - [SparseDriveV2](https://github.com/junyang0412/SparseDriveV2) ⑂ — —
 - [SpatialClaw](https://github.com/junyang0412/SpatialClaw) ⑂ — SpatialClaw: Rethinking Action Interface for Agentic Spatial Reasoning
 - [speeduino](https://github.com/junyang0412/speeduino) ⑂ — Speeduino - Arduino based engine management
