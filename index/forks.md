@@ -1,13 +1,13 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2577 个未进入汽车 / 机器人索引的公开仓库（其中 2564 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-24
+> 收录 2576 个未进入汽车 / 机器人索引的公开仓库（其中 2563 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-24
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 324 |
+| 车载生态、SDV 与 V2X | 323 |
 | 仿真、渲染与 3D | 297 |
 | AI、LLM 与智能体 | 259 |
 | 嵌入式、内核与虚拟化 | 131 |
@@ -19,7 +19,7 @@
 | 教程、数据集与学习资料 | 92 |
 | 其他 / 未分类 | 808 |
 
-## 车载生态、SDV 与 V2X（324）
+## 车载生态、SDV 与 V2X（323）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -165,7 +165,6 @@
 - [hack-the-car](https://github.com/junyang0412/hack-the-car) ⑂ — 👩‍💻 Hack an actual research vehicle 🚗💡
 - [hackchallenge-simulation](https://github.com/junyang0412/hackchallenge-simulation) ⑂ — Hack Challenge: Virtual Vehicle Application using telemetry data from Simulation
 - [halos-data-science](https://github.com/junyang0412/halos-data-science) ⑂ — NVIDIA Halos Data Science provides statistical tools that combine simulation and validation data to…
-- [halos-safe](https://github.com/junyang0412/halos-safe) ⑂ — NVIDIA Halos SAFE is a safety evaluation framework that accelerates autonomous vehicle validation w…
 - [HERMES](https://github.com/junyang0412/HERMES) ⑂ — HERMES: A Unified Self-Driving World Model for Simultaneous 3D Scene Understanding and Generation
 - [HighwayEnv](https://github.com/junyang0412/HighwayEnv) ⑂ — A minimalist environment for decision-making in autonomous driving
 - [Holistic-Electric-Powertrain-Component-Design](https://github.com/junyang0412/Holistic-Electric-Powertrain-Component-Design) ⑂ — Holistic Electric Powertrain Component Design for Battery Electric Vehicles in an early Development…

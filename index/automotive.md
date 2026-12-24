@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1079 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-24
+> 收录 1080 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-24
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -655,7 +655,7 @@
 | [xodr2nxgpd](https://github.com/junyang0412/xodr2nxgpd) ⑂ | A converter from OpenDRIVE to NetworkX and GeoPandas |
 | [xweather-agent-skills](https://github.com/junyang0412/xweather-agent-skills) ⑂ | Agent skills for the Xweather developer platform when working with Xweather services. |
 
-## 测试验证与数据记录（14）
+## 测试验证与数据记录（15）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -667,6 +667,7 @@
 | [Fast-DDS-statistics-backend](https://github.com/junyang0412/Fast-DDS-statistics-backend) ⑂ | eProsima Fast DDS Statistics Backend is a C++ library that provides collection and procession the statistics measuremen… |
 | [FC-Planner](https://github.com/junyang0412/FC-Planner) ⑂ | An Efficient Gloabl Planner for Aerial Coverage (ICRA 2024 Best UAV Paper Award Finalist) |
 | [FrequencyResponseAutomation](https://github.com/junyang0412/FrequencyResponseAutomation) ⑂ | Minimal example on how to use the TAM API to automate the frequency response measurement |
+| [halos-safe](https://github.com/junyang0412/halos-safe) ⑂ | NVIDIA Halos SAFE is a safety evaluation framework that accelerates autonomous vehicle validation with simulation-based… |
 | [mdflib](https://github.com/junyang0412/mdflib) ⑂ | Implementation of the ASAM MDF data file. |
 | [OpenXCP](https://github.com/junyang0412/OpenXCP) ⑂ | An open source XCP based measurement and calibration system for automotive ECUs |
 | [oss-fuzz](https://github.com/junyang0412/oss-fuzz) ⑂ | OSS-Fuzz - continuous fuzzing for open source software. |
