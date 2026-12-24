@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1080 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-24
+> 收录 1081 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-24
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -417,7 +417,7 @@
 | [vtd_interface](https://github.com/junyang0412/vtd_interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |
 
-## 场景生成与传感器仿真（233）
+## 场景生成与传感器仿真（232）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -493,7 +493,6 @@
 | [GenVal](https://github.com/junyang0412/GenVal) ⑂ | Reliability in Semantic Segmentation: Can We Use Synthetic Data? (ECCV 2024) |
 | [geoscenarioserver](https://github.com/junyang0412/geoscenarioserver) ⑂ | — |
 | [GNN4Traffic](https://github.com/junyang0412/GNN4Traffic) ⑂ | This is the repository for the collection of Graph Neural Network for Traffic Forecasting. |
-| [halos-outside-in-safety](https://github.com/junyang0412/halos-outside-in-safety) ⑂ | NVIDIA Halos Outside-In Safety Blueprint extends robot perception beyond on-board sensors by using external infrastruct… |
 | [HdmapEngine](https://github.com/junyang0412/HdmapEngine) ⑂ | apollo Opendrive 高精地图解析引擎 |
 | [HDR-ISP](https://github.com/junyang0412/HDR-ISP) ⑂ | A ISP Pipeline For  HDR CMOS Image Sensor |
 | [ile-de-france](https://github.com/junyang0412/ile-de-france) ⑂ | An open synthetic population of Île-de-France for agent-based transport simulation |
@@ -655,7 +654,7 @@
 | [xodr2nxgpd](https://github.com/junyang0412/xodr2nxgpd) ⑂ | A converter from OpenDRIVE to NetworkX and GeoPandas |
 | [xweather-agent-skills](https://github.com/junyang0412/xweather-agent-skills) ⑂ | Agent skills for the Xweather developer platform when working with Xweather services. |
 
-## 测试验证与数据记录（15）
+## 测试验证与数据记录（17）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -667,6 +666,8 @@
 | [Fast-DDS-statistics-backend](https://github.com/junyang0412/Fast-DDS-statistics-backend) ⑂ | eProsima Fast DDS Statistics Backend is a C++ library that provides collection and procession the statistics measuremen… |
 | [FC-Planner](https://github.com/junyang0412/FC-Planner) ⑂ | An Efficient Gloabl Planner for Aerial Coverage (ICRA 2024 Best UAV Paper Award Finalist) |
 | [FrequencyResponseAutomation](https://github.com/junyang0412/FrequencyResponseAutomation) ⑂ | Minimal example on how to use the TAM API to automate the frequency response measurement |
+| [halos-data-science](https://github.com/junyang0412/halos-data-science) ⑂ | NVIDIA Halos Data Science provides statistical tools that combine simulation and validation data to reduce uncertainty… |
+| [halos-outside-in-safety](https://github.com/junyang0412/halos-outside-in-safety) ⑂ | NVIDIA Halos Outside-In Safety Blueprint extends robot perception beyond on-board sensors by using external infrastruct… |
 | [halos-safe](https://github.com/junyang0412/halos-safe) ⑂ | NVIDIA Halos SAFE is a safety evaluation framework that accelerates autonomous vehicle validation with simulation-based… |
 | [mdflib](https://github.com/junyang0412/mdflib) ⑂ | Implementation of the ASAM MDF data file. |
 | [OpenXCP](https://github.com/junyang0412/OpenXCP) ⑂ | An open source XCP based measurement and calibration system for automotive ECUs |
