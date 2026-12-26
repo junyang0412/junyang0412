@@ -1,19 +1,19 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1081 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-24
+> 收录 1094 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-26
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（389）
+## 仿真与 SIL/HIL 平台（373）
 
 | 子类（按《基于VECU的SIL开发综述》《HIL Farm》章节） | 数量 |
 | --- | --- |
-| 1.1 SIL 平台 | 106 |
+| 1.1 SIL 平台 | 89 |
 | 1.2 HIL 平台 | 28 |
-| 1.3 其他仿真与场景工具 | 255 |
+| 1.3 其他仿真与场景工具 | 256 |
 
-### 1.1 SIL 平台（106）
+### 1.1 SIL 平台（89）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -21,15 +21,12 @@
 | [openxilenv](https://github.com/junyang0412/openxilenv) | Eclipse OpenXilEnv repository |
 | [sil-backend](https://github.com/junyang0412/sil-backend) | SIL cloud simulation backend (FastAPI + PostgreSQL + MinIO) |
 | [veos-cosim-client](https://github.com/junyang0412/veos-cosim-client) | Implementation of a shared library used to create co-simulation clients for dSPACE VEOS |
-| [a653rs](https://github.com/junyang0412/a653rs) ⑂ | Arinc653 abstraction library for hypervisor independent partition programming |
-| [acrn-hypervisor](https://github.com/junyang0412/acrn-hypervisor) ⑂ | Project ACRN hypervisor |
 | [aosp-app-framework-standardizatiion](https://github.com/junyang0412/aosp-app-framework-standardizatiion) ⑂ | AOSP App Framework Standardization |
 | [aosp_device_covesa_emulator](https://github.com/junyang0412/aosp_device_covesa_emulator) ⑂ | — |
 | [aosp_vhal_server_mock](https://github.com/junyang0412/aosp_vhal_server_mock) ⑂ | — |
 | [apksim](https://github.com/junyang0412/apksim) ⑂ | Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM. |
 | [artemis](https://github.com/junyang0412/artemis) ⑂ | ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captur… |
 | [avp64](https://github.com/junyang0412/avp64) ⑂ | An ARMv8 virtual platform based on QEMU and VCML |
-| [bao-hypervisor](https://github.com/junyang0412/bao-hypervisor) ⑂ | Bao, a Lightweight Static Partitioning Hypervisor |
 | [barebox](https://github.com/junyang0412/barebox) ⑂ | The barebox bootloader - Official Github Mirror |
 | [Bochs](https://github.com/junyang0412/Bochs) ⑂ | Bochs - Cross Platform x86 Emulator Project |
 | [c1t2x-emulator](https://github.com/junyang0412/c1t2x-emulator) ⑂ | Repository for code related to the CARMA 1tenth's V2X (C1T2X) radio, which emulates the operation of a full-scale V2X r… |
@@ -43,20 +40,12 @@
 | [DBT-RISE-RISCV](https://github.com/junyang0412/DBT-RISE-RISCV) ⑂ | An instruction set simulator based on DBT-RISE implementing the RISC-V ISA |
 | [docker-android](https://github.com/junyang0412/docker-android) ⑂ | Android in docker solution with noVNC supported and video recording |
 | [GUI-VP_Kit](https://github.com/junyang0412/GUI-VP_Kit) ⑂ | Quick-to-create and easy-to-use platform for experimentation with Linux on the open-source SystemC RISC-V based virtual… |
-| [gunyah-c-runtime](https://github.com/junyang0412/gunyah-c-runtime) ⑂ | A small C runtime for bare-metal VMs on the Gunyah Hypervisor. |
-| [gunyah-hypervisor](https://github.com/junyang0412/gunyah-hypervisor) ⑂ | Gunyah is a Type-1 hypervisor designed for strong security, performance and modularity. |
-| [gunyah-resource-manager](https://github.com/junyang0412/gunyah-resource-manager) ⑂ | A Root VM supporting virtualization with the Gunyah Hypervisor. |
+| [GVM-qemu](https://github.com/junyang0412/GVM-qemu) ⑂ | — |
 | [gvsoc](https://github.com/junyang0412/gvsoc) ⑂ | — |
-| [hexagon-hypervisor](https://github.com/junyang0412/hexagon-hypervisor) ⑂ | Hexagon Hypervisor (AKA h2) is a light weight OS / Hypervisor for the Qualcomm Hexagon processor family |
-| [hvisor](https://github.com/junyang0412/hvisor) ⑂ | minimal type-1 Rust Hypervisor for edge devices |
-| [jailhouse](https://github.com/junyang0412/jailhouse) ⑂ | Linux-based partitioning hypervisor |
 | [kvaser-remotivebus-plugin](https://github.com/junyang0412/kvaser-remotivebus-plugin) ⑂ | Remotivebus plugin for Kvaser hydra devices |
-| [l4_virtio-net-switch](https://github.com/junyang0412/l4_virtio-net-switch) ⑂ | Virtual network switch for multiple VIRTIO network devices. |
 | [Level4-vECU](https://github.com/junyang0412/Level4-vECU) ⑂ | Virtual ECU with Renode |
-| [lib-coqoshv-smevent](https://github.com/junyang0412/lib-coqoshv-smevent) ⑂ | COQOS Hypervisor State Manager Event Library |
 | [m5threads](https://github.com/junyang0412/m5threads) ⑂ | Light weight threading library for gem5 syscall emulator (git mirror) |
 | [megler-w10m](https://github.com/junyang0412/megler-w10m) ⑂ | Megler: Android apps on Windows 10 Mobile / Desktop / Xbox - native ARM code, Google Play, Chromium WebView and drawing… |
-| [NOVA](https://github.com/junyang0412/NOVA) ⑂ | NOVA Microhypervisor |
 | [OBD-II-Emulator](https://github.com/junyang0412/OBD-II-Emulator) ⑂ | Linux ODB-II Emulator to interact with OBD2 Scanners via CAN |
 | [ocx](https://github.com/junyang0412/ocx) ⑂ | The OpenCpuX API |
 | [ocx-qemu-arm](https://github.com/junyang0412/ocx-qemu-arm) ⑂ | OpenCpuX wrapper for a Unicorn/QEMU ARM core ISS |
@@ -68,14 +57,12 @@
 | [qbox](https://github.com/junyang0412/qbox) ⑂ | Qbox |
 | [qbox2](https://github.com/junyang0412/qbox2) ⑂ | NVDLA modifications for GreenSocs qbox (https://git.greensocs.com/qemu/qbox) |
 | [qemu](https://github.com/junyang0412/qemu) ⑂ | qemu versatilepb and virt AUTOSAR demo |
-| [qemu-gzvm](https://github.com/junyang0412/qemu-gzvm) ⑂ | MediaTek GenieZone Hypervisor for QEMU |
 | [qemu-qmp-machines](https://github.com/junyang0412/qemu-qmp-machines) ⑂ | Testing QAPI/QMP build of QEMU machine. |
 | [qemu-tricore-patches](https://github.com/junyang0412/qemu-tricore-patches) ⑂ | This is a fork of the official QEMU repository with Infineon TriCore specific improvements |
 | [qemu-wearables](https://github.com/junyang0412/qemu-wearables) ⑂ | A QEMU fork hosting patches to support emulation of Meta Wearables devices. |
 | [qemu1](https://github.com/junyang0412/qemu1) ⑂ | Official QEMU mirror. Please see https://www.qemu.org/contribute/ for how to submit changes to QEMU. Pull Requests are… |
 | [qemu_edu_driver](https://github.com/junyang0412/qemu_edu_driver) ⑂ | — |
 | [rauc](https://github.com/junyang0412/rauc) ⑂ | Safe and secure software updates for embedded Linux |
-| [remote-virtio-gpu](https://github.com/junyang0412/remote-virtio-gpu) ⑂ | A UnifiedHMI project to provide a client-server based rendering engine. |
 | [remotive-broker-android-client-protos](https://github.com/junyang0412/remotive-broker-android-client-protos) ⑂ | — |
 | [remotivelabs-android-emulator](https://github.com/junyang0412/remotivelabs-android-emulator) ⑂ | Android AAOS Emulator integration, VHAL GNSS and SENSORS |
 | [remotivelabs-android-vhal](https://github.com/junyang0412/remotivelabs-android-vhal) ⑂ | Android AAOS VHAL integration |
@@ -87,8 +74,6 @@
 | [renode](https://github.com/junyang0412/renode) ⑂ | Renode - Antmicro's open source simulation and virtual development framework for complex embedded systems |
 | [renode-infrastructure](https://github.com/junyang0412/renode-infrastructure) ⑂ | — |
 | [riscv-isa-sim](https://github.com/junyang0412/riscv-isa-sim) ⑂ | Spike, a RISC-V ISA Simulator |
-| [rtshyper](https://github.com/junyang0412/rtshyper) ⑂ | An embedded hypervisor for mixed-critical system based on Rust |
-| [safeg-auto](https://github.com/junyang0412/safeg-auto) ⑂ | Hypervisor for Automotive Control Systems |
 | [sdv-ota-platform](https://github.com/junyang0412/sdv-ota-platform) ⑂ | Cloud-Based Automotive OTA Framework with Virtual ECU Simulation on Linux |
 | [sil-kit](https://github.com/junyang0412/sil-kit) ⑂ | Vector SIL Kit – Open-Source Library for Connecting Software-in-the-Loop Environments |
 | [sil-kit-adapters-common](https://github.com/junyang0412/sil-kit-adapters-common) ⑂ | — |
@@ -114,12 +99,10 @@
 | [vcml-nvdla](https://github.com/junyang0412/vcml-nvdla) ⑂ | VCML integration of Nvidia's NVDLA SystemC model |
 | [vcml-silkit](https://github.com/junyang0412/vcml-silkit) ⑂ | An integration of VCML and Vector SIL Kit |
 | [VDA-SiL-Standard](https://github.com/junyang0412/VDA-SiL-Standard) ⑂ | — |
-| [vdds](https://github.com/junyang0412/vdds) ⑂ | VDDS - The Virtio Ring Buffer & Shared Memory based DDS |
 | [vendor_openvela_boards_sil](https://github.com/junyang0412/vendor_openvela_boards_sil) ⑂ | — |
 | [viper](https://github.com/junyang0412/viper) ⑂ | An Eclipse 4 RCP based GUI to interact with SystemC simulators |
 | [VPSim](https://github.com/junyang0412/VPSim) ⑂ | VPSim is a digital architecture design environment used to speed up design space exploration (DSE) through simulation a… |
 | [vsp](https://github.com/junyang0412/vsp) ⑂ | VCML Session C++ API |
-| [xen](https://github.com/junyang0412/xen) ⑂ | Xen Hypervisor |
 | [xverse-blueprints](https://github.com/junyang0412/xverse-blueprints) ⑂ | — |
 | [xverse-platform](https://github.com/junyang0412/xverse-platform) ⑂ | — |
 | [xverse-studio](https://github.com/junyang0412/xverse-studio) ⑂ | User friendly tool to operate X-verse |
@@ -157,7 +140,7 @@
 | [Virtual-HIL-Framework](https://github.com/junyang0412/Virtual-HIL-Framework) ⑂ | A Virtual Hardware-in-the-Loop (HIL) testing framework demonstrating automotive ECU testing with Robot Framework, UV, a… |
 | [xyce-typhoon-hil-interface](https://github.com/junyang0412/xyce-typhoon-hil-interface) ⑂ | — |
 
-### 1.3 其他仿真与场景工具（255）
+### 1.3 其他仿真与场景工具（256）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -355,6 +338,7 @@
 | [reinforcement-learning-sumo](https://github.com/junyang0412/reinforcement-learning-sumo) ⑂ | Reinforcement Learning + traffic microsimulation (via SUMO). Uses Ray RLLIB and forces SUMO into the OpenAI Gym Framewo… |
 | [rise-carla-runner](https://github.com/junyang0412/rise-carla-runner) ⑂ | Carla runner for parametrized scenario generation from recorded real-world scenes |
 | [RoboFlywheel-Sim](https://github.com/junyang0412/RoboFlywheel-Sim) ⑂ | — |
+| [roboracer_sim](https://github.com/junyang0412/roboracer_sim) ⑂ | — |
 | [ros-bridge](https://github.com/junyang0412/ros-bridge) ⑂ | ROS bridge for CARLA Simulator |
 | [ros-carla-msgs](https://github.com/junyang0412/ros-carla-msgs) ⑂ | Official ROS messages for CARLA |
 | [sa-traffic-sim](https://github.com/junyang0412/sa-traffic-sim) ⑂ | Code to accompany A Global Sensitivity Analysis of Traffic Microsimulation Input Parameters on Performance Metrics |
@@ -654,7 +638,7 @@
 | [xodr2nxgpd](https://github.com/junyang0412/xodr2nxgpd) ⑂ | A converter from OpenDRIVE to NetworkX and GeoPandas |
 | [xweather-agent-skills](https://github.com/junyang0412/xweather-agent-skills) ⑂ | Agent skills for the Xweather developer platform when working with Xweather services. |
 
-## 测试验证与数据记录（17）
+## 测试验证与数据记录（18）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -670,13 +654,14 @@
 | [halos-outside-in-safety](https://github.com/junyang0412/halos-outside-in-safety) ⑂ | NVIDIA Halos Outside-In Safety Blueprint extends robot perception beyond on-board sensors by using external infrastruct… |
 | [halos-safe](https://github.com/junyang0412/halos-safe) ⑂ | NVIDIA Halos SAFE is a safety evaluation framework that accelerates autonomous vehicle validation with simulation-based… |
 | [mdflib](https://github.com/junyang0412/mdflib) ⑂ | Implementation of the ASAM MDF data file. |
+| [MimicNow](https://github.com/junyang0412/MimicNow) ⑂ | MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula |
 | [OpenXCP](https://github.com/junyang0412/OpenXCP) ⑂ | An open source XCP based measurement and calibration system for automotive ECUs |
 | [oss-fuzz](https://github.com/junyang0412/oss-fuzz) ⑂ | OSS-Fuzz - continuous fuzzing for open source software. |
 | [PyTorchALFI](https://github.com/junyang0412/PyTorchALFI) ⑂ | Application Level Fault Injection for Pytorch |
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（198）
+## SDV平台软件（225）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
@@ -694,7 +679,8 @@
 | 4.12 XaC · 一切都是代码 | 1 |
 | 4.13 自动测试软件 | 0 |
 | 4.14 MBSE 与建模 | 2 |
-| 4.15 其他 SDV 资源 | 17 |
+| 4.15 车规 Hypervisor 与虚拟化 | 27 |
+| 4.16 其他 SDV 资源 | 17 |
 
 ### 4.1 中间件 · 应用层接口（3）
 
@@ -945,7 +931,39 @@ _暂无_
 | [ascet](https://github.com/junyang0412/ascet) | ASCET-DEVELOPER Community Discussions |
 | [ascet-workflows-demo](https://github.com/junyang0412/ascet-workflows-demo) | Demonstration of how to use ASCET-DEVELOPER in a CI/CD pipeline. |
 
-### 4.15 其他 SDV 资源（17）
+### 4.15 车规 Hypervisor 与虚拟化（27）
+
+| 仓库 / Repo | 说明 |
+| --- | --- |
+| [a653rs](https://github.com/junyang0412/a653rs) ⑂ | Arinc653 abstraction library for hypervisor independent partition programming |
+| [acrn-hypervisor](https://github.com/junyang0412/acrn-hypervisor) ⑂ | Project ACRN hypervisor |
+| [bao-hypervisor](https://github.com/junyang0412/bao-hypervisor) ⑂ | Bao, a Lightweight Static Partitioning Hypervisor |
+| [fiasco](https://github.com/junyang0412/fiasco) ⑂ | The development version of the Fiasco.OC microkernel |
+| [gunyah-c-runtime](https://github.com/junyang0412/gunyah-c-runtime) ⑂ | A small C runtime for bare-metal VMs on the Gunyah Hypervisor. |
+| [gunyah-hypervisor](https://github.com/junyang0412/gunyah-hypervisor) ⑂ | Gunyah is a Type-1 hypervisor designed for strong security, performance and modularity. |
+| [gunyah-resource-manager](https://github.com/junyang0412/gunyah-resource-manager) ⑂ | A Root VM supporting virtualization with the Gunyah Hypervisor. |
+| [hexagon-hypervisor](https://github.com/junyang0412/hexagon-hypervisor) ⑂ | Hexagon Hypervisor (AKA h2) is a light weight OS / Hypervisor for the Qualcomm Hexagon processor family |
+| [hvisor](https://github.com/junyang0412/hvisor) ⑂ | minimal type-1 Rust Hypervisor for edge devices |
+| [jailhouse](https://github.com/junyang0412/jailhouse) ⑂ | Linux-based partitioning hypervisor |
+| [l4_virtio-net-switch](https://github.com/junyang0412/l4_virtio-net-switch) ⑂ | Virtual network switch for multiple VIRTIO network devices. |
+| [lib-coqoshv-smevent](https://github.com/junyang0412/lib-coqoshv-smevent) ⑂ | COQOS Hypervisor State Manager Event Library |
+| [lionsos](https://github.com/junyang0412/lionsos) ⑂ | A secure, fast, and adaptable OS based on the seL4 microkernel |
+| [M3](https://github.com/junyang0412/M3) ⑂ | Microkernel-based system for heterogeneous manycores |
+| [microkit](https://github.com/junyang0412/microkit) ⑂ | Microkit - A simple operating system framework for the seL4 microkernel |
+| [NOVA](https://github.com/junyang0412/NOVA) ⑂ | NOVA Microhypervisor |
+| [phoenix-rtos-kernel](https://github.com/junyang0412/phoenix-rtos-kernel) ⑂ | Phoenix-RTOS microkernel repository |
+| [qemu-gzvm](https://github.com/junyang0412/qemu-gzvm) ⑂ | MediaTek GenieZone Hypervisor for QEMU |
+| [remote-virtio-gpu](https://github.com/junyang0412/remote-virtio-gpu) ⑂ | A UnifiedHMI project to provide a client-server based rendering engine. |
+| [rtshyper](https://github.com/junyang0412/rtshyper) ⑂ | An embedded hypervisor for mixed-critical system based on Rust |
+| [rust-sel4](https://github.com/junyang0412/rust-sel4) ⑂ | Rust support for seL4 userspace |
+| [safeg-auto](https://github.com/junyang0412/safeg-auto) ⑂ | Hypervisor for Automotive Control Systems |
+| [sddf](https://github.com/junyang0412/sddf) ⑂ | A collection of interfaces, libraries and tools for writing device drivers for seL4 that allow accessing devices secure… |
+| [seL4](https://github.com/junyang0412/seL4) ⑂ | The seL4 microkernel |
+| [seL4-nix-utils](https://github.com/junyang0412/seL4-nix-utils) ⑂ | Nix tooling for the seL4 microkernel & ecosystem |
+| [vdds](https://github.com/junyang0412/vdds) ⑂ | VDDS - The Virtio Ring Buffer & Shared Memory based DDS |
+| [xen](https://github.com/junyang0412/xen) ⑂ | Xen Hypervisor |
+
+### 4.16 其他 SDV 资源（17）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -967,7 +985,7 @@ _暂无_
 | [TSNsched](https://github.com/junyang0412/TSNsched) ⑂ | Automated Schedule Generation for Time-Sensitive Networks (TSN). |
 | [XCPlite](https://github.com/junyang0412/XCPlite) ⑂ | Simple implementation of the ASAM XCP on Ethernet (UDP) protocol |
 
-## 标准与工具链（88）
+## 标准与工具链（89）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1004,6 +1022,7 @@ _暂无_
 | [FMIKit-Simulink](https://github.com/junyang0412/FMIKit-Simulink) ⑂ | Import and export Functional Mock-up Units with Simulink |
 | [GPTireUKF](https://github.com/junyang0412/GPTireUKF) ⑂ | Multidirectional Gaussian-Process Tire Models for Kalman Filtering in Vehicle Dynamics State Estimation |
 | [IDEAS](https://github.com/junyang0412/IDEAS) ⑂ | Modelica library allowing simultaneous transient simulation of thermal and electrical systems at both building and feed… |
+| [inc_ecu_model](https://github.com/junyang0412/inc_ecu_model) ⑂ | Repository for an ECU model |
 | [InteractiveSimulation](https://github.com/junyang0412/InteractiveSimulation) ⑂ | Modelica library for interactive simulation |
 | [ipg-poc2](https://github.com/junyang0412/ipg-poc2) ⑂ | POC2 CM project |
 | [iso14229](https://github.com/junyang0412/iso14229) ⑂ | ISO 14229 (UDS) server and client for embedded systems |

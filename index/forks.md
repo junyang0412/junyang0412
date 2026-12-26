@@ -1,25 +1,25 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2575 个未进入汽车 / 机器人索引的公开仓库（其中 2562 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-24
+> 收录 2567 个未进入汽车 / 机器人索引的公开仓库（其中 2554 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-26
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 322 |
+| 车载生态、SDV 与 V2X | 323 |
 | 仿真、渲染与 3D | 297 |
 | AI、LLM 与智能体 | 259 |
-| 嵌入式、内核与虚拟化 | 131 |
+| 嵌入式、内核与虚拟化 | 123 |
 | 通信与网络 | 69 |
 | 云原生、数据与基础设施 | 84 |
-| 编程语言与基础库 | 295 |
+| 编程语言与基础库 | 294 |
 | 数学、算法与建模 | 29 |
 | 前端、应用与工具链 | 189 |
 | 教程、数据集与学习资料 | 92 |
 | 其他 / 未分类 | 808 |
 
-## 车载生态、SDV 与 V2X（322）
+## 车载生态、SDV 与 V2X（323）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -269,6 +269,7 @@
 - [SanDRA](https://github.com/junyang0412/SanDRA) ⑂ — Safe LLM-Based Decision Making for Automated Vehicles Using Reachability Analysis
 - [service-to-signal](https://github.com/junyang0412/service-to-signal) ⑂ — The service-to-signal blueprint is an example to showcase how to use the Eclipse uProtocol (https:/…
 - [SimGen](https://github.com/junyang0412/SimGen) ⑂ — Simulator-conditioned Driving Scene Generation
+- [simlingo](https://github.com/junyang0412/simlingo) ⑂ — [CVPR 2025, Spotlight] SimLingo (CarLLava): Vision-Only Closed-Loop Autonomous Driving with Languag…
 - [Simple-Vehicle-Road-Noise-Simulator](https://github.com/junyang0412/Simple-Vehicle-Road-Noise-Simulator) ⑂ — A simple but realistic simulator of vehicle air noise and road noise on flat road with the consider…
 - [Simscape-Hybrid-Electric-Vehicle-Model](https://github.com/junyang0412/Simscape-Hybrid-Electric-Vehicle-Model) ⑂ — A Power-Split Hybrid Electric Vehicle (HEV) model in Simscape
 - [sledge](https://github.com/junyang0412/sledge) ⑂ — SLEDGE: Synthesizing Simulation Environments for Driving Agents with Generative Models
@@ -906,7 +907,7 @@
 - [Xinference](https://github.com/junyang0412/Xinference) ⑂ — Swap GPT for any LLM by changing a single line of code. Xinference lets you run open-source, speech…
 - [zonggeAgent](https://github.com/junyang0412/zonggeAgent) ⑂ — 基于 **.NET 9 + Semantic Kernel** 的通用型 AI 智能体桌面应用。聚合 OpenAI / DeepSeek / Claude 等多模型，支持插件热加载、SubAgent…
 
-## 嵌入式、内核与虚拟化（131）
+## 嵌入式、内核与虚拟化（123）
 
 - [a653rs-linux](https://github.com/junyang0412/a653rs-linux) ⑂ — —
 - [android-kernel-common](https://github.com/junyang0412/android-kernel-common) ⑂ — —
@@ -947,7 +948,6 @@
 - [embeddedRTPS-STM32](https://github.com/junyang0412/embeddedRTPS-STM32) ⑂ — —
 - [erika3](https://github.com/junyang0412/erika3) ⑂ — ERIKA Enterprise v3 RTOS
 - [expo](https://github.com/junyang0412/expo) ⑂ — An open-source framework for making universal native apps with React. Expo runs on Android, iOS, an…
-- [fiasco](https://github.com/junyang0412/fiasco) ⑂ — The development version of the Fiasco.OC microkernel
 - [fineftp-server](https://github.com/junyang0412/fineftp-server) ⑂ — 📦 C++ FTP Server Library for Windows 🪟, Linux 🐧 & more 💾
 - [firmware_handoff](https://github.com/junyang0412/firmware_handoff) ⑂ — —
 - [fls](https://github.com/junyang0412/fls) ⑂ — An embedded target flashing tool that runs in linux
@@ -975,15 +975,12 @@
 - [linux-bsp](https://github.com/junyang0412/linux-bsp) ⑂ — —
 - [linux-iccom](https://github.com/junyang0412/linux-iccom) ⑂ — Linux kernel multi- bidirectional- logical- channel communication driver for connecting User/Kernel…
 - [linuxptp](https://github.com/junyang0412/linuxptp) ⑂ — User space PTP stack for the GNU/Linux operating system.
-- [lionsos](https://github.com/junyang0412/lionsos) ⑂ — A secure, fast, and adaptable OS based on the seL4 microkernel
 - [lock-free-ring-buffer](https://github.com/junyang0412/lock-free-ring-buffer) ⑂ — "Lock-Free Ring Buffer" (LFRB) is a minimal, customizable implementation of a ring buffer (a.k.a. c…
 - [loong_driver_sdk](https://github.com/junyang0412/loong_driver_sdk) ⑂ — —
 - [lttng-analyses](https://github.com/junyang0412/lttng-analyses) ⑂ — Analyses scripts for LTTng kernel and user-space traces (official repository)
 - [lttng-ust](https://github.com/junyang0412/lttng-ust) ⑂ — This repo is a mirror of the official lttng-ust git found at git://git.lttng.org/lttng-ust.git. LTT…
 - [lwmem](https://github.com/junyang0412/lwmem) ⑂ — Lightweight dynamic memory manager library for embedded systems with memory constraints. It impleme…
-- [M3](https://github.com/junyang0412/M3) ⑂ — Microkernel-based system for heterogeneous manycores
 - [maplibre-native](https://github.com/junyang0412/maplibre-native) ⑂ — MapLibre Native - Interactive vector tile maps for iOS, Android and other platforms.
-- [microkit](https://github.com/junyang0412/microkit) ⑂ — Microkit - A simple operating system framework for the seL4 microkernel
 - [minos](https://github.com/junyang0412/minos) ⑂ — Flexible Virtualization Solution for Embedded System
 - [mirage](https://github.com/junyang0412/mirage) ⑂ — MirageOS is a library operating system that constructs unikernels
 - [modern-embedded-programming-course](https://github.com/junyang0412/modern-embedded-programming-course) ⑂ — Companion repository to the "Modern Embedded Systems Programming" video course.
@@ -1000,7 +997,6 @@
 - [opensocket](https://github.com/junyang0412/opensocket) ⑂ — Linux and Android use epoll, iOS and Mac use kqueue, Windows use IOCP(wepoll).other systems use sel…
 - [openthread-Google](https://github.com/junyang0412/openthread-Google) ⑂ — openthread module for Zephyr, not a mirror of the official openthread repository
 - [paperclip-desktop](https://github.com/junyang0412/paperclip-desktop) ⑂ — Paperclip Desktop is an unofficial Electron wrapper around Paperclip. It bundles Paperclip (via the…
-- [phoenix-rtos-kernel](https://github.com/junyang0412/phoenix-rtos-kernel) ⑂ — Phoenix-RTOS microkernel repository
 - [plo](https://github.com/junyang0412/plo) ⑂ — Phoenix-RTOS loader
 - [pytest-embedded](https://github.com/junyang0412/pytest-embedded) ⑂ — A pytest plugin that designed for embedded testing
 - [qpc](https://github.com/junyang0412/qpc) ⑂ — QP/C real-time embedded framework/RTOS for embedded systems based on active objects (actors) and hi…
@@ -1020,9 +1016,6 @@
 - [RoboRacer-3DLiDAR](https://github.com/junyang0412/RoboRacer-3DLiDAR) ⑂ — This repository contains the drivers to directly include the Livox MID-360 into the existing RoboRa…
 - [rt-thread](https://github.com/junyang0412/rt-thread) ⑂ — RT-Thread is an open source IoT Real-Time Operating System (RTOS).
 - [rtos-docs](https://github.com/junyang0412/rtos-docs) ⑂ — —
-- [sddf](https://github.com/junyang0412/sddf) ⑂ — A collection of interfaces, libraries and tools for writing device drivers for seL4 that allow acce…
-- [seL4](https://github.com/junyang0412/seL4) ⑂ — The seL4 microkernel
-- [seL4-nix-utils](https://github.com/junyang0412/seL4-nix-utils) ⑂ — Nix tooling for the seL4 microkernel & ecosystem
 - [sharedstate](https://github.com/junyang0412/sharedstate) ⑂ — Application state in shared memory for python on GNU/Linux
 - [shim](https://github.com/junyang0412/shim) ⑂ — UEFI shim loader
 - [slimbootloader](https://github.com/junyang0412/slimbootloader) ⑂ — Visit http://slimbootloader.github.io for documentation
@@ -1199,7 +1192,7 @@
 - [zsvirt](https://github.com/junyang0412/zsvirt) ⑂ — Core IaaS engine and cloud infrastructure foundation of ZSvirt
 - [zvec](https://github.com/junyang0412/zvec) ⑂ — A lightweight, lightning-fast, in-process vector database
 
-## 编程语言与基础库（295）
+## 编程语言与基础库（294）
 
 - [abp](https://github.com/junyang0412/abp) ⑂ — Open Source Web Application Framework for ASP.NET Core. Offers an opinionated architecture to build…
 - [ACMSimPy](https://github.com/junyang0412/ACMSimPy) ⑂ — AC Machine Simulation in Python
@@ -1428,7 +1421,6 @@
 - [rule-monitoring](https://github.com/junyang0412/rule-monitoring) ⑂ — Runtime Verification of LTL Rules
 - [runtime](https://github.com/junyang0412/runtime) ⑂ — AnyDSL Runtime Library
 - [rust](https://github.com/junyang0412/rust) ⑂ — Empowering everyone to build reliable and efficient software.
-- [rust-sel4](https://github.com/junyang0412/rust-sel4) ⑂ — Rust support for seL4 userspace
 - [RustDDS](https://github.com/junyang0412/RustDDS) ⑂ — Rust implementation of Data Distribution Service
 - [rustecal](https://github.com/junyang0412/rustecal) ⑂ — Idiomatic Rust bindings for eCAL.
 - [rvm](https://github.com/junyang0412/rvm) ⑂ — RVM — The Virtual Machine Built for the Agentic Age, in Rust.

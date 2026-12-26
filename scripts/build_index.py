@@ -114,7 +114,7 @@ SDV_SUB: Dict[str, List[str]] = {
         "mbse", "ascet", "osate", "visure", "sysml", "model-based",
     ],
 }
-SDV_FALLBACK = "4.15 其他 SDV 资源"
+SDV_FALLBACK = "4.16 其他 SDV 资源"
 
 # 综述明确提到的仓库 → 直接指定子类（键为小写仓库名）
 SDV_FORCE: Dict[str, str] = {
