@@ -11,7 +11,7 @@
 <!-- STATS:START -->
 | 索引 | 收录 | 覆盖主题 |
 | --- | --- | --- |
-| [汽车 / Automotive](index/automotive.md) | 1094 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真、测试验证、SDV 平台软件（14 个子类）、标准与工具链、感知与融合、出行原型（7 组） |
+| [汽车 / Automotive](index/automotive.md) | 1094 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真、测试验证、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型（7 组） |
 | [机器人 / Robotics](index/robotics.md) | 319 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
 | [其余 / Others](index/forks.md) | 2567 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
 | **合计** | **3980** | 全部公开仓库（含 fork），自动归类、每周重建 |
@@ -83,7 +83,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ### 4. SDV 平台软件 / SDV platform software
 
-> 本节按《SDV平台软件综述》章节设二级子类，完整清单见 [汽车索引 · SDV 平台软件](index/automotive.md)。
+> 本节按《SDV平台软件综述》章节设二级子类，完整清单见 [汽车索引 · SDV 平台软件](index/automotive.md)。人工只策展 4.1–4.5、4.14、4.15；4.6–4.13（SDV 虚拟验证平台、Dark Factory、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、XaC、自动测试软件）与 4.16 其他 SDV 资源仅在索引中列出。
 
 #### 4.1 中间件 · 应用层接口 / Application-layer APIs
 
@@ -129,7 +129,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [leda-example-applications](https://github.com/junyang0412/leda-example-applications) ⑂ | Leda / Velocitas / Kuksa 的车载应用示例 | Vehicle app examples for Leda, Velocitas and Kuksa |
 | [eclipse-sdv-e2e-demo-blueprint](https://github.com/junyang0412/eclipse-sdv-e2e-demo-blueprint) ⑂ | Eclipse SDV 端到端演示蓝图 | Eclipse SDV end-to-end demo blueprint |
 
-#### 4.6 MBSE 与建模 / MBSE & modeling
+#### 4.14 MBSE 与建模 / MBSE & modeling
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
@@ -138,7 +138,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 #### 4.15 车规 Hypervisor 与虚拟化 / Automotive hypervisors & virtualization
 
-> 4.7–4.14（Dark Factory、Rust、云端编排、SDV 参考栈、XaC、自动测试等）仅在索引中列出。本节按新增的《车规 Hypervisor 与虚拟化》小节归位：能独立作为量产平台的 hypervisor / 分离内核归这里，纯仿真组件（QEMU、SystemC、ISS、模拟器）留在第 1 组。
+> 按新增的《车规 Hypervisor 与虚拟化》小节归位：能独立作为量产平台的 hypervisor / 分离内核 / 微内核归这里，纯仿真组件（QEMU、SystemC、ISS、模拟器）留在第 1 组。
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
@@ -160,6 +160,9 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [qemu-gzvm](https://github.com/junyang0412/qemu-gzvm) ⑂ | MediaTek GenieZone 虚拟化的 QEMU 支持 | MediaTek GenieZone Hypervisor for QEMU |
 | [a653rs](https://github.com/junyang0412/a653rs) ⑂ | ARINC 653 分区抽象库（与 hypervisor 无关的分区编程） | Arinc653 abstraction library for hypervisor independent partition programming |
 | [vdds](https://github.com/junyang0412/vdds) ⑂ | 基于 virtio 环形缓冲区与共享内存的 DDS | VDDS — Virtio ring buffer & shared-memory based DDS |
+| [M3](https://github.com/junyang0412/M3) ⑂ | TU Dresden 的 M3 微内核（异构众核上的微内核系统） | Microkernel-based system for heterogeneous manycores |
+| [fiasco](https://github.com/junyang0412/fiasco) ⑂ | Fiasco.OC 微内核（L4Re 运行时系统的基础） | The development version of the Fiasco.OC microkernel |
+| [phoenix-rtos-kernel](https://github.com/junyang0412/phoenix-rtos-kernel) ⑂ | Phoenix-RTOS 微内核 | Phoenix-RTOS microkernel repository |
 | [seL4](https://github.com/junyang0412/seL4) ⑂ | seL4 微内核（形式化验证的分离内核） | The seL4 microkernel |
 | [microkit](https://github.com/junyang0412/microkit) ⑂ | seL4 上的轻量 OS 框架 | A simple operating system framework for the seL4 microkernel |
 | [lionsos](https://github.com/junyang0412/lionsos) ⑂ | 基于 seL4 的安全操作系统 | A secure, fast and adaptable OS based on the seL4 microkernel |
@@ -240,7 +243,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 ## 关于分类 / About this index
 
 - 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 23 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
-- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 7 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 15 个二级子类（4.15「车规 Hypervisor 与虚拟化」为新增），另加「其他 SDV 资源」）、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
+- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 7 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 16 个二级子类，其中 4.15「车规 Hypervisor 与虚拟化」为本轮新增，另加 4.16「其他 SDV 资源」兜底）、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
 - This page is a hand-curated list of 50 original projects plus 23 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
 - 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
 - 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
