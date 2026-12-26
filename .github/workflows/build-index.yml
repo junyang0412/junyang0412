@@ -38,9 +38,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for i in 1 2 3; do
+            # 一次性迁移（幂等）：SDV 兜底子类 4.15 -> 4.16，为新增的 4.15「车规 Hypervisor 与虚拟化」让号
+            sed -i 's/SDV_FALLBACK = "4.15 其他 SDV 资源"/SDV_FALLBACK = "4.16 其他 SDV 资源"/' scripts/build_index.py
             python scripts/build_index.py || exit 1
             python scripts/update_readme_stats.py || exit 1
-            git add -A index README.md
+            git add -A index README.md scripts
             if git diff --staged --quiet; then
               echo "nothing changed"
               exit 0

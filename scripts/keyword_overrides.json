@@ -63,6 +63,20 @@
       "open-rdma",
       "kvaser",
       "kria"
+    ],
+    "SDV平台软件": [
+      "hypervisor",
+      "gunyah",
+      "gzvm",
+      "crosvm",
+      "jailhouse",
+      "microkernel",
+      "separation kernel",
+      "micro-hypervisor",
+      "a653",
+      "arinc653",
+      "sel4",
+      "microkit"
     ]
   },
   "automotive_force": {
@@ -71,6 +85,56 @@
     "halos-safe": "测试验证与数据记录",
     "halos-outside-in-safety": "测试验证与数据记录",
     "halos-data-science": "测试验证与数据记录"
+  },
+  "sdv_sub": {
+    "4.15 车规 Hypervisor 与虚拟化": [
+      "hypervisor",
+      "gunyah",
+      "gzvm",
+      "crosvm",
+      "virtio",
+      "jailhouse",
+      "microkernel",
+      "separation kernel",
+      "micro-hypervisor",
+      "acrn",
+      "xen",
+      "hvisor",
+      "bao",
+      "nova",
+      "coqos",
+      "a653",
+      "arinc653",
+      "sel4",
+      "microkit",
+      "partition"
+    ]
+  },
+  "sdv_force": {
+    "gunyah-hypervisor": "4.15 车规 Hypervisor 与虚拟化",
+    "gunyah-c-runtime": "4.15 车规 Hypervisor 与虚拟化",
+    "gunyah-resource-manager": "4.15 车规 Hypervisor 与虚拟化",
+    "acrn-hypervisor": "4.15 车规 Hypervisor 与虚拟化",
+    "nova": "4.15 车规 Hypervisor 与虚拟化",
+    "xen": "4.15 车规 Hypervisor 与虚拟化",
+    "hexagon-hypervisor": "4.15 车规 Hypervisor 与虚拟化",
+    "lib-coqoshv-smevent": "4.15 车规 Hypervisor 与虚拟化",
+    "jailhouse": "4.15 车规 Hypervisor 与虚拟化",
+    "bao-hypervisor": "4.15 车规 Hypervisor 与虚拟化",
+    "hvisor": "4.15 车规 Hypervisor 与虚拟化",
+    "safeg-auto": "4.15 车规 Hypervisor 与虚拟化",
+    "rtshyper": "4.15 车规 Hypervisor 与虚拟化",
+    "l4_virtio-net-switch": "4.15 车规 Hypervisor 与虚拟化",
+    "remote-virtio-gpu": "4.15 车规 Hypervisor 与虚拟化",
+    "qemu-gzvm": "4.15 车规 Hypervisor 与虚拟化",
+    "a653rs": "4.15 车规 Hypervisor 与虚拟化",
+    "vdds": "4.15 车规 Hypervisor 与虚拟化",
+    "seL4": "4.15 车规 Hypervisor 与虚拟化",
+    "microkit": "4.15 车规 Hypervisor 与虚拟化",
+    "lionsos": "4.15 车规 Hypervisor 与虚拟化",
+    "sddf": "4.15 车规 Hypervisor 与虚拟化",
+    "seL4-nix-utils": "4.15 车规 Hypervisor 与虚拟化",
+    "rust-sel4": "4.15 车规 Hypervisor 与虚拟化"
   },
   "exclude_auto": [
     "FluidSystemComponents",
