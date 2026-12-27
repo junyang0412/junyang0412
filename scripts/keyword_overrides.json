@@ -56,7 +56,8 @@
       "metaroce",
       "open-rdma",
       "kvaser",
-      "kria"
+      "kria",
+      "dynamic simulation environment"
     ],
     "SDV平台软件": [
       "hypervisor",
@@ -79,7 +80,17 @@
     "Vecosim": "场景生成与传感器仿真",
     "halos-safe": "测试验证与数据记录",
     "halos-outside-in-safety": "测试验证与数据记录",
-    "halos-data-science": "测试验证与数据记录"
+    "halos-data-science": "测试验证与数据记录",
+    "dse.sdp": "仿真与 SIL/HIL 平台",
+    "dse.modelc": "仿真与 SIL/HIL 平台",
+    "dse.clib": "仿真与 SIL/HIL 平台",
+    "dse.fmi": "仿真与 SIL/HIL 平台",
+    "dse.ncodec": "仿真与 SIL/HIL 平台",
+    "dse.network": "仿真与 SIL/HIL 平台",
+    "dse.schemas": "仿真与 SIL/HIL 平台",
+    "dse.standards": "仿真与 SIL/HIL 平台",
+    "dse.doc": "仿真与 SIL/HIL 平台",
+    "dse.agents": "仿真与 SIL/HIL 平台"
   },
   "sdv_sub": {
     "4.15 车规 Hypervisor 与虚拟化": [
@@ -137,5 +148,22 @@
     "agent-dev-env",
     "open-amp",
     "body-ecu"
-  ]
+  ],
+  "sim_sub": {
+    "1.1 SIL 平台": [
+      "dynamic simulation environment"
+    ]
+  },
+  "sim_force": {
+    "dse.sdp": "1.1 SIL 平台",
+    "dse.modelc": "1.1 SIL 平台",
+    "dse.clib": "1.1 SIL 平台",
+    "dse.fmi": "1.1 SIL 平台",
+    "dse.ncodec": "1.1 SIL 平台",
+    "dse.network": "1.1 SIL 平台",
+    "dse.schemas": "1.1 SIL 平台",
+    "dse.standards": "1.1 SIL 平台",
+    "dse.doc": "1.1 SIL 平台",
+    "dse.agents": "1.1 SIL 平台"
+  }
 }
