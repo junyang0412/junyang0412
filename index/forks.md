@@ -1,25 +1,25 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2567 个未进入汽车 / 机器人索引的公开仓库（其中 2554 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-26
+> 收录 2561 个未进入汽车 / 机器人索引的公开仓库（其中 2548 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-27
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 323 |
+| 车载生态、SDV 与 V2X | 322 |
 | 仿真、渲染与 3D | 297 |
-| AI、LLM 与智能体 | 259 |
+| AI、LLM 与智能体 | 258 |
 | 嵌入式、内核与虚拟化 | 123 |
-| 通信与网络 | 69 |
-| 云原生、数据与基础设施 | 84 |
-| 编程语言与基础库 | 294 |
+| 通信与网络 | 67 |
+| 云原生、数据与基础设施 | 85 |
+| 编程语言与基础库 | 292 |
 | 数学、算法与建模 | 29 |
-| 前端、应用与工具链 | 189 |
+| 前端、应用与工具链 | 188 |
 | 教程、数据集与学习资料 | 92 |
 | 其他 / 未分类 | 808 |
 
-## 车载生态、SDV 与 V2X（323）
+## 车载生态、SDV 与 V2X（322）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -122,7 +122,6 @@
 - [CVPR-2024-Papers-Autonomous-Driving](https://github.com/junyang0412/CVPR-2024-Papers-Autonomous-Driving) ⑂ — CVPR 2024 Papers Autonomous Driving
 - [CyberRT](https://github.com/junyang0412/CyberRT) ⑂ — Baidu Apollo(v9.0.0) CyberRT Framework  CMake Build
 - [cybertron](https://github.com/junyang0412/cybertron) ⑂ — Cybertron is a key system originally maintained by baidu CarOS team and continuously merged into ap…
-- [CYBRIX](https://github.com/junyang0412/CYBRIX) ⑂ — CYBRIX - Virtual Vehicle Dynamic Simulation Environment
 - [d-EVD_dual-Electric-Vehicle-Dataset](https://github.com/junyang0412/d-EVD_dual-Electric-Vehicle-Dataset) ⑂ — d-EVD-dual-electric-vehicle-dataset
 - [DAIR-V2X](https://github.com/junyang0412/DAIR-V2X) ⑂ — —
 - [dataset](https://github.com/junyang0412/dataset) ⑂ — Snowy Scenes: A Multimodal Multitask Dataset Toward Snow-tonomous Vehicle
@@ -645,7 +644,7 @@
 - [ZeroEngine](https://github.com/junyang0412/ZeroEngine) ⑂ — Renderer based on DX12 from zero.
 - [zpc](https://github.com/junyang0412/zpc) ⑂ — zenus parallel computing library for zenus physics-based simulations
 
-## AI、LLM 与智能体（259）
+## AI、LLM 与智能体（258）
 
 - [ADSafetyPilot](https://github.com/junyang0412/ADSafetyPilot) ⑂ — AI-Powered AD Safety Engineering Copilot — FuSa + SOTIF + CyberSec + China Standards + DFM Data
 - [ag-ui](https://github.com/junyang0412/ag-ui) ⑂ — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
@@ -738,7 +737,6 @@
 - [deer-flow](https://github.com/junyang0412/deer-flow) ⑂ — An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help o…
 - [devswarm](https://github.com/junyang0412/devswarm) ⑂ — DevSwarm is an AI Development Environment (ADE) for parallel coding with multiple AI assistants. Br…
 - [DriveAGI](https://github.com/junyang0412/DriveAGI) ⑂ — Embracing Foundation Models into Autonomous Agent and System
-- [dse.agents](https://github.com/junyang0412/dse.agents) ⑂ — Agentic tools and MCP servers of the Dynamic Simulation Environment (DSE) Core Platform.
 - [dspy](https://github.com/junyang0412/dspy) ⑂ — DSPy: The framework for programming—not prompting—language models
 - [ecal-mcp](https://github.com/junyang0412/ecal-mcp) ⑂ — A local MCP server that exposes Eclipse eCAL to LLM clients.
 - [esp32-to-iphone](https://github.com/junyang0412/esp32-to-iphone) ⑂ — 低成本 iPhone 自动化：AI Agent 通过 MCP、ESP32-S3 USB HID 与 AirPlay 控制真实手机。支持 Codex 等视觉 Agent 看图、点击、滑动、中文输入；无…
@@ -1033,7 +1031,7 @@
 - [zephyr-ci](https://github.com/junyang0412/zephyr-ci) ⑂ — Docker Image used to build the EtherCAT Master Stack Software EC-Master for Zephyr.
 - [zephyr-samples-builder](https://github.com/junyang0412/zephyr-samples-builder) ⑂ — —
 
-## 通信与网络（69）
+## 通信与网络（67）
 
 - [ADS](https://github.com/junyang0412/ADS) ⑂ — Beckhoff protocol to communicate with TwinCAT devices.
 - [Async-BSD-Socket-Lib](https://github.com/junyang0412/Async-BSD-Socket-Lib) ⑂ — Non-blocking BSD (POSIX) network socket library over TCP/IP for Liunx
@@ -1041,8 +1039,6 @@
 - [avain](https://github.com/junyang0412/avain) ⑂ — A Modular Framework for the Automated Vulnerability Analysis in IP-based Networks
 - [bnet](https://github.com/junyang0412/bnet) ⑂ — Message oriented networking library using TCP transport.
 - [DCAF-Core](https://github.com/junyang0412/DCAF-Core) ⑂ — This repo contains the build file for DCAF Core, or the main installer for DCAF. This will be the p…
-- [dse.ncodec](https://github.com/junyang0412/dse.ncodec) ⑂ — Network Codec Library of the Dynamic Simulation Environment (DSE) Core Platform.
-- [dse.network](https://github.com/junyang0412/dse.network) ⑂ — Network Model of the Dynamic Simulation Environment Core Platform.
 - [GameNetworkingSockets](https://github.com/junyang0412/GameNetworkingSockets) ⑂ — Reliable & unreliable messages over UDP.  Robust message fragmentation & reassembly.  P2P networkin…
 - [gnuradio](https://github.com/junyang0412/gnuradio) ⑂ — GNU Radio – the Free and Open Software Radio Ecosystem
 - [GNURadio-mmWave](https://github.com/junyang0412/GNURadio-mmWave) ⑂ — The following GNURadio code is based on the proposed work in the paper: A. Schott, A. Ichkov, B. Ac…
@@ -1105,7 +1101,7 @@
 - [xviz](https://github.com/junyang0412/xviz) ⑂ — A protocol for real-time transfer and visualization of autonomy data
 - [ZLMediaKit](https://github.com/junyang0412/ZLMediaKit) ⑂ — WebRTC/RTSP/RTMP/HTTP/HLS/HTTP-FLV/WebSocket-FLV/HTTP-TS/HTTP-fMP4/WebSocket-TS/WebSocket-fMP4/GB28…
 
-## 云原生、数据与基础设施（84）
+## 云原生、数据与基础设施（85）
 
 - [3dhd_devkit](https://github.com/junyang0412/3dhd_devkit) ⑂ — The DevKit of the 3DHD CityScenes dataset providing a deep learning pipeline for map element recogn…
 - [anonymous_github](https://github.com/junyang0412/anonymous_github) ⑂ — Anonymous Github is a proxy server to support anonymous browsing of Github repositories for open-sc…
@@ -1149,6 +1145,7 @@
 - [Ontology-Playground](https://github.com/junyang0412/Ontology-Playground) ⑂ — Free, open-source web app for learning about ontologies and Microsoft Fabric IQ. Explore a catalogu…
 - [open-MaStR](https://github.com/junyang0412/open-MaStR) ⑂ — A collaborative software to download the energy database Marktstammdatenregister (MaStR)
 - [openmcx-grpc-protobuf-extension](https://github.com/junyang0412/openmcx-grpc-protobuf-extension) ⑂ — A fork of OpenMCx integrating gRPC and protobuf
+- [OpenSOVD-native-server](https://github.com/junyang0412/OpenSOVD-native-server) ⑂ — —
 - [opentelemetry-dotnet-contrib](https://github.com/junyang0412/opentelemetry-dotnet-contrib) ⑂ — This repository contains set of components extending functionality of the OpenTelemetry .NET SDK. I…
 - [opentelemetry-rust](https://github.com/junyang0412/opentelemetry-rust) ⑂ — The Rust OpenTelemetry implementation
 - [opentosca-docker](https://github.com/junyang0412/opentosca-docker) ⑂ — Docker Compose for running OpenTOSCA
@@ -1192,7 +1189,7 @@
 - [zsvirt](https://github.com/junyang0412/zsvirt) ⑂ — Core IaaS engine and cloud infrastructure foundation of ZSvirt
 - [zvec](https://github.com/junyang0412/zvec) ⑂ — A lightweight, lightning-fast, in-process vector database
 
-## 编程语言与基础库（294）
+## 编程语言与基础库（292）
 
 - [abp](https://github.com/junyang0412/abp) ⑂ — Open Source Web Application Framework for ASP.NET Core. Offers an opinionated architecture to build…
 - [ACMSimPy](https://github.com/junyang0412/ACMSimPy) ⑂ — AC Machine Simulation in Python
@@ -1278,8 +1275,6 @@
 - [drivestudio](https://github.com/junyang0412/drivestudio) ⑂ — A 3DGS framework for omni urban scene reconstruction and simulation.
 - [drone-dataset-tools](https://github.com/junyang0412/drone-dataset-tools) ⑂ — The goal of this repo is to make the drone datasets as easy to use as possible. For this purpose we…
 - [dscom](https://github.com/junyang0412/dscom) ⑂ — dscom, a toolkit for creating and registering type libraries (tlb) and additional interop helper me…
-- [dse.clib](https://github.com/junyang0412/dse.clib) ⑂ — C Library of the Dynamic Simulation Environment Core Platform.
-- [dse.modelc](https://github.com/junyang0412/dse.modelc) ⑂ — Model C Library of the Dynamic Simulation Environment Core Platform.
 - [EBind](https://github.com/junyang0412/EBind) ⑂ — 🔵 .NET Data Binding we deserve: concise, fast, feature-rich
 - [elmo_ethercat_sdk](https://github.com/junyang0412/elmo_ethercat_sdk) ⑂ — —
 - [energy-service-generics](https://github.com/junyang0412/energy-service-generics) ⑂ — A framework for the implementation of web-services that provide forecasting and optimization algori…
@@ -1521,7 +1516,7 @@
 - [Tire_Parameter_and_Uncertainty_Estimation](https://github.com/junyang0412/Tire_Parameter_and_Uncertainty_Estimation) ⑂ — Tire Parameter and Uncertainty Estimation for Real-World Data with Bayesian Optimization
 - [WelSimAutoTests](https://github.com/junyang0412/WelSimAutoTests) ⑂ — Regression test cases for WELSIM
 
-## 前端、应用与工具链（189）
+## 前端、应用与工具链（188）
 
 - [algorithm-visualizer](https://github.com/junyang0412/algorithm-visualizer) ⑂ — :fireworks:Interactive Online Platform that Visualizes Algorithms from Code
 - [allure3](https://github.com/junyang0412/allure3) ⑂ — Allure Report is a flexible multi-language test report tool to show you a detailed representation o…
@@ -1564,7 +1559,6 @@
 - [disclosure-cli](https://github.com/junyang0412/disclosure-cli) ⑂ — The Disclosure-CLI provides an easy way to access the public api of the FOSS Disclosure Portal. It…
 - [DLT-Message-Analyzer](https://github.com/junyang0412/DLT-Message-Analyzer) ⑂ — "Extended search" plugin for the DLT-viewer
 - [drawio-desktop](https://github.com/junyang0412/drawio-desktop) ⑂ — Official electron build of draw.io
-- [dse.standards](https://github.com/junyang0412/dse.standards) ⑂ — Standards Extensions supporting the Dynamic Simulation Environment Core Platform.
 - [ebcl_template](https://github.com/junyang0412/ebcl_template) ⑂ — VS Code workspace template for app and image developers
 - [ecal-mcap-tools](https://github.com/junyang0412/ecal-mcap-tools) ⑂ — —
 - [ecal-test-suite](https://github.com/junyang0412/ecal-test-suite) ⑂ — Test suite for Eclipse eCAL
@@ -2042,9 +2036,6 @@
 - [ds-splat](https://github.com/junyang0412/ds-splat) ⑂ — —
 - [dsaApplicationProcessSyncFunction](https://github.com/junyang0412/dsaApplicationProcessSyncFunction) ⑂ — —
 - [DSAC-v2](https://github.com/junyang0412/DSAC-v2) ⑂ — DSAC-v2;  DSAC-T; DASC; Distributional Soft Actor-Critic
-- [dse.doc](https://github.com/junyang0412/dse.doc) ⑂ — Documentation of the Dynamic Simulation Environment Core Platform.
-- [dse.schemas](https://github.com/junyang0412/dse.schemas) ⑂ — Schemas of the Dynamic Simulation Environment Core Platform.
-- [dse.sdp](https://github.com/junyang0412/dse.sdp) ⑂ — Simulation Development Platform of the Dynamic Simulation Environment Core Platform.
 - [Dymola-resources](https://github.com/junyang0412/Dymola-resources) ⑂ — Documents, information, and other resources for the Dymola product.
 - [dynamic-obstacle-parking-env](https://github.com/junyang0412/dynamic-obstacle-parking-env) ⑂ — —
 - [DynamicCity](https://github.com/junyang0412/DynamicCity) ⑂ — [ICLR 2025 Spotlight] Official implementation for "DynamicCity: Large-Scale 4D Occupancy Generation…
@@ -2220,6 +2211,7 @@
 - [loongsuite-pilot](https://github.com/junyang0412/loongsuite-pilot) ⑂ — —
 - [LoRAdapter](https://github.com/junyang0412/LoRAdapter) ⑂ — —
 - [LOTUS](https://github.com/junyang0412/LOTUS) ⑂ — —
+- [Loxberry](https://github.com/junyang0412/Loxberry) ⑂ — Add-on platform for the Loxone smart home. Runs on Raspberry Pi, other SBCs, PCs and VMs.
 - [LTM](https://github.com/junyang0412/LTM) ⑂ — The local tone mapping algorithm based on histogram
 - [LU-VR-Bicycle-2022](https://github.com/junyang0412/LU-VR-Bicycle-2022) ⑂ — —
 - [lvCICD](https://github.com/junyang0412/lvCICD) ⑂ — Customer Action for LabVIEW CI/CD
@@ -2268,6 +2260,7 @@
 - [mtcp](https://github.com/junyang0412/mtcp) ⑂ — mTCP: A Highly Scalable User-level TCP Stack for Multicore Systems
 - [mypt](https://github.com/junyang0412/mypt) ⑂ — Path tracer
 - [NanoKVM](https://github.com/junyang0412/NanoKVM) ⑂ — Affordable, Multifunctional, Nano RISC-V IP-KVM
+- [nanolize](https://github.com/junyang0412/nanolize) ⑂ — Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD
 - [NeoVerse](https://github.com/junyang0412/NeoVerse) ⑂ — [CVPR 2026] NeoVerse: Enhancing 4D World Model with in-the-wild Monocular Videos
 - [netmq](https://github.com/junyang0412/netmq) ⑂ — A 100% native C# implementation of ZeroMQ for .NET
 - [NeuS2](https://github.com/junyang0412/NeuS2) ⑂ — [ICCV 2023] Official code for NeuS2
@@ -2412,6 +2405,7 @@
 - [RAJA](https://github.com/junyang0412/RAJA) ⑂ — RAJA Performance Portability Layer (C++)
 - [Random3Dcity](https://github.com/junyang0412/Random3Dcity) ⑂ — A basic procedural modelling engine for generating buildings and other features in CityGML
 - [raycasting](https://github.com/junyang0412/raycasting) ⑂ — —
+- [rbbuild](https://github.com/junyang0412/rbbuild) ⑂ — —
 - [rclUE](https://github.com/junyang0412/rclUE) ⑂ — —
 - [RealProbe](https://github.com/junyang0412/RealProbe) ⑂ — —
 - [ReconDreamer](https://github.com/junyang0412/ReconDreamer) ⑂ — —

@@ -1,19 +1,19 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1094 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-26
+> 收录 1109 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-27
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（373）
+## 仿真与 SIL/HIL 平台（387）
 
 | 子类（按《基于VECU的SIL开发综述》《HIL Farm》章节） | 数量 |
 | --- | --- |
-| 1.1 SIL 平台 | 89 |
+| 1.1 SIL 平台 | 104 |
 | 1.2 HIL 平台 | 28 |
-| 1.3 其他仿真与场景工具 | 256 |
+| 1.3 其他仿真与场景工具 | 255 |
 
-### 1.1 SIL 平台（89）
+### 1.1 SIL 平台（104）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -37,8 +37,20 @@
 | [covesa-aosp-sdk](https://github.com/junyang0412/covesa-aosp-sdk) ⑂ | — |
 | [cpp-vcd-tracer](https://github.com/junyang0412/cpp-vcd-tracer) ⑂ | VCD  (Value Change Dump) Tracing for C++ |
 | [cuttlefish-wearables](https://github.com/junyang0412/cuttlefish-wearables) ⑂ | Patches and tools for running Android's Cuttlefish natively on macOS and Apple silicon. |
+| [CYBRIX](https://github.com/junyang0412/CYBRIX) ⑂ | CYBRIX - Virtual Vehicle Dynamic Simulation Environment |
 | [DBT-RISE-RISCV](https://github.com/junyang0412/DBT-RISE-RISCV) ⑂ | An instruction set simulator based on DBT-RISE implementing the RISC-V ISA |
 | [docker-android](https://github.com/junyang0412/docker-android) ⑂ | Android in docker solution with noVNC supported and video recording |
+| [dse.agents](https://github.com/junyang0412/dse.agents) ⑂ | Agentic tools and MCP servers of the Dynamic Simulation Environment (DSE) Core Platform. |
+| [dse.clib](https://github.com/junyang0412/dse.clib) ⑂ | C Library of the Dynamic Simulation Environment Core Platform. |
+| [dse.doc](https://github.com/junyang0412/dse.doc) ⑂ | Documentation of the Dynamic Simulation Environment Core Platform. |
+| [dse.fmi](https://github.com/junyang0412/dse.fmi) ⑂ | FMI Libraries of the Dynamic Simulation Environment Core Platform. |
+| [dse.modelc](https://github.com/junyang0412/dse.modelc) ⑂ | Model C Library of the Dynamic Simulation Environment Core Platform. |
+| [dse.ncodec](https://github.com/junyang0412/dse.ncodec) ⑂ | Network Codec Library of the Dynamic Simulation Environment (DSE) Core Platform. |
+| [dse.network](https://github.com/junyang0412/dse.network) ⑂ | Network Model of the Dynamic Simulation Environment Core Platform. |
+| [dse.schemas](https://github.com/junyang0412/dse.schemas) ⑂ | Schemas of the Dynamic Simulation Environment Core Platform. |
+| [dse.sdp](https://github.com/junyang0412/dse.sdp) ⑂ | Simulation Development Platform of the Dynamic Simulation Environment Core Platform. |
+| [dse.standards](https://github.com/junyang0412/dse.standards) ⑂ | Standards Extensions supporting the Dynamic Simulation Environment Core Platform. |
+| [external_vector-sil_sil-kit-adapters-vcan](https://github.com/junyang0412/external_vector-sil_sil-kit-adapters-vcan) ⑂ | — |
 | [GUI-VP_Kit](https://github.com/junyang0412/GUI-VP_Kit) ⑂ | Quick-to-create and easy-to-use platform for experimentation with Linux on the open-source SystemC RISC-V based virtual… |
 | [GVM-qemu](https://github.com/junyang0412/GVM-qemu) ⑂ | — |
 | [gvsoc](https://github.com/junyang0412/gvsoc) ⑂ | — |
@@ -75,6 +87,7 @@
 | [renode-infrastructure](https://github.com/junyang0412/renode-infrastructure) ⑂ | — |
 | [riscv-isa-sim](https://github.com/junyang0412/riscv-isa-sim) ⑂ | Spike, a RISC-V ISA Simulator |
 | [sdv-ota-platform](https://github.com/junyang0412/sdv-ota-platform) ⑂ | Cloud-Based Automotive OTA Framework with Virtual ECU Simulation on Linux |
+| [sil-ecu-virtualization](https://github.com/junyang0412/sil-ecu-virtualization) ⑂ | — |
 | [sil-kit](https://github.com/junyang0412/sil-kit) ⑂ | Vector SIL Kit – Open-Source Library for Connecting Software-in-the-Loop Environments |
 | [sil-kit-adapters-common](https://github.com/junyang0412/sil-kit-adapters-common) ⑂ | — |
 | [sil-kit-adapters-generic-linux-io](https://github.com/junyang0412/sil-kit-adapters-generic-linux-io) ⑂ | A collection of software to connect generic Linux IO devices to the Vector SIL Kit |
@@ -85,6 +98,7 @@
 | [sil-kit-fmu-importer](https://github.com/junyang0412/sil-kit-fmu-importer) ⑂ | C#-based FMU Importer for SIL Kit |
 | [sil-wheel](https://github.com/junyang0412/sil-wheel) ⑂ | SIL-Wheel is a one-stop shop for the data-related tooling for working on large-scale video model training. |
 | [SilKit_py](https://github.com/junyang0412/SilKit_py) ⑂ | Python bindings for Vector SIL Kit, providing high-level access to participants, lifecycle, time sync, and pub/sub data… |
+| [SilKit_py_scenario_runner](https://github.com/junyang0412/SilKit_py_scenario_runner) ⑂ | A lightweight, ECU-independent Python framework for SIL Kit scenario execution, scheduling, signal simulation, and auto… |
 | [simics](https://github.com/junyang0412/simics) ⑂ | — |
 | [SymSysC](https://github.com/junyang0412/SymSysC) ⑂ | Symbolic Execution of SystemC TLM Peripherals |
 | [systemc](https://github.com/junyang0412/systemc) ⑂ | SystemC Reference Implementation |
@@ -99,6 +113,7 @@
 | [vcml-nvdla](https://github.com/junyang0412/vcml-nvdla) ⑂ | VCML integration of Nvidia's NVDLA SystemC model |
 | [vcml-silkit](https://github.com/junyang0412/vcml-silkit) ⑂ | An integration of VCML and Vector SIL Kit |
 | [VDA-SiL-Standard](https://github.com/junyang0412/VDA-SiL-Standard) ⑂ | — |
+| [vecu-core](https://github.com/junyang0412/vecu-core) ⑂ | — |
 | [vendor_openvela_boards_sil](https://github.com/junyang0412/vendor_openvela_boards_sil) ⑂ | — |
 | [viper](https://github.com/junyang0412/viper) ⑂ | An Eclipse 4 RCP based GUI to interact with SystemC simulators |
 | [VPSim](https://github.com/junyang0412/VPSim) ⑂ | VPSim is a digital architecture design environment used to speed up design space exploration (DSE) through simulation a… |
@@ -140,7 +155,7 @@
 | [Virtual-HIL-Framework](https://github.com/junyang0412/Virtual-HIL-Framework) ⑂ | A Virtual Hardware-in-the-Loop (HIL) testing framework demonstrating automotive ECU testing with Robot Framework, UV, a… |
 | [xyce-typhoon-hil-interface](https://github.com/junyang0412/xyce-typhoon-hil-interface) ⑂ | — |
 
-### 1.3 其他仿真与场景工具（256）
+### 1.3 其他仿真与场景工具（255）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -236,7 +251,6 @@
 | [DReyeVR](https://github.com/junyang0412/DReyeVR) ⑂ | VR driving 🚙 + eye tracking 👀 simulator based on CARLA for driving interaction research |
 | [driving_log_replayer](https://github.com/junyang0412/driving_log_replayer) ⑂ | an  evaluation package for autoware |
 | [DrivingEnvelopeProtection](https://github.com/junyang0412/DrivingEnvelopeProtection) ⑂ | Implementation of the driving envelope protection algorithm in Simulink with testing environment in IPG Carmaker. |
-| [dse.fmi](https://github.com/junyang0412/dse.fmi) ⑂ | FMI Libraries of the Dynamic Simulation Environment Core Platform. |
 | [dymola-fmi-compatibility](https://github.com/junyang0412/dymola-fmi-compatibility) ⑂ | FMI compatibility information for Dymola |
 | [e2e-parking-carla](https://github.com/junyang0412/e2e-parking-carla) ⑂ | — |
 | [ecal-carla-bridge](https://github.com/junyang0412/ecal-carla-bridge) ⑂ | ecal-carla-bridge |
@@ -661,7 +675,7 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（225）
+## SDV平台软件（226）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
@@ -680,7 +694,7 @@
 | 4.13 自动测试软件 | 0 |
 | 4.14 MBSE 与建模 | 2 |
 | 4.15 车规 Hypervisor 与虚拟化 | 27 |
-| 4.16 其他 SDV 资源 | 17 |
+| 4.16 其他 SDV 资源 | 18 |
 
 ### 4.1 中间件 · 应用层接口（3）
 
@@ -963,7 +977,7 @@ _暂无_
 | [vdds](https://github.com/junyang0412/vdds) ⑂ | VDDS - The Virtio Ring Buffer & Shared Memory based DDS |
 | [xen](https://github.com/junyang0412/xen) ⑂ | Xen Hypervisor |
 
-### 4.16 其他 SDV 资源（17）
+### 4.16 其他 SDV 资源（18）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -977,6 +991,7 @@ _暂无_
 | [ecal](https://github.com/junyang0412/ecal) ⑂ | eCAL - enhanced Communication Abstraction Layer. A fast publish-subscribe cross-plattform middleware using Shared Memor… |
 | [GenAVB_TSN](https://github.com/junyang0412/GenAVB_TSN) ⑂ | NXP AVB/TSN stack |
 | [OpenAvnu](https://github.com/junyang0412/OpenAvnu) ⑂ | OpenAvnu - an Avnu sponsored repository for Time Sensitive Network (TSN and AVB) technology |
+| [OpenSOVD-flash-client](https://github.com/junyang0412/OpenSOVD-flash-client) ⑂ | A modern, open-source SOVD (ISO 17978) diagnostic and flashing client for the Eclipse OpenSOVD ecosystem. |
 | [rmw_ecal](https://github.com/junyang0412/rmw_ecal) ⑂ | ROS2 middleware based on eCAL |
 | [rosidl_typesupport_protobuf](https://github.com/junyang0412/rosidl_typesupport_protobuf) ⑂ | Middleware agnostic ros2 static typesupport which uses Protobuf for serialization/deserialization. |
 | [stoetzms-can2x](https://github.com/junyang0412/stoetzms-can2x) ⑂ | can2x is a simple utility for connecting a CAN bus bidirectional with one or multiple CAN busses over the network using… |
