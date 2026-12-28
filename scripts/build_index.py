@@ -83,46 +83,53 @@ SDV_SUB: Dict[str, List[str]] = {
         "timpani", "edms", "leda", "yocto", "velocitas", "orchestrat", "runtime", "sysmgr",
         "ota", "container", "mobis", "blueprint", "pullpiri",
     ],
-    "4.6 SDV 虚拟验证平台": [
+    "4.7 车规 Hypervisor 与虚拟化": [
+        "hypervisor", "separation kernel", "micro-hypervisor", "microkernel", "sel4", "hvisor",
+    ],
+    "4.8 标定与诊断": [
+        "opensovd", "open-sovd", "sovd", "diagnos", "diagnostic", "odx", "dcm", "xcp",
+        "calibrat", "canexus", "标定", "诊断",
+    ],
+    "4.9 SDV 虚拟验证平台": [
         "taktflow", "v-drivetwin", "virtual ecu", "vecu", "hephaestus", "xverse", "x-verse",
         "sil", "hil", "simulat",
     ],
-    "4.7 基于 AI 的 Dark Factory": [
+    "4.10 基于 AI 的 Dark Factory": [
         "attractor", "dark factory", "adlc", "software factory", "forge-c", "sw_fabric",
         "agentic", "strongdm",
     ],
-    "4.8 Rust 生态与车规 Rust": [
+    "4.11 Rust 生态与车规 Rust": [
         "rust", "bindgen", "bevy", "egui", "rune", "veecle", "tokio", "embassy", "robius", "ssam",
     ],
-    "4.9 云端平台与 AI 编排": [
+    "4.12 云端平台与 AI 编排": [
         "symphony", "adaptive-apps", "enclave", "ocx", "aep", "cloud", "telemetry", "fleet management",
     ],
-    "4.10 SDV 项目与参考栈": [
+    "4.13 SDV 项目与参考栈": [
         "sdv", "aaos", "horizon", "nexus", "agl", "automotive grade", "automotive-grade",
         "challenge", "hackathon", "demo", "reference", "sdv_lab", "racer", "landscape",
     ],
-    "4.11 商用车 SDV 平台": [
+    "4.14 商用车 SDV 平台": [
         "vamus", "coretura", "traton", "commercial vehicle", "truck",
     ],
-    "4.12 XaC · 一切都是代码": [
+    "4.15 XaC · 一切都是代码": [
         "xac", "confugami", "metaconfigurator", "meta-config", "sphinx", "cyberllm", "docs-as-code",
     ],
-    "4.13 自动测试软件": [
+    "4.16 自动测试软件": [
         "testrigor", "jelly", "testmanagement", "gtms", "test case", "testing", "tck",
     ],
-    "4.14 MBSE 与建模": [
+    "4.6 MBSE 与建模": [
         "mbse", "ascet", "osate", "visure", "sysml", "model-based",
     ],
 }
-SDV_FALLBACK = "4.16 其他 SDV 资源"
+SDV_FALLBACK = "4.17 其他 SDV 资源"
 
 # 综述明确提到的仓库 → 直接指定子类（键为小写仓库名）
 SDV_FORCE: Dict[str, str] = {
-    "aaos-sdv-demos": "4.10 SDV 项目与参考栈",
-    "aaos-sdv-telemetry-simulator": "4.10 SDV 项目与参考栈",
-    "horizon-sdv": "4.10 SDV 项目与参考栈",
-    "nexus-sdv": "4.10 SDV 项目与参考栈",
-    "proposed-buildingblocks": "4.10 SDV 项目与参考栈",
+    "aaos-sdv-demos": "4.13 SDV 项目与参考栈",
+    "aaos-sdv-telemetry-simulator": "4.13 SDV 项目与参考栈",
+    "horizon-sdv": "4.13 SDV 项目与参考栈",
+    "nexus-sdv": "4.13 SDV 项目与参考栈",
+    "proposed-buildingblocks": "4.13 SDV 项目与参考栈",
     "vehicle-api": "4.1 中间件 · 应用层接口",
     "application-framework": "4.1 中间件 · 应用层接口",
     "common-api-vhal": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
@@ -145,30 +152,30 @@ SDV_FORCE: Dict[str, str] = {
     "leda": "4.5 中间件 · 运行时与编排",
     "leda-example-applications": "4.5 中间件 · 运行时与编排",
     "eclipse-sdv-e2e-demo-blueprint": "4.5 中间件 · 运行时与编排",
-    "taktflow-embedded-production": "4.6 SDV 虚拟验证平台",
-    "taktflow-eclipsesdv-testing": "4.6 SDV 虚拟验证平台",
-    "v-drivetwin-virtual-ecu-digital-twin-adas-software-in-the-loop-platform": "4.6 SDV 虚拟验证平台",
-    "attractor": "4.7 基于 AI 的 Dark Factory",
-    "attractor-software-factory": "4.7 基于 AI 的 Dark Factory",
-    "adlc-discovery-tool": "4.7 基于 AI 的 Dark Factory",
-    "forge-c": "4.7 基于 AI 的 Dark Factory",
-    "rust-bindgen": "4.8 Rust 生态与车规 Rust",
-    "egui": "4.8 Rust 生态与车规 Rust",
-    "bevy": "4.8 Rust 生态与车规 Rust",
-    "rune": "4.8 Rust 生态与车规 Rust",
-    "veecle-os": "4.8 Rust 生态与车规 Rust",
-    "uds_stack": "4.8 Rust 生态与车规 Rust",
-    "adlt": "4.8 Rust 生态与车规 Rust",
-    "bw-r-drivers-tc37x": "4.8 Rust 生态与车规 Rust",
-    "ace": "4.8 Rust 生态与车规 Rust",
-    "ssam": "4.8 Rust 生态与车规 Rust",
-    "symphony": "4.9 云端平台与 AI 编排",
-    "adaptive-apps": "4.9 云端平台与 AI 编排",
-    "enclave": "4.9 云端平台与 AI 编排",
-    "ocx-fiftyshades": "4.9 云端平台与 AI 编排",
-    "cyberllm": "4.12 XaC · 一切都是代码",
-    "ascet": "4.14 MBSE 与建模",
-    "ascet-workflows-demo": "4.14 MBSE 与建模",
+    "taktflow-embedded-production": "4.9 SDV 虚拟验证平台",
+    "taktflow-eclipsesdv-testing": "4.9 SDV 虚拟验证平台",
+    "v-drivetwin-virtual-ecu-digital-twin-adas-software-in-the-loop-platform": "4.9 SDV 虚拟验证平台",
+    "attractor": "4.10 基于 AI 的 Dark Factory",
+    "attractor-software-factory": "4.10 基于 AI 的 Dark Factory",
+    "adlc-discovery-tool": "4.10 基于 AI 的 Dark Factory",
+    "forge-c": "4.10 基于 AI 的 Dark Factory",
+    "rust-bindgen": "4.11 Rust 生态与车规 Rust",
+    "egui": "4.11 Rust 生态与车规 Rust",
+    "bevy": "4.11 Rust 生态与车规 Rust",
+    "rune": "4.11 Rust 生态与车规 Rust",
+    "veecle-os": "4.11 Rust 生态与车规 Rust",
+    "uds_stack": "4.11 Rust 生态与车规 Rust",
+    "adlt": "4.11 Rust 生态与车规 Rust",
+    "bw-r-drivers-tc37x": "4.11 Rust 生态与车规 Rust",
+    "ace": "4.11 Rust 生态与车规 Rust",
+    "ssam": "4.11 Rust 生态与车规 Rust",
+    "symphony": "4.12 云端平台与 AI 编排",
+    "adaptive-apps": "4.12 云端平台与 AI 编排",
+    "enclave": "4.12 云端平台与 AI 编排",
+    "ocx-fiftyshades": "4.12 云端平台与 AI 编排",
+    "cyberllm": "4.15 XaC · 一切都是代码",
+    "ascet": "4.6 MBSE 与建模",
+    "ascet-workflows-demo": "4.6 MBSE 与建模",
 }
 
 SIM_CAT = "仿真与 SIL/HIL 平台"
@@ -601,9 +608,17 @@ def repo_table(items: List[dict], limit: int = 120) -> List[str]:
     return lines
 
 
+def _sub_order(cat: str):
+    m = re.match(r"^(\d+)(?:\.(\d+))?", cat)
+    if not m:
+        return (1, 0, 0)
+    return (0, int(m.group(1)), int(m.group(2) or 0))
+
+
 def sub_buckets(items: List[dict], cat: str) -> Dict[str, List[dict]]:
     rules, fallback, _doc = SUB_GROUPS[cat]
-    subs: Dict[str, List[dict]] = {s: [] for s in rules}
+    # 按章节编号正序展示（新增子类不用插到字典中间），兜底项放最后
+    subs: Dict[str, List[dict]] = {s: [] for s in sorted(rules, key=_sub_order)}
     subs[fallback] = []
     for r in items:
         subs[sub_of(r, cat)].append(r)
