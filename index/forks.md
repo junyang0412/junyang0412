@@ -1,14 +1,14 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2561 个未进入汽车 / 机器人索引的公开仓库（其中 2548 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-28
+> 收录 2557 个未进入汽车 / 机器人索引的公开仓库（其中 2544 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-28
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 321 |
-| 仿真、渲染与 3D | 297 |
+| 车载生态、SDV 与 V2X | 318 |
+| 仿真、渲染与 3D | 296 |
 | AI、LLM 与智能体 | 259 |
 | 嵌入式、内核与虚拟化 | 123 |
 | 通信与网络 | 69 |
@@ -19,7 +19,7 @@
 | 教程、数据集与学习资料 | 92 |
 | 其他 / 未分类 | 806 |
 
-## 车载生态、SDV 与 V2X（321）
+## 车载生态、SDV 与 V2X（318）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -141,6 +141,7 @@
 - [DriveEnvNeRF](https://github.com/junyang0412/DriveEnvNeRF) ⑂ — DriveEnv-NeRF: Exploration of A NeRF-Based Autonomous Driving Environment for Real-World Performanc…
 - [DriveLM](https://github.com/junyang0412/DriveLM) ⑂ — [ECCV 2024] DriveLM: Driving with Graph Visual Question Answering
 - [driver-behavioral-dataset](https://github.com/junyang0412/driver-behavioral-dataset) ⑂ — Dataset for driver behavioral analyses; e.g. driver reactions, functional safety, fail operational…
+- [DriveRender](https://github.com/junyang0412/DriveRender) ⑂ — DriveRender: Geometry-Grounded Few-Step Generative Rendering for Driving Scenes
 - [DriveWeaver](https://github.com/junyang0412/DriveWeaver) ⑂ — [ECCV2026] DriveWeaver: Point-Conditioned Video Inpainting for Controllable Vehicle Insertion in Au…
 - [DriveZero](https://github.com/junyang0412/DriveZero) ⑂ — DriveZero: End-to-End Driving Beyond Human Demonstrations
 - [DrivIng](https://github.com/junyang0412/DrivIng) ⑂ — —
@@ -171,7 +172,6 @@
 - [i4Driving-OpenSourceLibaryDataMining](https://github.com/junyang0412/i4Driving-OpenSourceLibaryDataMining) ⑂ — A selection of Open-source library for data mining techniques are linked in this repository.
 - [idsplat](https://github.com/junyang0412/idsplat) ⑂ — Official code release for "IDSplat: Instance-Decomposed 3D Gaussian Splatting for Driving Scenes"
 - [IEEE-MVC-2023](https://github.com/junyang0412/IEEE-MVC-2023) ⑂ — IEEE Motor Vehicles Challenge 2023
-- [ifex](https://github.com/junyang0412/ifex) ⑂ — The Interface Exchange Framework.   Tools for processing interface/API descriptions in different fo…
 - [instant-nurec](https://github.com/junyang0412/instant-nurec) ⑂ — InstantNuRec: Feed-Forward 3D Gaussian Reconstruction from Driving Logs
 - [ISS](https://github.com/junyang0412/ISS) ⑂ — Intelligent Self-driving System
 - [jevpilot](https://github.com/junyang0412/jevpilot) ⑂ — A playable Three.js driving simulator with Jev-powered autopilot
@@ -301,7 +301,6 @@
 - [VASEM](https://github.com/junyang0412/VASEM) ⑂ — Vehicle concept development for Autonomous, Shared and Electric Mobility
 - [vasp](https://github.com/junyang0412/vasp) ⑂ — VASP is a framework to simulate attacks on V2X networks. It works on top of the VEINS simulator.
 - [vavim-vavam](https://github.com/junyang0412/vavim-vavam) ⑂ — VaViM and VaVAM: Autonomous Driving through Video Generative Modeling.
-- [vdm](https://github.com/junyang0412/vdm) ⑂ — The Vehicle Data Model (VDM) contains the specification of vehicle-related data. It is inspired by…
 - [veecle-pxros](https://github.com/junyang0412/veecle-pxros) ⑂ — A runtime for writing automotive and industrial Rust on top of HighTec's safety kernel for the Infi…
 - [veh_passenger](https://github.com/junyang0412/veh_passenger) ⑂ — TUM Roborace Team Software Stack - Example Vehicle
 - [vehicle-agent-protocol](https://github.com/junyang0412/vehicle-agent-protocol) ⑂ — An open protocol for communication between vehicle agents.
@@ -319,7 +318,6 @@
 - [vehicle_captain_its_asn1_specifications](https://github.com/junyang0412/vehicle_captain_its_asn1_specifications) ⑂ — ASN1 Library for ITS Messages
 - [vehicle_captain_its_lib_c_cxx](https://github.com/junyang0412/vehicle_captain_its_lib_c_cxx) ⑂ — Library for ETSI V2X messages
 - [vehicle_captain_routing_core](https://github.com/junyang0412/vehicle_captain_routing_core) ⑂ — V2X & V2N Routing Software
-- [vehicle_signal_specification](https://github.com/junyang0412/vehicle_signal_specification) ⑂ — Vehicle Signal Specification - standardized way to describe automotive data
 - [VehicleInterfaces](https://github.com/junyang0412/VehicleInterfaces) ⑂ — Free (standard conforming) library for interface definitions and architectures for vehicle system m…
 - [VideoActionModel](https://github.com/junyang0412/VideoActionModel) ⑂ — VaViM and VaVAM: Autonomous Driving through Video Generative Modeling (official repository).
 - [view-of-delft-dataset](https://github.com/junyang0412/view-of-delft-dataset) ⑂ — This repository shares the documentation and development kit of the View of Delft automotive datase…
@@ -329,7 +327,6 @@
 - [Vista2](https://github.com/junyang0412/Vista2) ⑂ — [NeurIPS 2024] A Generalizable World Model for Autonomous Driving
 - [VLM-RL](https://github.com/junyang0412/VLM-RL) ⑂ — VLM-RL: A Unified Vision Language Models and Reinforcement Learning Framework for Safe Autonomous D…
 - [VPilot](https://github.com/junyang0412/VPilot) ⑂ — Scripts and tools to easily communicate with DeepGTAV. In the future a self-driving agent will be i…
-- [vss-tools](https://github.com/junyang0412/vss-tools) ⑂ — Software for working with VSS (https://github.com/COVESA/vehicle_signal_specification)
 - [VVASE](https://github.com/junyang0412/VVASE) ⑂ — Virtual Vehicle Analysis and Simulation Environment
 - [wayland-ivi-extension](https://github.com/junyang0412/wayland-ivi-extension) ⑂ — Extensions to the Wayland protocol for InVehicle Infotainment
 - [waymax](https://github.com/junyang0412/waymax) ⑂ — A JAX-based simulator for autonomous driving research.
@@ -343,7 +340,7 @@
 - [xrslam_c-](https://github.com/junyang0412/xrslam_c-) ⑂ — OpenXRLab Visual-inertial SLAM Toolbox and Benchmark
 - [YabLoc](https://github.com/junyang0412/YabLoc) ⑂ — Open source visual localization for self-driving vehicles
 
-## 仿真、渲染与 3D（297）
+## 仿真、渲染与 3D（296）
 
 - [3d-road-geometry-coupling](https://github.com/junyang0412/3d-road-geometry-coupling) ⑂ — Tool zur Modellierung von Fahrdynamik auf dreidimensionalen Strassen mit zweidimensionalen Fahrdyna…
 - [3d-tiles-tools](https://github.com/junyang0412/3d-tiles-tools) ⑂ — —
@@ -603,7 +600,6 @@
 - [UE5-With-Dear-ImGui](https://github.com/junyang0412/UE5-With-Dear-ImGui) ⑂ — Sample Unreal Engine 5.0.1 C++ Project That Incorporates Dear ImGui
 - [UEGlobalShaderExample](https://github.com/junyang0412/UEGlobalShaderExample) ⑂ — —
 - [UEShaderScript](https://github.com/junyang0412/UEShaderScript) ⑂ — UEShaderScript is a free Blender Plugin that allows for saving and dynamically loading shader maps…
-- [Unreal-car-simulation-demo](https://github.com/junyang0412/Unreal-car-simulation-demo) ⑂ — Mirrorred repo of car simulation inside Unreal engine using VSS data.
 - [unrealcv](https://github.com/junyang0412/unrealcv) ⑂ — UnrealCV: Connecting Computer Vision to Unreal Engine
 - [UnrealEngineExamples](https://github.com/junyang0412/UnrealEngineExamples) ⑂ — Unreal Engine Example projects. Includes UE4 and UE5 examples.
 - [UnrealEnginePython](https://github.com/junyang0412/UnrealEnginePython) ⑂ — Embed Python in Unreal Engine 4
@@ -1589,6 +1585,7 @@
 - [inviwo](https://github.com/junyang0412/inviwo) ⑂ — Inviwo - Interactive Visualization Workshop
 - [jsbsimcommander](https://github.com/junyang0412/jsbsimcommander) ⑂ — JSBSim Commander is a GUI front-end for the development of aircraft flight models for the JSBSim fl…
 - [koviz](https://github.com/junyang0412/koviz) ⑂ — Koviz is a Trick simulation data plotting, visualization and analysis tool
+- [label-studio](https://github.com/junyang0412/label-studio) ⑂ — Label Studio is a multi-type data labeling and annotation tool with standardized output format
 - [labstreaminglayer](https://github.com/junyang0412/labstreaminglayer) ⑂ — LabStreamingLayer super repository comprising submodules for LSL and associated apps.
 - [labview-2023-icon-editor-source-code](https://github.com/junyang0412/labview-2023-icon-editor-source-code) ⑂ — Source code for NI LabVIEW 2023 Q1 Icon Editor
 - [libtock-c](https://github.com/junyang0412/libtock-c) ⑂ — Userland apps for Tock written in C and C++
@@ -1701,7 +1698,6 @@
 - [vesc_tool](https://github.com/junyang0412/vesc_tool) ⑂ — The source code for VESC Tool. See vesc-project.com
 - [visualization](https://github.com/junyang0412/visualization) ⑂ — —
 - [vphone-cli](https://github.com/junyang0412/vphone-cli) ⑂ — Run a virtual iPhone on an Apple Silicon Mac.
-- [vss-gui-tool](https://github.com/junyang0412/vss-gui-tool) ⑂ — —
 - [VVC_visualizer](https://github.com/junyang0412/VVC_visualizer) ⑂ — A visualizer for VVC intra encoders
 - [webviz](https://github.com/junyang0412/webviz) ⑂ — web-based visualization libraries
 - [WelSim-Apps](https://github.com/junyang0412/WelSim-Apps) ⑂ — WELSIM is the #1 engineering simulation software for the open-source community.
