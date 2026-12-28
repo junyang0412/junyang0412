@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2555 个未进入汽车 / 机器人索引的公开仓库（其中 2542 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-28
+> 收录 2557 个未进入汽车 / 机器人索引的公开仓库（其中 2544 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-28
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -16,8 +16,8 @@
 | 编程语言与基础库 | 293 |
 | 数学、算法与建模 | 29 |
 | 前端、应用与工具链 | 188 |
-| 教程、数据集与学习资料 | 92 |
-| 其他 / 未分类 | 806 |
+| 教程、数据集与学习资料 | 93 |
+| 其他 / 未分类 | 807 |
 
 ## 车载生态、SDV 与 V2X（318）
 
@@ -1703,7 +1703,7 @@
 - [ZenUml](https://github.com/junyang0412/ZenUml) ⑂ — ZenUml is an online tool turning TEXT into UML sequence diagrams. This repository is used to track…
 - [zs-editor-imgui](https://github.com/junyang0412/zs-editor-imgui) ⑂ — —
 
-## 教程、数据集与学习资料（92）
+## 教程、数据集与学习资料（93）
 
 - [ai-hub-models](https://github.com/junyang0412/ai-hub-models) ⑂ — The Qualcomm® AI Hub Models are a collection of state-of-the-art machine learning models optimized…
 - [aimrt_samples](https://github.com/junyang0412/aimrt_samples) ⑂ — —
@@ -1730,6 +1730,7 @@
 - [DTaaS-examples](https://github.com/junyang0412/DTaaS-examples) ⑂ — Examples to demonstrate the features of DTaaS software
 - [eb-guide-examples](https://github.com/junyang0412/eb-guide-examples) ⑂ — Code examples for EB GUIDE
 - [Embodied-AI-Guide](https://github.com/junyang0412/Embodied-AI-Guide) ⑂ — [Lumina Embodied AI] 具身智能技术指南 Embodied-AI-Guide
+- [EmbodiVerse](https://github.com/junyang0412/EmbodiVerse) ⑂ — EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments
 - [ESP-Dataset](https://github.com/junyang0412/ESP-Dataset) ⑂ — —
 - [EvalAI-Starters](https://github.com/junyang0412/EvalAI-Starters) ⑂ — How to create a challenge on EvalAI?
 - [flexbe_turtlesim_demo](https://github.com/junyang0412/flexbe_turtlesim_demo) ⑂ — FlexBE Turtlesim Quick-start demonstrations and detailed examples
@@ -1798,7 +1799,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（806）
+## 其他 / 未分类（807）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -1930,6 +1931,7 @@
 - [cm_executors](https://github.com/junyang0412/cm_executors) ⑂ — —
 - [cmake-conan](https://github.com/junyang0412/cmake-conan) ⑂ — CMake wrapper for conan C and C++ package manager
 - [cobridge](https://github.com/junyang0412/cobridge) ⑂ — —
+- [Code-as-World](https://github.com/junyang0412/Code-as-World) ⑂ — Code as World: Agentic Discovery of Executable World Representations for Physical Reasoning
 - [code-with-comments](https://github.com/junyang0412/code-with-comments) ⑂ — Read code, comment it.
 - [CoffeeMachineDemo](https://github.com/junyang0412/CoffeeMachineDemo) ⑂ — In this repository you can find a project where different features of PLCnext Control are combined.
 - [colibri](https://github.com/junyang0412/colibri) ⑂ — Run GLM-5.2 (744B MoE) on a 25GB-RAM consumer machine — pure C, zero deps, experts streamed from di…
