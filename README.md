@@ -3,7 +3,7 @@
 > 汽车电子 / 自动驾驶仿真测试 / 机器人软件
 > Automotive E/E · AD simulation & test · Robotics software
 
-主页只策展 **50 个原创仓库**（48 公开 + 2 私有）：汽车 36 · 机器人 7 · 工具与实验 7，另附 33 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
+主页只策展 **50 个原创仓库**（48 公开 + 2 私有）：汽车 36 · 机器人 7 · 工具与实验 7，另附 37 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
 其余全部公开仓库由脚本按主题自动归类，三份索引每周一自动重建：
 
 > 🗂 [汽车索引](index/automotive.md) · [机器人索引](index/robotics.md) · [其余仓库索引](index/forks.md) · 生成脚本 [scripts/build_index.py](scripts/build_index.py)
@@ -122,6 +122,10 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [kuksa.val](https://github.com/junyang0412/kuksa.val) ⑂ | KUKSA.val：基于 VSS 的车辆信号数据代理 | KUKSA.val — VSS-based vehicle signal data broker |
 | [kuksa-databroker](https://github.com/junyang0412/kuksa-databroker) ⑂ | KUKSA databroker 服务 | KUKSA databroker service |
 | [kuksa-can-provider](https://github.com/junyang0412/kuksa-can-provider) ⑂ | CAN 信号到 KUKSA/VSS 的映射 | Maps CAN signals into KUKSA/VSS |
+| [vehicle_signal_specification](https://github.com/junyang0412/vehicle_signal_specification) ⑂ | VSS 规范本体：COVESA 定义的车端数据模型（信号树、类型、单位） | VSS spec — COVESA's standardized vehicle data model (signal tree, types, units) |
+| [vss-tools](https://github.com/junyang0412/vss-tools) ⑂ | VSS 工具链：vspec 编译、overlay 处理与格式导出（YAML / binary / JSON / CSV） | VSS tooling — vspec compiler, overlay handling and export to YAML/binary/JSON/CSV |
+| [ifex](https://github.com/junyang0412/ifex) ⑂ | COVESA IFEX：接口描述格式互转框架（IFEX core model） | COVESA IFEX — Interface Exchange Framework for converting interface/API descriptions |
+| [Unreal-car-simulation-demo](https://github.com/junyang0412/Unreal-car-simulation-demo) ⑂ | Unreal 引擎内用 VSS 数据驱动的整车仿真 Demo | Car simulation inside Unreal Engine driven by VSS data |
 
 #### 4.5 中间件 · 运行时与编排 / Runtime & orchestration
 
@@ -259,9 +263,9 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ## 关于分类 / About this index
 
-- 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 33 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
+- 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 37 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
 - 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 7 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 17 个二级子类（4.1–4.17，含 4.6 MBSE、4.7 车规 Hypervisor、4.8 标定与诊断与兜底的 4.17））、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
-- This page is a hand-curated list of 50 original projects plus 33 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
+- This page is a hand-curated list of 50 original projects plus 37 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
 - 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
 - 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
 - To reclassify, edit the keyword tables in the script; the next workflow run rebuilds the index and the stats above.
