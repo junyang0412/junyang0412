@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1117 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-28
+> 收录 1120 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-28
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -665,7 +665,7 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（250）
+## SDV平台软件（253）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
@@ -677,7 +677,7 @@
 | 4.6 MBSE 与建模 | 2 |
 | 4.7 车规 Hypervisor 与虚拟化 | 27 |
 | 4.8 标定与诊断 | 21 |
-| 4.9 SDV 虚拟验证平台 | 7 |
+| 4.9 SDV 虚拟验证平台 | 8 |
 | 4.10 基于 AI 的 Dark Factory | 4 |
 | 4.11 Rust 生态与车规 Rust | 10 |
 | 4.12 云端平台与 AI 编排 | 4 |
@@ -685,7 +685,7 @@
 | 4.14 商用车 SDV 平台 | 0 |
 | 4.15 XaC · 一切都是代码 | 1 |
 | 4.16 自动测试软件 | 0 |
-| 4.17 其他 SDV 资源 | 15 |
+| 4.17 其他 SDV 资源 | 17 |
 
 ### 4.1 中间件 · 应用层接口（3）
 
@@ -924,7 +924,7 @@
 | [xcp-studio](https://github.com/junyang0412/xcp-studio) ⑂ | — |
 | [XCPlite](https://github.com/junyang0412/XCPlite) ⑂ | Simple implementation of the ASAM XCP on Ethernet (UDP) protocol |
 
-### 4.9 SDV 虚拟验证平台（7）
+### 4.9 SDV 虚拟验证平台（8）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -934,6 +934,7 @@
 | [sdv_lab](https://github.com/junyang0412/sdv_lab) ⑂ | Simulate a realistic, modular, and cyber-physical Software-Defined Vehicle (SDV) development environment where teams ca… |
 | [taktflow-eclipsesdv-testing](https://github.com/junyang0412/taktflow-eclipsesdv-testing) ⑂ | Eclipse SDV testing framework for Taktflow Systems - QNX-based Pi platform testing with Eclipse SDV toolchain |
 | [taktflow-embedded-production](https://github.com/junyang0412/taktflow-embedded-production) ⑂ | Taktflow Embedded Production — ARXML architecture, codegen tooling, production configs |
+| [TSN-INSIM](https://github.com/junyang0412/TSN-INSIM) ⑂ | INSIM: A Modular Simulation Platform for TSN-based In-Vehicle Networks |
 | [V-DriveTwin-Virtual-ECU-Digital-Twin-ADAS-Software-in-the-Loop-Platform](https://github.com/junyang0412/V-DriveTwin-Virtual-ECU-Digital-Twin-ADAS-Software-in-the-Loop-Platform) ⑂ | V-DriveTwin is a software-defined vehicle simulation platform featuring Virtual ECUs, virtual CAN communication, digita… |
 
 ### 4.10 基于 AI 的 Dark Factory（4）
@@ -1000,7 +1001,7 @@ _暂无_
 
 _暂无_
 
-### 4.17 其他 SDV 资源（15）
+### 4.17 其他 SDV 资源（17）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1018,7 +1019,9 @@ _暂无_
 | [stoetzms-can2x](https://github.com/junyang0412/stoetzms-can2x) ⑂ | can2x is a simple utility for connecting a CAN bus bidirectional with one or multiple CAN busses over the network using… |
 | [Time-Sensitive-Network-Verification-via-TTTech-Evaluation-Board](https://github.com/junyang0412/Time-Sensitive-Network-Verification-via-TTTech-Evaluation-Board) ⑂ | A real testbed for TSN |
 | [trellis](https://github.com/junyang0412/trellis) ⑂ | General purpose middleware framework for distributed applications |
+| [TSN-DRL-TAS](https://github.com/junyang0412/TSN-DRL-TAS) ⑂ | Deep-Reinforcement-Learning-based Scheduler for Time-Aware Shaper in In-Vehicle Networks |
 | [TSNsched](https://github.com/junyang0412/TSNsched) ⑂ | Automated Schedule Generation for Time-Sensitive Networks (TSN). |
+| [V-TSN](https://github.com/junyang0412/V-TSN) ⑂ | — |
 
 ## 标准与工具链（83）
 
