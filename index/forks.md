@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2554 个未进入汽车 / 机器人索引的公开仓库（其中 2541 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-28
+> 收录 2555 个未进入汽车 / 机器人索引的公开仓库（其中 2542 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-28
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -17,7 +17,7 @@
 | 数学、算法与建模 | 29 |
 | 前端、应用与工具链 | 188 |
 | 教程、数据集与学习资料 | 92 |
-| 其他 / 未分类 | 805 |
+| 其他 / 未分类 | 806 |
 
 ## 车载生态、SDV 与 V2X（318）
 
@@ -1798,7 +1798,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（805）
+## 其他 / 未分类（806）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -2251,6 +2251,7 @@
 - [motorcycle_model](https://github.com/junyang0412/motorcycle_model) ⑂ — A multibody code for motorcycle simulation
 - [move_base_flex](https://github.com/junyang0412/move_base_flex) ⑂ — Move Base Flex: a backwards-compatible replacement for move_base
 - [mpv](https://github.com/junyang0412/mpv) ⑂ — CIGI Multi-Purpose Viewer
+- [mrtccsl](https://github.com/junyang0412/mrtccsl) ⑂ — —
 - [MSC](https://github.com/junyang0412/MSC) ⑂ — —
 - [mtcp](https://github.com/junyang0412/mtcp) ⑂ — mTCP: A Highly Scalable User-level TCP Stack for Multicore Systems
 - [mypt](https://github.com/junyang0412/mypt) ⑂ — Path tracer
