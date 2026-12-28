@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1120 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-28
+> 收录 1123 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-28
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -665,19 +665,19 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（253）
+## SDV平台软件（256）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
 | 4.1 中间件 · 应用层接口 | 3 |
-| 4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 102 |
+| 4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 113 |
 | 4.3 中间件 · S-CORE 软件栈 | 8 |
 | 4.4 中间件 · 数据抽象层（KUKSA / VSS） | 18 |
 | 4.5 中间件 · 运行时与编排 | 16 |
 | 4.6 MBSE 与建模 | 2 |
 | 4.7 车规 Hypervisor 与虚拟化 | 27 |
 | 4.8 标定与诊断 | 21 |
-| 4.9 SDV 虚拟验证平台 | 8 |
+| 4.9 SDV 虚拟验证平台 | 6 |
 | 4.10 基于 AI 的 Dark Factory | 4 |
 | 4.11 Rust 生态与车规 Rust | 10 |
 | 4.12 云端平台与 AI 编排 | 4 |
@@ -685,7 +685,7 @@
 | 4.14 商用车 SDV 平台 | 0 |
 | 4.15 XaC · 一切都是代码 | 1 |
 | 4.16 自动测试软件 | 0 |
-| 4.17 其他 SDV 资源 | 17 |
+| 4.17 其他 SDV 资源 | 11 |
 
 ### 4.1 中间件 · 应用层接口（3）
 
@@ -695,7 +695,7 @@
 | [application-framework](https://github.com/junyang0412/application-framework) ⑂ | — |
 | [vehicle-api](https://github.com/junyang0412/vehicle-api) ⑂ | — |
 
-### 4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）（102）
+### 4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）（113）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -735,6 +735,8 @@
 | [FIWARE-DDS-Enabler](https://github.com/junyang0412/FIWARE-DDS-Enabler) ⑂ | — |
 | [FOTA-and-Remote-Diagnostics](https://github.com/junyang0412/FOTA-and-Remote-Diagnostics) ⑂ | Enhancing Autosar-Based Firmware Over-the-Air updates in Automotive Industry: Implementing Delta Updating and Security… |
 | [franca_ara_tools](https://github.com/junyang0412/franca_ara_tools) ⑂ | Translation between Franca Interface Description Language and AUTOSAR XML interface description language |
+| [GenAVB_TSN](https://github.com/junyang0412/GenAVB_TSN) ⑂ | NXP AVB/TSN stack |
+| [gptp](https://github.com/junyang0412/gptp) ⑂ | — |
 | [greenstone-dds](https://github.com/junyang0412/greenstone-dds) ⑂ | Evaluation software repos for Greenstone Soft Co., Ltd., greenstonesoft.com |
 | [iceoryx](https://github.com/junyang0412/iceoryx) ⑂ | Eclipse iceoryx™ - true zero-copy inter-process-communication |
 | [iceoryx-automotive-soa](https://github.com/junyang0412/iceoryx-automotive-soa) ⑂ | Example that shows how a service-oriented communication API can be implemented on top of iceoryx |
@@ -745,11 +747,14 @@
 | [kuksa-dds-provider](https://github.com/junyang0412/kuksa-dds-provider) ⑂ | — |
 | [kuksa-someip-provider](https://github.com/junyang0412/kuksa-someip-provider) ⑂ | — |
 | [lg-someip](https://github.com/junyang0412/lg-someip) ⑂ | — |
+| [linuxptp](https://github.com/junyang0412/linuxptp) ⑂ | User space PTP stack for the GNU/Linux operating system. |
 | [meta-aa-integration](https://github.com/junyang0412/meta-aa-integration) ⑂ | Adaptive Autosar R19-11 in NXP Auto Linux BSP Yocto Project Layer |
 | [micro-ROS-Agent](https://github.com/junyang0412/micro-ROS-Agent) ⑂ | ROS 2 package using Micro XRCE-DDS Agent. |
 | [muto-multi-agent-racer](https://github.com/junyang0412/muto-multi-agent-racer) ⑂ | ROS Racers SDV Blueprint challenge to orchestrate and manage the f1tenth.org multi-agent race |
 | [nanomq](https://github.com/junyang0412/nanomq) ⑂ | An ultra-lightweight and blazing-fast Messaging broker/bus for IoT edge & SDV |
+| [OMNeT_TSNkit](https://github.com/junyang0412/OMNeT_TSNkit) ⑂ | Using TSNkit and OMNeT for TSN network scheduling and simulation |
 | [openAUTOSAR](https://github.com/junyang0412/openAUTOSAR) ⑂ | This repository contains the contribution of an "AUTOSAR Classic Playground" from Da Vinci Engineering GmbH to the open… |
+| [OpenAvnu](https://github.com/junyang0412/OpenAvnu) ⑂ | OpenAvnu - an Avnu sponsored repository for Time Sensitive Network (TSN and AVB) technology |
 | [OpenDDS](https://github.com/junyang0412/OpenDDS) ⑂ | OpenDDS is an open source C++ implementation of the Object Management Group (OMG) Data Distribution Service (DDS). Open… |
 | [opensomeip](https://github.com/junyang0412/opensomeip) ⑂ | An implementation for the open some/ip spec. |
 | [opensomeip-gateways](https://github.com/junyang0412/opensomeip-gateways) ⑂ | Protocol gateways for OpenSOME/IP: bridges between SOME/IP and gRPC, MQTT, iceoryx2, ROS2, Zenoh, D-Bus, and DDS |
@@ -774,7 +779,12 @@
 | [someip_guide](https://github.com/junyang0412/someip_guide) ⑂ | SOME/IP guide |
 | [ssas-public](https://github.com/junyang0412/ssas-public) ⑂ | Simple AUTOSAR Basic Software |
 | [STM32_AUTOSAR](https://github.com/junyang0412/STM32_AUTOSAR) ⑂ | STM32F407 AUTOSAR CAN Communication Stack Demo with DBC Generator and UDS Diagnostics |
+| [Time-Sensitive-Network-Verification-via-TTTech-Evaluation-Board](https://github.com/junyang0412/Time-Sensitive-Network-Verification-via-TTTech-Evaluation-Board) ⑂ | A real testbed for TSN |
 | [trampoline](https://github.com/junyang0412/trampoline) ⑂ | Trampoline is a static RTOS for small embedded systems. Its API is aligned with OSEK/VDX OS and AUTOSAR OS 4.2 standard… |
+| [TSN-DRL-TAS](https://github.com/junyang0412/TSN-DRL-TAS) ⑂ | Deep-Reinforcement-Learning-based Scheduler for Time-Aware Shaper in In-Vehicle Networks |
+| [TSN-INSIM](https://github.com/junyang0412/TSN-INSIM) ⑂ | INSIM: A Modular Simulation Platform for TSN-based In-Vehicle Networks |
+| [tsnkit](https://github.com/junyang0412/tsnkit) ⑂ | A scheduling and benchmark toolkit for Time-Sensitive Networking in Python |
+| [TSNsched](https://github.com/junyang0412/TSNsched) ⑂ | Automated Schedule Generation for Time-Sensitive Networks (TSN). |
 | [up-client-vsomeip-cpp](https://github.com/junyang0412/up-client-vsomeip-cpp) ⑂ | C++ uPClient for vsomeip (SOME/IP) |
 | [up-client-zenoh-cpp](https://github.com/junyang0412/up-client-zenoh-cpp) ⑂ | C++ client library to connect to the zenoh implementation of uProtocol |
 | [up-simulator](https://github.com/junyang0412/up-simulator) ⑂ | Simulator implementation of uProtocol to simulate other implementations (zenoh, android, cloud, etc..) |
@@ -782,6 +792,7 @@
 | [up-vsomeip-helloworld](https://github.com/junyang0412/up-vsomeip-helloworld) ⑂ | COVESA/uServices HelloWorld example for mechatronics hello world uService and client using vsomeip |
 | [up-zenoh-example-cpp](https://github.com/junyang0412/up-zenoh-example-cpp) ⑂ | C++ Example application and service that utilizes up-client-zenoh-cpp |
 | [uprotocol-platform-linux-zenoh](https://github.com/junyang0412/uprotocol-platform-linux-zenoh) ⑂ | Linux uPlatform that is based off the Zenoh uTransport |
+| [V-TSN](https://github.com/junyang0412/V-TSN) ⑂ | — |
 | [vdds2](https://github.com/junyang0412/vdds2) ⑂ | Highly-optimized intra-process PubSub library with DDS-like interface |
 | [vsomeip](https://github.com/junyang0412/vsomeip) ⑂ | An implementation of Scalable service-Oriented MiddlewarE over IP |
 | [vsomeip_py](https://github.com/junyang0412/vsomeip_py) ⑂ | Python module to leverage COVESA / vsomeip stack. |
@@ -924,17 +935,15 @@
 | [xcp-studio](https://github.com/junyang0412/xcp-studio) ⑂ | — |
 | [XCPlite](https://github.com/junyang0412/XCPlite) ⑂ | Simple implementation of the ASAM XCP on Ethernet (UDP) protocol |
 
-### 4.9 SDV 虚拟验证平台（8）
+### 4.9 SDV 虚拟验证平台（6）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [CANdevStudio](https://github.com/junyang0412/CANdevStudio) ⑂ | Development tool for CAN bus simulation |
 | [Masonry](https://github.com/junyang0412/Masonry) ⑂ | Multibody simulation of masonry structures using Chono::Engine middleware |
-| [OMNeT_TSNkit](https://github.com/junyang0412/OMNeT_TSNkit) ⑂ | Using TSNkit and OMNeT for TSN network scheduling and simulation |
 | [sdv_lab](https://github.com/junyang0412/sdv_lab) ⑂ | Simulate a realistic, modular, and cyber-physical Software-Defined Vehicle (SDV) development environment where teams ca… |
 | [taktflow-eclipsesdv-testing](https://github.com/junyang0412/taktflow-eclipsesdv-testing) ⑂ | Eclipse SDV testing framework for Taktflow Systems - QNX-based Pi platform testing with Eclipse SDV toolchain |
 | [taktflow-embedded-production](https://github.com/junyang0412/taktflow-embedded-production) ⑂ | Taktflow Embedded Production — ARXML architecture, codegen tooling, production configs |
-| [TSN-INSIM](https://github.com/junyang0412/TSN-INSIM) ⑂ | INSIM: A Modular Simulation Platform for TSN-based In-Vehicle Networks |
 | [V-DriveTwin-Virtual-ECU-Digital-Twin-ADAS-Software-in-the-Loop-Platform](https://github.com/junyang0412/V-DriveTwin-Virtual-ECU-Digital-Twin-ADAS-Software-in-the-Loop-Platform) ⑂ | V-DriveTwin is a software-defined vehicle simulation platform featuring Virtual ECUs, virtual CAN communication, digita… |
 
 ### 4.10 基于 AI 的 Dark Factory（4）
@@ -1001,7 +1010,7 @@ _暂无_
 
 _暂无_
 
-### 4.17 其他 SDV 资源（17）
+### 4.17 其他 SDV 资源（11）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1012,16 +1021,10 @@ _暂无_
 | [cantools](https://github.com/junyang0412/cantools) ⑂ | CAN bus tools. |
 | [core2](https://github.com/junyang0412/core2) ⑂ | Autonomous driving middleware publish subscribe system |
 | [ecal](https://github.com/junyang0412/ecal) ⑂ | eCAL - enhanced Communication Abstraction Layer. A fast publish-subscribe cross-plattform middleware using Shared Memor… |
-| [GenAVB_TSN](https://github.com/junyang0412/GenAVB_TSN) ⑂ | NXP AVB/TSN stack |
-| [OpenAvnu](https://github.com/junyang0412/OpenAvnu) ⑂ | OpenAvnu - an Avnu sponsored repository for Time Sensitive Network (TSN and AVB) technology |
 | [rmw_ecal](https://github.com/junyang0412/rmw_ecal) ⑂ | ROS2 middleware based on eCAL |
 | [rosidl_typesupport_protobuf](https://github.com/junyang0412/rosidl_typesupport_protobuf) ⑂ | Middleware agnostic ros2 static typesupport which uses Protobuf for serialization/deserialization. |
 | [stoetzms-can2x](https://github.com/junyang0412/stoetzms-can2x) ⑂ | can2x is a simple utility for connecting a CAN bus bidirectional with one or multiple CAN busses over the network using… |
-| [Time-Sensitive-Network-Verification-via-TTTech-Evaluation-Board](https://github.com/junyang0412/Time-Sensitive-Network-Verification-via-TTTech-Evaluation-Board) ⑂ | A real testbed for TSN |
 | [trellis](https://github.com/junyang0412/trellis) ⑂ | General purpose middleware framework for distributed applications |
-| [TSN-DRL-TAS](https://github.com/junyang0412/TSN-DRL-TAS) ⑂ | Deep-Reinforcement-Learning-based Scheduler for Time-Aware Shaper in In-Vehicle Networks |
-| [TSNsched](https://github.com/junyang0412/TSNsched) ⑂ | Automated Schedule Generation for Time-Sensitive Networks (TSN). |
-| [V-TSN](https://github.com/junyang0412/V-TSN) ⑂ | — |
 
 ## 标准与工具链（83）
 

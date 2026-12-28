@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2557 个未进入汽车 / 机器人索引的公开仓库（其中 2544 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-28
+> 收录 2554 个未进入汽车 / 机器人索引的公开仓库（其中 2541 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-28
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -10,14 +10,14 @@
 | 车载生态、SDV 与 V2X | 318 |
 | 仿真、渲染与 3D | 296 |
 | AI、LLM 与智能体 | 259 |
-| 嵌入式、内核与虚拟化 | 123 |
-| 通信与网络 | 69 |
+| 嵌入式、内核与虚拟化 | 122 |
+| 通信与网络 | 68 |
 | 云原生、数据与基础设施 | 84 |
 | 编程语言与基础库 | 293 |
 | 数学、算法与建模 | 29 |
 | 前端、应用与工具链 | 188 |
 | 教程、数据集与学习资料 | 92 |
-| 其他 / 未分类 | 806 |
+| 其他 / 未分类 | 805 |
 
 ## 车载生态、SDV 与 V2X（318）
 
@@ -901,7 +901,7 @@
 - [Xinference](https://github.com/junyang0412/Xinference) ⑂ — Swap GPT for any LLM by changing a single line of code. Xinference lets you run open-source, speech…
 - [zonggeAgent](https://github.com/junyang0412/zonggeAgent) ⑂ — 基于 **.NET 9 + Semantic Kernel** 的通用型 AI 智能体桌面应用。聚合 OpenAI / DeepSeek / Claude 等多模型，支持插件热加载、SubAgent…
 
-## 嵌入式、内核与虚拟化（123）
+## 嵌入式、内核与虚拟化（122）
 
 - [a653rs-linux](https://github.com/junyang0412/a653rs-linux) ⑂ — —
 - [android-kernel-common](https://github.com/junyang0412/android-kernel-common) ⑂ — —
@@ -968,7 +968,6 @@
 - [linux](https://github.com/junyang0412/linux) — Mirror of https://source.codeaurora.org/external/autobsps32/linux/
 - [linux-bsp](https://github.com/junyang0412/linux-bsp) ⑂ — —
 - [linux-iccom](https://github.com/junyang0412/linux-iccom) ⑂ — Linux kernel multi- bidirectional- logical- channel communication driver for connecting User/Kernel…
-- [linuxptp](https://github.com/junyang0412/linuxptp) ⑂ — User space PTP stack for the GNU/Linux operating system.
 - [lock-free-ring-buffer](https://github.com/junyang0412/lock-free-ring-buffer) ⑂ — "Lock-Free Ring Buffer" (LFRB) is a minimal, customizable implementation of a ring buffer (a.k.a. c…
 - [loong_driver_sdk](https://github.com/junyang0412/loong_driver_sdk) ⑂ — —
 - [lttng-analyses](https://github.com/junyang0412/lttng-analyses) ⑂ — Analyses scripts for LTTng kernel and user-space traces (official repository)
@@ -1027,7 +1026,7 @@
 - [zephyr-ci](https://github.com/junyang0412/zephyr-ci) ⑂ — Docker Image used to build the EtherCAT Master Stack Software EC-Master for Zephyr.
 - [zephyr-samples-builder](https://github.com/junyang0412/zephyr-samples-builder) ⑂ — —
 
-## 通信与网络（69）
+## 通信与网络（68）
 
 - [ADS](https://github.com/junyang0412/ADS) ⑂ — Beckhoff protocol to communicate with TwinCAT devices.
 - [Async-BSD-Socket-Lib](https://github.com/junyang0412/Async-BSD-Socket-Lib) ⑂ — Non-blocking BSD (POSIX) network socket library over TCP/IP for Liunx
@@ -1082,7 +1081,6 @@
 - [streaming-protocol-lt](https://github.com/junyang0412/streaming-protocol-lt) ⑂ — The streaming protocol definition, lib and example application for implementing a streaming without…
 - [suricata](https://github.com/junyang0412/suricata) ⑂ — Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security…
 - [tamarin-prover](https://github.com/junyang0412/tamarin-prover) ⑂ — Main source code repository of the Tamarin prover for security protocol verification.
-- [tsnkit](https://github.com/junyang0412/tsnkit) ⑂ — A scheduling and benchmark toolkit for Time-Sensitive Networking in Python
 - [udpcap](https://github.com/junyang0412/udpcap) ⑂ — 📦 Npcap-based UDP socket emulation library for C++ 👨‍💻
 - [UE4TcpSocketPlugin](https://github.com/junyang0412/UE4TcpSocketPlugin) ⑂ — Tcp Socket Plugin facilitates communication with a TCP server in blueprints or in code.
 - [up-cpp-client](https://github.com/junyang0412/up-cpp-client) ⑂ — uProtocol C++ client for CAN Translator
@@ -1800,7 +1798,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（806）
+## 其他 / 未分类（805）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -2113,7 +2111,6 @@
 - [GEVCU7](https://github.com/junyang0412/GEVCU7) ⑂ — 7th generation GEVCU source code
 - [giga-brain-0](https://github.com/junyang0412/giga-brain-0) ⑂ — GigaBrain-0: A World Model-Powered Vision-Language-Action Model
 - [goofys](https://github.com/junyang0412/goofys) ⑂ — a high-performance, POSIX-ish Amazon S3 file system written in Go
-- [gptp](https://github.com/junyang0412/gptp) ⑂ — —
 - [graph-api-labview](https://github.com/junyang0412/graph-api-labview) ⑂ — —
 - [grass](https://github.com/junyang0412/grass) ⑂ — GRASS GIS - free and open-source geospatial processing engine
 - [gs_playground](https://github.com/junyang0412/gs_playground) ⑂ — —
