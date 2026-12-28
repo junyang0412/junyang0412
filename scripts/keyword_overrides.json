@@ -78,7 +78,10 @@
       "odx",
       "vss",
       "vspec",
-      "vehicle signal"
+      "vehicle signal",
+      "gptp",
+      "802.1as",
+      "tsnkit"
     ]
   },
   "automotive_force": {
@@ -122,6 +125,15 @@
       "vspec",
       "vehicle signal",
       "ifex"
+    ],
+    "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）": [
+      "tsn",
+      "tsnkit",
+      "gptp",
+      "802.1as",
+      "avb",
+      "time-sensitive",
+      "time sensitive"
     ]
   },
   "sdv_force": {
@@ -159,7 +171,18 @@
     "vehicle_signal_specification": "4.4 中间件 · 数据抽象层（KUKSA / VSS）",
     "vss-tools": "4.4 中间件 · 数据抽象层（KUKSA / VSS）",
     "vss-gui-tool": "4.4 中间件 · 数据抽象层（KUKSA / VSS）",
-    "ifex": "4.4 中间件 · 数据抽象层（KUKSA / VSS）"
+    "ifex": "4.4 中间件 · 数据抽象层（KUKSA / VSS）",
+    "TSN-INSIM": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "TSN-DRL-TAS": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "V-TSN": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "OMNeT_TSNkit": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "GenAVB_TSN": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "OpenAvnu": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "Time-Sensitive-Network-Verification-via-TTTech-Evaluation-Board": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "TSNsched": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "tsnkit": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "linuxptp": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "gptp": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）"
   },
   "exclude_auto": [
     "FluidSystemComponents",
