@@ -1,25 +1,25 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2573 个未进入汽车 / 机器人索引的公开仓库（其中 2560 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-28
+> 收录 2561 个未进入汽车 / 机器人索引的公开仓库（其中 2548 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-28
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 323 |
+| 车载生态、SDV 与 V2X | 321 |
 | 仿真、渲染与 3D | 297 |
 | AI、LLM 与智能体 | 259 |
 | 嵌入式、内核与虚拟化 | 123 |
 | 通信与网络 | 69 |
-| 云原生、数据与基础设施 | 85 |
-| 编程语言与基础库 | 295 |
+| 云原生、数据与基础设施 | 84 |
+| 编程语言与基础库 | 293 |
 | 数学、算法与建模 | 29 |
-| 前端、应用与工具链 | 190 |
+| 前端、应用与工具链 | 188 |
 | 教程、数据集与学习资料 | 92 |
-| 其他 / 未分类 | 811 |
+| 其他 / 未分类 | 806 |
 
-## 车载生态、SDV 与 V2X（323）
+## 车载生态、SDV 与 V2X（321）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -90,7 +90,6 @@
 - [Awesome-World-Model](https://github.com/junyang0412/Awesome-World-Model) ⑂ — Collect some World Models for Autonomous Driving (and Robotic, etc.) papers.
 - [AWSIM](https://github.com/junyang0412/AWSIM) ⑂ — Open source simulator for self-driving vehicles
 - [bark](https://github.com/junyang0412/bark) ⑂ — Open-Source Framework for Development, Simulation and Benchmarking of Behavior Planning Algorithms…
-- [Battery-Pack-Diagnostics-for-Electric-Vehicles](https://github.com/junyang0412/Battery-Pack-Diagnostics-for-Electric-Vehicles) ⑂ — Mit diesem Tool können die aus Fahrzeuglevel pOCV Kurven, sowohl DVA, als auch ICA Kurven abgeleite…
 - [Bench2Drive](https://github.com/junyang0412/Bench2Drive) ⑂ — Closed-loop multi-ability evaluation of end-to-end autonomous driving algorithms
 - [BLUE](https://github.com/junyang0412/BLUE) ⑂ — BLUE: Toward Better Language Use in Efficient Vision-Language-Action Models for Autonomous Driving
 - [body-ecu](https://github.com/junyang0412/body-ecu) ⑂ — Body ECU firmware on Zephyr RTOS — hexagonal architecture, CAN gateway, UDS diagnostics, SOME/IP, R…
@@ -225,7 +224,6 @@
 - [OADF](https://github.com/junyang0412/OADF) ⑂ — Open Automated Driving Framwork
 - [oadrive](https://github.com/junyang0412/oadrive) ⑂ — Open Autonomous Driving Library (CDDL License)
 - [OASim](https://github.com/junyang0412/OASim) ⑂ — OASim: an Open and Adaptive Simulator based on Neural Rendering for Autonomous Driving
-- [odxtools](https://github.com/junyang0412/odxtools) ⑂ — odxtools is a collection of utilities to interact with the diagnostic functionality of automotive e…
 - [Odyssey](https://github.com/junyang0412/Odyssey) ⑂ — A Closed-Loop Benchmark for Long-Horizon Real-World Driving with Explicit Navigation Routes
 - [OffTerSim-2](https://github.com/junyang0412/OffTerSim-2) ⑂ — High-fidelity simulator for off-road driving
 - [omni-dreams](https://github.com/junyang0412/omni-dreams) ⑂ — NVIDIA Omniverse Dreams is a world model that generates photorealistic video for autonomous-driving…
@@ -1105,7 +1103,7 @@
 - [xviz](https://github.com/junyang0412/xviz) ⑂ — A protocol for real-time transfer and visualization of autonomy data
 - [ZLMediaKit](https://github.com/junyang0412/ZLMediaKit) ⑂ — WebRTC/RTSP/RTMP/HTTP/HLS/HTTP-FLV/WebSocket-FLV/HTTP-TS/HTTP-fMP4/WebSocket-TS/WebSocket-fMP4/GB28…
 
-## 云原生、数据与基础设施（85）
+## 云原生、数据与基础设施（84）
 
 - [3dhd_devkit](https://github.com/junyang0412/3dhd_devkit) ⑂ — The DevKit of the 3DHD CityScenes dataset providing a deep learning pipeline for map element recogn…
 - [anonymous_github](https://github.com/junyang0412/anonymous_github) ⑂ — Anonymous Github is a proxy server to support anonymous browsing of Github repositories for open-sc…
@@ -1149,7 +1147,6 @@
 - [Ontology-Playground](https://github.com/junyang0412/Ontology-Playground) ⑂ — Free, open-source web app for learning about ontologies and Microsoft Fabric IQ. Explore a catalogu…
 - [open-MaStR](https://github.com/junyang0412/open-MaStR) ⑂ — A collaborative software to download the energy database Marktstammdatenregister (MaStR)
 - [openmcx-grpc-protobuf-extension](https://github.com/junyang0412/openmcx-grpc-protobuf-extension) ⑂ — A fork of OpenMCx integrating gRPC and protobuf
-- [OpenSOVD-native-server](https://github.com/junyang0412/OpenSOVD-native-server) ⑂ — —
 - [opentelemetry-dotnet-contrib](https://github.com/junyang0412/opentelemetry-dotnet-contrib) ⑂ — This repository contains set of components extending functionality of the OpenTelemetry .NET SDK. I…
 - [opentelemetry-rust](https://github.com/junyang0412/opentelemetry-rust) ⑂ — The Rust OpenTelemetry implementation
 - [opentosca-docker](https://github.com/junyang0412/opentosca-docker) ⑂ — Docker Compose for running OpenTOSCA
@@ -1193,7 +1190,7 @@
 - [zsvirt](https://github.com/junyang0412/zsvirt) ⑂ — Core IaaS engine and cloud infrastructure foundation of ZSvirt
 - [zvec](https://github.com/junyang0412/zvec) ⑂ — A lightweight, lightning-fast, in-process vector database
 
-## 编程语言与基础库（295）
+## 编程语言与基础库（293）
 
 - [abp](https://github.com/junyang0412/abp) ⑂ — Open Source Web Application Framework for ASP.NET Core. Offers an opinionated architecture to build…
 - [ACMSimPy](https://github.com/junyang0412/ACMSimPy) ⑂ — AC Machine Simulation in Python
@@ -1286,7 +1283,6 @@
 - [energy-service-generics](https://github.com/junyang0412/energy-service-generics) ⑂ — A framework for the implementation of web-services that provide forecasting and optimization algori…
 - [fastapi](https://github.com/junyang0412/fastapi) ⑂ — FastAPI framework, high performance, easy to learn, fast to code, ready for production
 - [fastcat](https://github.com/junyang0412/fastcat) ⑂ — C++ EtherCAT Device Command & Control Library
-- [fault-lib](https://github.com/junyang0412/fault-lib) ⑂ — OpenSOVD Fault Library
 - [feotest](https://github.com/junyang0412/feotest) ⑂ — Probabilistic testing crate for Rust
 - [fep3_sdk](https://github.com/junyang0412/fep3_sdk) ⑂ — —
 - [fep_sdk](https://github.com/junyang0412/fep_sdk) ⑂ — —
@@ -1374,7 +1370,6 @@
 - [openFrameworks](https://github.com/junyang0412/openFrameworks) ⑂ — openFrameworks is a community-developed cross platform toolkit for creative coding in C++.
 - [openfsm](https://github.com/junyang0412/openfsm) ⑂ — OpenFSM is an easy-to-use C++ finite state machine library.
 - [OpenG-Numeric-Library](https://github.com/junyang0412/OpenG-Numeric-Library) ⑂ — —
-- [OpenGenerativeUI](https://github.com/junyang0412/OpenGenerativeUI) ⑂ — Open-Source Generative UI Framework
 - [OpenGenerativeUI](https://github.com/junyang0412/OpenGenerativeUI) ⑂ — Open-Source Generative UI Framework
 - [openmct](https://github.com/junyang0412/openmct) ⑂ — A web based mission control framework.
 - [openpgl](https://github.com/junyang0412/openpgl) ⑂ — Intel(R) Open Path Guiding Library
@@ -1523,7 +1518,7 @@
 - [Tire_Parameter_and_Uncertainty_Estimation](https://github.com/junyang0412/Tire_Parameter_and_Uncertainty_Estimation) ⑂ — Tire Parameter and Uncertainty Estimation for Real-World Data with Bayesian Optimization
 - [WelSimAutoTests](https://github.com/junyang0412/WelSimAutoTests) ⑂ — Regression test cases for WELSIM
 
-## 前端、应用与工具链（190）
+## 前端、应用与工具链（188）
 
 - [algorithm-visualizer](https://github.com/junyang0412/algorithm-visualizer) ⑂ — :fireworks:Interactive Online Platform that Visualizes Algorithms from Code
 - [allure3](https://github.com/junyang0412/allure3) ⑂ — Allure Report is a flexible multi-language test report tool to show you a detailed representation o…
@@ -1545,7 +1540,6 @@
 - [behavior-vision-suite.github.io](https://github.com/junyang0412/behavior-vision-suite.github.io) ⑂ — —
 - [bt_tools](https://github.com/junyang0412/bt_tools) ⑂ — —
 - [busmaster](https://github.com/junyang0412/busmaster) ⑂ — BUSMASTER is an Open Source Software tool to simulate, analyze and test data bus systems such as CA…
-- [CANexus-Studio](https://github.com/junyang0412/CANexus-Studio) ⑂ — The Unified CAN Development Platform
 - [canopy-cli](https://github.com/junyang0412/canopy-cli) ⑂ — Canopy Simulations Command Line Interface
 - [capella-collab-manager](https://github.com/junyang0412/capella-collab-manager) ⑂ — A web app for collaboration on Capella (MBSE) projects
 - [capella-rm-bridge](https://github.com/junyang0412/capella-rm-bridge) ⑂ — Bridge between Capella and external Requirements Management tools.
@@ -1617,7 +1611,6 @@
 - [noctalia](https://github.com/junyang0412/noctalia) ⑂ — A sleek, customizable desktop shell crafted for Wayland.
 - [noVNC](https://github.com/junyang0412/noVNC) ⑂ — VNC client web application
 - [ns3-lena-nb](https://github.com/junyang0412/ns3-lena-nb) ⑂ — This repository includes LENA-NB, an NB-IoT extension to ns-3.
-- [odex.viewer](https://github.com/junyang0412/odex.viewer) ⑂ — A web-based viewer for exploring ODX diagnostic data description files.
 - [ogre-audiovideo](https://github.com/junyang0412/ogre-audiovideo) ⑂ — plugins for theora video playback and openAL audio
 - [onboardapi-inspector](https://github.com/junyang0412/onboardapi-inspector) ⑂ — Graphical debugging tool for the onboardapi. Looking for commercial support? Contact: opensource.rm…
 - [Open-Generative-AI](https://github.com/junyang0412/Open-Generative-AI) ⑂ — Unrestricted Open-source alternative to AI video platforms — Free AI image & video generation studi…
@@ -1811,7 +1804,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（811）
+## 其他 / 未分类（806）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -1937,7 +1930,6 @@
 - [CiThruS-simulation-environment](https://github.com/junyang0412/CiThruS-simulation-environment) ⑂ — Vehicular data capture simulation
 - [CityGML-3.0CM](https://github.com/junyang0412/CityGML-3.0CM) ⑂ — CityGML 3.0 Conceptional Model
 - [CityGML2OBJv2](https://github.com/junyang0412/CityGML2OBJv2) ⑂ — Command line converter of CityGML (.gml) to OBJ (.obj) files, while maintaining the semantics
-- [classic-diagnostic-adapter](https://github.com/junyang0412/classic-diagnostic-adapter) ⑂ — 🚗 Classic Diagnostic Adapter 🏥
 - [clipp](https://github.com/junyang0412/clipp) ⑂ — easy to use, powerful & expressive command line argument parsing for modern C++ / single header / u…
 - [cloe](https://github.com/junyang0412/cloe) ⑂ — Cloe
 - [CloudCompare](https://github.com/junyang0412/CloudCompare) ⑂ — CloudCompare main repository
@@ -2025,8 +2017,6 @@
 - [dify](https://github.com/junyang0412/dify) ⑂ — Production-ready platform for agentic workflow development.
 - [DigitalTwin_GenevaMotorway](https://github.com/junyang0412/DigitalTwin_GenevaMotorway) ⑂ — —
 - [dlfcn-win32](https://github.com/junyang0412/dlfcn-win32) ⑂ — Official dlfcn-win32 repo
-- [dlt-daemon](https://github.com/junyang0412/dlt-daemon) ⑂ — Diagnostic Log and Trace.
-- [dlt-viewer](https://github.com/junyang0412/dlt-viewer) ⑂ — Diagnostic Log and Trace viewing program
 - [DMAD](https://github.com/junyang0412/DMAD) ⑂ — —
 - [docling](https://github.com/junyang0412/docling) ⑂ — Get your documents ready for gen AI
 - [dora-rs](https://github.com/junyang0412/dora-rs) ⑂ — Dataflow Oriented Robotic Architecture (with two sub-repos: dora and dora-drives)
@@ -2294,7 +2284,6 @@
 - [odeint-v2](https://github.com/junyang0412/odeint-v2) ⑂ — odeint - solving ordinary differential equations in c++ v2
 - [ODrive](https://github.com/junyang0412/ODrive) ⑂ — High performance motor control
 - [odrviewer](https://github.com/junyang0412/odrviewer) ⑂ — —
-- [odx-converter](https://github.com/junyang0412/odx-converter) ⑂ — 🚗 ODX to MDD Converter 🚀
 - [odysseus](https://github.com/junyang0412/odysseus) ⑂ — Self-hosted AI workspace.
 - [ogitor](https://github.com/junyang0412/ogitor) ⑂ — Ogitor SceneBuilder, the WYSIWYG scene editing environment for OGRE
 - [omega-prime-visibility](https://github.com/junyang0412/omega-prime-visibility) ⑂ — Computes 2D visibility of moving objects for [omega-prime](https://github.com/ika-rwth-aachen/omega…
@@ -2332,7 +2321,6 @@
 - [openscience](https://github.com/junyang0412/openscience) ⑂ — The open-source AI workbench for scientific research
 - [OpenSilver](https://github.com/junyang0412/OpenSilver) ⑂ — This repository contains the source of both OpenSilver and CSHTML5. More information is available a…
 - [opensim-core](https://github.com/junyang0412/opensim-core) ⑂ — ZenusTech modified version of OpenSim to be self-contained
-- [opensovd](https://github.com/junyang0412/opensovd) ⑂ — OpenSOVD main repository
 - [OpenSpec](https://github.com/junyang0412/OpenSpec) ⑂ — Spec-driven development (SDD) for AI coding assistants.
 - [opensplice](https://github.com/junyang0412/opensplice) ⑂ — This is the Vortex OpenSplice Community Edition source repository. For our commercial offering see
 - [openSYDE](https://github.com/junyang0412/openSYDE) ⑂ — —
