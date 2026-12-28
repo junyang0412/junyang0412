@@ -3,7 +3,7 @@
 > 汽车电子 / 自动驾驶仿真测试 / 机器人软件
 > Automotive E/E · AD simulation & test · Robotics software
 
-主页只策展 **50 个原创仓库**（48 公开 + 2 私有）：汽车 36 · 机器人 7 · 工具与实验 7，另附 33 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
+主页只策展 **50 个原创仓库**（48 公开 + 2 私有）：汽车 36 · 机器人 7 · 工具与实验 7，另附 27 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
 其余全部公开仓库由脚本按主题自动归类，三份索引每周一自动重建：
 
 > 🗂 [汽车索引](index/automotive.md) · [机器人索引](index/robotics.md) · [其余仓库索引](index/forks.md) · 生成脚本 [scripts/build_index.py](scripts/build_index.py)
@@ -11,10 +11,10 @@
 <!-- STATS:START -->
 | 索引 | 收录 | 覆盖主题 |
 | --- | --- | --- |
-| [汽车 / Automotive](index/automotive.md) | 1109 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真、测试验证、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型（7 组） |
+| [汽车 / Automotive](index/automotive.md) | 1098 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真、测试验证、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型（7 组） |
 | [机器人 / Robotics](index/robotics.md) | 319 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
-| [其余 / Others](index/forks.md) | 2561 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
-| **合计** | **3989** | 全部公开仓库（含 fork），自动归类、每周重建 |
+| [其余 / Others](index/forks.md) | 2567 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
+| **合计** | **3984** | 全部公开仓库（含 fork），自动归类、每周重建 |
 <!-- STATS:END -->
 
 This page curates the **50 original repos**; all remaining public repos (incl. forks) are auto-classified into the three index files above and rebuilt weekly.
@@ -36,16 +36,10 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [veos-cosim-client](https://github.com/junyang0412/veos-cosim-client) | dSPACE VEOS 联合仿真客户端库 | Shared library for dSPACE VEOS co-simulation clients |
 | [sil-backend](https://github.com/junyang0412/sil-backend) | SIL 云端仿真后端（FastAPI + PostgreSQL + MinIO） | SIL cloud simulation backend (FastAPI + PostgreSQL + MinIO) |
 | [dongxin-sil-platform](https://github.com/junyang0412/dongxin-sil-platform) | SIL 平台前端 | SIL platform front-end |
-| [dse.sdp](https://github.com/junyang0412/dse.sdp) ⑂ | Bosch DSE 仿真开发平台（DSL/Builder、Simer 仿真运行器、Report 校验工具） | Simulation Development Platform of the Dynamic Simulation Environment (DSE) Core Platform |
-| [dse.modelc](https://github.com/junyang0412/dse.modelc) ⑂ | DSE Model C 模型库 | Model C Library of the Dynamic Simulation Environment Core Platform |
-| [dse.clib](https://github.com/junyang0412/dse.clib) ⑂ | DSE C 基础库 | C Library of the Dynamic Simulation Environment Core Platform |
-| [dse.fmi](https://github.com/junyang0412/dse.fmi) ⑂ | DSE FMI 库（FMU 支持） | FMI Libraries of the Dynamic Simulation Environment Core Platform |
-| [dse.ncodec](https://github.com/junyang0412/dse.ncodec) ⑂ | DSE 网络编解码库 | Network Codec Library of the Dynamic Simulation Environment (DSE) Core Platform |
-| [dse.network](https://github.com/junyang0412/dse.network) ⑂ | DSE 网络模型 | Network Model of the Dynamic Simulation Environment Core Platform |
-| [dse.schemas](https://github.com/junyang0412/dse.schemas) ⑂ | DSE 数据结构模式定义 | Schemas of the Dynamic Simulation Environment Core Platform |
-| [dse.standards](https://github.com/junyang0412/dse.standards) ⑂ | DSE 标准扩展 | Standards Extensions supporting the Dynamic Simulation Environment Core Platform |
-| [dse.doc](https://github.com/junyang0412/dse.doc) ⑂ | DSE 核心平台文档 | Documentation of the Dynamic Simulation Environment Core Platform |
-| [dse.agents](https://github.com/junyang0412/dse.agents) ⑂ | DSE 智能体工具与 MCP 服务器 | Agentic tools and MCP servers of the Dynamic Simulation Environment (DSE) Core Platform |
+| [vecu-core](https://github.com/junyang0412/vecu-core) ⑂ | 确定性 vECU 运行时：AUTOSAR ECU 的 C 代码编成共享库，在 tick 驱动的 Rust 运行时里执行，自带 24 个 BSW 模块桩 | Deterministic virtual ECU runtime — runs AUTOSAR ECU C-code as a shared library inside a tick-based Rust runtime |
+| [sil-ecu-virtualization](https://github.com/junyang0412/sil-ecu-virtualization) ⑂ | 纯开源 SIL ECU 虚拟化栈：桩 RTE → 队列 RTE → 真实 CAN → FMI 3.0 / FMU 联合仿真七级演进 | Open-source SIL ECU virtualization stack: stub RTE → queue RTE → real CAN → FMI 3.0 / FMU co-simulation |
+| [SilKit_py](https://github.com/junyang0412/SilKit_py) ⑂ | Vector SIL Kit 的 Python 绑定（pybind11）：用 Python 写仿真参与者、交换数据、跑自动化仿真测试 | Python bindings for Vector SIL Kit via pybind11 |
+| [SilKit_py_scenario_runner](https://github.com/junyang0412/SilKit_py_scenario_runner) ⑂ | 基于 SilKit_py 的场景运行器：仿真时间调度 + pytest 断言校验参与者行为（ECU 无关） | ECU-independent Python scenario runner for SIL Kit on top of SilKit_py, with pytest assertions |
 
 #### 1.2 HIL 平台 / Hardware-in-the-loop platforms
 
@@ -252,11 +246,11 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ## 关于分类 / About this index
 
-- 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 33 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
-- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 7 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 16 个二级子类，其中 4.15「车规 Hypervisor 与虚拟化」为本轮新增，另加 4.16「其他 SDV 资源」兜底）、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
-- This page is a hand-curated list of 50 original projects plus 33 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
+- 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 27 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
+- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 7 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 16 个二级子类，其中 4.15「车规 Hypervisor 与虚拟化」为新增，另加 4.16「其他 SDV 资源」兜底）、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
+- This page is a hand-curated list of 50 original projects plus 27 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
 - 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
 - 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
 - To reclassify, edit the keyword tables in the script; the next workflow run rebuilds the index and the stats above.
 
-_Last updated: 2026-12-26_
+_Last updated: 2026-12-28_
