@@ -176,15 +176,15 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 #### 4.8 标定与诊断 / Calibration & diagnostics
 
-> 按《SDV平台软件综述》归位：SOVD / ODX / UDS / XCP 等诊断与标定工具链集中在这里（INDEX 里共 21 个，下面只列策展过的一部分）。
+> 按《SDV平台软件综述》归位：SOVD / ODX / UDS / XCP 等诊断与标定工具链集中在这里（索引里共 21 个，下面只列策展过的一部分）。
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
 | [opensovd](https://github.com/junyang0412/opensovd) ⑂ | Eclipse OpenSOVD 主仓库：SOVD（ISO 17978）服务端与参考实现 | Eclipse OpenSOVD main repository |
 | [OpenSOVD-flash-client](https://github.com/junyang0412/OpenSOVD-flash-client) ⑂ | 开源 SOVD 诊断与刷写客户端 | A modern, open-source SOVD (ISO 17978) diagnostic and flashing client for the Eclipse OpenSOVD ecosystem |
 | [OpenSOVD-native-server](https://github.com/junyang0412/OpenSOVD-native-server) ⑂ | OpenSOVD 原生服务端实现（Rust） | Native OpenSOVD server implementation |
-| [fault-lib](https://github.com/junyang0412/fault-lib) ⑂ | OpenSOVD 故障库：DTC 与故障处理���理 | OpenSOVD Fault Library |
-| [CANexus-Studio](https://github.com/junyang0412/CANexus-Studio) ⑂ | 跳平台 CAN 工程工具：CANopen 网络浏览器 + 报文分析 | Cross-platform CAN engineering app with a CANopen network explorer |
+| [fault-lib](https://github.com/junyang0412/fault-lib) ⑂ | OpenSOVD 故障库：DTC 与故障处理逻辑 | OpenSOVD Fault Library |
+| [CANexus-Studio](https://github.com/junyang0412/CANexus-Studio) ⑂ | 跨平台 CAN 工程工具：CANopen 网络浏览器 + 报文分析 | Cross-platform CAN engineering app with a CANopen network explorer |
 | [xcp-studio](https://github.com/junyang0412/xcp-studio) ⑂ | Windows 优先的 ECU 测量与标定工作站（Rust XCP/CAN 后端 + React UI） | Windows-first ECU measurement & calibration workstation (Rust XCP backend, React UI) |
 
 ### 5. 标准、数据与工具链 / Standards, data & toolchain
@@ -260,7 +260,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 ## 关于分类 / About this index
 
 - 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 33 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
-- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 7 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 17 个二级子类（4.1–4.17，含新增的 4.8「标定与诊断」）；第 4 组外再分 4.6–4.8 与 4.9–4.16；另加 4.17「其他 SDV 资源」兜底）、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
+- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 7 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 17 个二级子类（4.1–4.17，含 4.6 MBSE、4.7 车规 Hypervisor、4.8 标定与诊断与兜底的 4.17））、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
 - This page is a hand-curated list of 50 original projects plus 33 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
 - 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
 - 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
