@@ -183,7 +183,9 @@
     "tsnkit": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
     "linuxptp": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
     "gptp": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
-    "sdv_experiments": "4.6 MBSE 与建模"
+    "sdv_experiments": "4.6 MBSE 与建模",
+    "mrtccsl": "4.6 MBSE 与建模",
+    "SoftwareDefinedVehicleModelingLanguage": "4.6 MBSE 与建模"
   },
   "exclude_auto": [
     "FluidSystemComponents",
