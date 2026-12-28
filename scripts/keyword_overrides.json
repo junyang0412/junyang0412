@@ -71,7 +71,10 @@
       "a653",
       "arinc653",
       "sel4",
-      "microkit"
+      "microkit",
+      "diagnostic",
+      "odx",
+      "xcp"
     ]
   },
   "automotive_force": {
@@ -88,7 +91,7 @@
     "SilKit_py_scenario_runner": "1.1 SIL 平台"
   },
   "sdv_sub": {
-    "4.15 车规 Hypervisor 与虚拟化": [
+    "4.7 车规 Hypervisor 与虚拟化": [
       "hypervisor",
       "gunyah",
       "gzvm",
@@ -109,33 +112,51 @@
       "sel4",
       "microkit",
       "partition"
+    ],
+    "4.8 标定与诊断": [
+      "opensovd",
+      "open-sovd",
+      "sovd",
+      "diagnos",
+      "odx",
+      "dcm",
+      "xcp",
+      "calibrat",
+      "uds",
+      "doip"
     ]
   },
   "sdv_force": {
-    "gunyah-hypervisor": "4.15 车规 Hypervisor 与虚拟化",
-    "gunyah-c-runtime": "4.15 车规 Hypervisor 与虚拟化",
-    "gunyah-resource-manager": "4.15 车规 Hypervisor 与虚拟化",
-    "acrn-hypervisor": "4.15 车规 Hypervisor 与虚拟化",
-    "nova": "4.15 车规 Hypervisor 与虚拟化",
-    "xen": "4.15 车规 Hypervisor 与虚拟化",
-    "hexagon-hypervisor": "4.15 车规 Hypervisor 与虚拟化",
-    "lib-coqoshv-smevent": "4.15 车规 Hypervisor 与虚拟化",
-    "jailhouse": "4.15 车规 Hypervisor 与虚拟化",
-    "bao-hypervisor": "4.15 车规 Hypervisor 与虚拟化",
-    "hvisor": "4.15 车规 Hypervisor 与虚拟化",
-    "safeg-auto": "4.15 车规 Hypervisor 与虚拟化",
-    "rtshyper": "4.15 车规 Hypervisor 与虚拟化",
-    "l4_virtio-net-switch": "4.15 车规 Hypervisor 与虚拟化",
-    "remote-virtio-gpu": "4.15 车规 Hypervisor 与虚拟化",
-    "qemu-gzvm": "4.15 车规 Hypervisor 与虚拟化",
-    "a653rs": "4.15 车规 Hypervisor 与虚拟化",
-    "vdds": "4.15 车规 Hypervisor 与虚拟化",
-    "seL4": "4.15 车规 Hypervisor 与虚拟化",
-    "microkit": "4.15 车规 Hypervisor 与虚拟化",
-    "lionsos": "4.15 车规 Hypervisor 与虚拟化",
-    "sddf": "4.15 车规 Hypervisor 与虚拟化",
-    "seL4-nix-utils": "4.15 车规 Hypervisor 与虚拟化",
-    "rust-sel4": "4.15 车规 Hypervisor 与虚拟化"
+    "gunyah-hypervisor": "4.7 车规 Hypervisor 与虚拟化",
+    "gunyah-c-runtime": "4.7 车规 Hypervisor 与虚拟化",
+    "gunyah-resource-manager": "4.7 车规 Hypervisor 与虚拟化",
+    "acrn-hypervisor": "4.7 车规 Hypervisor 与虚拟化",
+    "nova": "4.7 车规 Hypervisor 与虚拟化",
+    "xen": "4.7 车规 Hypervisor 与虚拟化",
+    "hexagon-hypervisor": "4.7 车规 Hypervisor 与虚拟化",
+    "lib-coqoshv-smevent": "4.7 车规 Hypervisor 与虚拟化",
+    "jailhouse": "4.7 车规 Hypervisor 与虚拟化",
+    "bao-hypervisor": "4.7 车规 Hypervisor 与虚拟化",
+    "hvisor": "4.7 车规 Hypervisor 与虚拟化",
+    "safeg-auto": "4.7 车规 Hypervisor 与虚拟化",
+    "rtshyper": "4.7 车规 Hypervisor 与虚拟化",
+    "l4_virtio-net-switch": "4.7 车规 Hypervisor 与虚拟化",
+    "remote-virtio-gpu": "4.7 车规 Hypervisor 与虚拟化",
+    "qemu-gzvm": "4.7 车规 Hypervisor 与虚拟化",
+    "a653rs": "4.7 车规 Hypervisor 与虚拟化",
+    "vdds": "4.7 车规 Hypervisor 与虚拟化",
+    "seL4": "4.7 车规 Hypervisor 与虚拟化",
+    "microkit": "4.7 车规 Hypervisor 与虚拟化",
+    "lionsos": "4.7 车规 Hypervisor 与虚拟化",
+    "sddf": "4.7 车规 Hypervisor 与虚拟化",
+    "seL4-nix-utils": "4.7 车规 Hypervisor 与虚拟化",
+    "rust-sel4": "4.7 车规 Hypervisor 与虚拟化",
+    "opensovd": "4.8 标定与诊断",
+    "opensovd-flash-client": "4.8 标定与诊断",
+    "opensovd-native-server": "4.8 标定与诊断",
+    "fault-lib": "4.8 标定与诊断",
+    "CANexus-Studio": "4.8 标定与诊断",
+    "xcp-studio": "4.8 标定与诊断"
   },
   "exclude_auto": [
     "FluidSystemComponents",
