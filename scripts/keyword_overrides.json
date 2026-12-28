@@ -72,9 +72,13 @@
       "arinc653",
       "sel4",
       "microkit",
+      "sovd",
+      "xcp",
       "diagnostic",
       "odx",
-      "xcp"
+      "vss",
+      "vspec",
+      "vehicle signal"
     ]
   },
   "automotive_force": {
@@ -113,17 +117,11 @@
       "microkit",
       "partition"
     ],
-    "4.8 标定与诊断": [
-      "opensovd",
-      "open-sovd",
-      "sovd",
-      "diagnos",
-      "odx",
-      "dcm",
-      "xcp",
-      "calibrat",
-      "uds",
-      "doip"
+    "4.4 中间件 · 数据抽象层（KUKSA / VSS）": [
+      "vss",
+      "vspec",
+      "vehicle signal",
+      "ifex"
     ]
   },
   "sdv_force": {
@@ -156,7 +154,12 @@
     "opensovd-native-server": "4.8 标定与诊断",
     "fault-lib": "4.8 标定与诊断",
     "CANexus-Studio": "4.8 标定与诊断",
-    "xcp-studio": "4.8 标定与诊断"
+    "xcp-studio": "4.8 标定与诊断",
+    "unreal-car-simulation-demo": "4.4 中间件 · 数据抽象层（KUKSA / VSS）",
+    "vehicle_signal_specification": "4.4 中间件 · 数据抽象层（KUKSA / VSS）",
+    "vss-tools": "4.4 中间件 · 数据抽象层（KUKSA / VSS）",
+    "vss-gui-tool": "4.4 中间件 · 数据抽象层（KUKSA / VSS）",
+    "ifex": "4.4 中间件 · 数据抽象层（KUKSA / VSS）"
   },
   "exclude_auto": [
     "FluidSystemComponents",
