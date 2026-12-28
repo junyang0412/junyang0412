@@ -3,7 +3,7 @@
 > 汽车电子 / 自动驾驶仿真测试 / 机器人软件
 > Automotive E/E · AD simulation & test · Robotics software
 
-主页只策展 **50 个原创仓库**（48 公开 + 2 私有）：汽车 36 · 机器人 7 · 工具与实验 7，另附 43 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
+主页只策展 **50 个原创仓库**（48 公开 + 2 私有）：汽车 36 · 机器人 7 · 工具与实验 7，另附 44 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
 其余全部公开仓库由脚本按主题自动归类，三份索引每周一自动重建：
 
 > 🗂 [汽车索引](index/automotive.md) · [机器人索引](index/robotics.md) · [其余仓库索引](index/forks.md) · 生成脚本 [scripts/build_index.py](scripts/build_index.py)
@@ -146,6 +146,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | --- | --- | --- |
 | [ascet](https://github.com/junyang0412/ascet) | ASCET-DEVELOPER 社区资料 | ASCET-DEVELOPER community |
 | [ascet-workflows-demo](https://github.com/junyang0412/ascet-workflows-demo) | ASCET 在 CI/CD 流水线中的用法 | Using ASCET-DEVELOPER in a CI/CD pipeline |
+| [tum_hal4sdv_model_mapper](https://github.com/junyang0412/tum_hal4sdv_model_mapper) ⑂ | TUM 的 HAL4SDV 模型映射器：用 LLM 在 Ecore/XMI 与 SysML v2 之间做模型转换，配 PyEcore / SysML v2 实例与元模型校验器 | LLM-driven model mapping and validation between Ecore/XMI and SysML v2 |
 | [SoftwareDefinedVehicleModelingLanguage](https://github.com/junyang0412/SoftwareDefinedVehicleModelingLanguage) ⑂ | SDVML：面向 SDV 的时序建模 DSL（EPL-2.0），把功能链与 HAL 的时序约束写成可分析的规范 | SDVML — a simple DSL for SDV understandable timing analysis |
 | [mrtccsl](https://github.com/junyang0412/mrtccsl) ⑂ | MRTCCSL 工具链（OCaml）：CCSL 及其随机 / 模块化 / 实时扩展的解析、仿真出 trace、符号分析与行为调试 | MRTCCSL toolset (OCaml) — CCSL with stochastic, modular and real-time extensions: parsing, simulation, symbolic analysis |
 | [sdv_experiments](https://github.com/junyang0412/sdv_experiments) ⑂ | HAL / SDV 时序实验：CADP 概率查询算 deadline miss 风险、从 trace 抽反应时间，用例为 AEB | Timing experiments for HAL / SDV: CADP probabilistic queries, reaction-time extraction from traces (AEBS use case) |
@@ -269,9 +270,9 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ## 关于分类 / About this index
 
-- 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 43 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
+- 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 44 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
 - 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 7 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 17 个二级子类（4.1–4.17，含 4.6 MBSE、4.7 车规 Hypervisor、4.8 标定与诊断与兜底的 4.17））、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
-- This page is a hand-curated list of 50 original projects plus 43 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
+- This page is a hand-curated list of 50 original projects plus 44 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
 - 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
 - 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
 - To reclassify, edit the keyword tables in the script; the next workflow run rebuilds the index and the stats above.
