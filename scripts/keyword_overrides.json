@@ -82,6 +82,25 @@
       "gptp",
       "802.1as",
       "tsnkit"
+    ],
+    "AI 安全与测评": [
+      "ai safety",
+      "ai security",
+      "adversarial",
+      "red team",
+      "prompt injection",
+      "jailbreak",
+      "llm evaluation",
+      "ai evaluation",
+      "safety evaluation",
+      "trustworthy ai",
+      "ai benchmark",
+      "synthetic data",
+      "data synthesis",
+      "sdmetrics",
+      "guardrail",
+      "model card",
+      "audit"
     ]
   },
   "automotive_force": {
@@ -89,7 +108,10 @@
     "Vecosim": "场景生成与传感器仿真",
     "halos-safe": "测试验证与数据记录",
     "halos-outside-in-safety": "测试验证与数据记录",
-    "halos-data-science": "测试验证与数据记录"
+    "halos-data-science": "测试验证与数据记录",
+    "CyberLLM": "AI 安全与测评",
+    "SDV": "AI 安全与测评",
+    "SDMetrics": "AI 安全与测评"
   },
   "sim_force": {
     "vecu-core": "1.1 SIL 平台",
@@ -185,8 +207,7 @@
     "gptp": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
     "sdv_experiments": "4.6 MBSE 与建模",
     "mrtccsl": "4.6 MBSE 与建模",
-    "SoftwareDefinedVehicleModelingLanguage": "4.6 MBSE 与建模",
-    "tum_hal4sdv_model_mapper": "4.6 MBSE 与建模"
+    "SoftwareDefinedVehicleModelingLanguage": "4.6 MBSE 与建模"
   },
   "exclude_auto": [
     "FluidSystemComponents",
