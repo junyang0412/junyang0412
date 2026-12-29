@@ -6,6 +6,7 @@
 
 归类规则：关键词命中（仓库名 / 描述 / topics），汽车优先于机器人，命中即不重复。
 「SDV平台软件」组按《SDV平台软件综述》的章节再分二级子类，个别仓库用 SDV_FORCE 直接指定。
+「软件生命周期管理（SDLC）」组分 XaC（一切皆是代码）与需求跟踪管理两条子线，个别仓库用 SDLC_FORCE 指定。
 「机器人」组按《机器人应用综述》的章节组织主分类与二级子类（域边界由 ROBO_DOMAIN 保持）；
 个别仓库需要强制归位时，用 overrides 中的 automotive_force / robotics_force。
 「仿真与 SIL/HIL 平台」组按《基于VECU的SIL开发综述》《HIL Farm》再分二级子类。
@@ -59,6 +60,12 @@ AUTOMOTIVE: Dict[str, List[str]] = {
     "出行应用原型": [
         "erzmobil", "mobil", "ride", "fleet", "charging", "car sharing",
     ],
+    "软件生命周期管理（SDLC）": [
+        "sdlc", "aspice", "trlc", "lobster", "confugami", "sphinx-needs", "sphinx needs",
+        "metaconfigurator", "meta-config", "xac", "cyberllm",
+        "requirements engineering", "requirement management", "requirements management",
+        "traceab", "traceability",
+    ],
 }
 
 SDV_CAT = "SDV平台软件"
@@ -111,17 +118,38 @@ SDV_SUB: Dict[str, List[str]] = {
     "4.14 商用车 SDV 平台": [
         "vamus", "coretura", "traton", "commercial vehicle", "truck",
     ],
-    "4.15 XaC · 一切都是代码": [
-        "xac", "confugami", "metaconfigurator", "meta-config", "sphinx", "cyberllm", "docs-as-code",
-    ],
-    "4.16 自动测试软件": [
+    "4.15 自动测试软件": [
         "testrigor", "jelly", "testmanagement", "gtms", "test case", "testing", "tck",
     ],
     "4.6 MBSE 与建模": [
         "mbse", "ascet", "osate", "visure", "sysml", "model-based",
     ],
 }
-SDV_FALLBACK = "4.17 其他 SDV 资源"
+SDV_FALLBACK = "4.16 其他 SDV 资源"
+
+SDLC_CAT = "软件生命周期管理（SDLC）"
+
+# 「8. 软件生命周期管理（SDLC）」组：XaC 与需求跟踪两条子线
+SDLC_SUB: Dict[str, List[str]] = {
+    "8.1 XaC · 一切都是代码": [
+        "xac", "as code", "confugami", "metaconfigurator", "meta-config", "sphinx-needs",
+        "sphinx needs", "json schema", "cyberllm", "docs-as-code", "doc as code",
+    ],
+    "8.2 需求跟踪管理": [
+        "trlc", "lobster", "requirement", "traceab", "traceability", "trace link",
+        "doors", "polarion", "codebeamer", "jama",
+    ],
+}
+SDLC_FALLBACK = "8.3 其他生命周期工具"
+
+SDLC_FORCE: Dict[str, str] = {
+    "confugami": "8.1 XaC · 一切都是代码",
+    "meta-configurator": "8.1 XaC · 一切都是代码",
+    "sphinx-needs": "8.1 XaC · 一切都是代码",
+    "cyberllm": "8.1 XaC · 一切都是代码",
+    "trlc": "8.2 需求跟踪管理",
+    "lobster": "8.2 需求跟踪管理",
+}
 
 # 综述明确提到的仓库 → 直接指定子类（键为小写仓库名）
 SDV_FORCE: Dict[str, str] = {
@@ -173,7 +201,6 @@ SDV_FORCE: Dict[str, str] = {
     "adaptive-apps": "4.12 云端平台与 AI 编排",
     "enclave": "4.12 云端平台与 AI 编排",
     "ocx-fiftyshades": "4.12 云端平台与 AI 编排",
-    "cyberllm": "4.15 XaC · 一切都是代码",
     "ascet": "4.6 MBSE 与建模",
     "ascet-workflows-demo": "4.6 MBSE 与建模",
 }
@@ -325,6 +352,7 @@ ROBO_DATA_FALLBACK = "4.4 模型生成工具与其他"
 SUB_GROUPS: Dict[str, Tuple[Dict[str, List[str]], str, str]] = {
     SDV_CAT: (SDV_SUB, SDV_FALLBACK, "《SDV平台软件综述》章节"),
     SIM_CAT: (SIM_SUB, SIM_FALLBACK, "《基于VECU的SIL开发综述》《HIL Farm》章节"),
+    SDLC_CAT: (SDLC_SUB, SDLC_FALLBACK, "汽车软件生命周期管理分工"),
     "1. 算法": (ROBO_ALGO_SUB, ROBO_ALGO_FALLBACK, "《机器人应用综述》第 1 章"),
     "3. 场景仿真": (ROBO_SIM_SUB, ROBO_SIM_FALLBACK, "《机器人应用综述》第 3 章"),
     "4. 数据闭环": (ROBO_DATA_SUB, ROBO_DATA_FALLBACK, "《机器人应用综述》第 4 章"),
@@ -332,6 +360,7 @@ SUB_GROUPS: Dict[str, Tuple[Dict[str, List[str]], str, str]] = {
 SUB_FORCE: Dict[str, Dict[str, str]] = {
     SDV_CAT: SDV_FORCE,
     SIM_CAT: SIM_FORCE,
+    SDLC_CAT: SDLC_FORCE,
     "1. 算法": {},
     "3. 场景仿真": {},
     "4. 数据闭环": {},
@@ -477,10 +506,13 @@ def apply_overrides() -> None:
     _merge(FORKS, data.get("forks", {}))
     _merge(SDV_SUB, data.get("sdv_sub", {}))
     _merge(SIM_SUB, data.get("sim_sub", {}))
+    _merge(SDLC_SUB, data.get("sdlc_sub", {}))
     for name, sub in (data.get("sdv_force") or {}).items():
         SDV_FORCE[(name or "").lower()] = sub
     for name, sub in (data.get("sim_force") or {}).items():
         SIM_FORCE[(name or "").lower()] = sub
+    for name, sub in (data.get("sdlc_force") or {}).items():
+        SDLC_FORCE[(name or "").lower()] = sub
     for name, cat in (data.get("automotive_force") or {}).items():
         AUTO_FORCE[(name or "").lower()] = cat
     for name, cat in (data.get("robotics_force") or {}).items():
@@ -559,6 +591,9 @@ def classify_all(repos: List[dict]) -> Dict[str, Tuple[str, str]]:
         name = (r.get("name") or "").lower()
         if name in AUTO_FORCE:
             out[r["name"]] = ("auto", AUTO_FORCE[name])
+            continue
+        if name in SDLC_FORCE:
+            out[r["name"]] = ("auto", SDLC_CAT)
             continue
         if name in SDV_FORCE:
             out[r["name"]] = ("auto", SDV_CAT)
