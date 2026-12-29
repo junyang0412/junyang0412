@@ -3,7 +3,7 @@
 > 汽车电子 / 自动驾驶仿真测试 / 机器人软件
 > Automotive E/E · AD simulation & test · Robotics software
 
-主页只策展 **50 个原创仓库**（48 公开 + 2 私有）：汽车 36 · 机器人 7 · 工具与实验 7，另附 44 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
+主页只策展 **50 个原创仓库**（48 公开 + 2 私有）：汽车 36 · 机器人 7 · 工具与实验 7，另附 49 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
 其余全部公开仓库由脚本按主题自动归类，三份索引每周一自动重建：
 
 > 🗂 [汽车索引](index/automotive.md) · [机器人索引](index/robotics.md) · [其余仓库索引](index/forks.md) · 生成脚本 [scripts/build_index.py](scripts/build_index.py)
@@ -87,7 +87,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ### 4. SDV 平台软件 / SDV platform software
 
-> 本节按《SDV平台软件综述》章节设二级子类，完整清单见 [汽车索引 · SDV 平台软件](index/automotive.md)。人工策展 4.1–4.8；4.9–4.16（SDV 虚拟验证平台、Dark Factory、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、XaC、自动测试软件）与 4.17 其他 SDV 资源仅在索引中列出。
+> 本节按《SDV平台软件综述》章节设二级子类，完整清单见 [汽车索引 · SDV 平台软件](index/automotive.md)。人工策展 4.1–4.8；4.9–4.15（SDV 虚拟验证平台、Dark Factory、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、自动测试软件）与 4.16 其他 SDV 资源仅在索引中列出。XaC（一切皆是代码）已从这里迁到第 8 组 8.1。
 
 #### 4.1 中间件 · 应用层接口 / Application-layer APIs
 
@@ -222,6 +222,32 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [erzmobil-driver-app](https://github.com/junyang0412/erzmobil-driver-app) | 司机端应用 | Driver app |
 | [wayve_avl](https://github.com/junyang0412/wayve_avl) | Wayve 相关的自动驾驶实验 | Wayve-related autonomous driving experiments |
 
+### 8. 软件生命周期管理（SDLC）/ Software lifecycle management
+
+> 本节按两条子线组织：**XaC（一切皆是代码）** 把配置、文档、模型都当作可版本化、可 CI 的代码资产；**需求跟踪管理** 负责需求与测试之间的可追溯链路。完整清单见 [汽车索引 · 软件生命周期管理](index/automotive.md)。
+
+#### 8.1 XaC · 一切都是代码 / Everything-as-code
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [confugami](https://github.com/junyang0412/confugami) ⑂ | Vector 的 Confµgami：树状配置格式（ARXML 一类）的配置与定义编辑工具链，让 ECU 配置像代码一样可审阅、可 diff | Confµgami — configuration and definition editing tooling for tree-structured configuration formats |
+| [meta-configurator](https://github.com/junyang0412/meta-configurator) ⑂ | MetaConfigurator：JSON Schema 编辑器与表单生成器，可由 schema 反向生成代码与文档 | MetaConfigurator — JSON Schema editor and form generator that can also generate code and documentation from schemas |
+| [sphinx-needs](https://github.com/junyang0412/sphinx-needs) ⑂ | Sphinx-Needs：把需求直接写进 Sphinx 文档，做链接、状态与追溯，让文档本身成为需求源 | Sphinx-Needs — adds needs/requirements to Sphinx |
+| [CyberLLM](https://github.com/junyang0412/CyberLLM) ⑂ | CyberLLM：面向汽车网络安全的 LLM 多智能体框架，做异常检测与受控响应 | CyberLLM — LLM agents for automotive cybersecurity |
+
+#### 8.2 需求跟踪管理 / Requirements & traceability
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [trlc](https://github.com/junyang0412/trlc) ⑂ | BMW 的 TRLC：Treat Requirements Like Code，需求与测试用 DSL 写，可 AST 级检查、可 diff、可跑 CI | TRLC — Treat Requirements Like Code |
+| [lobster](https://github.com/junyang0412/lobster) ⑂ | BMW 的 Lobster：轻量级可追溯性证据报告生成器，把需求 ↔ 代码 ↔ 测试的链路汇成一份可审报告 | Lobster — Lightweight Open BMW Software Traceability Evidence Report |
+| [capella-rm-bridge](https://github.com/junyang0412/capella-rm-bridge) ⑂ | Capella 与外部需求管理工具（DOORS、Polarion 等）之间的桥接 | Bridge between Capella and external Requirements Management tools |
+| [SSPTraceability](https://github.com/junyang0412/SSPTraceability) ⑂ | ASAM SSP 可追溯性分层标准的原型实现 | Prototyping of an SSP Traceability Layered Standard |
+| [SSPTraceabilityExamples](https://github.com/junyang0412/SSPTraceabilityExamples) ⑂ | 上述 SSP 可追溯性规范的示例工程 | Examples for the SSP Traceability Specification |
+| [mobstr-dataset](https://github.com/junyang0412/mobstr-dataset) ⑂ | MobSTr 数据集：面向安全关键系统的模型化安全保证与可追溯性工件 | The MobSTr dataset — model-based safety assurance and traceability artifacts for safety-critical systems |
+
+> 索引里另有「8.3 其他生命周期工具」作为兜底子类（当前 0 个），用于承接 ASPICE、进程与发布管理等暂未细分的内容。
+
 ---
 
 ## 🤖 机器人 / Robotics
@@ -270,11 +296,11 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ## 关于分类 / About this index
 
-- 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 44 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
-- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 7 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 17 个二级子类（4.1–4.17，含 4.6 MBSE、4.7 车规 Hypervisor、4.8 标定与诊断与兜底的 4.17））、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
-- This page is a hand-curated list of 50 original projects plus 44 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
+- 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 49 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
+- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 8 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 16 个二级子类（4.1–4.16，含 4.6 MBSE、4.7 车规 Hypervisor、4.8 标定与诊断与兜底的 4.16）；第 8 组「软件生命周期管理（SDLC）」分「8.1 XaC · 一切都是代码」「8.2 需求跟踪管理」，另配兜底的「8.3 其他生命周期工具」）、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
+- This page is a hand-curated list of 50 original projects plus 49 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
 - 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
 - 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
 - To reclassify, edit the keyword tables in the script; the next workflow run rebuilds the index and the stats above.
 
-_Last updated: 2026-12-28_
+_Last updated: 2026-12-29_
