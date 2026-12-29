@@ -1,25 +1,25 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2552 个未进入汽车 / 机器人索引的公开仓库（其中 2539 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-29
+> 收录 2547 个未进入汽车 / 机器人索引的公开仓库（其中 2534 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-29
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 317 |
+| 车载生态、SDV 与 V2X | 316 |
 | 仿真、渲染与 3D | 296 |
-| AI、LLM 与智能体 | 259 |
-| 嵌入式、内核与虚拟化 | 122 |
+| AI、LLM 与智能体 | 253 |
+| 嵌入式、内核与虚拟化 | 123 |
 | 通信与网络 | 68 |
 | 云原生、数据与基础设施 | 84 |
 | 编程语言与基础库 | 293 |
 | 数学、算法与建模 | 29 |
 | 前端、应用与工具链 | 186 |
 | 教程、数据集与学习资料 | 92 |
-| 其他 / 未分类 | 806 |
+| 其他 / 未分类 | 807 |
 
-## 车载生态、SDV 与 V2X（317）
+## 车载生态、SDV 与 V2X（316）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -210,7 +210,6 @@
 - [monodrive-documentation](https://github.com/junyang0412/monodrive-documentation) ⑂ — monoDrive autonomous vehicle client
 - [MORAI-DriveExample_UDP](https://github.com/junyang0412/MORAI-DriveExample_UDP) ⑂ — MORAI Simulator OpenSource Example - Autonomous Driving with UDP communication
 - [MultiSim](https://github.com/junyang0412/MultiSim) ⑂ — Replication Package for the Paper "Simulator Ensembles for Trustworthy Autonomous Driving Systems T…
-- [Naturalistic-and-Adversarial-Driving-Environment](https://github.com/junyang0412/Naturalistic-and-Adversarial-Driving-Environment) ⑂ — This repo contains the code for paper "Intelligent driving intelligence test for autonomous vehicle…
 - [nature-stack](https://github.com/junyang0412/nature-stack) ⑂ — Autonomy stack for off-road navigation
 - [navigation](https://github.com/junyang0412/navigation) ⑂ — —
 - [navigation2_extensions](https://github.com/junyang0412/navigation2_extensions) ⑂ — —
@@ -638,7 +637,7 @@
 - [ZeroEngine](https://github.com/junyang0412/ZeroEngine) ⑂ — Renderer based on DX12 from zero.
 - [zpc](https://github.com/junyang0412/zpc) ⑂ — zenus parallel computing library for zenus physics-based simulations
 
-## AI、LLM 与智能体（259）
+## AI、LLM 与智能体（253）
 
 - [ADSafetyPilot](https://github.com/junyang0412/ADSafetyPilot) ⑂ — AI-Powered AD Safety Engineering Copilot — FuSa + SOTIF + CyberSec + China Standards + DFM Data
 - [ag-ui](https://github.com/junyang0412/ag-ui) ⑂ — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
@@ -679,7 +678,6 @@
 - [anything-llm](https://github.com/junyang0412/anything-llm) ⑂ — Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-f…
 - [apebench-paper](https://github.com/junyang0412/apebench-paper) ⑂ — [Project Page] A benchmark suite for autoregressive neural emulation of PDEs, accepted at Neurips 2…
 - [apm](https://github.com/junyang0412/apm) ⑂ — Agent Package Manager
-- [archestra](https://github.com/junyang0412/archestra) ⑂ — Enterprise AI Platform with guardrails, MCP registry, gateway & orchestrator
 - [archify](https://github.com/junyang0412/archify) ⑂ — Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle di…
 - [AstrBot](https://github.com/junyang0412/AstrBot) ⑂ — AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and…
 - [astrid](https://github.com/junyang0412/astrid) ⑂ — An operating system for AI agents.
@@ -726,7 +724,6 @@
 - [Data-Insight-Agent-With-Ontology](https://github.com/junyang0412/Data-Insight-Agent-With-Ontology) ⑂ — Ontology-driven data agent. An OWL business ontology (Owlready2) resolves business meaning, read-on…
 - [deepagents](https://github.com/junyang0412/deepagents) ⑂ — The batteries-included agent harness.
 - [DeepCode](https://github.com/junyang0412/DeepCode) ⑂ — "DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)"
-- [deepeval](https://github.com/junyang0412/deepeval) ⑂ — The LLM Evaluation Framework
 - [deepseek.cpp](https://github.com/junyang0412/deepseek.cpp) ⑂ — CPU inference for the DeepSeek family of large language models in pure C++
 - [deer-flow](https://github.com/junyang0412/deer-flow) ⑂ — An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help o…
 - [devswarm](https://github.com/junyang0412/devswarm) ⑂ — DevSwarm is an AI Development Environment (ADE) for parallel coding with multiple AI assistants. Br…
@@ -772,7 +769,6 @@
 - [langchain](https://github.com/junyang0412/langchain) ⑂ — 🦜🔗 Build context-aware reasoning applications
 - [langflow](https://github.com/junyang0412/langflow) ⑂ — Langflow is a powerful tool for building and deploying AI-powered agents and workflows.
 - [langfuse](https://github.com/junyang0412/langfuse) ⑂ — 🪢 Open source AI engineering platform: LLM evals, observability, metrics, prompt management, playgr…
-- [langwatch](https://github.com/junyang0412/langwatch) ⑂ — The platform for LLM evaluations and AI agent testing
 - [launch-your-agent](https://github.com/junyang0412/launch-your-agent) ⑂ — Claude Code skills that take a founder from idea to a live Claude Managed Agent: interview, scope a…
 - [learn-claude-code](https://github.com/junyang0412/learn-claude-code) ⑂ — Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1
 - [llama.cpp](https://github.com/junyang0412/llama.cpp) ⑂ — LLM inference in C/C++
@@ -785,13 +781,11 @@
 - [LMCache](https://github.com/junyang0412/LMCache) ⑂ — LMCache: Supercharge Your LLM with the Fastest KV Cache Layer
 - [lmos-runtime](https://github.com/junyang0412/lmos-runtime) ⑂ — The LMOS Runtime facilitates dynamic agent routing and conversation handling in a multi-tenant, mul…
 - [lobehub](https://github.com/junyang0412/lobehub) ⑂ — 🤯 LobeHub is your Chief Agent Operator, organizing your agents into 7×24 operations by hiring, sche…
-- [loop-engineering](https://github.com/junyang0412/loop-engineering) ⑂ — Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems…
 - [MAgent2](https://github.com/junyang0412/MAgent2) ⑂ — An engine for high performance multi-agent environments with very large numbers of agents, along wi…
 - [magentic-ui](https://github.com/junyang0412/magentic-ui) ⑂ — MagenticLite is an experimental agent that works across the browser and local file system
 - [mamcts](https://github.com/junyang0412/mamcts) ⑂ — Multi-agent Monte Carlo Tree Search implementation in C++
 - [mateclaw](https://github.com/junyang0412/mateclaw) ⑂ — 🤖 MateClaw — Your second brain with Multi-Agent Orchestration, MCP Protocol, Skills & Memory, Dream…
 - [MaxKB](https://github.com/junyang0412/MaxKB) ⑂ — 🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。
-- [mcp-context-forge](https://github.com/junyang0412/mcp-context-forge) ⑂ — An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing…
 - [mcp-ui](https://github.com/junyang0412/mcp-ui) ⑂ — UI over MCP. Create next-gen UI experiences with the protocol and SDK!
 - [mcpdirect-studio-app-kmp](https://github.com/junyang0412/mcpdirect-studio-app-kmp) ⑂ — MCPDirect: Universal MCP Access Gateway. Access all your MCP Servers and tools through a single URL…
 - [medlabs](https://github.com/junyang0412/medlabs) ⑂ — Agent-Based Simulation for Disease Spread in Cities and Regions
@@ -878,7 +872,6 @@
 - [superset](https://github.com/junyang0412/superset) ⑂ — Code Editor for the AI Agents Era - Run an army of Claude Code, Codex, etc. on your machine
 - [SWE-agent](https://github.com/junyang0412/SWE-agent) ⑂ — SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can a…
 - [symphony-agent](https://github.com/junyang0412/symphony-agent) ⑂ — Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage…
-- [T3MP3ST](https://github.com/junyang0412/T3MP3ST) ⑂ — autonomous red teaming platform; multi-agent offensive-security meta-harness
 - [tau](https://github.com/junyang0412/tau) ⑂ — Tau Coding Agent - like Pi, but twice as much
 - [TencentDB-Agent-Memory](https://github.com/junyang0412/TencentDB-Agent-Memory) ⑂ — TencentDB Agent Memory delivers fully local long-term memory for AI Agents via a 4-tier progressive…
 - [Tigerose](https://github.com/junyang0412/Tigerose) ⑂ — Tigerose 是面向 macOS 的本地优先 AI Agent 协作应用。你可以创建不同角色的 AI 助理，为每位助理配置模型、Skills、MCP 与 Plugins，再通过项目群派发工作，或…
@@ -900,7 +893,7 @@
 - [Xinference](https://github.com/junyang0412/Xinference) ⑂ — Swap GPT for any LLM by changing a single line of code. Xinference lets you run open-source, speech…
 - [zonggeAgent](https://github.com/junyang0412/zonggeAgent) ⑂ — 基于 **.NET 9 + Semantic Kernel** 的通用型 AI 智能体桌面应用。聚合 OpenAI / DeepSeek / Claude 等多模型，支持插件热加载、SubAgent…
 
-## 嵌入式、内核与虚拟化（122）
+## 嵌入式、内核与虚拟化（123）
 
 - [a653rs-linux](https://github.com/junyang0412/a653rs-linux) ⑂ — —
 - [android-kernel-common](https://github.com/junyang0412/android-kernel-common) ⑂ — —
@@ -940,6 +933,7 @@
 - [embeddedRTPS-Linux](https://github.com/junyang0412/embeddedRTPS-Linux) ⑂ — —
 - [embeddedRTPS-STM32](https://github.com/junyang0412/embeddedRTPS-STM32) ⑂ — —
 - [erika3](https://github.com/junyang0412/erika3) ⑂ — ERIKA Enterprise v3 RTOS
+- [etl](https://github.com/junyang0412/etl) ⑂ — Embedded Template Library
 - [expo](https://github.com/junyang0412/expo) ⑂ — An open-source framework for making universal native apps with React. Expo runs on Android, iOS, an…
 - [fineftp-server](https://github.com/junyang0412/fineftp-server) ⑂ — 📦 C++ FTP Server Library for Windows 🪟, Linux 🐧 & more 💾
 - [firmware_handoff](https://github.com/junyang0412/firmware_handoff) ⑂ — —
@@ -1795,7 +1789,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（806）
+## 其他 / 未分类（807）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -2542,6 +2536,7 @@
 - [truss](https://github.com/junyang0412/truss) ⑂ — The simplest way to serve AI/ML models in production
 - [tsc-1](https://github.com/junyang0412/tsc-1) ⑂ — Coordination between ELISA working groups, and repository for documentation based deliverables.
 - [tum2twin](https://github.com/junyang0412/tum2twin) ⑂ — LOD3 models of the TUM campus in CityGML
+- [tum_hal4sdv_model_mapper](https://github.com/junyang0412/tum_hal4sdv_model_mapper) ⑂ — —
 - [tum_hal4sdv_safety_analysis](https://github.com/junyang0412/tum_hal4sdv_safety_analysis) ⑂ — —
 - [turtlebot3-UE](https://github.com/junyang0412/turtlebot3-UE) ⑂ — —
 - [turtlebot4](https://github.com/junyang0412/turtlebot4) ⑂ — Turtlebot4 common packages.

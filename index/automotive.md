@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1137 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-29
+> 收录 1145 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-29
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -405,7 +405,7 @@
 | [vtd_interface](https://github.com/junyang0412/vtd_interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |
 
-## 场景生成与传感器仿真（232）
+## 场景生成与传感器仿真（233）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -589,6 +589,7 @@
 | [scenarionet](https://github.com/junyang0412/scenarionet) ⑂ | ScenarioNet: Scalable Traffic Scenario Management System for Autonomous Driving |
 | [ScenarioRiskQuantification](https://github.com/junyang0412/ScenarioRiskQuantification) ⑂ | — |
 | [Scenic](https://github.com/junyang0412/Scenic) ⑂ | A compiler and scene generator for the Scenic scenario description language. |
+| [SDV-1](https://github.com/junyang0412/SDV-1) ⑂ | Synthetic data generation for tabular data |
 | [SeeUnsafe](https://github.com/junyang0412/SeeUnsafe) ⑂ | Integrate language and vision for traffic accident identification, reasoning, and visual grounding |
 | [semantic-automotive-scenario-mining](https://github.com/junyang0412/semantic-automotive-scenario-mining) ⑂ | [IEEE IV 2026] Dataset and tools of the paper "Automotive Scenario Mining Using Semantic Graph Databases" |
 | [sensor-data-analyzer](https://github.com/junyang0412/sensor-data-analyzer) ⑂ | — |
@@ -665,7 +666,7 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（260）
+## SDV平台软件（258）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
@@ -674,14 +675,14 @@
 | 4.3 中间件 · S-CORE 软件栈 | 8 |
 | 4.4 中间件 · 数据抽象层（KUKSA / VSS） | 18 |
 | 4.5 中间件 · 运行时与编排 | 16 |
-| 4.6 MBSE 与建模 | 6 |
+| 4.6 MBSE 与建模 | 5 |
 | 4.7 车规 Hypervisor 与虚拟化 | 27 |
 | 4.8 标定与诊断 | 22 |
 | 4.9 SDV 虚拟验证平台 | 6 |
 | 4.10 基于 AI 的 Dark Factory | 4 |
 | 4.11 Rust 生态与车规 Rust | 10 |
 | 4.12 云端平台与 AI 编排 | 4 |
-| 4.13 SDV 项目与参考栈 | 12 |
+| 4.13 SDV 项目与参考栈 | 11 |
 | 4.14 商用车 SDV 平台 | 0 |
 | 4.15 自动测试软件 | 0 |
 | 4.16 其他 SDV 资源 | 11 |
@@ -869,7 +870,7 @@
 | [timpani26](https://github.com/junyang0412/timpani26) ⑂ | Eclipse timpani provides Distributed real-time scheduling system with time-triggered execution capabilities  with AI Wo… |
 | [vision_pilot_model_recipes](https://github.com/junyang0412/vision_pilot_model_recipes) ⑂ | Inference, containerization and middleware recipes for Vision Pilot related AI models |
 
-### 4.6 MBSE 与建模（6）
+### 4.6 MBSE 与建模（5）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -878,7 +879,6 @@
 | [mrtccsl](https://github.com/junyang0412/mrtccsl) ⑂ | — |
 | [sdv_experiments](https://github.com/junyang0412/sdv_experiments) ⑂ | — |
 | [SoftwareDefinedVehicleModelingLanguage](https://github.com/junyang0412/SoftwareDefinedVehicleModelingLanguage) ⑂ | a simple DSL for SDV understandable timing Analysis |
-| [tum_hal4sdv_model_mapper](https://github.com/junyang0412/tum_hal4sdv_model_mapper) ⑂ | — |
 
 ### 4.7 车规 Hypervisor 与虚拟化（27）
 
@@ -983,7 +983,7 @@
 | [ocx-fiftyshades](https://github.com/junyang0412/ocx-fiftyshades) ⑂ | OCX26 Fity |
 | [symphony](https://github.com/junyang0412/symphony) ⑂ | Symphony project |
 
-### 4.13 SDV 项目与参考栈（12）
+### 4.13 SDV 项目与参考栈（11）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -995,7 +995,6 @@
 | [horizon-sdv](https://github.com/junyang0412/horizon-sdv) ⑂ | — |
 | [nexus-sdv](https://github.com/junyang0412/nexus-sdv) ⑂ | — |
 | [Proposed-BuildingBlocks](https://github.com/junyang0412/Proposed-BuildingBlocks) ⑂ | Landing page for all proposed building blocks; use WIKI in this repo to describe BB |
-| [SDV](https://github.com/junyang0412/SDV) ⑂ | — |
 | [sdv-lvl](https://github.com/junyang0412/sdv-lvl) ⑂ | Main repository of the SDV Level project. |
 | [SDV-oridori](https://github.com/junyang0412/SDV-oridori) ⑂ | — |
 | [valiants_TracingAndDebugging](https://github.com/junyang0412/valiants_TracingAndDebugging) ⑂ | team repository for tracing and debugging SDV Hackathon Challenge |
@@ -1279,20 +1278,19 @@ _暂无_
 | [REVOL-E-TION](https://github.com/junyang0412/REVOL-E-TION) ⑂ | Site level energy system optimization model toolbox for investigations of EV fleet integration and management strategies |
 | [RIDE](https://github.com/junyang0412/RIDE) ⑂ | Test data editor for Robot Framework |
 
-## 软件生命周期管理（SDLC）（10）
+## 软件生命周期管理（SDLC）（9）
 
 | 子类（按汽车软件生命周期管理分工） | 数量 |
 | --- | --- |
-| 8.1 XaC · 一切都是代码 | 4 |
+| 8.1 XaC · 一切都是代码 | 3 |
 | 8.2 需求跟踪管理 | 6 |
 | 8.3 其他生命周期工具 | 0 |
 
-### 8.1 XaC · 一切都是代码（4）
+### 8.1 XaC · 一切都是代码（3）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [confugami](https://github.com/junyang0412/confugami) ⑂ | Confµgami - Configuration and definition editing tooling for tree structured configuration formats |
-| [CyberLLM](https://github.com/junyang0412/CyberLLM) ⑂ | LLM Agents for Cybersecurity |
 | [meta-configurator](https://github.com/junyang0412/meta-configurator) ⑂ | MetaConfigurator is a powerful and user-friendly JSON Schema Editor and Form Generator. It can also generate Code and D… |
 | [sphinx-needs](https://github.com/junyang0412/sphinx-needs) ⑂ | Adds needs/requirements to sphinx |
 
@@ -1310,3 +1308,18 @@ _暂无_
 ### 8.3 其他生命周期工具（0）
 
 _暂无_
+
+## AI 安全与测评（10）
+
+| 仓库 / Repo | 说明 |
+| --- | --- |
+| [archestra](https://github.com/junyang0412/archestra) ⑂ | Enterprise AI Platform with guardrails, MCP registry, gateway & orchestrator |
+| [CyberLLM](https://github.com/junyang0412/CyberLLM) ⑂ | LLM Agents for Cybersecurity |
+| [deepeval](https://github.com/junyang0412/deepeval) ⑂ | The LLM Evaluation Framework |
+| [langwatch](https://github.com/junyang0412/langwatch) ⑂ | The platform for LLM evaluations and AI agent testing |
+| [loop-engineering](https://github.com/junyang0412/loop-engineering) ⑂ | Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orc… |
+| [mcp-context-forge](https://github.com/junyang0412/mcp-context-forge) ⑂ | An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint w… |
+| [Naturalistic-and-Adversarial-Driving-Environment](https://github.com/junyang0412/Naturalistic-and-Adversarial-Driving-Environment) ⑂ | This repo contains the code for paper "Intelligent driving intelligence test for autonomous vehicles with naturalistic… |
+| [SDMetrics](https://github.com/junyang0412/SDMetrics) ⑂ | Metrics to evaluate quality and efficacy of synthetic datasets. |
+| [SDV](https://github.com/junyang0412/SDV) ⑂ | — |
+| [T3MP3ST](https://github.com/junyang0412/T3MP3ST) ⑂ | autonomous red teaming platform; multi-agent offensive-security meta-harness |
