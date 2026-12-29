@@ -3,7 +3,7 @@
 > 汽车电子 / 自动驾驶仿真测试 / 机器人软件
 > Automotive E/E · AD simulation & test · Robotics software
 
-主页只策展 **50 个原创仓库**（48 公开 + 2 私有）：汽车 36 · 机器人 7 · 工具与实验 7，另附 49 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
+主页只策展 **50 个原创仓库**（48 公开 + 2 私有）：汽车 36 · 机器人 7 · 工具与实验 7，另附 51 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
 其余全部公开仓库由脚本按主题自动归类，三份索引每周一自动重建：
 
 > 🗂 [汽车索引](index/automotive.md) · [机器人索引](index/robotics.md) · [其余仓库索引](index/forks.md) · 生成脚本 [scripts/build_index.py](scripts/build_index.py)
@@ -233,7 +233,6 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [confugami](https://github.com/junyang0412/confugami) ⑂ | Vector 的 Confµgami：树状配置格式（ARXML 一类）的配置与定义编辑工具链，让 ECU 配置像代码一样可审阅、可 diff | Confµgami — configuration and definition editing tooling for tree-structured configuration formats |
 | [meta-configurator](https://github.com/junyang0412/meta-configurator) ⑂ | MetaConfigurator：JSON Schema 编辑器与表单生成器，可由 schema 反向生成代码与文档 | MetaConfigurator — JSON Schema editor and form generator that can also generate code and documentation from schemas |
 | [sphinx-needs](https://github.com/junyang0412/sphinx-needs) ⑂ | Sphinx-Needs：把需求直接写进 Sphinx 文档，做链接、状态与追溯，让文档本身成为需求源 | Sphinx-Needs — adds needs/requirements to Sphinx |
-| [CyberLLM](https://github.com/junyang0412/CyberLLM) ⑂ | CyberLLM：面向汽车网络安全的 LLM 多智能体框架，做异常检测与受控响应 | CyberLLM — LLM agents for automotive cybersecurity |
 
 #### 8.2 需求跟踪管理 / Requirements & traceability
 
@@ -247,6 +246,19 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [mobstr-dataset](https://github.com/junyang0412/mobstr-dataset) ⑂ | MobSTr 数据集：面向安全关键系统的模型化安全保证与可追溯性工件 | The MobSTr dataset — model-based safety assurance and traceability artifacts for safety-critical systems |
 
 > 索引里另有「8.3 其他生命周期工具」作为兜底子类（当前 0 个），用于承接 ASPICE、进程与发布管理等暂未细分的内容。
+
+### 9. AI 安全与测评 / AI safety & evaluation
+
+> 把 AI 安全（对抗、越狱、护栏、红队）与 AI 测评（模型评测、合成数据质量与保真度）合并成一组。索引当前收录 10 个——下面是点名的 6 个，其余由关键词自动扩展（archestra、mcp-context-forge、loop-engineering 等），完整清单见 [汽车索引 · AI 安全与测评](index/automotive.md)。
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [CyberLLM](https://github.com/junyang0412/CyberLLM) ⑂ | 面向汽车网络安全的 LLM 多智能体框架，做异常检测与受控响应 | CyberLLM — LLM agents for automotive cybersecurity |
+| [SDV](https://github.com/junyang0412/SDV) ⑂ | Synthetic Data Vault：表格与时序合成数据的生成器母项目（`sdv-dev` 组织的代表仓库） | SDV — Synthetic Data Vault, generators for tabular and time-series synthetic data |
+| [SDMetrics](https://github.com/junyang0412/SDMetrics) ⑂ | 合成数据集的质量与有效性度量（MIT Data to AI Lab 出品，对应 `dai.lids.mit.edu` 那条测评工具线） | Metrics to evaluate quality and efficacy of synthetic datasets |
+| [deepeval](https://github.com/junyang0412/deepeval) ⑂ | LLM 评测框架：指标、测试用例与 CI 化评测 | The LLM evaluation framework |
+| [langwatch](https://github.com/junyang0412/langwatch) ⑂ | LLM 评测与 AI agent 测试平台 | Platform for LLM evaluations and AI agent testing |
+| [T3MP3ST](https://github.com/junyang0412/T3MP3ST) ⑂ | 自主红队平台：多智能体攻击性安全元框架 | Autonomous red-teaming platform; multi-agent offensive-security meta-harness |
 
 ---
 
@@ -296,9 +308,9 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ## 关于分类 / About this index
 
-- 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 49 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
-- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 8 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 16 个二级子类（4.1–4.16，含 4.6 MBSE、4.7 车规 Hypervisor、4.8 标定与诊断与兜底的 4.16）；第 8 组「软件生命周期管理（SDLC）」分「8.1 XaC · 一切都是代码」「8.2 需求跟踪管理」，另配兜底的「8.3 其他生命周期工具」）、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
-- This page is a hand-curated list of 50 original projects plus 49 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
+- 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 51 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
+- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 9 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 16 个二级子类（4.1–4.16，含 4.6 MBSE、4.7 车规 Hypervisor、4.8 标定与诊断与兜底的 4.16）；第 8 组「软件生命周期管理（SDLC）」分「8.1 XaC · 一切都是代码」「8.2 需求跟踪管理」，另配兜底的「8.3 其他生命周期工具」；第 9 组「AI 安全与测评」收 AI 安全 / 对抗 / 红队与模型评测、合成数据测评类仓库）、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
+- This page is a hand-curated list of 50 original projects plus 51 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
 - 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
 - 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
 - To reclassify, edit the keyword tables in the script; the next workflow run rebuilds the index and the stats above.
