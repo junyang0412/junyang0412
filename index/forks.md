@@ -1,13 +1,13 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2557 个未进入汽车 / 机器人索引的公开仓库（其中 2544 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-28
+> 收录 2552 个未进入汽车 / 机器人索引的公开仓库（其中 2539 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-29
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 318 |
+| 车载生态、SDV 与 V2X | 317 |
 | 仿真、渲染与 3D | 296 |
 | AI、LLM 与智能体 | 259 |
 | 嵌入式、内核与虚拟化 | 122 |
@@ -15,11 +15,11 @@
 | 云原生、数据与基础设施 | 84 |
 | 编程语言与基础库 | 293 |
 | 数学、算法与建模 | 29 |
-| 前端、应用与工具链 | 188 |
-| 教程、数据集与学习资料 | 93 |
-| 其他 / 未分类 | 807 |
+| 前端、应用与工具链 | 186 |
+| 教程、数据集与学习资料 | 92 |
+| 其他 / 未分类 | 806 |
 
-## 车载生态、SDV 与 V2X（318）
+## 车载生态、SDV 与 V2X（317）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -206,7 +206,6 @@
 - [MixNet](https://github.com/junyang0412/MixNet) ⑂ — Structured Deep Neural Motion Prediction of Opposing Vehicles for an Autonomous Racecar
 - [mlperf_automotive](https://github.com/junyang0412/mlperf_automotive) ⑂ — —
 - [mmWave_V2X_dataset](https://github.com/junyang0412/mmWave_V2X_dataset) ⑂ — 3D ray-tracing dataset for M3 mmWave V2X project
-- [mobstr-dataset](https://github.com/junyang0412/mobstr-dataset) ⑂ — The MobSTr dataset provides artifacts that demonstrate Model-based Safety Assurance and Traceabilit…
 - [MomAD](https://github.com/junyang0412/MomAD) ⑂ — [CVPR2025] Don’t Shake the Wheel: Momentum-Aware Planning in End-to-End Autonomous Driving
 - [monodrive-documentation](https://github.com/junyang0412/monodrive-documentation) ⑂ — monoDrive autonomous vehicle client
 - [MORAI-DriveExample_UDP](https://github.com/junyang0412/MORAI-DriveExample_UDP) ⑂ — MORAI Simulator OpenSource Example - Autonomous Driving with UDP communication
@@ -1512,7 +1511,7 @@
 - [Tire_Parameter_and_Uncertainty_Estimation](https://github.com/junyang0412/Tire_Parameter_and_Uncertainty_Estimation) ⑂ — Tire Parameter and Uncertainty Estimation for Real-World Data with Bayesian Optimization
 - [WelSimAutoTests](https://github.com/junyang0412/WelSimAutoTests) ⑂ — Regression test cases for WELSIM
 
-## 前端、应用与工具链（188）
+## 前端、应用与工具链（186）
 
 - [algorithm-visualizer](https://github.com/junyang0412/algorithm-visualizer) ⑂ — :fireworks:Interactive Online Platform that Visualizes Algorithms from Code
 - [allure3](https://github.com/junyang0412/allure3) ⑂ — Allure Report is a flexible multi-language test report tool to show you a detailed representation o…
@@ -1536,7 +1535,6 @@
 - [busmaster](https://github.com/junyang0412/busmaster) ⑂ — BUSMASTER is an Open Source Software tool to simulate, analyze and test data bus systems such as CA…
 - [canopy-cli](https://github.com/junyang0412/canopy-cli) ⑂ — Canopy Simulations Command Line Interface
 - [capella-collab-manager](https://github.com/junyang0412/capella-collab-manager) ⑂ — A web app for collaboration on Capella (MBSE) projects
-- [capella-rm-bridge](https://github.com/junyang0412/capella-rm-bridge) ⑂ — Bridge between Capella and external Requirements Management tools.
 - [capicxx-core-tools](https://github.com/junyang0412/capicxx-core-tools) ⑂ — Common API C++ core tools
 - [capicxx-dbus-tools](https://github.com/junyang0412/capicxx-dbus-tools) ⑂ — Common API C++ dbus tooling
 - [carisma-tool](https://github.com/junyang0412/carisma-tool) ⑂ — Implementation of the CARiSMA Tool
@@ -1590,7 +1588,6 @@
 - [map-ui](https://github.com/junyang0412/map-ui) ⑂ — —
 - [mcap_editor](https://github.com/junyang0412/mcap_editor) ⑂ — MCAP editor (GUI)
 - [mdd-ui](https://github.com/junyang0412/mdd-ui) ⑂ — MDD UI
-- [meta-configurator](https://github.com/junyang0412/meta-configurator) ⑂ — MetaConfigurator is a powerful and user-friendly JSON Schema Editor and Form Generator. It can also…
 - [midscene](https://github.com/junyang0412/midscene) ⑂ — AI-powered, vision-driven UI automation for every platform.
 - [mjcf-importer-extension](https://github.com/junyang0412/mjcf-importer-extension) ⑂ — MJCF Importer Extension
 - [MMU-Generator](https://github.com/junyang0412/MMU-Generator) ⑂ — —
@@ -1703,7 +1700,7 @@
 - [ZenUml](https://github.com/junyang0412/ZenUml) ⑂ — ZenUml is an online tool turning TEXT into UML sequence diagrams. This repository is used to track…
 - [zs-editor-imgui](https://github.com/junyang0412/zs-editor-imgui) ⑂ — —
 
-## 教程、数据集与学习资料（93）
+## 教程、数据集与学习资料（92）
 
 - [ai-hub-models](https://github.com/junyang0412/ai-hub-models) ⑂ — The Qualcomm® AI Hub Models are a collection of state-of-the-art machine learning models optimized…
 - [aimrt_samples](https://github.com/junyang0412/aimrt_samples) ⑂ — —
@@ -1779,7 +1776,6 @@
 - [sisci-smartio-examples](https://github.com/junyang0412/sisci-smartio-examples) ⑂ — —
 - [SpatialID](https://github.com/junyang0412/SpatialID) ⑂ — Generated spatial ID datasets for Japan
 - [spotlight](https://github.com/junyang0412/spotlight) ⑂ — Interactively explore unstructured datasets from your dataframe.
-- [SSPTraceabilityExamples](https://github.com/junyang0412/SSPTraceabilityExamples) ⑂ — Examples for the SSP Traceability Specification
 - [svm-paper-deeptest-24](https://github.com/junyang0412/svm-paper-deeptest-24) ⑂ — This repository holds Artefacts for the paper "Guiding the Search Towards Failure-Inducing Test Inp…
 - [systemlink-enterprise-examples](https://github.com/junyang0412/systemlink-enterprise-examples) ⑂ — This repository contains example code specific to SystemLink Enterprise
 - [trace-debugging-for-eclipse-ecal](https://github.com/junyang0412/trace-debugging-for-eclipse-ecal) ⑂ — Contribution Challenge! Add OpenTelementry to Eclipse eCAL to help with debugging inter-process com…
@@ -1799,7 +1795,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（807）
+## 其他 / 未分类（806）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -2230,6 +2226,7 @@
 - [meta-aos-rpi](https://github.com/junyang0412/meta-aos-rpi) ⑂ — AosCore for Raspberry Pi 5
 - [meta-aos-vm](https://github.com/junyang0412/meta-aos-vm) ⑂ — —
 - [meta-mono](https://github.com/junyang0412/meta-mono) ⑂ — —
+- [meta-sgl](https://github.com/junyang0412/meta-sgl) ⑂ — —
 - [metaurban](https://github.com/junyang0412/metaurban) ⑂ — A Simulation Platform for Embodied AI in Urban Spaces
 - [metersphere](https://github.com/junyang0412/metersphere) ⑂ — MeterSphere 是新一代的开源持续测试工具，内置 AI 助手，让软件测试工作更简单、更高效，不再成为持续交付的瓶颈。
 - [mf4_ai_importer](https://github.com/junyang0412/mf4_ai_importer) ⑂ — —
@@ -2476,7 +2473,6 @@
 - [SparseDriveV2](https://github.com/junyang0412/SparseDriveV2) ⑂ — —
 - [SpatialClaw](https://github.com/junyang0412/SpatialClaw) ⑂ — SpatialClaw: Rethinking Action Interface for Agentic Spatial Reasoning
 - [speeduino](https://github.com/junyang0412/speeduino) ⑂ — Speeduino - Arduino based engine management
-- [sphinx-needs](https://github.com/junyang0412/sphinx-needs) ⑂ — Adds needs/requirements to sphinx
 - [SPHSim2D](https://github.com/junyang0412/SPHSim2D) ⑂ — 2D SPH Simulation Engine
 - [spike-vp](https://github.com/junyang0412/spike-vp) ⑂ — spike-vp
 - [sqlite-remote-data-loader-example](https://github.com/junyang0412/sqlite-remote-data-loader-example) ⑂ — —
@@ -2484,7 +2480,6 @@
 - [SSAD2023](https://github.com/junyang0412/SSAD2023) ⑂ — —
 - [ssi-to-oidc-bridge](https://github.com/junyang0412/ssi-to-oidc-bridge) ⑂ — TP 1.2 OIDC Provider with VC Support
 - [ssp-standard](https://github.com/junyang0412/ssp-standard) ⑂ — Specification of System Structure and Parameterization (SSP)
-- [SSPTraceability](https://github.com/junyang0412/SSPTraceability) ⑂ — Prototyping of an SSP Traceability Layered Standard
 - [standards-atlas](https://github.com/junyang0412/standards-atlas) ⑂ — The Standards Atlas enables orientation and shared travel in the otherwise walled-off world of inte…
 - [stateMachine](https://github.com/junyang0412/stateMachine) ⑂ — A feature-rich, yet simple finite state machine (FSM) implementation in C
 - [suds](https://github.com/junyang0412/suds) ⑂ — Scalable Urban Dynamic Scenes

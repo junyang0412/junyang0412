@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1127 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-28
+> 收录 1137 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-29
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -676,16 +676,15 @@
 | 4.5 中间件 · 运行时与编排 | 16 |
 | 4.6 MBSE 与建模 | 6 |
 | 4.7 车规 Hypervisor 与虚拟化 | 27 |
-| 4.8 标定与诊断 | 21 |
+| 4.8 标定与诊断 | 22 |
 | 4.9 SDV 虚拟验证平台 | 6 |
 | 4.10 基于 AI 的 Dark Factory | 4 |
 | 4.11 Rust 生态与车规 Rust | 10 |
 | 4.12 云端平台与 AI 编排 | 4 |
 | 4.13 SDV 项目与参考栈 | 12 |
 | 4.14 商用车 SDV 平台 | 0 |
-| 4.15 XaC · 一切都是代码 | 1 |
-| 4.16 自动测试软件 | 0 |
-| 4.17 其他 SDV 资源 | 11 |
+| 4.15 自动测试软件 | 0 |
+| 4.16 其他 SDV 资源 | 11 |
 
 ### 4.1 中间件 · 应用层接口（3）
 
@@ -913,7 +912,7 @@
 | [vdds](https://github.com/junyang0412/vdds) ⑂ | VDDS - The Virtio Ring Buffer & Shared Memory based DDS |
 | [xen](https://github.com/junyang0412/xen) ⑂ | Xen Hypervisor |
 
-### 4.8 标定与诊断（21）
+### 4.8 标定与诊断（22）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -934,6 +933,7 @@
 | [OpenSOVD-native-server](https://github.com/junyang0412/OpenSOVD-native-server) ⑂ | — |
 | [py_uds_lib](https://github.com/junyang0412/py_uds_lib) ⑂ | python library for unified diagnostic services test automation |
 | [pyxcp](https://github.com/junyang0412/pyxcp) ⑂ | ASAM XCP in Python |
+| [taktflow-opensovd](https://github.com/junyang0412/taktflow-opensovd) ⑂ | SOVD diagnostics in Rust: server, gateway and UDS adapter for vehicle ECUs, based on ISO 17978-3 |
 | [xcp](https://github.com/junyang0412/xcp) ⑂ | Entry point for issues and wiki. Also contains some scripts and sources. |
 | [xcp-lite](https://github.com/junyang0412/xcp-lite) ⑂ | XCP for Rust |
 | [xcp-studio](https://github.com/junyang0412/xcp-studio) ⑂ | — |
@@ -1004,17 +1004,11 @@
 
 _暂无_
 
-### 4.15 XaC · 一切都是代码（1）
-
-| 仓库 / Repo | 说明 |
-| --- | --- |
-| [CyberLLM](https://github.com/junyang0412/CyberLLM) ⑂ | LLM Agents for Cybersecurity |
-
-### 4.16 自动测试软件（0）
+### 4.15 自动测试软件（0）
 
 _暂无_
 
-### 4.17 其他 SDV 资源（11）
+### 4.16 其他 SDV 资源（11）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1284,3 +1278,35 @@ _暂无_
 | [raillabel](https://github.com/junyang0412/raillabel) ⑂ | A devkit for working with recorded and annotated train ride data from Deutsche Bahn. |
 | [REVOL-E-TION](https://github.com/junyang0412/REVOL-E-TION) ⑂ | Site level energy system optimization model toolbox for investigations of EV fleet integration and management strategies |
 | [RIDE](https://github.com/junyang0412/RIDE) ⑂ | Test data editor for Robot Framework |
+
+## 软件生命周期管理（SDLC）（10）
+
+| 子类（按汽车软件生命周期管理分工） | 数量 |
+| --- | --- |
+| 8.1 XaC · 一切都是代码 | 4 |
+| 8.2 需求跟踪管理 | 6 |
+| 8.3 其他生命周期工具 | 0 |
+
+### 8.1 XaC · 一切都是代码（4）
+
+| 仓库 / Repo | 说明 |
+| --- | --- |
+| [confugami](https://github.com/junyang0412/confugami) ⑂ | Confµgami - Configuration and definition editing tooling for tree structured configuration formats |
+| [CyberLLM](https://github.com/junyang0412/CyberLLM) ⑂ | LLM Agents for Cybersecurity |
+| [meta-configurator](https://github.com/junyang0412/meta-configurator) ⑂ | MetaConfigurator is a powerful and user-friendly JSON Schema Editor and Form Generator. It can also generate Code and D… |
+| [sphinx-needs](https://github.com/junyang0412/sphinx-needs) ⑂ | Adds needs/requirements to sphinx |
+
+### 8.2 需求跟踪管理（6）
+
+| 仓库 / Repo | 说明 |
+| --- | --- |
+| [capella-rm-bridge](https://github.com/junyang0412/capella-rm-bridge) ⑂ | Bridge between Capella and external Requirements Management tools. |
+| [lobster](https://github.com/junyang0412/lobster) ⑂ | Lightweight Open BMW Software Traceability Evidence Report |
+| [mobstr-dataset](https://github.com/junyang0412/mobstr-dataset) ⑂ | The MobSTr dataset provides artifacts that demonstrate Model-based Safety Assurance and Traceability for a safety-criti… |
+| [SSPTraceability](https://github.com/junyang0412/SSPTraceability) ⑂ | Prototyping of an SSP Traceability Layered Standard |
+| [SSPTraceabilityExamples](https://github.com/junyang0412/SSPTraceabilityExamples) ⑂ | Examples for the SSP Traceability Specification |
+| [trlc](https://github.com/junyang0412/trlc) ⑂ | Treat Requirements Like Code |
+
+### 8.3 其他生命周期工具（0）
+
+_暂无_
