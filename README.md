@@ -164,6 +164,8 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 > 上游参考：[ast-fortiss-tum/simfusion](https://github.com/ast-fortiss-tum/simfusion) — fortiss 与 TUM 自动化软件测试组（AST）的 SimFusion 复现包，论文见 ICSE'27。
 
+> 厂商方案：[Determion GmbH — Solutions](https://determion.com/solutions) — nexosim 背后的德国公司（「Open Source. Safety-Critical. AI-Enabled.」）解决方案页：以开源实时仿真内核支撑安全关键系统的验证与虚拟测试（开源内核 nexosim 本体收录在 4.10 SDV 虚拟验证平台）。
+
 #### 3.2 功能安全与预期功能安全 / Functional safety & SOTIF
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
