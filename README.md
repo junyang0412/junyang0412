@@ -270,7 +270,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ### 8. 软件生命周期管理（SDLC）/ Software lifecycle management
 
-> 本节按两条子线组织：**XaC（一切皆是代码）** 把配置、文档、模型都当作可版本化、可 CI 的代码资产；**需求跟踪管理** 负责需求与测试之间的可追溯链路。完整清单见 [汽车索引 · 软件生命周期管理](index/automotive.md)。
+> 本节按三条子线组织：**XaC（一切皆是代码）** 把配置、文档、模型都当作可版本化、可 CI 的代码资产；**需求跟踪管理** 负责需求与测试之间的可追溯链路；**AI Native SDLC** 把 AI 编码代理接进生命周期——规格先行、代理编排、规范文件与 MCP 工具链。完整清单见 [汽车索引 · 软件生命周期管理](index/automotive.md)。
 
 #### 8.1 XaC · 一切都是代码 / Everything-as-code
 
@@ -291,7 +291,21 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [SSPTraceabilityExamples](https://github.com/junyang0412/SSPTraceabilityExamples) ⑂ | 上述 SSP 可追溯性规范的示例工程 | Examples for the SSP Traceability Specification |
 | [mobstr-dataset](https://github.com/junyang0412/mobstr-dataset) ⑂ | MobSTr 数据集：面向安全关键系统的模型化安全保证与可追溯性工件 | The MobSTr dataset — model-based safety assurance and traceability artifacts for safety-critical systems |
 
-> 索引里另有「8.3 其他生命周期工具」作为兜底子类（当前 0 个），用于承接 ASPICE、进程与发布管理等暂未细分的内容。
+#### 8.3 AI Native SDLC / AI-native software lifecycle
+
+接下来不写代码、先写规格：代理在规格、任务清单与仓库约定（规范文件、MCP 工具）约束下改动代码，评审变成「规格是否对齐」而不是「代码是否好看」。索引当前收录 7 个。
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [spec-kit](https://github.com/junyang0412/spec-kit) ⑂ | GitHub 官方的 Spec-Driven Development 工具包：先落规格（spec → plan → tasks），再让 AI 代理按规格实现，把「先对齐再编码」固化成可执行流程 | Toolkit to help you get started with Spec-Driven Development |
+| [OpenSpec](https://github.com/junyang0412/OpenSpec) ⑂ | 面向 AI 编码助手的规格驱动开发（SDD）工作流：变更提案与规格差异先落档，代理据此改代码 | Spec-driven development (SDD) for AI coding assistants |
+| [adlc-discovery-tool](https://github.com/junyang0412/adlc-discovery-tool) ⑂ | DataArt 的 AI SDLC 落地脚手架：一次 bootstrap 生成客户化的 AI-SDLC 发现与交付工作流，免去每次从零搭 | Client-agnostic starter kit for AI SDLC discovery engagements |
+| [agentic-hil](https://github.com/junyang0412/agentic-hil) ⑂ | 让编码代理直接在被测硬件上开发固件：真实板卡作为验收门禁，把 HIL 变成代理链路的最后一环 | Let your coding agent develop firmware on the real board, with the hardware as the gate |
+| [simulink-agentic-toolkit](https://github.com/junyang0412/simulink-agentic-toolkit) ⑂ | Simulink 的 Agentic Toolkit：给 AI 代理配齐操作 Simulink 模型所需的工具与领域知识 | The Simulink Agentic Toolkit gives AI agents the tools and expertise to work with Simulink |
+| [dse.agents](https://github.com/junyang0412/dse.agents) ⑂ | DSE Core Platform（动态仿真环境）的代理工具与 MCP 服务器，用代理驱动仿真环境运维 | Agentic tools and MCP servers of the Dynamic Simulation Environment (DSE) Core Platform |
+| [agents.md](https://github.com/junyang0412/agents.md) ⑂ | AGENTS.md：给编码代理看的开放格式说明文件（构建、测试、约定），代理换人也能照做 | AGENTS.md — a simple, open format for guiding coding agents |
+
+> 索引里另有「8.4 其他生命周期工具」作为兜底子类（当前 0 个），用于承接 ASPICE、进程与发布管理等暂未细分的内容。
 
 ### 9. AI 安全与测评 / AI safety & evaluation
 
@@ -355,7 +369,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 ## 关于分类 / About this index
 
 - 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 51 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
-- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 9 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 17 个二级子类（4.1–4.17，含 4.2 操作系统 OS / RTOS、4.7 MBSE、4.8 车规 Hypervisor、4.9 标定与诊断与兜底的 4.17）；第 8 组「软件生命周期管理（SDLC）」分「8.1 XaC · 一切都是代码」「8.2 需求跟踪管理」，另配兜底的「8.3 其他生命周期工具」；第 9 组「AI 安全与测评」收 AI 安全 / 对抗 / 红队与模型评测、合成数据测评类仓库）、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
+- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 9 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 17 个二级子类（4.1–4.17，含 4.2 操作系统 OS / RTOS、4.7 MBSE、4.8 车规 Hypervisor、4.9 标定与诊断与兜底的 4.17）；第 8 组「软件生命周期管理（SDLC）」分「8.1 XaC · 一切都是代码」「8.2 需求跟踪管理」「8.3 AI Native SDLC」，另配兜底的「8.4 其他生命周期工具」；第 9 组「AI 安全与测评」收 AI 安全 / 对抗 / 红队与模型评测、合成数据测评类仓库）、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
 - This page is a hand-curated list of 50 original projects plus 51 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
 - 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
 - 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
