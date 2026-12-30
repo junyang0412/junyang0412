@@ -76,56 +76,61 @@ SDV_SUB: Dict[str, List[str]] = {
         "application-framework", "application framework", "vehicle api", "vehicle-api",
         "ara::", "mifsa", "vlapi", "vhal",
     ],
-    "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）": [
+    "4.2 操作系统 OS / Operating systems & RTOS": [
+        "operating system", "os kernel", "rtos", "osek", "autosar os", "qnx", "sel4",
+        "freertos", "zephyr", "threadx", "nuttx", "rt-thread", "phoenix-rtos", "genode",
+        "contiki", "erika", "micrium", "uc-os", "miosix",
+    ],
+    "4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）": [
         "someip", "some/ip", "dds", "autosar", "capi", "eliv", "idl2dds", "vsomeip",
         "cyclonedds", "iceoryx", "zenoh", "nanomq", "ros", "canopen",
     ],
-    "4.3 中间件 · S-CORE 软件栈": [
+    "4.4 中间件 · S-CORE 软件栈": [
         "s-core", "score project", "score verified", "eclipse score",
     ],
-    "4.4 中间件 · 数据抽象层（KUKSA / VSS）": [
+    "4.5 中间件 · 数据抽象层（KUKSA / VSS）": [
         "kuksa", "vss", "databroker", "vehicle signal",
     ],
-    "4.5 中间件 · 运行时与编排": [
+    "4.6 中间件 · 运行时与编排": [
         "timpani", "edms", "leda", "yocto", "velocitas", "orchestrat", "runtime", "sysmgr",
         "ota", "container", "mobis", "blueprint", "pullpiri",
     ],
-    "4.7 车规 Hypervisor 与虚拟化": [
+    "4.8 车规 Hypervisor 与虚拟化": [
         "hypervisor", "separation kernel", "micro-hypervisor", "microkernel", "sel4", "hvisor",
     ],
-    "4.8 标定与诊断": [
+    "4.9 标定与诊断": [
         "opensovd", "open-sovd", "sovd", "diagnos", "diagnostic", "odx", "dcm", "xcp",
         "calibrat", "canexus", "标定", "诊断",
     ],
-    "4.9 SDV 虚拟验证平台": [
+    "4.10 SDV 虚拟验证平台": [
         "taktflow", "v-drivetwin", "virtual ecu", "vecu", "hephaestus", "xverse", "x-verse",
         "sil", "hil", "simulat",
     ],
-    "4.10 基于 AI 的 Dark Factory": [
+    "4.11 基于 AI 的 Dark Factory": [
         "attractor", "dark factory", "adlc", "software factory", "forge-c", "sw_fabric",
         "agentic", "strongdm",
     ],
-    "4.11 Rust 生态与车规 Rust": [
+    "4.12 Rust 生态与车规 Rust": [
         "rust", "bindgen", "bevy", "egui", "rune", "veecle", "tokio", "embassy", "robius", "ssam",
     ],
-    "4.12 云端平台与 AI 编排": [
+    "4.13 云端平台与 AI 编排": [
         "symphony", "adaptive-apps", "enclave", "ocx", "aep", "cloud", "telemetry", "fleet management",
     ],
-    "4.13 SDV 项目与参考栈": [
+    "4.14 SDV 项目与参考栈": [
         "sdv", "aaos", "horizon", "nexus", "agl", "automotive grade", "automotive-grade",
         "challenge", "hackathon", "demo", "reference", "sdv_lab", "racer", "landscape",
     ],
-    "4.14 商用车 SDV 平台": [
+    "4.15 商用车 SDV 平台": [
         "vamus", "coretura", "traton", "commercial vehicle", "truck",
     ],
-    "4.15 自动测试软件": [
+    "4.16 自动测试软件": [
         "testrigor", "jelly", "testmanagement", "gtms", "test case", "testing", "tck",
     ],
-    "4.6 MBSE 与建模": [
+    "4.7 MBSE 与建模": [
         "mbse", "ascet", "osate", "visure", "sysml", "model-based",
     ],
 }
-SDV_FALLBACK = "4.16 其他 SDV 资源"
+SDV_FALLBACK = "4.17 其他 SDV 资源"
 
 SDLC_CAT = "软件生命周期管理（SDLC）"
 
@@ -153,56 +158,56 @@ SDLC_FORCE: Dict[str, str] = {
 
 # 综述明确提到的仓库 → 直接指定子类（键为小写仓库名）
 SDV_FORCE: Dict[str, str] = {
-    "aaos-sdv-demos": "4.13 SDV 项目与参考栈",
-    "aaos-sdv-telemetry-simulator": "4.13 SDV 项目与参考栈",
-    "horizon-sdv": "4.13 SDV 项目与参考栈",
-    "nexus-sdv": "4.13 SDV 项目与参考栈",
-    "proposed-buildingblocks": "4.13 SDV 项目与参考栈",
+    "aaos-sdv-demos": "4.14 SDV 项目与参考栈",
+    "aaos-sdv-telemetry-simulator": "4.14 SDV 项目与参考栈",
+    "horizon-sdv": "4.14 SDV 项目与参考栈",
+    "nexus-sdv": "4.14 SDV 项目与参考栈",
+    "proposed-buildingblocks": "4.14 SDV 项目与参考栈",
     "vehicle-api": "4.1 中间件 · 应用层接口",
     "application-framework": "4.1 中间件 · 应用层接口",
-    "common-api-vhal": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
-    "lg-someip": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
-    "capi": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
-    "eliv-presentation": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
-    "s-core-poc": "4.3 中间件 · S-CORE 软件栈",
-    "score": "4.3 中间件 · S-CORE 软件栈",
-    "reference_integration": "4.3 中间件 · S-CORE 软件栈",
-    "tooling": "4.3 中间件 · S-CORE 软件栈",
-    "docs-as-code": "4.3 中间件 · S-CORE 软件栈",
-    "score_virtualization": "4.3 中间件 · S-CORE 软件栈",
-    "tck": "4.3 中间件 · S-CORE 软件栈",
-    "s-core_bot": "4.3 中间件 · S-CORE 软件栈",
-    "kuksa.val": "4.4 中间件 · 数据抽象层（KUKSA / VSS）",
-    "kuksa-databroker": "4.4 中间件 · 数据抽象层（KUKSA / VSS）",
-    "kuksa-can-provider": "4.4 中间件 · 数据抽象层（KUKSA / VSS）",
-    "timpani": "4.5 中间件 · 运行时与编排",
-    "edms-examples": "4.5 中间件 · 运行时与编排",
-    "leda": "4.5 中间件 · 运行时与编排",
-    "leda-example-applications": "4.5 中间件 · 运行时与编排",
-    "eclipse-sdv-e2e-demo-blueprint": "4.5 中间件 · 运行时与编排",
-    "taktflow-embedded-production": "4.9 SDV 虚拟验证平台",
-    "taktflow-eclipsesdv-testing": "4.9 SDV 虚拟验证平台",
-    "v-drivetwin-virtual-ecu-digital-twin-adas-software-in-the-loop-platform": "4.9 SDV 虚拟验证平台",
-    "attractor": "4.10 基于 AI 的 Dark Factory",
-    "attractor-software-factory": "4.10 基于 AI 的 Dark Factory",
-    "adlc-discovery-tool": "4.10 基于 AI 的 Dark Factory",
-    "forge-c": "4.10 基于 AI 的 Dark Factory",
-    "rust-bindgen": "4.11 Rust 生态与车规 Rust",
-    "egui": "4.11 Rust 生态与车规 Rust",
-    "bevy": "4.11 Rust 生态与车规 Rust",
-    "rune": "4.11 Rust 生态与车规 Rust",
-    "veecle-os": "4.11 Rust 生态与车规 Rust",
-    "uds_stack": "4.11 Rust 生态与车规 Rust",
-    "adlt": "4.11 Rust 生态与车规 Rust",
-    "bw-r-drivers-tc37x": "4.11 Rust 生态与车规 Rust",
-    "ace": "4.11 Rust 生态与车规 Rust",
-    "ssam": "4.11 Rust 生态与车规 Rust",
-    "symphony": "4.12 云端平台与 AI 编排",
-    "adaptive-apps": "4.12 云端平台与 AI 编排",
-    "enclave": "4.12 云端平台与 AI 编排",
-    "ocx-fiftyshades": "4.12 云端平台与 AI 编排",
-    "ascet": "4.6 MBSE 与建模",
-    "ascet-workflows-demo": "4.6 MBSE 与建模",
+    "common-api-vhal": "4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "lg-someip": "4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "capi": "4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "eliv-presentation": "4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "s-core-poc": "4.4 中间件 · S-CORE 软件栈",
+    "score": "4.4 中间件 · S-CORE 软件栈",
+    "reference_integration": "4.4 中间件 · S-CORE 软件栈",
+    "tooling": "4.4 中间件 · S-CORE 软件栈",
+    "docs-as-code": "4.4 中间件 · S-CORE 软件栈",
+    "score_virtualization": "4.4 中间件 · S-CORE 软件栈",
+    "tck": "4.4 中间件 · S-CORE 软件栈",
+    "s-core_bot": "4.4 中间件 · S-CORE 软件栈",
+    "kuksa.val": "4.5 中间件 · 数据抽象层（KUKSA / VSS）",
+    "kuksa-databroker": "4.5 中间件 · 数据抽象层（KUKSA / VSS）",
+    "kuksa-can-provider": "4.5 中间件 · 数据抽象层（KUKSA / VSS）",
+    "timpani": "4.6 中间件 · 运行时与编排",
+    "edms-examples": "4.6 中间件 · 运行时与编排",
+    "leda": "4.6 中间件 · 运行时与编排",
+    "leda-example-applications": "4.6 中间件 · 运行时与编排",
+    "eclipse-sdv-e2e-demo-blueprint": "4.6 中间件 · 运行时与编排",
+    "taktflow-embedded-production": "4.10 SDV 虚拟验证平台",
+    "taktflow-eclipsesdv-testing": "4.10 SDV 虚拟验证平台",
+    "v-drivetwin-virtual-ecu-digital-twin-adas-software-in-the-loop-platform": "4.10 SDV 虚拟验证平台",
+    "attractor": "4.11 基于 AI 的 Dark Factory",
+    "attractor-software-factory": "4.11 基于 AI 的 Dark Factory",
+    "adlc-discovery-tool": "4.11 基于 AI 的 Dark Factory",
+    "forge-c": "4.11 基于 AI 的 Dark Factory",
+    "rust-bindgen": "4.12 Rust 生态与车规 Rust",
+    "egui": "4.12 Rust 生态与车规 Rust",
+    "bevy": "4.12 Rust 生态与车规 Rust",
+    "rune": "4.12 Rust 生态与车规 Rust",
+    "veecle-os": "4.12 Rust 生态与车规 Rust",
+    "uds_stack": "4.12 Rust 生态与车规 Rust",
+    "adlt": "4.12 Rust 生态与车规 Rust",
+    "bw-r-drivers-tc37x": "4.12 Rust 生态与车规 Rust",
+    "ace": "4.12 Rust 生态与车规 Rust",
+    "ssam": "4.12 Rust 生态与车规 Rust",
+    "symphony": "4.13 云端平台与 AI 编排",
+    "adaptive-apps": "4.13 云端平台与 AI 编排",
+    "enclave": "4.13 云端平台与 AI 编排",
+    "ocx-fiftyshades": "4.13 云端平台与 AI 编排",
+    "ascet": "4.7 MBSE 与建模",
+    "ascet-workflows-demo": "4.7 MBSE 与建模",
 }
 
 SIM_CAT = "仿真与 SIL/HIL 平台"
@@ -474,8 +479,8 @@ FORKS: Dict[str, List[str]] = {
         "estimation", "regression", "statistic", "matrix", "linear algebra", "signal processing",
     ],
     "前端、应用与工具链": [
-        "app", "cli", "editor", "extension", "plugin", "tools", "tool", "ui", "web", "frontend",
-        "template", "generator", "desktop", "studio", "vscode", "dashboard", "visualiz", "suite",
+        "app", "cli", "editor", "extension", "plugin", "ui", "web", "frontend",
+        "template", "generator", "studio", "vscode", "dashboard", "visualiz", "suite", "tools", "tool",
         "gui", "electron",
     ],
     "教程、数据集与学习资料": [
