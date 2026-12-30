@@ -1,17 +1,17 @@
 # 机器人相关仓库索引 / Robotics index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 319 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 317 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 1. 算法（188）
+## 1. 算法（187）
 
 | 子类（按《机器人应用综述》第 1 章） | 数量 |
 | --- | --- |
 | 1.1 嵌入式 LINUX 与实时系统 | 14 |
 | 1.2 中间件与 ROS 生态 | 108 |
-| 1.3 AI 与边缘基础设施 | 35 |
+| 1.3 AI 与边缘基础设施 | 34 |
 | 1.4 其他算法 | 31 |
 
 ### 1.1 嵌入式 LINUX 与实时系统（14）
@@ -146,7 +146,7 @@
 | [vulcanexus](https://github.com/junyang0412/vulcanexus) ⑂ | eProsima extended ROS 2 distribution |
 | [vxworks7-ros2-build](https://github.com/junyang0412/vxworks7-ros2-build) ⑂ | Build system to automate the build of VxWorks 7 and ROS2 |
 
-### 1.3 AI 与边缘基础设施（35）
+### 1.3 AI 与边缘基础设施（34）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -164,7 +164,6 @@
 | [FluidX3D](https://github.com/junyang0412/FluidX3D) ⑂ | The fastest and most memory efficient lattice Boltzmann CFD software, running on all GPUs and CPUs via OpenCL. Free for… |
 | [gl_multicast](https://github.com/junyang0412/gl_multicast) ⑂ | OpenGL sample for the new GL_NVX_linked_gpu_multicast extension |
 | [gpusph](https://github.com/junyang0412/gpusph) ⑂ | The world's first CUDA implementation of Weakly-Compressible Smoothed Particle Hydrodynamics |
-| [gsplat](https://github.com/junyang0412/gsplat) ⑂ | CUDA accelerated rasterization of gaussian splatting |
 | [Impromptu-VLA](https://github.com/junyang0412/Impromptu-VLA) ⑂ | — |
 | [LocalAI](https://github.com/junyang0412/LocalAI) ⑂ | LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU requi… |
 | [MotrixLab](https://github.com/junyang0412/MotrixLab) ⑂ | A general-purpose machine learning architecture designed for robot training |
@@ -235,12 +234,12 @@
 | [simbody](https://github.com/junyang0412/simbody) ⑂ | High-performance C++ multibody dynamics/physics library for simulating articulated biomechanical and mechanical systems… |
 | [UniLab](https://github.com/junyang0412/UniLab) ⑂ | UniLab: Contract-driven infrastructure for robot learning across physics backends and hardware |
 
-## 3. 场景仿真（47）
+## 3. 场景仿真（46）
 
 | 子类（按《机器人应用综述》第 3 章） | 数量 |
 | --- | --- |
 | 3.1 传统物理仿真平台 | 35 |
-| 3.2 基于世界模型生成式仿真平台 | 2 |
+| 3.2 基于世界模型生成式仿真平台 | 1 |
 | 3.3 传感器仿真 | 0 |
 | 3.4 其他场景仿真 | 10 |
 
@@ -284,11 +283,10 @@
 | [usd2mjcf](https://github.com/junyang0412/usd2mjcf) ⑂ | This is a Python tool for converting USD models to MuJoCo MJCF format. |
 | [webots](https://github.com/junyang0412/webots) ⑂ | Webots Robot Simulator |
 
-### 3.2 基于世界模型生成式仿真平台（2）
+### 3.2 基于世界模型生成式仿真平台（1）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
-| [Cosmos2](https://github.com/junyang0412/Cosmos2) ⑂ | Cosmos is a world model development platform that consists of world foundation models, tokenizers and video processing… |
 | [decart-robotics](https://github.com/junyang0412/decart-robotics) ⑂ | SDK, RL example, and Colab notebook for Decart's Oasis 3 world model |
 
 ### 3.3 传感器仿真（0）

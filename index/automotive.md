@@ -1,17 +1,17 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1233 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1273 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（383）
+## 仿真与 SIL/HIL 平台（376）
 
 | 子类（按《基于VECU的SIL开发综述》《HIL Farm》章节） | 数量 |
 | --- | --- |
 | 1.1 SIL 平台 | 101 |
 | 1.2 HIL 平台 | 27 |
-| 1.3 其他仿真与场景工具 | 255 |
+| 1.3 其他仿真与场景工具 | 248 |
 
 ### 1.1 SIL 平台（101）
 
@@ -151,7 +151,7 @@
 | [Virtual-HIL-Framework](https://github.com/junyang0412/Virtual-HIL-Framework) ⑂ | A Virtual Hardware-in-the-Loop (HIL) testing framework demonstrating automotive ECU testing with Robot Framework, UV, a… |
 | [xyce-typhoon-hil-interface](https://github.com/junyang0412/xyce-typhoon-hil-interface) ⑂ | — |
 
-### 1.3 其他仿真与场景工具（255）
+### 1.3 其他仿真与场景工具（248）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -204,7 +204,6 @@
 | [best-scenario](https://github.com/junyang0412/best-scenario) ⑂ | Berlin Sumo Traffic (BeST) Scenario |
 | [Car-Following-Digital-Twin](https://github.com/junyang0412/Car-Following-Digital-Twin) ⑂ | Car following by sending RDB messages in simulation software VTD. |
 | [CarDreamer](https://github.com/junyang0412/CarDreamer) ⑂ | World Model based Autonomous Driving Platform in CARLA :car: |
-| [carla](https://github.com/junyang0412/carla) ⑂ | Open-source simulator for autonomous driving research. |
 | [Carla-Autoware-Bridge](https://github.com/junyang0412/Carla-Autoware-Bridge) ⑂ | Carla 0.9.15 and Autoware Universe Humble |
 | [carla-birdeye-view](https://github.com/junyang0412/carla-birdeye-view) ⑂ | Bird-eye's view for CARLA simulator |
 | [carla-data-recorder](https://github.com/junyang0412/carla-data-recorder) ⑂ | The CARLA Data Recorder is a tool that enables the recording of structured datasets based on simulation runs in the sim… |
@@ -242,7 +241,6 @@
 | [CyclistModel](https://github.com/junyang0412/CyclistModel) ⑂ | A module compatible with SUMO for modelling cyclists in microscopic traffic simulation |
 | [dcp-standard](https://github.com/junyang0412/dcp-standard) ⑂ | Specification of the Distributed Co-Simulation Protocol (DCP) |
 | [DCPLib](https://github.com/junyang0412/DCPLib) ⑂ | C++ reference implementation of the Distributed Co-Simulation Protocol (DCP) |
-| [deepdrive-sim](https://github.com/junyang0412/deepdrive-sim) ⑂ | Deepdrive Unreal project and Python bindings |
 | [DigitalTwins_RoboSim](https://github.com/junyang0412/DigitalTwins_RoboSim) ⑂ | Digital Twin implementations with Co-simulation and RoboStar technologies |
 | [DReyeVR](https://github.com/junyang0412/DReyeVR) ⑂ | VR driving 🚙 + eye tracking 👀 simulator based on CARLA for driving interaction research |
 | [driving_log_replayer](https://github.com/junyang0412/driving_log_replayer) ⑂ | an  evaluation package for autoware |
@@ -308,7 +306,6 @@
 | [MapToolbox](https://github.com/junyang0412/MapToolbox) ⑂ | Plugins to make Autoware vector maps in Unity |
 | [MasterSim](https://github.com/junyang0412/MasterSim) ⑂ | MasterSim is an FMI Co-Simulation master and programming library. |
 | [MATLAB-Carla-Interface](https://github.com/junyang0412/MATLAB-Carla-Interface) ⑂ | Interfacing Carla with MATLAB using Python and ROS |
-| [matrix](https://github.com/junyang0412/matrix) ⑂ | Matrix is an advanced simulation platform that integrates MuJoCo, Unreal Engine 5, and CARLA to provide high-fidelity,… |
 | [mats-gym](https://github.com/junyang0412/mats-gym) ⑂ | Multi Agent Traffic Scenario Gym: A scenario-based training and evaluation framework for CARLA. |
 | [mj-grasp-sim](https://github.com/junyang0412/mj-grasp-sim) ⑂ | MuJoCo Grasping Simulator |
 | [mjcf2usd](https://github.com/junyang0412/mjcf2usd) ⑂ | A powerful Isaac Sim extension for converting MuJoCo XML Configuration Format (MJCF) files to Universal Scene Descripti… |
@@ -317,7 +314,6 @@
 | [mujoco_playground](https://github.com/junyang0412/mujoco_playground) ⑂ | An open-source library for GPU-accelerated robot learning and sim-to-real transfer. |
 | [Multi-Objective-Robust-Design](https://github.com/junyang0412/Multi-Objective-Robust-Design) ⑂ | Multi-Objective Robust Design tool created to be used with DoEs in the CarMaker vehicle dynamics simulation environment |
 | [MultiDrive](https://github.com/junyang0412/MultiDrive) ⑂ | MultiDrive is a co-simulation framework bridging 2D and 3D driving simulators for multi-fidelity (MF) validation of aut… |
-| [Neural-Sim-NeRF](https://github.com/junyang0412/Neural-Sim-NeRF) ⑂ | [ECCV 2022] Neural-Sim: Learning to Generate Training Data with NeRF |
 | [OEDR-for-autonomous-vehicle](https://github.com/junyang0412/OEDR-for-autonomous-vehicle) ⑂ | We have used supervised machine learning and computer vision techniques to develop an Object and Event Detection and Re… |
 | [OFFIS-SimLink](https://github.com/junyang0412/OFFIS-SimLink) ⑂ | Open Virtual Platform - Matlab/Simulink co-simulation |
 | [OMSimulator](https://github.com/junyang0412/OMSimulator) ⑂ | The OpenModelica FMI & SSP-based co-simulation environment. |
@@ -354,7 +350,6 @@
 | [sa-traffic-sim](https://github.com/junyang0412/sa-traffic-sim) ⑂ | Code to accompany A Global Sensitivity Analysis of Traffic Microsimulation Input Parameters on Performance Metrics |
 | [safe-sim](https://github.com/junyang0412/safe-sim) ⑂ | — |
 | [sbi-sim](https://github.com/junyang0412/sbi-sim) ⑂ | — |
-| [scenario_runner](https://github.com/junyang0412/scenario_runner) ⑂ | Traffic scenario definition and execution engine |
 | [scenario_simulator_v2](https://github.com/junyang0412/scenario_simulator_v2) ⑂ | A scenario-based simulation framework for Autoware. |
 | [SIM-VICUS](https://github.com/junyang0412/SIM-VICUS) ⑂ | Building and District Energy Simulation and more... |
 | [Sim2RealDistributionAlignedDataset](https://github.com/junyang0412/Sim2RealDistributionAlignedDataset) ⑂ | Sim-to-Real Distribution-Aligned Dataset (S2R-DAD) for Domain Shift and Domain Adaptation Analysis |
@@ -385,7 +380,6 @@
 | [sumo-scenarios](https://github.com/junyang0412/sumo-scenarios) ⑂ | Publicly available traffic networks and corresponding demands for usage with Eclipse SUMO |
 | [SUMO-Unity3D-connection](https://github.com/junyang0412/SUMO-Unity3D-connection) ⑂ | This example demonstrates real-time communication between the microscopic traffic simulator SUMO and the 3D game engine… |
 | [sumo-web3d](https://github.com/junyang0412/sumo-web3d) ⑂ | Web-based 3D visualization of SUMO microsimulations using TraCI and three.js. |
-| [Sumo2Unreal](https://github.com/junyang0412/Sumo2Unreal) ⑂ | Convert Sumo .net.xml road network files into road geometry inside Unreal |
 | [sumo_if_ros](https://github.com/junyang0412/sumo_if_ros) ⑂ | An interface package, which provides sumo integration in ROS, based on adore_if_ros_msg and v2x_if_ros_msg |
 | [sumo_ingolstadt](https://github.com/junyang0412/sumo_ingolstadt) ⑂ | Traffic simulation of Ingolstadt in SUMO |
 | [SUMOLibraries](https://github.com/junyang0412/SUMOLibraries) ⑂ | Repository with windows libraries used in SUMO project |
@@ -401,7 +395,6 @@
 | [TrafficBotsV1.5](https://github.com/junyang0412/TrafficBotsV1.5) ⑂ | TrafficBots V1.5: TrafficBots + HPTR. 3rd place solution for Waymo Open Sim Agent Challenge 2024. |
 | [tsc](https://github.com/junyang0412/tsc) ⑂ | coupling TAPAS and SUMO |
 | [TUM-Autoware-RTC-Handler](https://github.com/junyang0412/TUM-Autoware-RTC-Handler) ⑂ | A module for RTC requests from the behavior path planner in Autoware Universe developed and used at TUM. |
-| [ue_esmini_feature](https://github.com/junyang0412/ue_esmini_feature) ⑂ | GEMSTAR: Unreal Engine esmini Feature by DLR |
 | [unitree_sim_isaaclab](https://github.com/junyang0412/unitree_sim_isaaclab) ⑂ | The Unitree simulation environment built based on Isaac Lab |
 | [urban-sim](https://github.com/junyang0412/urban-sim) ⑂ | [CVPR 2025 Highlight] Towards Autonomous Micromobility through Scalable Urban Simulation |
 | [URP_example](https://github.com/junyang0412/URP_example) ⑂ | 2024년 동계방학 URP CarMaker_ROS2 |
@@ -411,26 +404,127 @@
 | [vtd_interface](https://github.com/junyang0412/vtd_interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |
 
-## 场景生成与传感器仿真（233）
+## 场景生成与传感器仿真（283）
+
+| 子类（按仿真范式（传统引擎 / 生成式 / 传感器模型）） | 数量 |
+| --- | --- |
+| 2.1 传统仿真引擎（UE / Unreal） | 11 |
+| 2.2 生成式仿真（世界模型 / 3DGS） | 57 |
+| 2.3 传感器仿真模型 | 14 |
+| 2.4 其他场景、交通与地图工具 | 201 |
+
+### 2.1 传统仿真引擎（UE / Unreal）（11）
+
+| 仓库 / Repo | 说明 |
+| --- | --- |
+| [AirSim](https://github.com/junyang0412/AirSim) ⑂ | Open source simulator for autonomous vehicles built on Unreal Engine / Unity, from Microsoft AI & Research |
+| [carla](https://github.com/junyang0412/carla) ⑂ | Open-source simulator for autonomous driving research. |
+| [Cosys-AirSim](https://github.com/junyang0412/Cosys-AirSim) ⑂ | AirSim is a simulator for drones, cars and more, built on Unreal Engine. We expand it with new implementations and sens… |
+| [deepdrive-sim](https://github.com/junyang0412/deepdrive-sim) ⑂ | Deepdrive Unreal project and Python bindings |
+| [eg4u](https://github.com/junyang0412/eg4u) ⑂ | EG4U - Environment Generator for Unreal: Plugin for UnrealEngine 4.26 to create virtual environments from OpenDRIVE and… |
+| [es4u](https://github.com/junyang0412/es4u) ⑂ | ES4U (Environment Simulator for Unreal) is a plugin for Unreal Engine 5 that helps create and simulate detailed environ… |
+| [matrix](https://github.com/junyang0412/matrix) ⑂ | Matrix is an advanced simulation platform that integrates MuJoCo, Unreal Engine 5, and CARLA to provide high-fidelity,… |
+| [OpenDRIVE-1](https://github.com/junyang0412/OpenDRIVE-1) ⑂ | Unreal Engine OpenDRIVE plugin |
+| [scenario_runner](https://github.com/junyang0412/scenario_runner) ⑂ | Traffic scenario definition and execution engine |
+| [Sumo2Unreal](https://github.com/junyang0412/Sumo2Unreal) ⑂ | Convert Sumo .net.xml road network files into road geometry inside Unreal |
+| [ue_esmini_feature](https://github.com/junyang0412/ue_esmini_feature) ⑂ | GEMSTAR: Unreal Engine esmini Feature by DLR |
+
+### 2.2 生成式仿真（世界模型 / 3DGS）（57）
+
+| 仓库 / Repo | 说明 |
+| --- | --- |
+| [3dGaussiansPlugin-Demo](https://github.com/junyang0412/3dGaussiansPlugin-Demo) ⑂ | UE5 Demo project for 3D Gaussians Plugin |
+| [3dgrut](https://github.com/junyang0412/3dgrut) ⑂ | Ray tracing and hybrid rasterization of Gaussian particles |
+| [3dgs_io](https://github.com/junyang0412/3dgs_io) ⑂ | — |
+| [3DGStream](https://github.com/junyang0412/3DGStream) ⑂ | Official repository for the CVPR 2024 paper "3DGStream: On-the-fly Training of 3D Gaussians for Efficient Streaming of… |
+| [4d-gaussian-splatting](https://github.com/junyang0412/4d-gaussian-splatting) ⑂ | [ICLR 2024] Real-time Photorealistic Dynamic Scene Representation and Rendering with 4D Gaussian Splatting |
+| [4DGaussians](https://github.com/junyang0412/4DGaussians) ⑂ | 4D Gaussian Splatting for Real-Time Dynamic Scene Rendering |
+| [Block-NeRF](https://github.com/junyang0412/Block-NeRF) ⑂ | This project is the non-official PyTorch implementation of Block-NeRF. |
+| [CityGaussian](https://github.com/junyang0412/CityGaussian) ⑂ | [ECCV`24&ICLR`25] CityGaussian Series for High-quality Large-Scale Scene Reconstruction with Gaussians |
+| [cosmos-av-sample-toolkits](https://github.com/junyang0412/cosmos-av-sample-toolkits) ⑂ | Cosmos-Transfer1-7B-Sample-AV Toolkits |
+| [cosmos-cookbook](https://github.com/junyang0412/cosmos-cookbook) ⑂ | Post-training scripts and samples for NVIDIA Cosmos ecosystem |
+| [cosmos-data-factory](https://github.com/junyang0412/cosmos-data-factory) ⑂ | Synthetic Data Generation Workflows for Physical AI |
+| [Cosmos-Dreams-AlpaSim](https://github.com/junyang0412/Cosmos-Dreams-AlpaSim) ⑂ | Closed-loop autonomous-driving simulation with NVIDIA OmniDreams on AlpaSim: real-data rollouts with Alpamayo R1/1.5 dr… |
+| [Cosmos-Drive-Dreams](https://github.com/junyang0412/Cosmos-Drive-Dreams) ⑂ | Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models |
+| [cosmos-evaluator](https://github.com/junyang0412/cosmos-evaluator) ⑂ | Cosmos Evaluator is an automated evaluation & grading system for synthetic video output generated by Cosmos models |
+| [cosmos-framework](https://github.com/junyang0412/cosmos-framework) ⑂ | Our inference and training framework to run on the Cosmos Models |
+| [cosmos-transfer1](https://github.com/junyang0412/cosmos-transfer1) ⑂ | Cosmos-Transfer1 is a world-to-world transfer model designed to bridge the perceptual divide between simulated and real… |
+| [Cosmos2](https://github.com/junyang0412/Cosmos2) ⑂ | Cosmos is a world model development platform that consists of world foundation models, tokenizers and video processing… |
+| [criticality-analysis](https://github.com/junyang0412/criticality-analysis) ⑂ | Synthetic Data for the Paper "Criticality Analysis for the Verification & Validation of Automated Vehicles" |
+| [DriveEnvNeRF](https://github.com/junyang0412/DriveEnvNeRF) ⑂ | DriveEnv-NeRF: Exploration of A NeRF-Based Autonomous Driving Environment for Real-World Performance Validation |
+| [DrivingGaussian](https://github.com/junyang0412/DrivingGaussian) ⑂ | [CVPR 2024] DrivingGaussian: Composite Gaussian Splatting for Surrounding Dynamic Autonomous Driving Scenes |
+| [ds-splat](https://github.com/junyang0412/ds-splat) ⑂ | — |
+| [EmerNeRF](https://github.com/junyang0412/EmerNeRF) ⑂ | PyTorch Implementation of EmerNeRF: Emergent Spatial-Temporal Scene Decomposition via Self-Supervision |
+| [Enhancing-LiDAR-based-3D-Object-Detection](https://github.com/junyang0412/Enhancing-LiDAR-based-3D-Object-Detection) ⑂ | This repository contains a Master's Thesis on enhancing LiDAR-based 3D Object Detection in autonomous vehicles using sy… |
+| [FoggySynscapes](https://github.com/junyang0412/FoggySynscapes) ⑂ | Semantic Understanding of Foggy Scenes with Purely Synthetic Data |
+| [gaussian-splatting](https://github.com/junyang0412/gaussian-splatting) ⑂ | Original reference implementation of "3D Gaussian Splatting for Real-Time Radiance Field Rendering" |
+| [gaussian-splatting-lightning](https://github.com/junyang0412/gaussian-splatting-lightning) ⑂ | A 3D Gaussian Splatting framework with various derived algorithms and an interactive web viewer |
+| [GaussianDWM](https://github.com/junyang0412/GaussianDWM) ⑂ | [CVPR 2026] GaussianDWM: 3D Gaussian Driving World Model for Unified Scene Understanding and Multi-Modal Generation |
+| [GaussianObject](https://github.com/junyang0412/GaussianObject) ⑂ | Code for "GaussianObject: Just Taking Four Images to Get A High-Quality 3D Object with Gaussian Splatting" |
+| [GaussianRPG](https://github.com/junyang0412/GaussianRPG) ⑂ | 3D Gaussian Rendering PlayGround: an open-source autonomous driving closed-loop simulator demo using 3D Gaussian Splatt… |
+| [GenVal](https://github.com/junyang0412/GenVal) ⑂ | Reliability in Semantic Segmentation: Can We Use Synthetic Data? (ECCV 2024) |
+| [gsplat](https://github.com/junyang0412/gsplat) ⑂ | CUDA accelerated rasterization of gaussian splatting |
+| [idsplat](https://github.com/junyang0412/idsplat) ⑂ | Official code release for "IDSplat: Instance-Decomposed 3D Gaussian Splatting for Driving Scenes" |
+| [instant-ngp](https://github.com/junyang0412/instant-ngp) ⑂ | Instant neural graphics primitives: lightning fast NeRF and more |
+| [instant-nurec](https://github.com/junyang0412/instant-nurec) ⑂ | InstantNuRec: Feed-Forward 3D Gaussian Reconstruction from Driving Logs |
+| [lidar-nerf](https://github.com/junyang0412/lidar-nerf) ⑂ | LiDAR-NeRF: Novel LiDAR View Synthesis via Neural Radiance Fields |
+| [LightwheelOcc](https://github.com/junyang0412/LightwheelOcc) ⑂ | LightwheelOcc: A 3D Occupancy Synthetic Dataset in Autonomous Driving |
+| [metropolis-sdg-smart-cities](https://github.com/junyang0412/metropolis-sdg-smart-cities) ⑂ | Metropolis Smart-City Synthetic Data Generation Recipe allows you to generate synthetic data and then augment them. The… |
+| [mip-splatting](https://github.com/junyang0412/mip-splatting) ⑂ | Mip-Splatting: Alias-free 3D Gaussian Splatting |
+| [NeRF-LiDAR](https://github.com/junyang0412/NeRF-LiDAR) ⑂ | [AAAI 2024] NeRF-LiDAR: Generating Realistic LiDAR Point Clouds with Neural Radiance Fields |
+| [nerf_and_beyond_docs](https://github.com/junyang0412/nerf_and_beyond_docs) ⑂ | — |
+| [nerfstudio](https://github.com/junyang0412/nerfstudio) ⑂ | A collaboration friendly studio for NeRFs |
+| [Neural-Sim-NeRF](https://github.com/junyang0412/Neural-Sim-NeRF) ⑂ | [ECCV 2022] Neural-Sim: Learning to Generate Training Data with NeRF |
+| [NuRec](https://github.com/junyang0412/NuRec) ⑂ | NVIDIA Omniverse NuRec provides neural reconstruction APIs and libraries to reconstruct and render interactive simulati… |
+| [PlannerForge](https://github.com/junyang0412/PlannerForge) ⑂ | [EMNLP 2026]PlannerForge: LLM Agents for Scenario-Based Testing of Motion Planners in Autonomous Driving |
+| [RCNeRF](https://github.com/junyang0412/RCNeRF) ⑂ | Rendering Real-World Unbounded Scenes with Cars by Learning Positional Bias (TVC 2023) |
+| [S3Gaussian](https://github.com/junyang0412/S3Gaussian) ⑂ | Official Implementation of Self-Supervised Street Gaussians for Autonomous Driving |
+| [SceneRF](https://github.com/junyang0412/SceneRF) ⑂ | [ICCV 2023] Official implementation of "SceneRF: Self-Supervised Monocular 3D Scene Reconstruction with Radiance Fields" |
+| [SDV-1](https://github.com/junyang0412/SDV-1) ⑂ | Synthetic data generation for tabular data |
+| [splatad](https://github.com/junyang0412/splatad) ⑂ | SplatAD: Real-Time Lidar and Camera Rendering with 3D Gaussian Splatting for Autonomous Driving |
+| [street-gaussians-ns](https://github.com/junyang0412/street-gaussians-ns) ⑂ | Unofficial implementation of "Street Gaussians for Modeling Dynamic Urban Scenes" |
+| [street_gaussians](https://github.com/junyang0412/street_gaussians) ⑂ | Code for "Street Gaussians for Modeling Dynamic Urban Scenes" |
+| [tactics2d](https://github.com/junyang0412/tactics2d) ⑂ | Tactics2D: A Reinforcement Learning Environment Library with Generative Scenarios for Driving Decision-making |
+| [TrafficBots](https://github.com/junyang0412/TrafficBots) ⑂ | TrafficBots: Towards World Models for Autonomous Driving Simulation and Motion Prediction. ICRA 2023. |
+| [UE4-NeRF](https://github.com/junyang0412/UE4-NeRF) ⑂ | The code for the UE4-NeRF. |
+| [UnboundedNeRFPytorch](https://github.com/junyang0412/UnboundedNeRFPytorch) ⑂ | State-of-the-art, simple, fast unbounded / large-scale NeRFs. |
+| [worldsplat](https://github.com/junyang0412/worldsplat) ⑂ | WorldSplat: Gaussian-Centric Feed-Forward 4D Scene Generation for Autonomous Driving |
+| [XV3DGS-UEPlugin](https://github.com/junyang0412/XV3DGS-UEPlugin) ⑂ | A Unreal Engine 5 (UE5) based plugin aiming to provide real-time visulization, management, editing, and scalable hybrid… |
+
+### 2.3 传感器仿真模型（14）
+
+| 仓库 / Repo | 说明 |
+| --- | --- |
+| [Physics_Based_Weather_Models](https://github.com/junyang0412/Physics_Based_Weather_Models) | — |
+| [Physics_Based_Weather_Models2](https://github.com/junyang0412/Physics_Based_Weather_Models2) | — |
+| [1T4R-24G-Multi-lane-Multi-vechile-FMCW-Traffic-Radar-Simulator](https://github.com/junyang0412/1T4R-24G-Multi-lane-Multi-vechile-FMCW-Traffic-Radar-Simulator) ⑂ | 1T4R 24G Multi-lane Multi-vechile FMCW Traffic Radar Simulator |
+| [AdasCmosSensorPaper](https://github.com/junyang0412/AdasCmosSensorPaper) ⑂ | 公众号‘ADAS之眼‘车载Cmos Image Sensor相关论文Paper仓库 |
+| [aurasim](https://github.com/junyang0412/aurasim) ⑂ | AuRaSim: A Ray-Tracing-Based Automotive Radar Simulator for Dynamic Scenarios |
+| [blensor](https://github.com/junyang0412/blensor) ⑂ | Blender Sensor Simulation |
+| [capsense](https://github.com/junyang0412/capsense) ⑂ | CapSense - Real-Time Capacitive Proximity Sensor Simulation |
+| [gemstar](https://github.com/junyang0412/gemstar) ⑂ | GEoMetry based Sensor simulation Toolchain for Automotive and Rail research |
+| [HDR-ISP](https://github.com/junyang0412/HDR-ISP) ⑂ | A ISP Pipeline For  HDR CMOS Image Sensor |
+| [MuJoCo-LiDAR](https://github.com/junyang0412/MuJoCo-LiDAR) ⑂ | High-performance LiDAR simulation for MuJoCo with CPU/Warp/Taichi/Jax backends, supporting multiple sensor types and RO… |
+| [OpenSensor](https://github.com/junyang0412/OpenSensor) ⑂ | High performant sensor interface for simulation on camera, lidar and radar |
+| [sl-1-0-sensor-model-repository-template](https://github.com/junyang0412/sl-1-0-sensor-model-repository-template) ⑂ | Template repository: Clone and build your ASAM OSI sensor model. |
+| [SMSIWTDemo](https://github.com/junyang0412/SMSIWTDemo) ⑂ | Sensor Model SIWT Demo: Access Control Management using Tezos NFTs |
+| [Vecosim](https://github.com/junyang0412/Vecosim) ⑂ | Vehicle Co-Simulation Tool with Orchestration, Sensor Models and Visualization |
+
+### 2.4 其他场景、交通与地图工具（201）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [FM-for-Scenario-Generation-Analysis](https://github.com/junyang0412/FM-for-Scenario-Generation-Analysis) | This repository collects research papers of large Foundation Models for Scenario Generation and Analysis in Autonomous… |
-| [Physics_Based_Weather_Models](https://github.com/junyang0412/Physics_Based_Weather_Models) | — |
-| [Physics_Based_Weather_Models2](https://github.com/junyang0412/Physics_Based_Weather_Models2) | — |
 | [rai](https://github.com/junyang0412/rai) | rai enables seamless conversations between users and assistants in the ROS2 ecosystem. With its flexible scenario-build… |
-| [1T4R-24G-Multi-lane-Multi-vechile-FMCW-Traffic-Radar-Simulator](https://github.com/junyang0412/1T4R-24G-Multi-lane-Multi-vechile-FMCW-Traffic-Radar-Simulator) ⑂ | 1T4R 24G Multi-lane Multi-vechile FMCW Traffic Radar Simulator |
 | [3d-tiles-validator](https://github.com/junyang0412/3d-tiles-validator) ⑂ | Validator for 3D Tiles :vertical_traffic_light: |
 | [aas-pnp](https://github.com/junyang0412/aas-pnp) ⑂ | Asset Administration Shell based Sensor Plug-and-Play for Software Defined Vehicles |
 | [abstreet](https://github.com/junyang0412/abstreet) ⑂ | Transportation planning and traffic simulation software for creating cities friendlier to walking, biking, and public t… |
-| [AdasCmosSensorPaper](https://github.com/junyang0412/AdasCmosSensorPaper) ⑂ | 公众号‘ADAS之眼‘车载Cmos Image Sensor相关论文Paper仓库 |
 | [adore_simulation_scenarios](https://github.com/junyang0412/adore_simulation_scenarios) ⑂ | — |
 | [agent-model-integration](https://github.com/junyang0412/agent-model-integration) ⑂ | Integration of an Agent Model into an Open Simulation Architecture for Scenario-Based Testing of Automated Vehicles |
 | [ai4ce_sensor_ROS2_interfaces](https://github.com/junyang0412/ai4ce_sensor_ROS2_interfaces) ⑂ | This repo contains all the ROS2 packages developed at AI4CE lab for interfacing with various specialized sensors |
 | [AICity-2024-Track2-CVPRW](https://github.com/junyang0412/AICity-2024-Track2-CVPRW) ⑂ | This is open source code for AI City Challenge Track 2 Traffic Safety Description and Analysis. |
 | [aip_launcher](https://github.com/junyang0412/aip_launcher) ⑂ | Launch files for TIER IV's sensor kit |
 | [alks-scenarios](https://github.com/junyang0412/alks-scenarios) ⑂ | Recreate test scenarios from UN/ECE R.157 E/ECE/TRANS/505/Rev.3/Add.156/Amend.4 Annex 3 pp. 45-56 using simple-scenario |
-| [aurasim](https://github.com/junyang0412/aurasim) ⑂ | AuRaSim: A Ray-Tracing-Based Automotive Radar Simulator for Dynamic Scenarios |
 | [auto](https://github.com/junyang0412/auto) ⑂ | The Automotive Urban Traffic Ontology |
 | [AutoScenario](https://github.com/junyang0412/AutoScenario) ⑂ | A Multimodal Large Language Model–Driven Framework for Generating Corner Cases in Autonomous Vehicle Testing Using Real… |
 | [AVSensorCoverage](https://github.com/junyang0412/AVSensorCoverage) ⑂ | Coverage, redundancy and blind spots of autonomous vehicles |
@@ -438,9 +532,7 @@
 | [benchmark-database](https://github.com/junyang0412/benchmark-database) ⑂ | Reproducible Scenario-Database for Autonomous Driving |
 | [bevfusion](https://github.com/junyang0412/bevfusion) ⑂ | [ICRA'23] BEVFusion: Multi-Task Multi-Sensor Fusion with Unified Bird's-Eye View Representation |
 | [blender-driving-scenario-creator](https://github.com/junyang0412/blender-driving-scenario-creator) ⑂ | Blender add-on for creating OpenDRIVE and OpenSCENARIO based automotive driving scenarios including 3D models |
-| [blensor](https://github.com/junyang0412/blensor) ⑂ | Blender Sensor Simulation |
 | [CameraCopse](https://github.com/junyang0412/CameraCopse) ⑂ | PerCollECT for Camera Sensors: https://percollect.github.io/CameraCopse/ |
-| [capsense](https://github.com/junyang0412/capsense) ⑂ | CapSense - Real-Time Capacitive Proximity Sensor Simulation |
 | [cartographer](https://github.com/junyang0412/cartographer) ⑂ | Cartographer is a system that provides real-time simultaneous localization and mapping (SLAM) in 2D and 3D across multi… |
 | [catk](https://github.com/junyang0412/catk) ⑂ | Closed-Loop Supervised Fine-Tuning of Tokenized Traffic Models. CVPR Oral 2025. |
 | [cell-transmission-model](https://github.com/junyang0412/cell-transmission-model) ⑂ | A python implementation of the cell transmission model (CTM) for macroscopic traffic flow simulation. |
@@ -452,13 +544,7 @@
 | [CityFlowER](https://github.com/junyang0412/CityFlowER) ⑂ | An Efficient and Realistic Traffic Simulator with Embedded Machine Learning Models |
 | [commonroad-scenario-designer](https://github.com/junyang0412/commonroad-scenario-designer) ⑂ | Toolbox for Map Conversion and Scenario Creation for Autonomous Vehicles. |
 | [convert](https://github.com/junyang0412/convert) ⑂ | 场景解析算法: ADSML&OpenDRIVE --> XML |
-| [cosmos-data-factory](https://github.com/junyang0412/cosmos-data-factory) ⑂ | Synthetic Data Generation Workflows for Physical AI |
-| [Cosmos-Dreams-AlpaSim](https://github.com/junyang0412/Cosmos-Dreams-AlpaSim) ⑂ | Closed-loop autonomous-driving simulation with NVIDIA OmniDreams on AlpaSim: real-data rollouts with Alpamayo R1/1.5 dr… |
-| [Cosmos-Drive-Dreams](https://github.com/junyang0412/Cosmos-Drive-Dreams) ⑂ | Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models |
-| [cosmos-evaluator](https://github.com/junyang0412/cosmos-evaluator) ⑂ | Cosmos Evaluator is an automated evaluation & grading system for synthetic video output generated by Cosmos models |
-| [Cosys-AirSim](https://github.com/junyang0412/Cosys-AirSim) ⑂ | AirSim is a simulator for drones, cars and more, built on Unreal Engine. We expand it with new implementations and sens… |
 | [crash2scenario](https://github.com/junyang0412/crash2scenario) ⑂ | Codebase for NeuS 2026 paper, "Scenario Generation for Testing of Autonomous Driving Systems Using Real-World Failure R… |
-| [criticality-analysis](https://github.com/junyang0412/criticality-analysis) ⑂ | Synthetic Data for the Paper "Criticality Analysis for the Verification & Validation of Automated Vehicles" |
 | [cruise_scenario_concept](https://github.com/junyang0412/cruise_scenario_concept) ⑂ | Scenario concept for driving scenarios |
 | [cshargextcap](https://github.com/junyang0412/cshargextcap) ⑂ | [Edgeshark] Wireshark extcap plugin for container traffic capture live streaming. |
 | [databeam](https://github.com/junyang0412/databeam) ⑂ | A DAQ framework to enable complex measurement scenarios. |
@@ -471,24 +557,17 @@
 | [dsc-toolkit](https://github.com/junyang0412/dsc-toolkit) ⑂ | A Python toolkit for working with DeepScenario data |
 | [DTaaS](https://github.com/junyang0412/DTaaS) ⑂ | :factory: :left_right_arrow: :busts_in_silhouette: Digital Twin as a Service |
 | [edgeshark](https://github.com/junyang0412/edgeshark) ⑂ | Discover and capture container network traffic from your comfy desktop Wireshark, using a containerized service and a W… |
-| [eg4u](https://github.com/junyang0412/eg4u) ⑂ | EG4U - Environment Generator for Unreal: Plugin for UnrealEngine 4.26 to create virtual environments from OpenDRIVE and… |
-| [Enhancing-LiDAR-based-3D-Object-Detection](https://github.com/junyang0412/Enhancing-LiDAR-based-3D-Object-Detection) ⑂ | This repository contains a Master's Thesis on enhancing LiDAR-based 3D Object Detection in autonomous vehicles using sy… |
 | [ensemble](https://github.com/junyang0412/ensemble) ⑂ | An API for implementing heterogeneous truck platooning in traffic simulators |
 | [EP-Diffuser](https://github.com/junyang0412/EP-Diffuser) ⑂ | A novel diffusion-based approach for traffic scene prediction and generation on the Argoverse 2 dataset. |
-| [es4u](https://github.com/junyang0412/es4u) ⑂ | ES4U (Environment Simulator for Unreal) is a plugin for Unreal Engine 5 that helps create and simulate detailed environ… |
 | [example_benchmark_2](https://github.com/junyang0412/example_benchmark_2) ⑂ | Additional benchmark repo showing how to benchmark multi-agent mcts variants with the configurable scenario generation |
 | [flow](https://github.com/junyang0412/flow) ⑂ | Computational framework for reinforcement learning in traffic control |
 | [FM-AD-Survey](https://github.com/junyang0412/FM-AD-Survey) ⑂ | This repository collects research papers of large Foundation Models for Scenario Generation and Analysis in Autonomous… |
-| [FoggySynscapes](https://github.com/junyang0412/FoggySynscapes) ⑂ | Semantic Understanding of Foggy Scenes with Purely Synthetic Data |
 | [From-Words-to-Collisions](https://github.com/junyang0412/From-Words-to-Collisions) ⑂ | [ITSC'25] LLM-Guided Evaluation and Adversarial Generation of Safety-Critical Driving Scenarios |
 | [fusioncore](https://github.com/junyang0412/fusioncore) ⑂ | ROS 2 sensor fusion SDK: UKF, 3D native, proper GNSS, zero manual tuning. Apache 2.0. |
 | [gdal-opendrive-how-to](https://github.com/junyang0412/gdal-opendrive-how-to) ⑂ | — |
-| [gemstar](https://github.com/junyang0412/gemstar) ⑂ | GEoMetry based Sensor simulation Toolchain for Automotive and Rail research |
-| [GenVal](https://github.com/junyang0412/GenVal) ⑂ | Reliability in Semantic Segmentation: Can We Use Synthetic Data? (ECCV 2024) |
 | [geoscenarioserver](https://github.com/junyang0412/geoscenarioserver) ⑂ | — |
 | [GNN4Traffic](https://github.com/junyang0412/GNN4Traffic) ⑂ | This is the repository for the collection of Graph Neural Network for Traffic Forecasting. |
 | [HdmapEngine](https://github.com/junyang0412/HdmapEngine) ⑂ | apollo Opendrive 高精地图解析引擎 |
-| [HDR-ISP](https://github.com/junyang0412/HDR-ISP) ⑂ | A ISP Pipeline For  HDR CMOS Image Sensor |
 | [ile-de-france](https://github.com/junyang0412/ile-de-france) ⑂ | An open synthetic population of Île-de-France for agent-based transport simulation |
 | [image_transport_plugins](https://github.com/junyang0412/image_transport_plugins) ⑂ | A set of plugins for publishing and subscribing to sensor_msgs/Image topics in representations other than raw pixel dat… |
 | [imap](https://github.com/junyang0412/imap) ⑂ | High-resolution map (OpenDrive\Apollo) visualization and conversion tools |
@@ -501,7 +580,6 @@
 | [lctgen](https://github.com/junyang0412/lctgen) ⑂ | [CoRL 2023] The official code for paper "Language Conditioned Traffic Generation" |
 | [libOpenDRIVE](https://github.com/junyang0412/libOpenDRIVE) ⑂ | Small, lightweight C++ library for handling OpenDRIVE files |
 | [LidarLimbs](https://github.com/junyang0412/LidarLimbs) ⑂ | PerCollECT for Lidar Sensors: https://percollect.github.io/LidarLimbs/ |
-| [LightwheelOcc](https://github.com/junyang0412/LightwheelOcc) ⑂ | LightwheelOcc: A 3D Occupancy Synthetic Dataset in Autonomous Driving |
 | [LimSim](https://github.com/junyang0412/LimSim) ⑂ | LimSim: A Long-term Interactive Multi-scenario Simulator (ITSC 2023) |
 | [LLM4ADSTest](https://github.com/junyang0412/LLM4ADSTest) ⑂ | LLM application on scenario-based testing of automated driving systems |
 | [LLMTSCS](https://github.com/junyang0412/LLMTSCS) ⑂ | Official code for article "LLMLight: Large Language Models as Traffic Signal Control Agents". |
@@ -514,12 +592,10 @@
 | [metadrive](https://github.com/junyang0412/metadrive) ⑂ | MetaDrive: Composing Diverse Scenarios for Generalizable Reinforcement Learning |
 | [metadrive-scenario](https://github.com/junyang0412/metadrive-scenario) ⑂ | This repo contains scenarios from different source for training and testing autonomous vehicles. |
 | [MetaScenario](https://github.com/junyang0412/MetaScenario) ⑂ | MetaScenario: A Framework for Driving Scenario Data Description, Storage and Indexing |
-| [metropolis-sdg-smart-cities](https://github.com/junyang0412/metropolis-sdg-smart-cities) ⑂ | Metropolis Smart-City Synthetic Data Generation Recipe allows you to generate synthetic data and then augment them. The… |
 | [MOBATSim](https://github.com/junyang0412/MOBATSim) ⑂ | MOBATSim (Model-based Autonomous Traffic Simulation Framework) |
 | [mosaic](https://github.com/junyang0412/mosaic) ⑂ | Eclipse MOSAIC is a Multi-Domain and Multi-Scale Simulation Framework for Automated and Connected Mobility Scenarios. |
 | [motrix-forge](https://github.com/junyang0412/motrix-forge) ⑂ | An efficient articulated physics world editing tool to create, edit, and configure — precisely describing the kinematic… |
 | [movsim](https://github.com/junyang0412/movsim) ⑂ | MovSim: multi-model open-source vehicular-traffic simulator |
-| [MuJoCo-LiDAR](https://github.com/junyang0412/MuJoCo-LiDAR) ⑂ | High-performance LiDAR simulation for MuJoCo with CPU/Warp/Taichi/Jax backends, supporting multiple sensor types and RO… |
 | [multi_sensor_calibration](https://github.com/junyang0412/multi_sensor_calibration) ⑂ | — |
 | [MultiCorrupt](https://github.com/junyang0412/MultiCorrupt) ⑂ | MultiCorrupt: A benchmark for robust multi-modal 3D object detection, evaluating LiDAR-Camera fusion models in autonomo… |
 | [NaveGo](https://github.com/junyang0412/NaveGo) ⑂ | NaveGo: an open-source MATLAB/GNU Octave toolbox for processing integrated navigation systems and performing inertial s… |
@@ -533,7 +609,6 @@
 | [open-simulation-interface](https://github.com/junyang0412/open-simulation-interface) ⑂ | A generic interface for the environmental perception of automated driving functions in virtual scenarios. |
 | [Open-SymuVia](https://github.com/junyang0412/Open-SymuVia) ⑂ | A microscopic traffic simulator |
 | [OpenDRIVE](https://github.com/junyang0412/OpenDRIVE) ⑂ | A parser and interface to query OpenDRIVE (1.4 / 1.6). |
-| [OpenDRIVE-1](https://github.com/junyang0412/OpenDRIVE-1) ⑂ | Unreal Engine OpenDRIVE plugin |
 | [opendrive-dataset-validation](https://github.com/junyang0412/opendrive-dataset-validation) ⑂ | — |
 | [opendrive-digital-twin-generator](https://github.com/junyang0412/opendrive-digital-twin-generator) ⑂ | Official implementation of "Digital Twin Automatic Reconstruction Based on LiDAR Measurements and OpenStreetMap in High… |
 | [opendrive-testfeld-a9](https://github.com/junyang0412/opendrive-testfeld-a9) ⑂ | — |
@@ -546,7 +621,6 @@
 | [openlabel-scenario-extraction](https://github.com/junyang0412/openlabel-scenario-extraction) ⑂ | Pipeline to extract driving scenarios from OpenLABEL files converted from OmegaPRIME using graph databases. |
 | [openscenario.api.test](https://github.com/junyang0412/openscenario.api.test) ⑂ | — |
 | [OpenScenarioEditor](https://github.com/junyang0412/OpenScenarioEditor) ⑂ | ASAM Open Scenario Editor |
-| [OpenSensor](https://github.com/junyang0412/OpenSensor) ⑂ | High performant sensor interface for simulation on camera, lidar and radar |
 | [opentrafficsim](https://github.com/junyang0412/opentrafficsim) ⑂ | Open Source Multi-Level Traffic Simulator |
 | [OpenValidator](https://github.com/junyang0412/OpenValidator) ⑂ | This repository contains, in addition to the ASAM QualityChecker CheckerBundles, simulation specific checks for the ASA… |
 | [OSC-ALKS-scenarios](https://github.com/junyang0412/OSC-ALKS-scenarios) ⑂ | ALKS scenario interpretation in OpenSCENARIO |
@@ -555,7 +629,6 @@
 | [osi-model-reference-fmu](https://github.com/junyang0412/osi-model-reference-fmu) ⑂ | Replace model_reference fields in OSI SensorView messages |
 | [OSMTrafficSim](https://github.com/junyang0412/OSMTrafficSim) ⑂ | TrafficSim using Unity ECS 2023.1 |
 | [planner-rules-mcts](https://github.com/junyang0412/planner-rules-mcts) ⑂ | Behavior planner fusing runtime verification on traffic rules with single- and multi-agent Monte Carlo Tree Search |
-| [PlannerForge](https://github.com/junyang0412/PlannerForge) ⑂ | [EMNLP 2026]PlannerForge: LLM Agents for Scenario-Based Testing of Motion Planners in Autonomous Driving |
 | [ProSim](https://github.com/junyang0412/ProSim) ⑂ | [CoRL 2024] The official code for paper "Promptable Closed-loop Traffic Simulation" |
 | [py-osc2](https://github.com/junyang0412/py-osc2) ⑂ | PMSF py-osc2 package for working with ASAM OpenSCENARIO 2.x files |
 | [pyauto](https://github.com/junyang0412/pyauto) ⑂ | Python module for accessing the Automotive Urban Traffic Ontology based on owlready2 |
@@ -595,7 +668,6 @@
 | [scenarionet](https://github.com/junyang0412/scenarionet) ⑂ | ScenarioNet: Scalable Traffic Scenario Management System for Autonomous Driving |
 | [ScenarioRiskQuantification](https://github.com/junyang0412/ScenarioRiskQuantification) ⑂ | — |
 | [Scenic](https://github.com/junyang0412/Scenic) ⑂ | A compiler and scene generator for the Scenic scenario description language. |
-| [SDV-1](https://github.com/junyang0412/SDV-1) ⑂ | Synthetic data generation for tabular data |
 | [SeeUnsafe](https://github.com/junyang0412/SeeUnsafe) ⑂ | Integrate language and vision for traffic accident identification, reasoning, and visual grounding |
 | [semantic-automotive-scenario-mining](https://github.com/junyang0412/semantic-automotive-scenario-mining) ⑂ | [IEEE IV 2026] Dataset and tools of the paper "Automotive Scenario Mining Using Semantic Graph Databases" |
 | [sensor-data-analyzer](https://github.com/junyang0412/sensor-data-analyzer) ⑂ | — |
@@ -608,16 +680,13 @@
 | [simulation-bridge](https://github.com/junyang0412/simulation-bridge) ⑂ | Communication bridge for simulators, digital twins and physical twins |
 | [Simultra](https://github.com/junyang0412/Simultra) ⑂ | Multiagent hybrid simulator of road traffic in Qt/C++ and OpenStreetMap. |
 | [SinD](https://github.com/junyang0412/SinD) ⑂ | SinD: a drone-based trajectory dataset for heterogeneous traffic at signalized intersections in China |
-| [sl-1-0-sensor-model-repository-template](https://github.com/junyang0412/sl-1-0-sensor-model-repository-template) ⑂ | Template repository: Clone and build your ASAM OSI sensor model. |
 | [sl-2-0-traffic-participant-model-repository-template](https://github.com/junyang0412/sl-2-0-traffic-participant-model-repository-template) ⑂ | Template repository: Clone and build your ASAM OSI traffic participant model. |
 | [sl-5-6-osi-trace-file-writer](https://github.com/junyang0412/sl-5-6-osi-trace-file-writer) ⑂ | OSMP FMU to write received SensorData into a binary OSI trace file |
 | [sledge-scenario-dreamer-3dtemporal](https://github.com/junyang0412/sledge-scenario-dreamer-3dtemporal) ⑂ | — |
-| [SMSIWTDemo](https://github.com/junyang0412/SMSIWTDemo) ⑂ | Sensor Model SIWT Demo: Access Control Management using Tezos NFTs |
 | [Spiking-Traffic-Sign-Recognition](https://github.com/junyang0412/Spiking-Traffic-Sign-Recognition) ⑂ | — |
 | [STRIVE](https://github.com/junyang0412/STRIVE) ⑂ | Code for CVPR 2022 paper "Generating Useful Accident-Prone Driving Scenarios via a Learned Traffic Prior" |
 | [SXIVE-SCT](https://github.com/junyang0412/SXIVE-SCT) ⑂ | SXIVE Sensor Configuration Tool |
 | [SymuRes](https://github.com/junyang0412/SymuRes) ⑂ | A Multi-Reservoir MFD-Based Traffic Simulation Platform |
-| [tactics2d](https://github.com/junyang0412/tactics2d) ⑂ | Tactics2D: A Reinforcement Learning Environment Library with Generative Scenarios for Driving Decision-making |
 | [TASI](https://github.com/junyang0412/TASI) ⑂ | Python Library for Traffic Analysis and Situation Interpretation |
 | [ti_mmwave_rospkg](https://github.com/junyang0412/ti_mmwave_rospkg) ⑂ | TI mmWave radar ROS driver (with sensor fusion and hybrid) |
 | [torchdrivesim](https://github.com/junyang0412/torchdrivesim) ⑂ | TorchDriveSim - a differentiable traffic simulator in PyTorch |
@@ -629,7 +698,6 @@
 | [traffic-state-estimation](https://github.com/junyang0412/traffic-state-estimation) ⑂ | — |
 | [Traffic_Camera_Tracking](https://github.com/junyang0412/Traffic_Camera_Tracking) ⑂ | This project aims to recognize and track escooters through the traffic intersection and find their trajectories, time o… |
 | [traffic_monitoring](https://github.com/junyang0412/traffic_monitoring) ⑂ | Development of Intelligent Multimodal Traffic Monitoring using Radar Sensor at Intersections |
-| [TrafficBots](https://github.com/junyang0412/TrafficBots) ⑂ | TrafficBots: Towards World Models for Autonomous Driving Simulation and Motion Prediction. ICRA 2023. |
 | [trafficgen](https://github.com/junyang0412/trafficgen) ⑂ | [ICRA 2023] The official code for paper "TrafficGen: Learning to Generate Diverse and Realistic Traffic Scenarios" |
 | [TrafficMonitoring](https://github.com/junyang0412/TrafficMonitoring) ⑂ | Trajectory Extraction of road users via Traffic Camera |
 | [trafficSimulator](https://github.com/junyang0412/trafficSimulator) ⑂ | A microscopic traffic simulation in Python |
@@ -638,7 +706,6 @@
 | [Unity_OpenDrive_SimEnv](https://github.com/junyang0412/Unity_OpenDrive_SimEnv) ⑂ | — |
 | [UNR157_Guided_WGAN_Scenario_Generation](https://github.com/junyang0412/UNR157_Guided_WGAN_Scenario_Generation) ⑂ | — |
 | [V2I-Traffic-Light-Demonstrator](https://github.com/junyang0412/V2I-Traffic-Light-Demonstrator) ⑂ | V2I Traffic Light Demonstrator (vehicle-to-infrastructure) |
-| [Vecosim](https://github.com/junyang0412/Vecosim) ⑂ | Vehicle Co-Simulation Tool with Orchestration, Sensor Models and Visualization |
 | [Vehicle-CV-ADAS](https://github.com/junyang0412/Vehicle-CV-ADAS) ⑂ | The project can achieve FCWS, LDWS, and LKAS functions solely using only visual sensors. using YOLOv5 / YOLOv5-lite / Y… |
 | [video-content-description-VCD](https://github.com/junyang0412/video-content-description-VCD) ⑂ | Video Content Description (VCD) is a schema, API and set of tools to produce semantically rich labels from multi-sensor… |
 | [Vision-Fusion-Early-Fusion](https://github.com/junyang0412/Vision-Fusion-Early-Fusion) ⑂ | In this project, the camera and LiDAR data are fused by early sensor fusion technique |
@@ -1188,7 +1255,7 @@ _暂无_
 | [Wireshark-iLinkRT](https://github.com/junyang0412/Wireshark-iLinkRT) ⑂ | The iLinkRT_Proto.lua dissector enables Wireshark to dissect ASAM iLinkRT frames.  By this it is easy possible to inter… |
 | [YALMIP](https://github.com/junyang0412/YALMIP) ⑂ | MATLAB toolbox for optimization modeling |
 
-## 感知与融合（144）
+## 感知与融合（141）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1261,7 +1328,6 @@ _暂无_
 | [LAV](https://github.com/junyang0412/LAV) ⑂ | (CVPR 2022) A minimalist, mapless, end-to-end self-driving stack for joint perception, prediction, planning and control. |
 | [libcamera](https://github.com/junyang0412/libcamera) ⑂ | This is an unofficial mirror of https://gitlab.freedesktop.org/camera/libcamera.git/.  Issue tracking at https://gitlab… |
 | [LiDAR-GTA-V](https://github.com/junyang0412/LiDAR-GTA-V) ⑂ | A plugin for Grand Theft Auto V that generates a labeled LiDAR point cloud from the game environment. |
-| [lidar-nerf](https://github.com/junyang0412/lidar-nerf) ⑂ | LiDAR-NeRF: Novel LiDAR View Synthesis via Neural Radiance Fields |
 | [Lidar_AI_Solution](https://github.com/junyang0412/Lidar_AI_Solution) ⑂ | A project demonstrating Lidar related AI solutions, including three GPU accelerated Lidar/camera DL networks (PointPill… |
 | [lidarclip](https://github.com/junyang0412/lidarclip) ⑂ | Bridging lidar and text through image intermediaries |
 | [LiDARSimLib-and-Placement-Evaluation](https://github.com/junyang0412/LiDARSimLib-and-Placement-Evaluation) ⑂ | A new LiDAR Simulation Library! Code of "Analyzing Infrastructure LiDAR Placement with Realistic LiDAR Simulation Libra… |
@@ -1275,7 +1341,6 @@ _暂无_
 | [mod_vehicle_dynamics_control](https://github.com/junyang0412/mod_vehicle_dynamics_control) ⑂ | TUM Roborace Team Software Stack - Path tracking control, velocity control, curvature control and state estimation. |
 | [MOTSFusion](https://github.com/junyang0412/MOTSFusion) ⑂ | MOTSFusion: Track to Reconstruct and Reconstruct to Track |
 | [NER-Net](https://github.com/junyang0412/NER-Net) ⑂ | Official repository for the CVPR 2024 paper, "Seeing Motion During Nighttime with Event Camera” |
-| [NeRF-LiDAR](https://github.com/junyang0412/NeRF-LiDAR) ⑂ | [AAAI 2024] NeRF-LiDAR: Generating Realistic LiDAR Point Clouds with Neural Radiance Fields |
 | [neucam](https://github.com/junyang0412/neucam) ⑂ | The official implementation of CVPR 2023 paper: Inverting the Imaging Process by Learning an Implicit Camera Model |
 | [neuradar](https://github.com/junyang0412/neuradar) ⑂ | NeuRadar: Neural Radiance Fields for Automotive Radar Point Clouds |
 | [Nexus](https://github.com/junyang0412/Nexus) ⑂ | Nexus: Decoupled Diffusion Sparks Adaptive Scene Generation |
@@ -1317,7 +1382,6 @@ _暂无_
 | [simfusion](https://github.com/junyang0412/simfusion) ⑂ | Replication package of the paper "SimFusion: Multi-Fidelity Simulation-based Testing of Automated Driving Systems" (ICS… |
 | [simulated_lidar_scanner](https://github.com/junyang0412/simulated_lidar_scanner) ⑂ | ROS/PCL/VTK tool |
 | [smartmicro_ros2_radars](https://github.com/junyang0412/smartmicro_ros2_radars) ⑂ | ROS2 support for smartmicro radars. |
-| [splatad](https://github.com/junyang0412/splatad) ⑂ | SplatAD: Real-Time Lidar and Camera Rendering with 3D Gaussian Splatting for Autonomous Driving |
 | [stable-diffusion-webui](https://github.com/junyang0412/stable-diffusion-webui) ⑂ | Stable Diffusion web UI |
 | [street_crafter](https://github.com/junyang0412/street_crafter) ⑂ | [CVPR 2025] StreetCrafter: Street View Synthesis with Controllable Video Diffusion Models |
 | [talkycars-thesis](https://github.com/junyang0412/talkycars-thesis) ⑂ | A Distributed Platform Approach to Cooperative Perception based on Celluar-V2X Communication |
