@@ -41,12 +41,6 @@ def count(path: str) -> int:
 
 
 def main() -> None:
-    try:
-        import fix_fetch_dedupe as _fd  # 一次性钩子（应用后删除）
-        _fd.apply()
-    except ImportError:
-        pass
-
     lines = ["| 索引 | 收录 | 覆盖主题 |", "| --- | --- | --- |"]
     total = 0
     for filename, name, note in FILES:
