@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1277 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1280 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -716,12 +716,12 @@
 | [xodr2nxgpd](https://github.com/junyang0412/xodr2nxgpd) ⑂ | A converter from OpenDRIVE to NetworkX and GeoPandas |
 | [xweather-agent-skills](https://github.com/junyang0412/xweather-agent-skills) ⑂ | Agent skills for the Xweather developer platform when working with Xweather services. |
 
-## 测试验证与数据记录（22）
+## 测试验证与数据记录（25）
 
 | 子类（按验证环节（测试框架 / 功能安全 / 数据采集）） | 数量 |
 | --- | --- |
 | 3.1 测试验证框架 | 9 |
-| 3.2 功能安全与预期功能安全 | 3 |
+| 3.2 功能安全与预期功能安全 | 6 |
 | 3.3 数据采集 | 10 |
 
 ### 3.1 测试验证框架（9）
@@ -738,12 +738,15 @@
 | [simfusion](https://github.com/junyang0412/simfusion) ⑂ | Replication package of the paper "SimFusion: Multi-Fidelity Simulation-based Testing of Automated Driving Systems" (ICS… |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-### 3.2 功能安全与预期功能安全（3）
+### 3.2 功能安全与预期功能安全（6）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
+| [adas-validation-agent](https://github.com/junyang0412/adas-validation-agent) ⑂ | SOTIF-style validation of a learned SAE Level 2 ACC in simulation: acceptance criteria fixed before testing, exposure-w… |
+| [evidently](https://github.com/junyang0412/evidently) ⑂ | Evidently is ​​an open-source ML and LLM observability framework. Evaluate, test, and monitor any AI-powered system or… |
 | [halos-outside-in-safety](https://github.com/junyang0412/halos-outside-in-safety) ⑂ | NVIDIA Halos Outside-In Safety Blueprint extends robot perception beyond on-board sensors by using external infrastruct… |
 | [halos-safe](https://github.com/junyang0412/halos-safe) ⑂ | NVIDIA Halos SAFE is a safety evaluation framework that accelerates autonomous vehicle validation with simulation-based… |
+| [LLM-SOTIF](https://github.com/junyang0412/LLM-SOTIF) ⑂ | Official implementation of "A Comparative Evaluation of Large Vision-Language Models for 2D Object Detection under SOTI… |
 | [PyTorchALFI](https://github.com/junyang0412/PyTorchALFI) ⑂ | Application Level Fault Injection for Pytorch |
 
 ### 3.3 数据采集（10）

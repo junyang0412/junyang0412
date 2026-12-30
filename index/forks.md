@@ -1,15 +1,15 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2429 个未进入汽车 / 机器人索引的公开仓库（其中 2417 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2426 个未进入汽车 / 机器人索引的公开仓库（其中 2414 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 298 |
+| 车载生态、SDV 与 V2X | 297 |
 | 仿真、渲染与 3D | 277 |
-| AI、LLM 与智能体 | 250 |
+| AI、LLM 与智能体 | 248 |
 | 嵌入式、内核与虚拟化 | 101 |
 | 通信与网络 | 61 |
 | 云原生、数据与基础设施 | 83 |
@@ -19,7 +19,7 @@
 | 教程、数据集与学习资料 | 90 |
 | 其他 / 未分类 | 781 |
 
-## 车载生态、SDV 与 V2X（298）
+## 车载生态、SDV 与 V2X（297）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -28,7 +28,6 @@
 - [ad-rss-lib](https://github.com/junyang0412/ad-rss-lib) ⑂ — Library implementing the Responsibility Sensitive Safety model (RSS) for Autonomous Vehicles
 - [adas-arxiv-daily](https://github.com/junyang0412/adas-arxiv-daily) ⑂ — —
 - [adas-pro-sivic](https://github.com/junyang0412/adas-pro-sivic) ⑂ — Search-based software testing of a pedestrian detection system using ESI Pro-SiVIC
-- [adas-validation-agent](https://github.com/junyang0412/adas-validation-agent) ⑂ — SOTIF-style validation of a learned SAE Level 2 ACC in simulation: acceptance criteria fixed before…
 - [adore](https://github.com/junyang0412/adore) ⑂ — Adore project
 - [adore_cli](https://github.com/junyang0412/adore_cli) ⑂ — —
 - [adore_dynamics](https://github.com/junyang0412/adore_dynamics) ⑂ — —
@@ -600,7 +599,7 @@
 - [ZeroEngine](https://github.com/junyang0412/ZeroEngine) ⑂ — Renderer based on DX12 from zero.
 - [zpc](https://github.com/junyang0412/zpc) ⑂ — zenus parallel computing library for zenus physics-based simulations
 
-## AI、LLM 与智能体（250）
+## AI、LLM 与智能体（248）
 
 - [ADSafetyPilot](https://github.com/junyang0412/ADSafetyPilot) ⑂ — AI-Powered AD Safety Engineering Copilot — FuSa + SOTIF + CyberSec + China Standards + DFM Data
 - [ag-ui](https://github.com/junyang0412/ag-ui) ⑂ — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
@@ -695,7 +694,6 @@
 - [esp32-to-iphone](https://github.com/junyang0412/esp32-to-iphone) ⑂ — 低成本 iPhone 自动化：AI Agent 通过 MCP、ESP32-S3 USB HID 与 AirPlay 控制真实手机。支持 Codex 等视觉 Agent 看图、点击、滑动、中文输入；无…
 - [eve](https://github.com/junyang0412/eve) ⑂ — The Framework for Building Agents
 - [everything-claude-code](https://github.com/junyang0412/everything-claude-code) ⑂ — The agent harness performance optimization system. Skills, instincts, memory, security, and researc…
-- [evidently](https://github.com/junyang0412/evidently) ⑂ — Evidently is ​​an open-source ML and LLM observability framework. Evaluate, test, and monitor any A…
 - [FastFlowLM](https://github.com/junyang0412/FastFlowLM) ⑂ — Run LLMs on AMD Ryzen™ AI NPUs in minutes. Just like Ollama - but purpose-built and deeply optimize…
 - [flashdreams](https://github.com/junyang0412/flashdreams) ⑂ — high-performance inference and serving library for interactive autoregressive video and world models
 - [Flowise](https://github.com/junyang0412/Flowise) ⑂ — Build AI Agents, Visually
@@ -734,7 +732,6 @@
 - [llama.cpp](https://github.com/junyang0412/llama.cpp) ⑂ — LLM inference in C/C++
 - [llama_index](https://github.com/junyang0412/llama_index) ⑂ — LlamaIndex is the leading document agent and OCR platform
 - [LLM-Agent-Based-Modeling-and-Simulation](https://github.com/junyang0412/LLM-Agent-Based-Modeling-and-Simulation) ⑂ — —
-- [LLM-SOTIF](https://github.com/junyang0412/LLM-SOTIF) ⑂ — Official implementation of "A Comparative Evaluation of Large Vision-Language Models for 2D Object…
 - [llm-wiki-skill](https://github.com/junyang0412/llm-wiki-skill) ⑂ — 基于 Karpathy llm-wiki 方法论的个人知识库构建 Skill，支持多平台！
 - [llm_wiki](https://github.com/junyang0412/llm_wiki) ⑂ — LLM Wiki is a cross-platform desktop application that turns your documents into an organized, inter…
 - [LLMs-from-scratch](https://github.com/junyang0412/LLMs-from-scratch) ⑂ — Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
