@@ -189,6 +189,23 @@
       "up-rust",
       "up-tck",
       "up-cpp"
+    ],
+    "4.15 自动测试软件": [
+      "testrigor",
+      "testrail",
+      "testmo",
+      "testmu",
+      "testmu ai",
+      "zephyr squad",
+      "zephyr scale",
+      "test management",
+      "testmanagement",
+      "aitestmanagement",
+      "fortiss",
+      "automated software testing",
+      "test automation",
+      "测试管理",
+      "自动测试"
     ]
   },
   "sdv_force": {
@@ -287,7 +304,8 @@
     "genode": "4.2 操作系统 OS / Operating systems & RTOS",
     "ariel-os": "4.2 操作系统 OS / Operating systems & RTOS",
     "Super-Simple-Tasker": "4.2 操作系统 OS / Operating systems & RTOS",
-    "aos-miosix": "4.2 操作系统 OS / Operating systems & RTOS"
+    "aos-miosix": "4.2 操作系统 OS / Operating systems & RTOS",
+    "openDuT-playground": "4.15 自动测试软件"
   },
   "exclude_auto": [
     "FluidSystemComponents",
