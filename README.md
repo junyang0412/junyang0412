@@ -201,7 +201,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 #### 4.8 车规 Hypervisor 与虚拟化 / Automotive hypervisors & virtualization
 
-> 能独立作为量产平台的 hypervisor / 分离内核 / 微内核归这里，纯仿真组件（QEMU、SystemC、ISS、模拟器）留在第 1 组。seL4 微内核及其用户态生态（microkit / lionsos / sddf）已移到 4.2 操作系统 OS。
+> 能独立作为量产平台的 hypervisor / 分离内核 / 微内核归这里，纯仿真组件（QEMU、SystemC、ISS、模拟器）留在第 1 组。seL4 微内核及其用户态生态（microkit / lionsos / sddf）已移到 4.2 操作系统 OS。L4Re 一族整套放在本节：Fiasco.OC 微内核 + l4re-core 用户态运行时 + uvmm / tvmm 两个 VMM + libvcpu、tinit，索引里共 25 个。
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
@@ -225,6 +225,11 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [vdds](https://github.com/junyang0412/vdds) ⑂ | 基于 virtio 环形缓冲区与共享内存的 DDS | VDDS — Virtio ring buffer & shared-memory based DDS |
 | [M3](https://github.com/junyang0412/M3) ⑂ | TU Dresden 的 M3 微内核（异构众核上的微内核系统） | Microkernel-based system for heterogeneous manycores |
 | [fiasco](https://github.com/junyang0412/fiasco) ⑂ | Fiasco.OC 微内核（L4Re 运行时系统的基础） | The development version of the Fiasco.OC microkernel |
+| [l4re-core](https://github.com/junyang0412/l4re-core) ⑂ | L4Re 操作系统核心组件：L4 Runtime Environment 的 C++ 用户态运行时（sigma0 / moe / ned 等） | The core components of the L4Re operating system |
+| [libvcpu](https://github.com/junyang0412/libvcpu) ⑂ | 在 L4Re 上操作 vCPU 的便捷库，写 VMM 的公共底座 | Convenience library for working with vCPUs on L4Re |
+| [uvmm](https://github.com/junyang0412/uvmm) ⑂ | L4Re 的通用虚拟机监控器（基于 ARM 虚拟化扩展跑 Linux 等 guest） | Virtual machine monitor for L4Re |
+| [tvmm](https://github.com/junyang0412/tvmm) ⑂ | 面向 MPU（无 MMU）平台的 L4Re 虚拟机监控器 | Virtual machine monitor for L4Re when running on MPU-based systems |
+| [tinit](https://github.com/junyang0412/tinit) ⑂ | L4Re 的资源受限平台启动组件（按配置拉起 task / vCPU） | L4Re component that brings up the system on resource-constrained platforms |
 
 #### 4.9 标定与诊断 / Calibration & diagnostics
 
@@ -354,6 +359,6 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 - This page is a hand-curated list of 50 original projects plus 51 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
 - 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
 - 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
-- To reclassify, edit the keyword tables in the script; the next workflow run rebuilds the index and the stats above.
+- To reclassify, edit the keyword tables in the script; the next workflow run rebuates the index and the stats above.
 
 _Last updated: 2026-12-30_
