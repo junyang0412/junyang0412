@@ -1,19 +1,19 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1225 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1233 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（374）
+## 仿真与 SIL/HIL 平台（383）
 
 | 子类（按《基于VECU的SIL开发综述》《HIL Farm》章节） | 数量 |
 | --- | --- |
-| 1.1 SIL 平台 | 91 |
+| 1.1 SIL 平台 | 101 |
 | 1.2 HIL 平台 | 27 |
-| 1.3 其他仿真与场景工具 | 256 |
+| 1.3 其他仿真与场景工具 | 255 |
 
-### 1.1 SIL 平台（91）
+### 1.1 SIL 平台（101）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -40,6 +40,16 @@
 | [cuttlefish-wearables](https://github.com/junyang0412/cuttlefish-wearables) ⑂ | Patches and tools for running Android's Cuttlefish natively on macOS and Apple silicon. |
 | [DBT-RISE-RISCV](https://github.com/junyang0412/DBT-RISE-RISCV) ⑂ | An instruction set simulator based on DBT-RISE implementing the RISC-V ISA |
 | [docker-android](https://github.com/junyang0412/docker-android) ⑂ | Android in docker solution with noVNC supported and video recording |
+| [dse.agents](https://github.com/junyang0412/dse.agents) ⑂ | Agentic tools and MCP servers of the Dynamic Simulation Environment (DSE) Core Platform. |
+| [dse.clib](https://github.com/junyang0412/dse.clib) ⑂ | C Library of the Dynamic Simulation Environment Core Platform. |
+| [dse.doc](https://github.com/junyang0412/dse.doc) ⑂ | Documentation of the Dynamic Simulation Environment Core Platform. |
+| [dse.fmi](https://github.com/junyang0412/dse.fmi) ⑂ | FMI Libraries of the Dynamic Simulation Environment Core Platform. |
+| [dse.modelc](https://github.com/junyang0412/dse.modelc) ⑂ | Model C Library of the Dynamic Simulation Environment Core Platform. |
+| [dse.ncodec](https://github.com/junyang0412/dse.ncodec) ⑂ | Network Codec Library of the Dynamic Simulation Environment (DSE) Core Platform. |
+| [dse.network](https://github.com/junyang0412/dse.network) ⑂ | Network Model of the Dynamic Simulation Environment Core Platform. |
+| [dse.schemas](https://github.com/junyang0412/dse.schemas) ⑂ | Schemas of the Dynamic Simulation Environment Core Platform. |
+| [dse.sdp](https://github.com/junyang0412/dse.sdp) ⑂ | Simulation Development Platform of the Dynamic Simulation Environment Core Platform. |
+| [dse.standards](https://github.com/junyang0412/dse.standards) ⑂ | Standards Extensions supporting the Dynamic Simulation Environment Core Platform. |
 | [external_vector-sil_sil-kit-adapters-vcan](https://github.com/junyang0412/external_vector-sil_sil-kit-adapters-vcan) ⑂ | — |
 | [GUI-VP_Kit](https://github.com/junyang0412/GUI-VP_Kit) ⑂ | Quick-to-create and easy-to-use platform for experimentation with Linux on the open-source SystemC RISC-V based virtual… |
 | [GVM-qemu](https://github.com/junyang0412/GVM-qemu) ⑂ | — |
@@ -141,7 +151,7 @@
 | [Virtual-HIL-Framework](https://github.com/junyang0412/Virtual-HIL-Framework) ⑂ | A Virtual Hardware-in-the-Loop (HIL) testing framework demonstrating automotive ECU testing with Robot Framework, UV, a… |
 | [xyce-typhoon-hil-interface](https://github.com/junyang0412/xyce-typhoon-hil-interface) ⑂ | — |
 
-### 1.3 其他仿真与场景工具（256）
+### 1.3 其他仿真与场景工具（255）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -237,7 +247,6 @@
 | [DReyeVR](https://github.com/junyang0412/DReyeVR) ⑂ | VR driving 🚙 + eye tracking 👀 simulator based on CARLA for driving interaction research |
 | [driving_log_replayer](https://github.com/junyang0412/driving_log_replayer) ⑂ | an  evaluation package for autoware |
 | [DrivingEnvelopeProtection](https://github.com/junyang0412/DrivingEnvelopeProtection) ⑂ | Implementation of the driving envelope protection algorithm in Simulink with testing environment in IPG Carmaker. |
-| [dse.fmi](https://github.com/junyang0412/dse.fmi) ⑂ | FMI Libraries of the Dynamic Simulation Environment Core Platform. |
 | [dymola-fmi-compatibility](https://github.com/junyang0412/dymola-fmi-compatibility) ⑂ | FMI compatibility information for Dymola |
 | [e2e-parking-carla](https://github.com/junyang0412/e2e-parking-carla) ⑂ | — |
 | [ecal-carla-bridge](https://github.com/junyang0412/ecal-carla-bridge) ⑂ | ecal-carla-bridge |
@@ -1347,13 +1356,13 @@ _暂无_
 | [REVOL-E-TION](https://github.com/junyang0412/REVOL-E-TION) ⑂ | Site level energy system optimization model toolbox for investigations of EV fleet integration and management strategies |
 | [RIDE](https://github.com/junyang0412/RIDE) ⑂ | Test data editor for Robot Framework |
 
-## 软件生命周期管理（SDLC）（20）
+## 软件生命周期管理（SDLC）（19）
 
 | 子类（按汽车软件生命周期管理分工） | 数量 |
 | --- | --- |
 | 8.1 XaC · 一切都是代码 | 3 |
 | 8.2 需求跟踪管理 | 6 |
-| 8.3 AI Native SDLC | 11 |
+| 8.3 AI Native SDLC | 10 |
 | 8.4 其他生命周期工具 | 0 |
 
 ### 8.1 XaC · 一切都是代码（3）
@@ -1375,7 +1384,7 @@ _暂无_
 | [SSPTraceabilityExamples](https://github.com/junyang0412/SSPTraceabilityExamples) ⑂ | Examples for the SSP Traceability Specification |
 | [trlc](https://github.com/junyang0412/trlc) ⑂ | Treat Requirements Like Code |
 
-### 8.3 AI Native SDLC（11）
+### 8.3 AI Native SDLC（10）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1384,7 +1393,6 @@ _暂无_
 | [agents.md](https://github.com/junyang0412/agents.md) ⑂ | AGENTS.md — a simple, open format for guiding coding agents |
 | [attractor](https://github.com/junyang0412/attractor) ⑂ | A Software Factory for AI-driven development, based on StrongDM's approach |
 | [attractor-software-factory](https://github.com/junyang0412/attractor-software-factory) ⑂ | Attractor software factory - clone of strongdm/attractor with implementation, 5 new DOT pipelines, and extensive docume… |
-| [dse.agents](https://github.com/junyang0412/dse.agents) ⑂ | Agentic tools and MCP servers of the Dynamic Simulation Environment (DSE) Core Platform. |
 | [forge-c](https://github.com/junyang0412/forge-c) ⑂ | — |
 | [nexum-e2e-sandbox](https://github.com/junyang0412/nexum-e2e-sandbox) ⑂ | Nexum Hub + Client end-to-end acceptance sandbox |
 | [OpenSpec](https://github.com/junyang0412/OpenSpec) ⑂ | Spec-driven development (SDD) for AI coding assistants. |

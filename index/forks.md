@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2474 个未进入汽车 / 机器人索引的公开仓库（其中 2461 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2466 个未进入汽车 / 机器人索引的公开仓库（其中 2453 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -11,13 +11,13 @@
 | 仿真、渲染与 3D | 294 |
 | AI、LLM 与智能体 | 251 |
 | 嵌入式、内核与虚拟化 | 101 |
-| 通信与网络 | 62 |
+| 通信与网络 | 60 |
 | 云原生、数据与基础设施 | 83 |
-| 编程语言与基础库 | 281 |
+| 编程语言与基础库 | 279 |
 | 数学、算法与建模 | 28 |
-| 前端、应用与工具链 | 184 |
+| 前端、应用与工具链 | 183 |
 | 教程、数据集与学习资料 | 92 |
-| 其他 / 未分类 | 788 |
+| 其他 / 未分类 | 785 |
 
 ## 车载生态、SDV 与 V2X（310）
 
@@ -987,7 +987,7 @@
 - [winboat](https://github.com/junyang0412/winboat) ⑂ — Run Windows apps on 🐧 Linux with ✨ seamless integration
 - [Xilinx-FPGA-PCIe-XDMA-Tutorial](https://github.com/junyang0412/Xilinx-FPGA-PCIe-XDMA-Tutorial) ⑂ — Xilinx FPGA PCIe 保姆级教程 ——基于 PCIe XDMA IP核
 
-## 通信与网络（62）
+## 通信与网络（60）
 
 - [ADS](https://github.com/junyang0412/ADS) ⑂ — Beckhoff protocol to communicate with TwinCAT devices.
 - [Async-BSD-Socket-Lib](https://github.com/junyang0412/Async-BSD-Socket-Lib) ⑂ — Non-blocking BSD (POSIX) network socket library over TCP/IP for Liunx
@@ -995,8 +995,6 @@
 - [avain](https://github.com/junyang0412/avain) ⑂ — A Modular Framework for the Automated Vulnerability Analysis in IP-based Networks
 - [bnet](https://github.com/junyang0412/bnet) ⑂ — Message oriented networking library using TCP transport.
 - [DCAF-Core](https://github.com/junyang0412/DCAF-Core) ⑂ — This repo contains the build file for DCAF Core, or the main installer for DCAF. This will be the p…
-- [dse.ncodec](https://github.com/junyang0412/dse.ncodec) ⑂ — Network Codec Library of the Dynamic Simulation Environment (DSE) Core Platform.
-- [dse.network](https://github.com/junyang0412/dse.network) ⑂ — Network Model of the Dynamic Simulation Environment Core Platform.
 - [GameNetworkingSockets](https://github.com/junyang0412/GameNetworkingSockets) ⑂ — Reliable & unreliable messages over UDP.  Robust message fragmentation & reassembly.  P2P networkin…
 - [gnuradio](https://github.com/junyang0412/gnuradio) ⑂ — GNU Radio – the Free and Open Software Radio Ecosystem
 - [GNURadio-mmWave](https://github.com/junyang0412/GNURadio-mmWave) ⑂ — The following GNURadio code is based on the proposed work in the paper: A. Schott, A. Ichkov, B. Ac…
@@ -1138,7 +1136,7 @@
 - [zsvirt](https://github.com/junyang0412/zsvirt) ⑂ — Core IaaS engine and cloud infrastructure foundation of ZSvirt
 - [zvec](https://github.com/junyang0412/zvec) ⑂ — A lightweight, lightning-fast, in-process vector database
 
-## 编程语言与基础库（281）
+## 编程语言与基础库（279）
 
 - [abp](https://github.com/junyang0412/abp) ⑂ — Open Source Web Application Framework for ASP.NET Core. Offers an opinionated architecture to build…
 - [ACMSimPy](https://github.com/junyang0412/ACMSimPy) ⑂ — AC Machine Simulation in Python
@@ -1221,8 +1219,6 @@
 - [drivestudio](https://github.com/junyang0412/drivestudio) ⑂ — A 3DGS framework for omni urban scene reconstruction and simulation.
 - [drone-dataset-tools](https://github.com/junyang0412/drone-dataset-tools) ⑂ — The goal of this repo is to make the drone datasets as easy to use as possible. For this purpose we…
 - [dscom](https://github.com/junyang0412/dscom) ⑂ — dscom, a toolkit for creating and registering type libraries (tlb) and additional interop helper me…
-- [dse.clib](https://github.com/junyang0412/dse.clib) ⑂ — C Library of the Dynamic Simulation Environment Core Platform.
-- [dse.modelc](https://github.com/junyang0412/dse.modelc) ⑂ — Model C Library of the Dynamic Simulation Environment Core Platform.
 - [EBind](https://github.com/junyang0412/EBind) ⑂ — 🔵 .NET Data Binding we deserve: concise, fast, feature-rich
 - [elmo_ethercat_sdk](https://github.com/junyang0412/elmo_ethercat_sdk) ⑂ — —
 - [energy-service-generics](https://github.com/junyang0412/energy-service-generics) ⑂ — A framework for the implementation of web-services that provide forecasting and optimization algori…
@@ -1453,7 +1449,7 @@
 - [Tire_Parameter_and_Uncertainty_Estimation](https://github.com/junyang0412/Tire_Parameter_and_Uncertainty_Estimation) ⑂ — Tire Parameter and Uncertainty Estimation for Real-World Data with Bayesian Optimization
 - [WelSimAutoTests](https://github.com/junyang0412/WelSimAutoTests) ⑂ — Regression test cases for WELSIM
 
-## 前端、应用与工具链（184）
+## 前端、应用与工具链（183）
 
 - [algorithm-visualizer](https://github.com/junyang0412/algorithm-visualizer) ⑂ — :fireworks:Interactive Online Platform that Visualizes Algorithms from Code
 - [allure3](https://github.com/junyang0412/allure3) ⑂ — Allure Report is a flexible multi-language test report tool to show you a detailed representation o…
@@ -1494,7 +1490,6 @@
 - [disclosure-cli](https://github.com/junyang0412/disclosure-cli) ⑂ — The Disclosure-CLI provides an easy way to access the public api of the FOSS Disclosure Portal. It…
 - [DLT-Message-Analyzer](https://github.com/junyang0412/DLT-Message-Analyzer) ⑂ — "Extended search" plugin for the DLT-viewer
 - [drawio-desktop](https://github.com/junyang0412/drawio-desktop) ⑂ — Official electron build of draw.io
-- [dse.standards](https://github.com/junyang0412/dse.standards) ⑂ — Standards Extensions supporting the Dynamic Simulation Environment Core Platform.
 - [ebcl_template](https://github.com/junyang0412/ebcl_template) ⑂ — VS Code workspace template for app and image developers
 - [ecal-mcap-tools](https://github.com/junyang0412/ecal-mcap-tools) ⑂ — —
 - [ecal-test-suite](https://github.com/junyang0412/ecal-test-suite) ⑂ — Test suite for Eclipse eCAL
@@ -1735,7 +1730,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（788）
+## 其他 / 未分类（785）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -1961,9 +1956,6 @@
 - [ds-splat](https://github.com/junyang0412/ds-splat) ⑂ — —
 - [dsaApplicationProcessSyncFunction](https://github.com/junyang0412/dsaApplicationProcessSyncFunction) ⑂ — —
 - [DSAC-v2](https://github.com/junyang0412/DSAC-v2) ⑂ — DSAC-v2;  DSAC-T; DASC; Distributional Soft Actor-Critic
-- [dse.doc](https://github.com/junyang0412/dse.doc) ⑂ — Documentation of the Dynamic Simulation Environment Core Platform.
-- [dse.schemas](https://github.com/junyang0412/dse.schemas) ⑂ — Schemas of the Dynamic Simulation Environment Core Platform.
-- [dse.sdp](https://github.com/junyang0412/dse.sdp) ⑂ — Simulation Development Platform of the Dynamic Simulation Environment Core Platform.
 - [Dymola-resources](https://github.com/junyang0412/Dymola-resources) ⑂ — Documents, information, and other resources for the Dymola product.
 - [dynamic-obstacle-parking-env](https://github.com/junyang0412/dynamic-obstacle-parking-env) ⑂ — —
 - [DynamicCity](https://github.com/junyang0412/DynamicCity) ⑂ — [ICLR 2025 Spotlight] Official implementation for "DynamicCity: Large-Scale 4D Occupancy Generation…
