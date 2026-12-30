@@ -97,7 +97,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 #### 4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）/ Communication middleware
 
-> 本子类里 Eclipse uProtocol 系列单独成串（索引中共 14 个）：规范 / 核心 API / SDK 在底层，语言库（Rust、C++）、TCK、Zenoh 与 SOME/IP 传输、Linux uPlatform、模拟器在上层，Blueprint 示例如尾声。TSN 与 SOME/IP / DDS 的互通实验也在这一节。
+> 本子类里 Eclipse uProtocol 系列单独成串（索引中共 14 个）：规范 / 核心 API / SDK 在底层，语言库（Rust、C++）、TCK、Zenoh 与 SOME/IP 传输、Linux uPlatform、模拟器在上层，Blueprint 示例收尾。TSN 与 SOME/IP / DDS 的互通实验也在这一节。
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
@@ -142,7 +142,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [kuksa-databroker](https://github.com/junyang0412/kuksa-databroker) ⑂ | KUKSA databroker 服务 | KUKSA databroker service |
 | [kuksa-can-provider](https://github.com/junyang0412/kuksa-can-provider) ⑂ | CAN 信号到 KUKSA/VSS 的映射 | Maps CAN signals into KUKSA/VSS |
 | [vehicle_signal_specification](https://github.com/junyang0412/vehicle_signal_specification) ⑂ | VSS 规范本体：COVESA 定义的车端数据模型（信号树、类型、单位） | VSS spec — COVESA's standardized vehicle data model (signal tree, types, units) |
-| [vss-tools](https://github.com/junyang0412/vss-tools) ⑂ | VSS 工具链：vspec 编译、overlay 处理与格式导出（YAML / binary / JSON / CSV） | VSS tooling — vspec compiler, overlay handling and export to YAML/binary/JSON/CSV |
+| [vss-tools](https://github.com/junyang0412/vss-tools) ⑂ | VSS 工具链：vspec 编译、overlay 处理与格式导出（YAML / binary / JSON / CSV） | VSS tooling — vspec compiler, overlay handling and export to YAML/Binary/JSON/CSV |
 | [ifex](https://github.com/junyang0412/ifex) ⑂ | COVESA IFEX：接口描述格式互转框架（IFEX core model） | COVESA IFEX — Interface Exchange Framework for converting interface/API descriptions |
 | [Unreal-car-simulation-demo](https://github.com/junyang0412/Unreal-car-simulation-demo) ⑂ | Unreal 引擎内用 VSS 数据驱动的整车仿真 Demo | Car simulation inside Unreal Engine driven by VSS data |
 
