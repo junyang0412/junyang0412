@@ -1,19 +1,19 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1145 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-29
+> 收录 1154 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（377）
+## 仿真与 SIL/HIL 平台（378）
 
 | 子类（按《基于VECU的SIL开发综述》《HIL Farm》章节） | 数量 |
 | --- | --- |
-| 1.1 SIL 平台 | 93 |
+| 1.1 SIL 平台 | 94 |
 | 1.2 HIL 平台 | 28 |
 | 1.3 其他仿真与场景工具 | 256 |
 
-### 1.1 SIL 平台（93）
+### 1.1 SIL 平台（94）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -26,6 +26,7 @@
 | [aosp_vhal_server_mock](https://github.com/junyang0412/aosp_vhal_server_mock) ⑂ | — |
 | [apksim](https://github.com/junyang0412/apksim) ⑂ | Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM. |
 | [artemis](https://github.com/junyang0412/artemis) ⑂ | ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captur… |
+| [autra](https://github.com/junyang0412/autra) ⑂ | Open-source Classic AUTOSAR R24-11 configuration tool & visual configurator, C99 BSW/MCAL stack (38 modules + RTE), ARX… |
 | [avp64](https://github.com/junyang0412/avp64) ⑂ | An ARMv8 virtual platform based on QEMU and VCML |
 | [barebox](https://github.com/junyang0412/barebox) ⑂ | The barebox bootloader - Official Github Mirror |
 | [Bochs](https://github.com/junyang0412/Bochs) ⑂ | Bochs - Cross Platform x86 Emulator Project |
@@ -666,17 +667,17 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（258）
+## SDV平台软件（266）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
 | 4.1 中间件 · 应用层接口 | 3 |
-| 4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 113 |
+| 4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 120 |
 | 4.3 中间件 · S-CORE 软件栈 | 8 |
 | 4.4 中间件 · 数据抽象层（KUKSA / VSS） | 18 |
 | 4.5 中间件 · 运行时与编排 | 16 |
 | 4.6 MBSE 与建模 | 5 |
-| 4.7 车规 Hypervisor 与虚拟化 | 27 |
+| 4.7 车规 Hypervisor 与虚拟化 | 28 |
 | 4.8 标定与诊断 | 22 |
 | 4.9 SDV 虚拟验证平台 | 6 |
 | 4.10 基于 AI 的 Dark Factory | 4 |
@@ -695,7 +696,7 @@
 | [application-framework](https://github.com/junyang0412/application-framework) ⑂ | — |
 | [vehicle-api](https://github.com/junyang0412/vehicle-api) ⑂ | — |
 
-### 4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）（113）
+### 4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）（120）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -773,6 +774,7 @@
 | [rticonnextdds-connector-py](https://github.com/junyang0412/rticonnextdds-connector-py) ⑂ | RTI Connector for Connext DDS is a lightweight technology that enables DDS data to be accessed with Python. |
 | [rticonnextdds-examples](https://github.com/junyang0412/rticonnextdds-examples) ⑂ | This repository includes examples on how to use specific features of RTI Connext DDS. |
 | [rticonnextdds-simulink-ddsblockset](https://github.com/junyang0412/rticonnextdds-simulink-ddsblockset) ⑂ | GitHub repository for the RTI Connext toolbox for Simulink DDS Blockset. |
+| [service-to-signal](https://github.com/junyang0412/service-to-signal) ⑂ | The service-to-signal blueprint is an example to showcase how to use the Eclipse uProtocol (https://github.com/eclipse-… |
 | [simple_someip](https://github.com/junyang0412/simple_someip) ⑂ | Crate for sending and receiving generic SOME/IP, SOME/IP-SD, and SOME/IP-TP  messages |
 | [someip-mqtt-gateway](https://github.com/junyang0412/someip-mqtt-gateway) ⑂ | — |
 | [someip_cyclone_dds_bridge](https://github.com/junyang0412/someip_cyclone_dds_bridge) ⑂ | Brain dump on how to implement a some ip eclipse cyclone DDS bride |
@@ -787,11 +789,17 @@
 | [TSNsched](https://github.com/junyang0412/TSNsched) ⑂ | Automated Schedule Generation for Time-Sensitive Networks (TSN). |
 | [up-client-vsomeip-cpp](https://github.com/junyang0412/up-client-vsomeip-cpp) ⑂ | C++ uPClient for vsomeip (SOME/IP) |
 | [up-client-zenoh-cpp](https://github.com/junyang0412/up-client-zenoh-cpp) ⑂ | C++ client library to connect to the zenoh implementation of uProtocol |
+| [up-cpp-client](https://github.com/junyang0412/up-cpp-client) ⑂ | uProtocol C++ client for CAN Translator |
+| [up-rust](https://github.com/junyang0412/up-rust) ⑂ | uProtocol Language Specific Library for Rust |
 | [up-simulator](https://github.com/junyang0412/up-simulator) ⑂ | Simulator implementation of uProtocol to simulate other implementations (zenoh, android, cloud, etc..) |
+| [up-tck](https://github.com/junyang0412/up-tck) ⑂ | uProtocol Test Compatibility Kit |
 | [up-transport-vsomeip-rust](https://github.com/junyang0412/up-transport-vsomeip-rust) ⑂ | Rust uPClient for vsomeip (SOME/IP) |
 | [up-vsomeip-helloworld](https://github.com/junyang0412/up-vsomeip-helloworld) ⑂ | COVESA/uServices HelloWorld example for mechatronics hello world uService and client using vsomeip |
 | [up-zenoh-example-cpp](https://github.com/junyang0412/up-zenoh-example-cpp) ⑂ | C++ Example application and service that utilizes up-client-zenoh-cpp |
+| [uprotocol-core-api](https://github.com/junyang0412/uprotocol-core-api) ⑂ | — |
 | [uprotocol-platform-linux-zenoh](https://github.com/junyang0412/uprotocol-platform-linux-zenoh) ⑂ | Linux uPlatform that is based off the Zenoh uTransport |
+| [uprotocol-sdk-cpp](https://github.com/junyang0412/uprotocol-sdk-cpp) ⑂ | — |
+| [uprotocol-spec](https://github.com/junyang0412/uprotocol-spec) ⑂ | uProtocol Specifications |
 | [V-TSN](https://github.com/junyang0412/V-TSN) ⑂ | — |
 | [vdds2](https://github.com/junyang0412/vdds2) ⑂ | Highly-optimized intra-process PubSub library with DDS-like interface |
 | [vsomeip](https://github.com/junyang0412/vsomeip) ⑂ | An implementation of Scalable service-Oriented MiddlewarE over IP |
@@ -880,7 +888,7 @@
 | [sdv_experiments](https://github.com/junyang0412/sdv_experiments) ⑂ | — |
 | [SoftwareDefinedVehicleModelingLanguage](https://github.com/junyang0412/SoftwareDefinedVehicleModelingLanguage) ⑂ | a simple DSL for SDV understandable timing Analysis |
 
-### 4.7 车规 Hypervisor 与虚拟化（27）
+### 4.7 车规 Hypervisor 与虚拟化（28）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -896,6 +904,7 @@
 | [jailhouse](https://github.com/junyang0412/jailhouse) ⑂ | Linux-based partitioning hypervisor |
 | [l4_virtio-net-switch](https://github.com/junyang0412/l4_virtio-net-switch) ⑂ | Virtual network switch for multiple VIRTIO network devices. |
 | [lib-coqoshv-smevent](https://github.com/junyang0412/lib-coqoshv-smevent) ⑂ | COQOS Hypervisor State Manager Event Library |
+| [linuxqvmguestshmdriver](https://github.com/junyang0412/linuxqvmguestshmdriver) ⑂ | Linux kernel driver to access QNX Hypervisor shared memory |
 | [lionsos](https://github.com/junyang0412/lionsos) ⑂ | A secure, fast, and adaptable OS based on the seL4 microkernel |
 | [M3](https://github.com/junyang0412/M3) ⑂ | Microkernel-based system for heterogeneous manycores |
 | [microkit](https://github.com/junyang0412/microkit) ⑂ | Microkit - A simple operating system framework for the seL4 microkernel |

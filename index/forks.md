@@ -1,25 +1,25 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2547 个未进入汽车 / 机器人索引的公开仓库（其中 2534 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-29
+> 收录 2542 个未进入汽车 / 机器人索引的公开仓库（其中 2529 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 316 |
+| 车载生态、SDV 与 V2X | 315 |
 | 仿真、渲染与 3D | 296 |
 | AI、LLM 与智能体 | 253 |
 | 嵌入式、内核与虚拟化 | 123 |
-| 通信与网络 | 68 |
+| 通信与网络 | 62 |
 | 云原生、数据与基础设施 | 84 |
 | 编程语言与基础库 | 293 |
 | 数学、算法与建模 | 29 |
-| 前端、应用与工具链 | 186 |
+| 前端、应用与工具链 | 187 |
 | 教程、数据集与学习资料 | 92 |
-| 其他 / 未分类 | 807 |
+| 其他 / 未分类 | 808 |
 
-## 车载生态、SDV 与 V2X（316）
+## 车载生态、SDV 与 V2X（315）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -263,7 +263,6 @@
 - [S3Gaussian](https://github.com/junyang0412/S3Gaussian) ⑂ — Official Implementation of Self-Supervised Street Gaussians for Autonomous Driving
 - [Safe-Renderer](https://github.com/junyang0412/Safe-Renderer) ⑂ — Luxoft Automotive HMI Safe Renderer
 - [SanDRA](https://github.com/junyang0412/SanDRA) ⑂ — Safe LLM-Based Decision Making for Automated Vehicles Using Reachability Analysis
-- [service-to-signal](https://github.com/junyang0412/service-to-signal) ⑂ — The service-to-signal blueprint is an example to showcase how to use the Eclipse uProtocol (https:/…
 - [SimGen](https://github.com/junyang0412/SimGen) ⑂ — Simulator-conditioned Driving Scene Generation
 - [simlingo](https://github.com/junyang0412/simlingo) ⑂ — [CVPR 2025, Spotlight] SimLingo (CarLLava): Vision-Only Closed-Loop Autonomous Driving with Languag…
 - [Simple-Vehicle-Road-Noise-Simulator](https://github.com/junyang0412/Simple-Vehicle-Road-Noise-Simulator) ⑂ — A simple but realistic simulator of vehicle air noise and road noise on flat road with the consider…
@@ -1019,7 +1018,7 @@
 - [zephyr-ci](https://github.com/junyang0412/zephyr-ci) ⑂ — Docker Image used to build the EtherCAT Master Stack Software EC-Master for Zephyr.
 - [zephyr-samples-builder](https://github.com/junyang0412/zephyr-samples-builder) ⑂ — —
 
-## 通信与网络（68）
+## 通信与网络（62）
 
 - [ADS](https://github.com/junyang0412/ADS) ⑂ — Beckhoff protocol to communicate with TwinCAT devices.
 - [Async-BSD-Socket-Lib](https://github.com/junyang0412/Async-BSD-Socket-Lib) ⑂ — Non-blocking BSD (POSIX) network socket library over TCP/IP for Liunx
@@ -1076,12 +1075,6 @@
 - [tamarin-prover](https://github.com/junyang0412/tamarin-prover) ⑂ — Main source code repository of the Tamarin prover for security protocol verification.
 - [udpcap](https://github.com/junyang0412/udpcap) ⑂ — 📦 Npcap-based UDP socket emulation library for C++ 👨‍💻
 - [UE4TcpSocketPlugin](https://github.com/junyang0412/UE4TcpSocketPlugin) ⑂ — Tcp Socket Plugin facilitates communication with a TCP server in blueprints or in code.
-- [up-cpp-client](https://github.com/junyang0412/up-cpp-client) ⑂ — uProtocol C++ client for CAN Translator
-- [up-rust](https://github.com/junyang0412/up-rust) ⑂ — uProtocol Language Specific Library for Rust
-- [up-tck](https://github.com/junyang0412/up-tck) ⑂ — uProtocol Test Compatibility Kit
-- [uprotocol-core-api](https://github.com/junyang0412/uprotocol-core-api) ⑂ — —
-- [uprotocol-sdk-cpp](https://github.com/junyang0412/uprotocol-sdk-cpp) ⑂ — —
-- [uprotocol-spec](https://github.com/junyang0412/uprotocol-spec) ⑂ — uProtocol Specifications
 - [vanetza](https://github.com/junyang0412/vanetza) ⑂ — Open-source implementation of the ETSI C-ITS protocol stack
 - [Walnut-Networking](https://github.com/junyang0412/Walnut-Networking) ⑂ — Optional networking module for Walnut
 - [wesplot](https://github.com/junyang0412/wesplot) ⑂ — A live/real-time plotting tool that takes stdin data and pipes it into websocket and into a JavaScr…
@@ -1505,7 +1498,7 @@
 - [Tire_Parameter_and_Uncertainty_Estimation](https://github.com/junyang0412/Tire_Parameter_and_Uncertainty_Estimation) ⑂ — Tire Parameter and Uncertainty Estimation for Real-World Data with Bayesian Optimization
 - [WelSimAutoTests](https://github.com/junyang0412/WelSimAutoTests) ⑂ — Regression test cases for WELSIM
 
-## 前端、应用与工具链（186）
+## 前端、应用与工具链（187）
 
 - [algorithm-visualizer](https://github.com/junyang0412/algorithm-visualizer) ⑂ — :fireworks:Interactive Online Platform that Visualizes Algorithms from Code
 - [allure3](https://github.com/junyang0412/allure3) ⑂ — Allure Report is a flexible multi-language test report tool to show you a detailed representation o…
@@ -1532,6 +1525,7 @@
 - [capicxx-core-tools](https://github.com/junyang0412/capicxx-core-tools) ⑂ — Common API C++ core tools
 - [capicxx-dbus-tools](https://github.com/junyang0412/capicxx-dbus-tools) ⑂ — Common API C++ dbus tooling
 - [carisma-tool](https://github.com/junyang0412/carisma-tool) ⑂ — Implementation of the CARiSMA Tool
+- [chipmunk](https://github.com/junyang0412/chipmunk) ⑂ — log analysis tool
 - [CLUE](https://github.com/junyang0412/CLUE) ⑂ — C++ Lightweight Utility Extensions
 - [Communication](https://github.com/junyang0412/Communication) ⑂ — Communication plugin for SOFA
 - [corsair](https://github.com/junyang0412/corsair) ⑂ — Connect your users to their apps
@@ -1789,7 +1783,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（807）
+## 其他 / 未分类（808）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -2079,6 +2073,7 @@
 - [flecs-public](https://github.com/junyang0412/flecs-public) ⑂ — This is the FLECS Core.
 - [flexbe_behavior_engine](https://github.com/junyang0412/flexbe_behavior_engine) ⑂ — Contains the behavior engine FlexBE.
 - [fluid-engine-dev](https://github.com/junyang0412/fluid-engine-dev) ⑂ — Fluid simulation engine for computer graphics applications
+- [flux-mcf](https://github.com/junyang0412/flux-mcf) ⑂ — —
 - [FLYNC](https://github.com/junyang0412/FLYNC) ⑂ — —
 - [fmf](https://github.com/junyang0412/fmf) ⑂ — Flexible Metadata Format
 - [FMU4FOAM](https://github.com/junyang0412/FMU4FOAM) ⑂ — —

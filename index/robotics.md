@@ -1,7 +1,7 @@
 # 机器人相关仓库索引 / Robotics index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 319 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-29
+> 收录 320 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -235,16 +235,16 @@
 | [simbody](https://github.com/junyang0412/simbody) ⑂ | High-performance C++ multibody dynamics/physics library for simulating articulated biomechanical and mechanical systems… |
 | [UniLab](https://github.com/junyang0412/UniLab) ⑂ | UniLab: Contract-driven infrastructure for robot learning across physics backends and hardware |
 
-## 3. 场景仿真（46）
+## 3. 场景仿真（47）
 
 | 子类（按《机器人应用综述》第 3 章） | 数量 |
 | --- | --- |
-| 3.1 传统物理仿真平台 | 34 |
+| 3.1 传统物理仿真平台 | 35 |
 | 3.2 基于世界模型生成式仿真平台 | 2 |
 | 3.3 传感器仿真 | 0 |
 | 3.4 其他场景仿真 | 10 |
 
-### 3.1 传统物理仿真平台（34）
+### 3.1 传统物理仿真平台（35）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -261,6 +261,7 @@
 | [isaac-os](https://github.com/junyang0412/isaac-os) ⑂ | The NVIDIA-native robotics stack for deploying humanoids, mobile robots and manipulators. |
 | [IsaacLab-Arena](https://github.com/junyang0412/IsaacLab-Arena) ⑂ | Isaac Lab - Arena is a robotics simulation framework that enhances NVIDIA Isaac Lab by providing a composable, scalable… |
 | [lf-mujoco](https://github.com/junyang0412/lf-mujoco) ⑂ | Lingua Franca wrapper around deepminds physics simulation software |
+| [LitchiCore](https://github.com/junyang0412/LitchiCore) ⑂ | Physics simulation for robot learning. Open source coming soon. |
 | [loco-mujoco-real](https://github.com/junyang0412/loco-mujoco-real) ⑂ | Real-world deployment setup for LocoMuJoCo policies. |
 | [ManiSkill](https://github.com/junyang0412/ManiSkill) ⑂ | SAPIEN Manipulation Skill Framework, an open source GPU parallelized robotics simulator and benchmark, led by Hillbot,… |
 | [mavs-ros2](https://github.com/junyang0412/mavs-ros2) ⑂ | ROS2 interfaces to the MSU Autonomous Vehicle Simulator (MAVS) |
