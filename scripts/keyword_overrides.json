@@ -235,7 +235,10 @@
     "chrono-hil": "场景生成与传感器仿真",
     "chrono-ros-bridge": "场景生成与传感器仿真",
     "chrono-rag": "场景生成与传感器仿真",
-    "open-car-dynamics": "场景生成与传感器仿真"
+    "open-car-dynamics": "场景生成与传感器仿真",
+    "3d-road-geometry-coupling": "场景生成与传感器仿真",
+    "gptireukf": "场景生成与传感器仿真",
+    "tire_parameter_and_uncertainty_estimation": "场景生成与传感器仿真"
   },
   "sim_force": {
     "vecu-core": "1.1 SIL 平台",
@@ -599,7 +602,10 @@
     "chrono-hil": "2.5 车辆动力学仿真",
     "chrono-ros-bridge": "2.5 车辆动力学仿真",
     "chrono-rag": "2.5 车辆动力学仿真",
-    "open-car-dynamics": "2.5 车辆动力学仿真"
+    "open-car-dynamics": "2.5 车辆动力学仿真",
+    "3d-road-geometry-coupling": "2.5 车辆动力学仿真",
+    "gptireukf": "2.5 车辆动力学仿真",
+    "tire_parameter_and_uncertainty_estimation": "2.5 车辆动力学仿真"
   },
   "test_force": {
     "opensbt-core": "3.1 测试验证框架",

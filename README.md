@@ -189,10 +189,15 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [chrono-ros-bridge](https://github.com/junyang0412/chrono-ros-bridge) ⑂ | Chrono 与 ROS 的桥接（原在机器人索引 1.2 中间件与 ROS 生态） | ROS bridge for Project Chrono |
 | [chrono-rag](https://github.com/junyang0412/chrono-rag) ⑂ | 面向 Project Chrono / PyChrono 的本地代码检索与带引用问答（RAG），查源码与用法 | Local code search and cited answers for Project Chrono and PyChrono |
 | [Open-Car-Dynamics](https://github.com/junyang0412/Open-Car-Dynamics) ⑂ | TUMFTM 的车辆动力学多体仿真 C++ 库（Open Car Dynamics）：「按需细致、但尽量简单」的模块化建模，提供 Python / ROS 2 绑定、实验性 MATLAB 绑定，并用 Indy Autonomous Challenge 的 AV21 赛车实测数据做过验证 | C++ Implementation of a Multibody Vehicle Dynamics Simulation (TUMFTM) |
+| [3d-road-geometry-coupling](https://github.com/junyang0412/3d-road-geometry-coupling) ⑂ | 三维路面几何耦合工具：把道路的三维几何（坡度、横坡、不平度）耦合进车辆动力学模型（TUMFTM） | Tool for modelling vehicle dynamics on three-dimensional roads |
+| [GPTireUKF](https://github.com/junyang0412/GPTireUKF) ⑂ | 面向卡尔曼滤波的多向高斯过程轮胎模型：用 GP 学轮胎力特性并嵌进 UKF（TUMFTM） | Multidirectional Gaussian-Process Tire Models for Kalman Filtering |
+| [Tire_Parameter_and_Uncertainty_Estimation](https://github.com/junyang0412/Tire_Parameter_and_Uncertainty_Estimation) ⑂ | 用贝叶斯优化从实车数据估计轮胎参数并给出不确定性（TUMFTM） | Tire Parameter and Uncertainty Estimation for Real-World Data with Bayesian Optimization |
 
 > 外部参考——**Project Chrono 生态**：[Project Chrono 官网](https://projectchrono.org/)、[Chrono::Vehicle 模块文档](https://api.projectchrono.org/vehicle_index.html)（轮胎 / 悬架 / 转向 / 动力总成 / 路面与驾驶循环，可做 HIL 与实时车辆动力学）、[PyChrono 文档](https://api.projectchrono.org/pychrono_introduction.html)。
 >
 > 外部参考——**Open Car Dynamics（TUMFTM）**：上游原仓 [TUMFTM/Open-Car-Dynamics](https://github.com/TUMFTM/Open-Car-Dynamics)（Apache 2.0，C++20 / CMake / Docker；ROS 2 Humble & Jazzy、Ubuntu 22.04 & 24.04；论文 IV 2024 `10.1109/IV55156.2024.10588858`，软件归档 `10.5281/zenodo.21893356`）。
+>
+> 外部参考——**TUMFTM 车辆动力学与轮胎工具链**：[Open-Car-Dynamics](https://github.com/TUMFTM/Open-Car-Dynamics)、[3d-road-geometry-coupling](https://github.com/TUMFTM/3d-road-geometry-coupling)、[3DVehicleDynamicsStateEstimation](https://github.com/TUMFTM/3DVehicleDynamicsStateEstimation)（三维车辆动力学状态估计，本账号暂无 fork）、[GPTireUKF](https://github.com/TUMFTM/GPTireUKF)、[Tire_Parameter_and_Uncertainty_Estimation](https://github.com/TUMFTM/Tire_Parameter_and_Uncertainty_Estimation)。这一组的配套关系：Open-Car-Dynamics 出多体车辆模型，3d-road-geometry-coupling 给三维路面几何，GPTireUKF / Tire_Parameter 给轮胎力与参数不确定性，3DVehicleDynamicsStateEstimation 做状态估计。
 >
 > 外部参考——**降阶模型 ROM / 代理模型 / PINN**：[DeepXDE](https://github.com/lululxvi/deepxde)（PINN、fPINN、DeepONet 等物理知情神经网络的库，`lululxvi`）。
 >
