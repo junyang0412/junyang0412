@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2500 个未进入汽车 / 机器人索引的公开仓库（其中 2487 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2496 个未进入汽车 / 机器人索引的公开仓库（其中 2483 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -9,15 +9,15 @@
 | --- | --- |
 | 车载生态、SDV 与 V2X | 312 |
 | 仿真、渲染与 3D | 296 |
-| AI、LLM 与智能体 | 253 |
+| AI、LLM 与智能体 | 251 |
 | 嵌入式、内核与虚拟化 | 102 |
 | 通信与网络 | 62 |
 | 云原生、数据与基础设施 | 84 |
-| 编程语言与基础库 | 286 |
+| 编程语言与基础库 | 285 |
 | 数学、算法与建模 | 29 |
 | 前端、应用与工具链 | 187 |
 | 教程、数据集与学习资料 | 92 |
-| 其他 / 未分类 | 797 |
+| 其他 / 未分类 | 796 |
 
 ## 车载生态、SDV 与 V2X（312）
 
@@ -633,7 +633,7 @@
 - [ZeroEngine](https://github.com/junyang0412/ZeroEngine) ⑂ — Renderer based on DX12 from zero.
 - [zpc](https://github.com/junyang0412/zpc) ⑂ — zenus parallel computing library for zenus physics-based simulations
 
-## AI、LLM 与智能体（253）
+## AI、LLM 与智能体（251）
 
 - [ADSafetyPilot](https://github.com/junyang0412/ADSafetyPilot) ⑂ — AI-Powered AD Safety Engineering Copilot — FuSa + SOTIF + CyberSec + China Standards + DFM Data
 - [ag-ui](https://github.com/junyang0412/ag-ui) ⑂ — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
@@ -654,7 +654,6 @@
 - [agents-cli](https://github.com/junyang0412/agents-cli) ⑂ — The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deplo…
 - [agents-llm](https://github.com/junyang0412/agents-llm) ⑂ — —
 - [agents-towards-production](https://github.com/junyang0412/agents-towards-production) ⑂ — End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to ente…
-- [agents.md](https://github.com/junyang0412/agents.md) ⑂ — AGENTS.md — a simple, open format for guiding coding agents
 - [AgentTeams](https://github.com/junyang0412/AgentTeams) ⑂ — An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination vi…
 - [Aggregatio](https://github.com/junyang0412/Aggregatio) ⑂ — Framework for Knowledge Aggregation with Subjective Logic in Multi-Agent Self-Adaptive Cyber-Physic…
 - [agibot_x1_infer](https://github.com/junyang0412/agibot_x1_infer) ⑂ — The inference module for AgiBot X1.
@@ -724,7 +723,6 @@
 - [deer-flow](https://github.com/junyang0412/deer-flow) ⑂ — An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help o…
 - [devswarm](https://github.com/junyang0412/devswarm) ⑂ — DevSwarm is an AI Development Environment (ADE) for parallel coding with multiple AI assistants. Br…
 - [DriveAGI](https://github.com/junyang0412/DriveAGI) ⑂ — Embracing Foundation Models into Autonomous Agent and System
-- [dse.agents](https://github.com/junyang0412/dse.agents) ⑂ — Agentic tools and MCP servers of the Dynamic Simulation Environment (DSE) Core Platform.
 - [dspy](https://github.com/junyang0412/dspy) ⑂ — DSPy: The framework for programming—not prompting—language models
 - [ecal-mcp](https://github.com/junyang0412/ecal-mcp) ⑂ — A local MCP server that exposes Eclipse eCAL to LLM clients.
 - [esp32-to-iphone](https://github.com/junyang0412/esp32-to-iphone) ⑂ — 低成本 iPhone 自动化：AI Agent 通过 MCP、ESP32-S3 USB HID 与 AirPlay 控制真实手机。支持 Codex 等视觉 Agent 看图、点击、滑动、中文输入；无…
@@ -1146,7 +1144,7 @@
 - [zsvirt](https://github.com/junyang0412/zsvirt) ⑂ — Core IaaS engine and cloud infrastructure foundation of ZSvirt
 - [zvec](https://github.com/junyang0412/zvec) ⑂ — A lightweight, lightning-fast, in-process vector database
 
-## 编程语言与基础库（286）
+## 编程语言与基础库（285）
 
 - [abp](https://github.com/junyang0412/abp) ⑂ — Open Source Web Application Framework for ASP.NET Core. Offers an opinionated architecture to build…
 - [ACMSimPy](https://github.com/junyang0412/ACMSimPy) ⑂ — AC Machine Simulation in Python
@@ -1383,7 +1381,6 @@
 - [slim](https://github.com/junyang0412/slim) ⑂ — Slim(toolkit): Don't change anything in your container image and minify it by up to 30x (and for co…
 - [slint](https://github.com/junyang0412/slint) ⑂ — Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, Java…
 - [SofaPython3](https://github.com/junyang0412/SofaPython3) ⑂ — A python plugin for Sofa offering a pythonic interface and python3 support.
-- [spec-kit](https://github.com/junyang0412/spec-kit) ⑂ — 💫 Toolkit to help you get started with Spec-Driven Development
 - [speckle-sharp](https://github.com/junyang0412/speckle-sharp) ⑂ — .NET SDK, Schema and Connectors: Revit, Rhino, Grasshopper, Dynamo, ETABS, AutoCAD, Civil3D & more.
 - [standcloud-integration](https://github.com/junyang0412/standcloud-integration) ⑂ — Python SDK (and CLI) to export StandCloud reports via the public API
 - [STELLAR](https://github.com/junyang0412/STELLAR) ⑂ — STELLAR: A Search-Based Testing Framework for Large Language Model Applications" (SANER 2026) 🏆
@@ -1752,7 +1749,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（797）
+## 其他 / 未分类（796）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -2265,7 +2262,6 @@
 - [openscience](https://github.com/junyang0412/openscience) ⑂ — The open-source AI workbench for scientific research
 - [OpenSilver](https://github.com/junyang0412/OpenSilver) ⑂ — This repository contains the source of both OpenSilver and CSHTML5. More information is available a…
 - [opensim-core](https://github.com/junyang0412/opensim-core) ⑂ — ZenusTech modified version of OpenSim to be self-contained
-- [OpenSpec](https://github.com/junyang0412/OpenSpec) ⑂ — Spec-driven development (SDD) for AI coding assistants.
 - [opensplice](https://github.com/junyang0412/opensplice) ⑂ — This is the Vortex OpenSplice Community Edition source repository. For our commercial offering see
 - [openSYDE](https://github.com/junyang0412/openSYDE) ⑂ — —
 - [OpenTag](https://github.com/junyang0412/OpenTag) ⑂ — OpenTag

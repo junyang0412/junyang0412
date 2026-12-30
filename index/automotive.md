@@ -1,16 +1,16 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1197 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1201 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（378）
+## 仿真与 SIL/HIL 平台（377）
 
 | 子类（按《基于VECU的SIL开发综述》《HIL Farm》章节） | 数量 |
 | --- | --- |
 | 1.1 SIL 平台 | 94 |
-| 1.2 HIL 平台 | 28 |
+| 1.2 HIL 平台 | 27 |
 | 1.3 其他仿真与场景工具 | 256 |
 
 ### 1.1 SIL 平台（94）
@@ -112,12 +112,11 @@
 | [xverse-platform](https://github.com/junyang0412/xverse-platform) ⑂ | — |
 | [xverse-studio](https://github.com/junyang0412/xverse-studio) ⑂ | User friendly tool to operate X-verse |
 
-### 1.2 HIL 平台（28）
+### 1.2 HIL 平台（27）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [adas-replay-hil-image-shim](https://github.com/junyang0412/adas-replay-hil-image-shim) ⑂ | Public repo to distribute ADAS Replay HIL image sender shim binaries |
-| [agentic-hil](https://github.com/junyang0412/agentic-hil) ⑂ | Let your coding agent develop firmware on the real board, with the hardware as the gate. |
 | [autosd-rpi4-jumpstarter](https://github.com/junyang0412/autosd-rpi4-jumpstarter) ⑂ | Automates flashing and testing AutoSD on Raspberry Pi 4 using Jumpstarter |
 | [chrono-HIL](https://github.com/junyang0412/chrono-HIL) ⑂ | A Chrono-Based, Large-Scale, and High-Performance traffic and driving simulation middleware. |
 | [daqiri](https://github.com/junyang0412/daqiri) ⑂ | DAQIRI connects high bandwidth streaming sensor data to the NVIDIA software ecosystem and is part of NVIDIA's Holoscan… |
@@ -667,7 +666,7 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（309）
+## SDV平台软件（308）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
@@ -681,7 +680,7 @@
 | 4.8 车规 Hypervisor 与虚拟化 | 25 |
 | 4.9 标定与诊断 | 22 |
 | 4.10 SDV 虚拟验证平台 | 6 |
-| 4.11 基于 AI 的 Dark Factory | 4 |
+| 4.11 基于 AI 的 Dark Factory | 3 |
 | 4.12 Rust 生态与车规 Rust | 10 |
 | 4.13 云端平台与 AI 编排 | 4 |
 | 4.14 SDV 项目与参考栈 | 10 |
@@ -1009,11 +1008,10 @@
 | [taktflow-embedded-production](https://github.com/junyang0412/taktflow-embedded-production) ⑂ | Taktflow Embedded Production — ARXML architecture, codegen tooling, production configs |
 | [V-DriveTwin-Virtual-ECU-Digital-Twin-ADAS-Software-in-the-Loop-Platform](https://github.com/junyang0412/V-DriveTwin-Virtual-ECU-Digital-Twin-ADAS-Software-in-the-Loop-Platform) ⑂ | V-DriveTwin is a software-defined vehicle simulation platform featuring Virtual ECUs, virtual CAN communication, digita… |
 
-### 4.11 基于 AI 的 Dark Factory（4）
+### 4.11 基于 AI 的 Dark Factory（3）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
-| [adlc-discovery-tool](https://github.com/junyang0412/adlc-discovery-tool) ⑂ | DataArt's client-agnostic starter kit for AI SDLC discovery engagements — bootstrap once (/bootstrap-client), get a wor… |
 | [attractor](https://github.com/junyang0412/attractor) ⑂ | A Software Factory for AI-driven development, based on StrongDM's approach |
 | [attractor-software-factory](https://github.com/junyang0412/attractor-software-factory) ⑂ | Attractor software factory - clone of strongdm/attractor with implementation, 5 new DOT pipelines, and extensive docume… |
 | [forge-c](https://github.com/junyang0412/forge-c) ⑂ | — |
@@ -1081,7 +1079,7 @@ _暂无_
 | [stoetzms-can2x](https://github.com/junyang0412/stoetzms-can2x) ⑂ | can2x is a simple utility for connecting a CAN bus bidirectional with one or multiple CAN busses over the network using… |
 | [trellis](https://github.com/junyang0412/trellis) ⑂ | General purpose middleware framework for distributed applications |
 
-## 标准与工具链（83）
+## 标准与工具链（82）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1156,7 +1154,6 @@ _暂无_
 | [rednose](https://github.com/junyang0412/rednose) ⑂ | Kalman filter library |
 | [reflection_study](https://github.com/junyang0412/reflection_study) ⑂ | NSGAII-DT replication study results from "Reflections on Surrogate-Assisted Search-Based Testing: A Taxonomy and Two Re… |
 | [rumoca](https://github.com/junyang0412/rumoca) ⑂ | a rust-native Modelica compiler for fast, composable, scientific computing |
-| [simulink-agentic-toolkit](https://github.com/junyang0412/simulink-agentic-toolkit) ⑂ | The Simulink Agentic Toolkit gives your AI agent both the tools and the expertise to work effectively with Simulink and… |
 | [simulink-exporter](https://github.com/junyang0412/simulink-exporter) ⑂ | Automate Simulink model to C Code Conversion. |
 | [SOFCPoliMi](https://github.com/junyang0412/SOFCPoliMi) ⑂ | Modelica models of Solid Oxyde Fuel Cells developed at Politecnico di Milano |
 | [SpaceDyn](https://github.com/junyang0412/SpaceDyn) ⑂ | The Spacedyn is a library for the kinematic and dynamic analysis and simulation of articulated multi-body systems with… |
@@ -1336,13 +1333,14 @@ _暂无_
 | [REVOL-E-TION](https://github.com/junyang0412/REVOL-E-TION) ⑂ | Site level energy system optimization model toolbox for investigations of EV fleet integration and management strategies |
 | [RIDE](https://github.com/junyang0412/RIDE) ⑂ | Test data editor for Robot Framework |
 
-## 软件生命周期管理（SDLC）（9）
+## 软件生命周期管理（SDLC）（16）
 
 | 子类（按汽车软件生命周期管理分工） | 数量 |
 | --- | --- |
 | 8.1 XaC · 一切都是代码 | 3 |
 | 8.2 需求跟踪管理 | 6 |
-| 8.3 其他生命周期工具 | 0 |
+| 8.3 AI Native SDLC | 7 |
+| 8.4 其他生命周期工具 | 0 |
 
 ### 8.1 XaC · 一切都是代码（3）
 
@@ -1363,7 +1361,19 @@ _暂无_
 | [SSPTraceabilityExamples](https://github.com/junyang0412/SSPTraceabilityExamples) ⑂ | Examples for the SSP Traceability Specification |
 | [trlc](https://github.com/junyang0412/trlc) ⑂ | Treat Requirements Like Code |
 
-### 8.3 其他生命周期工具（0）
+### 8.3 AI Native SDLC（7）
+
+| 仓库 / Repo | 说明 |
+| --- | --- |
+| [adlc-discovery-tool](https://github.com/junyang0412/adlc-discovery-tool) ⑂ | DataArt's client-agnostic starter kit for AI SDLC discovery engagements — bootstrap once (/bootstrap-client), get a wor… |
+| [agentic-hil](https://github.com/junyang0412/agentic-hil) ⑂ | Let your coding agent develop firmware on the real board, with the hardware as the gate. |
+| [agents.md](https://github.com/junyang0412/agents.md) ⑂ | AGENTS.md — a simple, open format for guiding coding agents |
+| [dse.agents](https://github.com/junyang0412/dse.agents) ⑂ | Agentic tools and MCP servers of the Dynamic Simulation Environment (DSE) Core Platform. |
+| [OpenSpec](https://github.com/junyang0412/OpenSpec) ⑂ | Spec-driven development (SDD) for AI coding assistants. |
+| [simulink-agentic-toolkit](https://github.com/junyang0412/simulink-agentic-toolkit) ⑂ | The Simulink Agentic Toolkit gives your AI agent both the tools and the expertise to work effectively with Simulink and… |
+| [spec-kit](https://github.com/junyang0412/spec-kit) ⑂ | 💫 Toolkit to help you get started with Spec-Driven Development |
+
+### 8.4 其他生命周期工具（0）
 
 _暂无_
 
