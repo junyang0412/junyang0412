@@ -87,7 +87,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ### 4. SDV 平台软件 / SDV platform software
 
-> 本节按《SDV平台软件综述》章节设二级子类，完整清单见 [汽车索引 · SDV 平台软件](index/automotive.md)。人工策展 4.1–4.9；4.10–4.15（SDV 虚拟验证平台、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、自动测试软件）与 4.16 其他 SDV 资源随索引列出（4.15 小节只列外部工具参考）。XaC（一切皆是代码）已从这里迁到第 8 组 8.1；原 4.11「基于 AI 的 Dark Factory」整组已并入 8.3 AI Native SDLC。
+> 本节按《SDV平台软件综述》章节设二级子类，完整清单见 [汽车索引 · SDV 平台软件](index/automotive.md)。人工策展 4.1–4.9；4.10–4.15（SDV 虚拟验证平台、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、自动测试软件）与 4.16 其他 SDV 资源随索引列出（4.14 与 4.15 小节只列外部参考链接）。XaC（一切皆是代码）已从这里迁到第 8 组 8.1；原 4.11「基于 AI 的 Dark Factory」整组已并入 8.3 AI Native SDLC。
 
 #### 4.1 中间件 · 应用层接口 / Application-layer APIs
 
@@ -243,6 +243,22 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [fault-lib](https://github.com/junyang0412/fault-lib) ⑂ | OpenSOVD 故障库：DTC 与故障处理逻辑 | OpenSOVD Fault Library |
 | [CANexus-Studio](https://github.com/junyang0412/CANexus-Studio) ⑂ | 跨平台 CAN 工程工具：CANopen 网络浏览器 + 报文分析 | Cross-platform CAN engineering app with a CANopen network explorer |
 | [xcp-studio](https://github.com/junyang0412/xcp-studio) ⑂ | Windows 优先的 ECU 测量与标定工作站（Rust XCP/CAN 后端 + React UI） | Windows-first ECU measurement & calibration workstation (Rust XCP backend, React UI) |
+
+#### 4.14 商用车 SDV 平台 / Commercial-vehicle SDV platforms
+
+> 本组在索引中暂无仓库（本账号没有商用车 SDV 平台类代码）；下列为整车厂与项目侧的外部参考。
+
+卡车厂的 OS 与平台底座：
+
+- [TRATON ONE OS](https://traton.com/en/newsroom/press-releases/the-traton-group-and-applied-intuition-announce-traton-one-os.html) — 2026-03-31 慕尼黑 / 桑尼维尔发布，TRATON 四品牌（Scania、MAN、International、Volkswagen Truck & Bus）新车的 SDV 平台，与 Applied Intuition 联合开发
+- [Coretura](https://www.coretura.com/) — Volvo 与 Daimler Truck 合资的商用车软件公司，一套可跨卡车、工程机械、客车的基座（硬件 + 中间件 + 开发套件 + API 框架）
+- [Eclipse VAMUS](https://projects.eclipse.org/proposals/eclipse-vamus) — Cummins 发起、Eclipse 基金会孵化的 Vehicle Adaptive Motion Unification System：为跨域车辆运动协同定义可复用应用框架与标准接口，同时保留各子系统独立保护与供应商私有控制算法
+
+研究与示范项目：
+
+- [helyOS Framework](https://github.com/helyOSFramework) — Fraunhofer IVI 的微服务与任务编排器（helyos_core、agent SDK、JS SDK、Slim 仿真器、logistics-center-demo 等 6 个仓库）
+- [Fraunhofer IVI](https://github.com/FraunhoferIVI) — 弗劳恩霍夫交通与基础设施研究所的 GitHub 组织（20 个仓库）
+- [ZEFES](https://zefes.eu/project/) — EU 42 个月示范项目（2023-01 起，预算 €3901 万、EU 资助 €2319 万）：长途重载 BEV / FCEV 的跨边境真实运营示范
 
 #### 4.15 自动测试软件 / Test automation software
 
