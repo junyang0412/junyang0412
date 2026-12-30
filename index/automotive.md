@@ -672,13 +672,13 @@
 | 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 119 |
 | 4.4 中间件 · S-CORE 软件栈 | 8 |
 | 4.5 中间件 · 数据抽象层（KUKSA / VSS） | 22 |
-| 4.6 中间件 · 运行时与编排 | 23 |
+| 4.6 中间件 · 运行时与编排 | 22 |
 | 4.7 MBSE 与建模 | 5 |
 | 4.8 车规 Hypervisor 与虚拟化 | 25 |
 | 4.9 标定与诊断 | 22 |
 | 4.10 SDV 虚拟验证平台 | 11 |
 | 4.11 Rust 生态与车规 Rust | 13 |
-| 4.12 云端平台与 AI 编排 | 3 |
+| 4.12 云端平台与 AI 编排 | 4 |
 | 4.13 SDV 项目与参考栈 | 10 |
 | 4.14 商用车 SDV 平台 | 0 |
 | 4.15 自动测试软件 | 0 |
@@ -905,7 +905,7 @@
 | [vss-gui-tool](https://github.com/junyang0412/vss-gui-tool) ⑂ | — |
 | [vss-tools](https://github.com/junyang0412/vss-tools) ⑂ | Software for working with VSS (https://github.com/COVESA/vehicle_signal_specification) |
 
-### 4.6 中间件 · 运行时与编排（23）
+### 4.6 中间件 · 运行时与编排（22）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -929,7 +929,6 @@
 | [pullpiri](https://github.com/junyang0412/pullpiri) ⑂ | Eclipse Pullpiri provides efficient vehicle service orchestrator framework to realize the potential benefits of cloud n… |
 | [pullpiri-dashboard](https://github.com/junyang0412/pullpiri-dashboard) ⑂ | The Pullpiri Dashboard is a UI interface for Pullpiri project. |
 | [sdv-runtime](https://github.com/junyang0412/sdv-runtime) ⑂ | — |
-| [symphony](https://github.com/junyang0412/symphony) ⑂ | Symphony project |
 | [symphony-target-example-rust](https://github.com/junyang0412/symphony-target-example-rust) ⑂ | Example implementation of Eclipse Symphony Target using Rust |
 | [timpani26](https://github.com/junyang0412/timpani26) ⑂ | Eclipse timpani provides Distributed real-time scheduling system with time-triggered execution capabilities  with AI Wo… |
 
@@ -1034,13 +1033,14 @@
 | [uds_stack](https://github.com/junyang0412/uds_stack) ⑂ | Workspace repository for the MicroVision UDS Stack |
 | [veecle-os](https://github.com/junyang0412/veecle-os) ⑂ | Veecle Operating System for system development. |
 
-### 4.12 云端平台与 AI 编排（3）
+### 4.12 云端平台与 AI 编排（4）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [adaptive-apps](https://github.com/junyang0412/adaptive-apps) ⑂ | Apps that adaptive to different hosting environments like Azure, Azure Arc and K8s. |
 | [enclave](https://github.com/junyang0412/enclave) ⑂ | Sandbox for running AI coding agents autonomously: isolated, network-restricted, host-safe |
 | [ocx-fiftyshades](https://github.com/junyang0412/ocx-fiftyshades) ⑂ | OCX26 Fity |
+| [symphony](https://github.com/junyang0412/symphony) ⑂ | Symphony project |
 
 ### 4.13 SDV 项目与参考栈（10）
 
