@@ -213,6 +213,10 @@
       "vamus",
       "zefes",
       "helyos"
+    ],
+    "4.6 中间件 · 运行时与编排": [
+      "bluechi",
+      "eclipse-symphony"
     ]
   },
   "sdv_force": {
@@ -315,7 +319,9 @@
     "vehicle-api": "4.5 中间件 · 数据抽象层（KUKSA / VSS）",
     "application-framework": "4.1 中间件 · 应用层接口",
     "eclipse-autosd": "4.2 操作系统 OS / Operating systems & RTOS",
-    "pullpiri": "4.6 中间件 · 运行时与编排"
+    "pullpiri": "4.6 中间件 · 运行时与编排",
+    "symphony": "4.6 中间件 · 运行时与编排",
+    "symphony-target-example-rust": "4.6 中间件 · 运行时与编排"
   },
   "exclude_auto": [
     "FluidSystemComponents",
