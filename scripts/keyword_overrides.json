@@ -221,6 +221,12 @@
       "eclipse-symphony",
       "ankaios",
       "ank-sdk"
+    ],
+    "4.10 SDV 虚拟验证平台": [
+      "xverse",
+      "nexosim",
+      "virtual engineering workbench",
+      "determion"
     ]
   },
   "sdv_force": {
@@ -330,7 +336,12 @@
     "ankaios": "4.6 中间件 · 运行时与编排",
     "ank-sdk-python": "4.6 中间件 · 运行时与编排",
     "ank-sdk-rust": "4.6 中间件 · 运行时与编排",
-    "ankaios-dashboard2": "4.6 中间件 · 运行时与编排"
+    "ankaios-dashboard2": "4.6 中间件 · 运行时与编排",
+    "xverse-blueprints": "4.10 SDV 虚拟验证平台",
+    "xverse-platform": "4.10 SDV 虚拟验证平台",
+    "xverse-studio": "4.10 SDV 虚拟验证平台",
+    "nexosim": "4.10 SDV 虚拟验证平台",
+    "virtual-engineering-workbench": "4.10 SDV 虚拟验证平台"
   },
   "exclude_auto": [
     "FluidSystemComponents",
