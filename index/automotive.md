@@ -670,11 +670,11 @@
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
-| 4.1 中间件 · 应用层接口 | 3 |
+| 4.1 中间件 · 应用层接口 | 2 |
 | 4.2 操作系统 OS / Operating systems & RTOS | 45 |
 | 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 119 |
 | 4.4 中间件 · S-CORE 软件栈 | 8 |
-| 4.5 中间件 · 数据抽象层（KUKSA / VSS） | 21 |
+| 4.5 中间件 · 数据抽象层（KUKSA / VSS） | 22 |
 | 4.6 中间件 · 运行时与编排 | 16 |
 | 4.7 MBSE 与建模 | 5 |
 | 4.8 车规 Hypervisor 与虚拟化 | 25 |
@@ -687,13 +687,12 @@
 | 4.15 自动测试软件 | 0 |
 | 4.16 其他 SDV 资源 | 11 |
 
-### 4.1 中间件 · 应用层接口（3）
+### 4.1 中间件 · 应用层接口（2）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [mifsa](https://github.com/junyang0412/mifsa) | A middleware framework for SOA-based automotive |
 | [application-framework](https://github.com/junyang0412/application-framework) ⑂ | — |
-| [vehicle-api](https://github.com/junyang0412/vehicle-api) ⑂ | — |
 
 ### 4.2 操作系统 OS / Operating systems & RTOS（45）
 
@@ -882,7 +881,7 @@
 | [TCK](https://github.com/junyang0412/TCK) ⑂ | Eclipse S-CORE Verified - Technology Compatibily Kit (TCK) |
 | [tooling](https://github.com/junyang0412/tooling) ⑂ | Tooling for Eclipse S-CORE |
 
-### 4.5 中间件 · 数据抽象层（KUKSA / VSS）（21）
+### 4.5 中间件 · 数据抽象层（KUKSA / VSS）（22）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -901,6 +900,7 @@
 | [sdv-ivi-cpd-app](https://github.com/junyang0412/sdv-ivi-cpd-app) ⑂ | Open-source web-based IVI application for child presence detection using VSS for standardized vehicle data access and s… |
 | [Unreal-car-simulation-demo](https://github.com/junyang0412/Unreal-car-simulation-demo) ⑂ | Mirrorred repo of car simulation inside Unreal engine using VSS data. |
 | [vdm](https://github.com/junyang0412/vdm) ⑂ | The Vehicle Data Model (VDM) contains the specification of vehicle-related data. It is inspired by the work done in the… |
+| [vehicle-api](https://github.com/junyang0412/vehicle-api) ⑂ | — |
 | [vehicle-information-service](https://github.com/junyang0412/vehicle-information-service) ⑂ | This is an implementation of the W3C Vehicle Information Service standard. |
 | [vehicle_signal_specification](https://github.com/junyang0412/vehicle_signal_specification) ⑂ | Vehicle Signal Specification - standardized way to describe automotive data |
 | [vissr-integration](https://github.com/junyang0412/vissr-integration) ⑂ | A proof-of-concept application demonstrating real-time synchronization between the Vehicle Information Service Specific… |
