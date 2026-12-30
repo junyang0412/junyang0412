@@ -322,5 +322,10 @@
     "simulink-agentic-toolkit": "8.3 AI Native SDLC",
     "dse.agents": "8.3 AI Native SDLC",
     "agents.md": "8.3 AI Native SDLC"
+  },
+  "sim_sub": {
+    "1.2 HIL 平台": [
+      "daqiri"
+    ]
   }
 }
