@@ -275,6 +275,11 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 - [DEVlink DEP](https://devlink.se/products/dep/) — 瑞典 DEVlink 的模型 + ECU 软件 MIL / SIL 联合运行工具
 - [DEVlink ChargeLink](https://devlink.se/products/chargelink/) — 以充电桩或整车角色测试 EV 充电通信
 - [Motodemy](https://motodemy.com/) — AUTOSAR、ECU 开发、UDS 诊断与 SDV 架构的在线课程平台
+- [Eclipse SDV Hephaestus（GitHub 组织）](https://github.com/eclipse-hephaestus) — Hephaestus 项目的代码组织：官网、Automotive API Framework、rules_bdeg、OpenSOVD Core 等 4 个仓（另含 .github / .eclipsefdn 基建）
+- [hephaestus（上游官网仓）](https://github.com/eclipse-hephaestus/hephaestus) — 本页第一个仓库的上游：Hugo + Solstice 主题的官网源
+- [autoapiframework](https://github.com/eclipse-hephaestus/autoapiframework) — Eclipse Automotive API Framework：SOA 接口基座，由 Chips JU / Shift2SDV（GA 101194245）资助
+- [rules_bdeg](https://github.com/eclipse-hephaestus/rules_bdeg) — Bazel Dependency Export Generator：把 Bazel 的 C++ 依赖导出成 CMake 包
+- [opensovd-core](https://github.com/eclipse-hephaestus/opensovd-core) — Eclipse OpenSOVD Core 诊断底座（SOVD 服务端核心；本人 opensovd 三仓在 4.9，此处因同属本组织而列出）
 
 #### 4.13 SDV 项目与参考栈 / SDV projects & reference stacks
 
