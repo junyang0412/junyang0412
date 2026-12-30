@@ -136,6 +136,8 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 #### 4.4 中间件 · 数据抽象层（KUKSA / VSS）/ Data abstraction layer
 
+> 索引里共 21 个：KUKSA 全套（val / databroker / providers / services）、VSS 规范与工具链、IFEX，以及 W3C VISS 系列（automotive-viss2 / vehicle-information-service / vissr-integration）。
+
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
 | [kuksa.val](https://github.com/junyang0412/kuksa.val) ⑂ | KUKSA.val：基于 VSS 的车辆信号数据代理 | KUKSA.val — VSS-based vehicle signal data broker |
@@ -145,6 +147,9 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [vss-tools](https://github.com/junyang0412/vss-tools) ⑂ | VSS 工具链：vspec 编译、overlay 处理与格式导出（YAML / binary / JSON / CSV） | VSS tooling — vspec compiler, overlay handling and export to YAML/Binary/JSON/CSV |
 | [ifex](https://github.com/junyang0412/ifex) ⑂ | COVESA IFEX：接口描述格式互转框架（IFEX core model） | COVESA IFEX — Interface Exchange Framework for converting interface/API descriptions |
 | [Unreal-car-simulation-demo](https://github.com/junyang0412/Unreal-car-simulation-demo) ⑂ | Unreal 引擎内用 VSS 数据驱动的整车仿真 Demo | Car simulation inside Unreal Engine driven by VSS data |
+| [automotive-viss2](https://github.com/junyang0412/automotive-viss2) ⑂ | W3C automotive-viss2：VISS 2.0 的 VISSR 参考实现，把车端信号以 WebSocket/HTTP 服务形式暴露 | W3C automotive-viss2 — VISSR reference implementation of VISS 2.0 |
+| [vehicle-information-service](https://github.com/junyang0412/vehicle-information-service) ⑂ | W3C Vehicle Information Service 标准（VISS）的一个实现 | Implementation of the W3C Vehicle Information Service standard |
+| [vissr-integration](https://github.com/junyang0412/vissr-integration) ⑂ | VISSR 与数据层实时同步的概念验证示例（证明 VISS 可对接 VSS/KUKSA 一类数据源） | PoC demonstrating real-time synchronization between VISSR and the vehicle data layer |
 
 #### 4.5 中间件 · 运行时与编排 / Runtime & orchestration
 
