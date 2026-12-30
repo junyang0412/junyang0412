@@ -359,6 +359,25 @@ ROBO_DATA_SUB: Dict[str, List[str]] = {
 }
 ROBO_DATA_FALLBACK = "4.4 模型生成工具与其他"
 
+# 「2. 场景生成与传感器仿真」组按仿真范式再分二级子类
+SCENE_CAT = "场景生成与传感器仿真"
+SCENE_SUB: Dict[str, List[str]] = {
+    "2.1 传统仿真引擎（UE / Unreal）": [
+        "unreal", "ue4", "ue5", "carla", "airsim", "esmini", "sumo2unreal", "open drive",
+    ],
+    "2.2 生成式仿真（世界模型 / 3DGS）": [
+        "cosmos", "world model", "world-model", "alpasim", "omnidreams", "gaussian",
+        "splat", "3dgs", "gsplat", "nerf", "generative", "synthetic data", "procedural",
+    ],
+    "2.3 传感器仿真模型": [
+        "sensor model", "sensor sim", "sensor synthesis", "ray trac", "ray-trac",
+        "lidar sim", "radar sim", "camera sim", "physics_based", "physics-based",
+        "weather model", "isp", "cmos", "sensor coverage", "capacitive", "sensor interface",
+    ],
+}
+SCENE_FALLBACK = "2.4 其他场景、交通与地图工具"
+SCENE_FORCE: Dict[str, str] = {}
+
 # 某组内部再分二级子类的统一登记：组名 -> (子类规则, 兜底子类, 依据文档)
 SUB_GROUPS: Dict[str, Tuple[Dict[str, List[str]], str, str]] = {
     SDV_CAT: (SDV_SUB, SDV_FALLBACK, "《SDV平台软件综述》章节"),
@@ -367,6 +386,7 @@ SUB_GROUPS: Dict[str, Tuple[Dict[str, List[str]], str, str]] = {
     "1. 算法": (ROBO_ALGO_SUB, ROBO_ALGO_FALLBACK, "《机器人应用综述》第 1 章"),
     "3. 场景仿真": (ROBO_SIM_SUB, ROBO_SIM_FALLBACK, "《机器人应用综述》第 3 章"),
     "4. 数据闭环": (ROBO_DATA_SUB, ROBO_DATA_FALLBACK, "《机器人应用综述》第 4 章"),
+    SCENE_CAT: (SCENE_SUB, SCENE_FALLBACK, "仿真范式（传统引擎 / 生成式 / 传感器模型）"),
 }
 SUB_FORCE: Dict[str, Dict[str, str]] = {
     SDV_CAT: SDV_FORCE,
@@ -375,6 +395,7 @@ SUB_FORCE: Dict[str, Dict[str, str]] = {
     "1. 算法": {},
     "3. 场景仿真": {},
     "4. 数据闭环": {},
+    SCENE_CAT: SCENE_FORCE,
 }
 
 # 按仓库名强制归入指定汽车主分类（优先级高于所有关键词匹配，避免被前序组抢先命中）
@@ -524,6 +545,8 @@ def apply_overrides() -> None:
         SIM_FORCE[(name or "").lower()] = sub
     for name, sub in (data.get("sdlc_force") or {}).items():
         SDLC_FORCE[(name or "").lower()] = sub
+    for name, sub in (data.get("scene_force") or {}).items():
+        SCENE_FORCE[(name or "").lower()] = sub
     for name, cat in (data.get("automotive_force") or {}).items():
         AUTO_FORCE[(name or "").lower()] = cat
     for name, cat in (data.get("robotics_force") or {}).items():
