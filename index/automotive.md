@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1213 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1215 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -663,12 +663,12 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（317）
+## SDV平台软件（319）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
 | 4.1 中间件 · 应用层接口 | 2 |
-| 4.2 操作系统 OS / Operating systems & RTOS | 46 |
+| 4.2 操作系统 OS / Operating systems & RTOS | 45 |
 | 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 119 |
 | 4.4 中间件 · S-CORE 软件栈 | 8 |
 | 4.5 中间件 · 数据抽象层（KUKSA / VSS） | 22 |
@@ -677,7 +677,7 @@
 | 4.8 车规 Hypervisor 与虚拟化 | 25 |
 | 4.9 标定与诊断 | 22 |
 | 4.10 SDV 虚拟验证平台 | 11 |
-| 4.11 Rust 生态与车规 Rust | 10 |
+| 4.11 Rust 生态与车规 Rust | 13 |
 | 4.12 云端平台与 AI 编排 | 3 |
 | 4.13 SDV 项目与参考栈 | 10 |
 | 4.14 商用车 SDV 平台 | 0 |
@@ -691,13 +691,12 @@
 | [mifsa](https://github.com/junyang0412/mifsa) | A middleware framework for SOA-based automotive |
 | [application-framework](https://github.com/junyang0412/application-framework) ⑂ | — |
 
-### 4.2 操作系统 OS / Operating systems & RTOS（46）
+### 4.2 操作系统 OS / Operating systems & RTOS（45）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [aos-miosix](https://github.com/junyang0412/aos-miosix) ⑂ | AOS course: embedded and real-time OS examples with Miosix |
 | [aos_core_zephyr](https://github.com/junyang0412/aos_core_zephyr) ⑂ | Aos core application for Zephyr RTOS |
-| [ariel-os](https://github.com/junyang0412/ariel-os) ⑂ | Ariel OS is a library operating system for secure, memory-safe, low-power Internet of Things, written in Rust |
 | [challenge-threadx-and-beyond](https://github.com/junyang0412/challenge-threadx-and-beyond) ⑂ | Eclipse ThreadX is the first and only open source Real-Time Operating System (RTOS) certified for safety-critical appli… |
 | [contiki](https://github.com/junyang0412/contiki) ⑂ | The official git repository for Contiki, the open source OS for the Internet of Things |
 | [cyberQNX](https://github.com/junyang0412/cyberQNX) ⑂ | — |
@@ -1017,18 +1016,21 @@
 | [xverse-platform](https://github.com/junyang0412/xverse-platform) ⑂ | — |
 | [xverse-studio](https://github.com/junyang0412/xverse-studio) ⑂ | User friendly tool to operate X-verse |
 
-### 4.11 Rust 生态与车规 Rust（10）
+### 4.11 Rust 生态与车规 Rust（13）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [ace](https://github.com/junyang0412/ace) ⑂ | Automotive Communication Engine |
 | [adlt](https://github.com/junyang0412/adlt) ⑂ | Library and tools to handle automotive DLT (diagnostic log- and trace-) files in Rust. |
+| [ariel-os](https://github.com/junyang0412/ariel-os) ⑂ | Ariel OS is a library operating system for secure, memory-safe, low-power Internet of Things, written in Rust |
 | [bevy](https://github.com/junyang0412/bevy) ⑂ | A refreshingly simple data-driven game engine built in Rust |
 | [bw-r-drivers-tc37x](https://github.com/junyang0412/bw-r-drivers-tc37x) ⑂ | — |
 | [egui](https://github.com/junyang0412/egui) ⑂ | egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native |
+| [embassy](https://github.com/junyang0412/embassy) ⑂ | Modern embedded framework, using Rust and async. |
 | [rune](https://github.com/junyang0412/rune) ⑂ | Rune: Native UI framework |
 | [rust-bindgen](https://github.com/junyang0412/rust-bindgen) ⑂ | Automatically generates Rust FFI bindings to C (and some C++) libraries. |
 | [ssam](https://github.com/junyang0412/ssam) ⑂ | SSAM is a solution developed to enable fast execution of container-native apps and continuous runtime integrity verific… |
+| [tokio](https://github.com/junyang0412/tokio) ⑂ | A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ... |
 | [uds_stack](https://github.com/junyang0412/uds_stack) ⑂ | Workspace repository for the MicroVision UDS Stack |
 | [veecle-os](https://github.com/junyang0412/veecle-os) ⑂ | Veecle Operating System for system development. |
 

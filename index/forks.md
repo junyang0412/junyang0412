@@ -1,16 +1,16 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2486 个未进入汽车 / 机器人索引的公开仓库（其中 2473 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2484 个未进入汽车 / 机器人索引的公开仓库（其中 2471 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
 | 车载生态、SDV 与 V2X | 311 |
-| 仿真、渲染与 3D | 295 |
+| 仿真、渲染与 3D | 294 |
 | AI、LLM 与智能体 | 251 |
-| 嵌入式、内核与虚拟化 | 102 |
+| 嵌入式、内核与虚拟化 | 101 |
 | 通信与网络 | 62 |
 | 云原生、数据与基础设施 | 84 |
 | 编程语言与基础库 | 282 |
@@ -333,7 +333,7 @@
 - [xrslam_c-](https://github.com/junyang0412/xrslam_c-) ⑂ — OpenXRLab Visual-inertial SLAM Toolbox and Benchmark
 - [YabLoc](https://github.com/junyang0412/YabLoc) ⑂ — Open source visual localization for self-driving vehicles
 
-## 仿真、渲染与 3D（295）
+## 仿真、渲染与 3D（294）
 
 - [3d-road-geometry-coupling](https://github.com/junyang0412/3d-road-geometry-coupling) ⑂ — Tool zur Modellierung von Fahrdynamik auf dreidimensionalen Strassen mit zweidimensionalen Fahrdyna…
 - [3d-tiles-tools](https://github.com/junyang0412/3d-tiles-tools) ⑂ — —
@@ -570,7 +570,6 @@
 - [The-Eyes-Have-It](https://github.com/junyang0412/The-Eyes-Have-It) ⑂ — An intuitive approach for 3D Occupancy Detection
 - [thecherno_opengl](https://github.com/junyang0412/thecherno_opengl) ⑂ — My code-along on TheCherno opengl tutorial
 - [time-discrete-race-simulator](https://github.com/junyang0412/time-discrete-race-simulator) ⑂ — A time-discrete race simulator written in Rust
-- [tokio](https://github.com/junyang0412/tokio) ⑂ — A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, sched…
 - [Torque3D](https://github.com/junyang0412/Torque3D) ⑂ — MIT Licensed Open Source version of Torque 3D from GarageGames (obsolete)
 - [Tribol](https://github.com/junyang0412/Tribol) ⑂ — Modular interface physics library featuring state-of-the-art contact physics methods.
 - [Turbo](https://github.com/junyang0412/Turbo) ⑂ — Turbo is rendering engine base Vulkan
@@ -885,7 +884,7 @@
 - [Xinference](https://github.com/junyang0412/Xinference) ⑂ — Swap GPT for any LLM by changing a single line of code. Xinference lets you run open-source, speech…
 - [zonggeAgent](https://github.com/junyang0412/zonggeAgent) ⑂ — 基于 **.NET 9 + Semantic Kernel** 的通用型 AI 智能体桌面应用。聚合 OpenAI / DeepSeek / Claude 等多模型，支持插件热加载、SubAgent…
 
-## 嵌入式、内核与虚拟化（102）
+## 嵌入式、内核与虚拟化（101）
 
 - [a653rs-linux](https://github.com/junyang0412/a653rs-linux) ⑂ — —
 - [android-kernel-common](https://github.com/junyang0412/android-kernel-common) ⑂ — —
@@ -916,7 +915,6 @@
 - [ebcl_dev_container](https://github.com/junyang0412/ebcl_dev_container) ⑂ — EB corbos Linux SDK dev container
 - [ecal-gpsd-client](https://github.com/junyang0412/ecal-gpsd-client) ⑂ — eCAL interface to the linux gps service daemon
 - [elos](https://github.com/junyang0412/elos) ⑂ — elos -- event logging and management with normalized output-format for Linux
-- [embassy](https://github.com/junyang0412/embassy) ⑂ — Modern embedded framework, using Rust and async.
 - [embed-ai-assist](https://github.com/junyang0412/embed-ai-assist) ⑂ — AI-assisted embedded development automation framework
 - [embed-ai-tool](https://github.com/junyang0412/embed-ai-tool) ⑂ — 面向 AI 编程助手的嵌入式开发技能集，为大模型提供 MCU 固件开发全流程能力。涵盖多工具链构建（Keil / IAR / CMake / PlatformIO）、烧录、GDB 调试、串口监视、M…
 - [embeddedRTPS-Linux](https://github.com/junyang0412/embeddedRTPS-Linux) ⑂ — —
