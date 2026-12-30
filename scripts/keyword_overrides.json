@@ -341,7 +341,8 @@
     "xverse-platform": "4.10 SDV 虚拟验证平台",
     "xverse-studio": "4.10 SDV 虚拟验证平台",
     "nexosim": "4.10 SDV 虚拟验证平台",
-    "virtual-engineering-workbench": "4.10 SDV 虚拟验证平台"
+    "virtual-engineering-workbench": "4.10 SDV 虚拟验证平台",
+    "hephaestus": "4.10 SDV 虚拟验证平台"
   },
   "exclude_auto": [
     "FluidSystemComponents",

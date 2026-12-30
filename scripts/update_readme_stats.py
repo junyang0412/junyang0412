@@ -90,6 +90,22 @@ def patch_sdv_410(text: str) -> str:
     return text
 
 
+# ---- 一次性迁移块 2：4.10 增加 hephaestus 行（幂等，跑完一次后可删） ----
+_H10_ROW = (
+    "| [hephaestus](https://github.com/junyang0412/hephaestus) ⑂ | "
+    "Eclipse SDV Hephaestus 项目官网（Hugo + GitHub Pages，SDV 工具链） | "
+    "Eclipse SDV Hephaestus website — Hugo-based site for the Hephaestus SDV tooling project |\n"
+)
+_H10_ANCHOR = "| [Masonry](https://github.com/junyang0412/Masonry) ⑂ |"
+
+
+def patch_sdv_410_hephaestus(text: str) -> str:
+    text = text.replace("索引里共 10 个，下面全部列出", "索引里共 11 个，下面全部列出")
+    if "hephaestus](https://github.com/junyang0412/hephaestus)" not in text and _H10_ANCHOR in text:
+        text = text.replace(_H10_ANCHOR, _H10_ROW + _H10_ANCHOR, 1)
+    return text
+
+
 def main() -> None:
     lines = ["| 索引 | 收录 | 覆盖主题 |", "| --- | --- | --- |"]
     total = 0
@@ -107,6 +123,7 @@ def main() -> None:
         return
     new = re.sub(re.escape(START) + r".*?" + re.escape(END), block, text, flags=re.S)
     new = patch_sdv_410(new)
+    new = patch_sdv_410_hephaestus(new)
     if new != text:
         with open(README, "w", encoding="utf-8") as fh:
             fh.write(new)
