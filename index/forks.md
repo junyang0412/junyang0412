@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2487 个未进入汽车 / 机器人索引的公开仓库（其中 2474 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2486 个未进入汽车 / 机器人索引的公开仓库（其中 2473 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -17,7 +17,7 @@
 | 数学、算法与建模 | 29 |
 | 前端、应用与工具链 | 185 |
 | 教程、数据集与学习资料 | 92 |
-| 其他 / 未分类 | 794 |
+| 其他 / 未分类 | 793 |
 
 ## 车载生态、SDV 与 V2X（311）
 
@@ -1742,7 +1742,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（794）
+## 其他 / 未分类（793）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -2070,7 +2070,6 @@
 - [hdr-imaging](https://github.com/junyang0412/hdr-imaging) ⑂ — HDR Imaging with Local and Global Tonemapping
 - [heimlig](https://github.com/junyang0412/heimlig) ⑂ — —
 - [helios](https://github.com/junyang0412/helios) ⑂ — —
-- [hephaestus](https://github.com/junyang0412/hephaestus) ⑂ — Hephaestus project main repository
 - [HiPOP](https://github.com/junyang0412/HiPOP) ⑂ — High Performance Optimal Path module
 - [hiroz](https://github.com/junyang0412/hiroz) ⑂ — —
 - [humanoid-bench](https://github.com/junyang0412/humanoid-bench) ⑂ — —

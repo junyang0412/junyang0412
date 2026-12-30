@@ -11,9 +11,9 @@
 <!-- STATS:START -->
 | 索引 | 收录 | 覆盖主题 |
 | --- | --- | --- |
-| [汽车 / Automotive](index/automotive.md) | 1212 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真、测试验证、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
+| [汽车 / Automotive](index/automotive.md) | 1213 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真、测试验证、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
 | [机器人 / Robotics](index/robotics.md) | 319 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
-| [其余 / Others](index/forks.md) | 2487 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
+| [其余 / Others](index/forks.md) | 2486 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
 | **合计** | **4018** | 全部公开仓库（含 fork），自动归类、每周重建 |
 <!-- STATS:END -->
 
@@ -248,10 +248,11 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 #### 4.10 SDV 虚拟验证平台 / SDV virtual validation platforms
 
-> 虚拟 ECU、数字孪生与 MIL/SIL 下的系统级验证：X-Verse 三件套（平台 / 蓝图 / 工作室）、Taktflow 的 QNX 产线与测试栈、V-DriveTwin 的 ADAS SIL 平台、sdv_lab，以及 nexosim、VEW 两个通用仿真基座。索引里共 10 个，下面全部列出；外部平台与厂商（本账号没有对应仓库）另附参考链接。
+> 虚拟 ECU、数字孪生与 MIL/SIL 下的系统级验证：X-Verse 三件套（平台 / 蓝图 / 工作室）、Taktflow 的 QNX 产线与测试栈、V-DriveTwin 的 ADAS SIL 平台、sdv_lab，以及 nexosim、VEW 两个通用仿真基座。索引里共 11 个，下面全部列出；外部平台与厂商（本账号没有对应仓库）另附参考链接。
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
+| [hephaestus](https://github.com/junyang0412/hephaestus) ⑂ | Eclipse SDV Hephaestus 项目官网（Hugo + GitHub Pages，SDV 工具链） | Eclipse SDV Hephaestus website — Hugo-based site for the Hephaestus SDV tooling project |
 | [Masonry](https://github.com/junyang0412/Masonry) ⑂ | 砌体结构多体仿真（Chrono::Engine 中间件）；本质是通用多体仿真示例，暂随本组列出 | Multibody simulation of masonry structures using Chono::Engine middleware |
 | [nexosim](https://github.com/junyang0412/nexosim) ⑂ | 高性能异步离散事件仿真框架（Determion，Rust） | High-performance asynchronous computation framework for system simulation |
 | [sdv_lab](https://github.com/junyang0412/sdv_lab) ⑂ | 可模块化组装、贴近真实的赛博物理 SDV 开发环境 | Simulate a realistic, modular, and cyber-physical Software-Defined Vehicle (SDV) development environment |
