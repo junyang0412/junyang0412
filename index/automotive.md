@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1303 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1304 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -400,7 +400,7 @@
 | [vtd_interface](https://github.com/junyang0412/vtd_interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |
 
-## 场景生成与传感器仿真（302）
+## 场景生成与传感器仿真（303）
 
 | 子类（按仿真范式（传统 / 生成式 / 传感器模型 / 混合 / 动力学）） | 数量 |
 | --- | --- |
@@ -408,7 +408,7 @@
 | 2.2 生成式仿真（世界模型 / 3DGS） | 56 |
 | 2.3 传感器仿真模型 | 14 |
 | 2.4 传统和生成式仿真结合 | 8 |
-| 2.5 车辆动力学仿真 | 16 |
+| 2.5 车辆动力学仿真 | 17 |
 | 2.6 其他场景、交通与地图工具 | 196 |
 
 ### 2.1 传统仿真引擎（UE / Unreal）（12）
@@ -521,7 +521,7 @@
 | [TeraSim-Deploy](https://github.com/junyang0412/TeraSim-Deploy) ⑂ | — |
 | [TeraSim-Mcity-2.0](https://github.com/junyang0412/TeraSim-Mcity-2.0) ⑂ | TeraSim open-source academic version with co-simulation |
 
-### 2.5 车辆动力学仿真（16）
+### 2.5 车辆动力学仿真（17）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -539,6 +539,7 @@
 | [motrix-forge](https://github.com/junyang0412/motrix-forge) ⑂ | An efficient articulated physics world editing tool to create, edit, and configure — precisely describing the kinematic… |
 | [nnodely](https://github.com/junyang0412/nnodely) ⑂ | Model-structured neural network framework for modeling and control of physical systems. nnodely is part of a big projec… |
 | [nnodely-applications](https://github.com/junyang0412/nnodely-applications) ⑂ | Applications of Model-Structured Neural Networks using nnodely |
+| [Open-Car-Dynamics](https://github.com/junyang0412/Open-Car-Dynamics) ⑂ | C++ Implementation of a Multibody Vehicle Dynamics Simulation |
 | [Real-Driving-Data-Driven-Vehicle-Dynamics-and-Powertrain-Analysis-based-on-ECU-Signals](https://github.com/junyang0412/Real-Driving-Data-Driven-Vehicle-Dynamics-and-Powertrain-Analysis-based-on-ECU-Signals) ⑂ | This presentsn an automated data analysis tool for the analysis of vehicle dynamics and electric powertrain efficiency.… |
 | [SINDy4Engineers](https://github.com/junyang0412/SINDy4Engineers) ⑂ | An interactive SINDy (Sparse Identification of Nonlinear Dynamics) tutorial designed around engineering applications. |
 

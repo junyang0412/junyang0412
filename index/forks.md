@@ -140,6 +140,7 @@
 - [Driving-Intellenge-Evaluation-Framework](https://github.com/junyang0412/Driving-Intellenge-Evaluation-Framework) ⑂ — —
 - [DrivingGen](https://github.com/junyang0412/DrivingGen) ⑂ — [ICLR 2026] DrivingGen: A Comprehensive Benchmark for Generative Video World Models in Autonomous D…
 - [DrivingSphere](https://github.com/junyang0412/DrivingSphere) ⑂ — —
+- [eathlete-matsim](https://github.com/junyang0412/eathlete-matsim) ⑂ — Customized MATSIM version to simulate electric and automated trucks in Germany
 - [emqx](https://github.com/junyang0412/emqx) ⑂ — The most scalable open-source MQTT broker for IoT, IIoT, and connected vehicles
 - [End-to-end-Autonomous-Driving](https://github.com/junyang0412/End-to-end-Autonomous-Driving) ⑂ — All you need for End-to-end Autonomous Driving
 - [eqasim-java](https://github.com/junyang0412/eqasim-java) ⑂ — The eqasim framework features an integrated transport simulation environment. It is based on the ag…
@@ -214,7 +215,6 @@
 - [OmniNWM](https://github.com/junyang0412/OmniNWM) ⑂ — [ECCV 2026] OmniNWM: Omniscient Navigation World Models for Autonomous Driving
 - [Omniverse-OpenDS](https://github.com/junyang0412/Omniverse-OpenDS) ⑂ — A Set of Configurable Abstractions for Agile Developments of Driving Tasks in OpenDS
 - [Oneiros-OpenDS](https://github.com/junyang0412/Oneiros-OpenDS) ⑂ — An Interactive Graphics User Interface with Automated Layer of Code Generations for Collective Impl…
-- [Open-Car-Dynamics](https://github.com/junyang0412/Open-Car-Dynamics) ⑂ — C++ Implementation of a Multibody Vehicle Dynamics Simulation
 - [open_vins](https://github.com/junyang0412/open_vins) ⑂ — An open source platform for visual-inertial navigation research.
 - [openDS-oss](https://github.com/junyang0412/openDS-oss) ⑂ — Mirror of the OpenDS.de car driving simulator
 - [OpenMATERIAL](https://github.com/junyang0412/OpenMATERIAL) ⑂ — 3D model exchange format with physical material properties for virtual development, test and valida…
