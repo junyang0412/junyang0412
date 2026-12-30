@@ -28,6 +28,25 @@ FILES = [
 ]
 
 
+_ODEX_ANCHOR = (
+    "| [xcp-studio](https://github.com/junyang0412/xcp-studio) ⑂ "
+    "| Windows 优先的 ECU 测量与标定工作站（Rust XCP/CAN 后端 + React UI） "
+    "| Windows-first ECU measurement & calibration workstation (Rust XCP backend, React UI) |"
+)
+_ODEX_ROW = (
+    "| [odex.viewer](https://github.com/junyang0412/odex.viewer) ⑂ "
+    "| 奔驰开源的 Web 版 ODX（ISO 22901）诊断数据浏览器：后端 REST API + 前端可视化，单机只需 Python 3.10+ "
+    "| Mercedes-Benz odex.viewer — web-based viewer for ODX (ISO 22901) diagnostic data |"
+)
+
+
+def patch_odex(text: str) -> str:
+    """一次性迁移：把 odex.viewer 补进 4.9 诊断策展表（幂等）。"""
+    if "odex.viewer" in text or _ODEX_ANCHOR not in text:
+        return text
+    return text.replace(_ODEX_ANCHOR, _ODEX_ANCHOR + "\n" + _ODEX_ROW, 1)
+
+
 def count(path: str) -> int:
     if not os.path.exists(path):
         return 0
@@ -55,6 +74,7 @@ def main() -> None:
         print("README 缺少 STATS 标记，跳过")
         return
     new = re.sub(re.escape(START) + r".*?" + re.escape(END), block, text, flags=re.S)
+    new = patch_odex(new)
     if new != text:
         with open(README, "w", encoding="utf-8") as fh:
             fh.write(new)
