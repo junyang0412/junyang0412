@@ -216,7 +216,9 @@
     ],
     "4.6 中间件 · 运行时与编排": [
       "bluechi",
-      "eclipse-symphony"
+      "eclipse-symphony",
+      "ankaios",
+      "ank-sdk"
     ]
   },
   "sdv_force": {
@@ -321,7 +323,12 @@
     "eclipse-autosd": "4.2 操作系统 OS / Operating systems & RTOS",
     "pullpiri": "4.6 中间件 · 运行时与编排",
     "symphony": "4.6 中间件 · 运行时与编排",
-    "symphony-target-example-rust": "4.6 中间件 · 运行时与编排"
+    "symphony-target-example-rust": "4.6 中间件 · 运行时与编排",
+    "pullpiri-dashboard": "4.6 中间件 · 运行时与编排",
+    "ankaios": "4.6 中间件 · 运行时与编排",
+    "ank-sdk-python": "4.6 中间件 · 运行时与编排",
+    "ank-sdk-rust": "4.6 中间件 · 运行时与编排",
+    "ankaios-dashboard2": "4.6 中间件 · 运行时与编排"
   },
   "exclude_auto": [
     "FluidSystemComponents",
