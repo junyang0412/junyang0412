@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1215 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1216 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -663,11 +663,11 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（319）
+## SDV平台软件（320）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
-| 4.1 中间件 · 应用层接口 | 2 |
+| 4.1 中间件 · 应用层接口 | 3 |
 | 4.2 操作系统 OS / Operating systems & RTOS | 45 |
 | 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 119 |
 | 4.4 中间件 · S-CORE 软件栈 | 8 |
@@ -684,12 +684,13 @@
 | 4.15 自动测试软件 | 0 |
 | 4.16 其他 SDV 资源 | 11 |
 
-### 4.1 中间件 · 应用层接口（2）
+### 4.1 中间件 · 应用层接口（3）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [mifsa](https://github.com/junyang0412/mifsa) | A middleware framework for SOA-based automotive |
 | [application-framework](https://github.com/junyang0412/application-framework) ⑂ | — |
+| [openvehicle-api](https://github.com/junyang0412/openvehicle-api) ⑂ | Project API |
 
 ### 4.2 操作系统 OS / Operating systems & RTOS（45）
 

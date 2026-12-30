@@ -11,9 +11,9 @@
 <!-- STATS:START -->
 | 索引 | 收录 | 覆盖主题 |
 | --- | --- | --- |
-| [汽车 / Automotive](index/automotive.md) | 1215 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真、测试验证、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
+| [汽车 / Automotive](index/automotive.md) | 1216 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真、测试验证、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
 | [机器人 / Robotics](index/robotics.md) | 319 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
-| [其余 / Others](index/forks.md) | 2484 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
+| [其余 / Others](index/forks.md) | 2483 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
 | **合计** | **4018** | 全部公开仓库（含 fork），自动归类、每周重建 |
 <!-- STATS:END -->
 
@@ -94,6 +94,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
 | [mifsa](https://github.com/junyang0412/mifsa) | 面向 SOA 的车载中间件框架 | Middleware framework for SOA-based automotive |
+| [openvehicle-api](https://github.com/junyang0412/openvehicle-api) ⑂ | Eclipse Open Vehicle API：C++ 框架，把车辆功能写成可组合的「服务 / 应用」，经 CAN socket 或 SIL Kit 收发车内信号 | Eclipse Open Vehicle API — C++ framework for composable vehicle functions and services, talking to in-vehicle signals over CAN sockets or SIL Kit |
 
 #### 4.2 操作系统 OS / Operating systems & RTOS
 

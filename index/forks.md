@@ -1,13 +1,13 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2484 个未进入汽车 / 机器人索引的公开仓库（其中 2471 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2483 个未进入汽车 / 机器人索引的公开仓库（其中 2470 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 311 |
+| 车载生态、SDV 与 V2X | 310 |
 | 仿真、渲染与 3D | 294 |
 | AI、LLM 与智能体 | 251 |
 | 嵌入式、内核与虚拟化 | 101 |
@@ -19,7 +19,7 @@
 | 教程、数据集与学习资料 | 92 |
 | 其他 / 未分类 | 793 |
 
-## 车载生态、SDV 与 V2X（311）
+## 车载生态、SDV 与 V2X（310）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -234,7 +234,6 @@
 - [opensafety-mbse](https://github.com/junyang0412/opensafety-mbse) ⑂ — An open source initiative to develop platform independent reference models of the driving environme…
 - [opensbt-core](https://github.com/junyang0412/opensbt-core) — OpenSBT is a Modular Framework for Search-based Testing of Automated Driving Systems. This repo is…
 - [OpenScene](https://github.com/junyang0412/OpenScene) ⑂ — 3D Occupancy Prediction Benchmark in Autonomous Driving
-- [openvehicle-api](https://github.com/junyang0412/openvehicle-api) ⑂ — Project API
 - [optee_os](https://github.com/junyang0412/optee_os) ⑂ — Automotive S32 Optee_os
 - [P3IV](https://github.com/junyang0412/P3IV) ⑂ — Probabilistic Prediction and Planning for Intelligent Vehicles (P3IV) Simulator
 - [pgdrive](https://github.com/junyang0412/pgdrive) ⑂ — PGDrive: an open-ended driving simulator with infinite scenes from procedural generation
