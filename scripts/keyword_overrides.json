@@ -238,7 +238,15 @@
     "open-car-dynamics": "场景生成与传感器仿真",
     "3d-road-geometry-coupling": "场景生成与传感器仿真",
     "gptireukf": "场景生成与传感器仿真",
-    "tire_parameter_and_uncertainty_estimation": "场景生成与传感器仿真"
+    "tire_parameter_and_uncertainty_estimation": "场景生成与传感器仿真",
+    "alpasim": "场景生成与传感器仿真",
+    "alpagym": "场景生成与传感器仿真",
+    "alpamayo": "场景生成与传感器仿真",
+    "alpamayo1.5": "场景生成与传感器仿真",
+    "alpamayo2": "场景生成与传感器仿真",
+    "alpamayo2-edge": "场景生成与传感器仿真",
+    "alpamayo-recipes": "场景生成与传感器仿真",
+    "alpamayo-coc-autolabeler": "场景生成与传感器仿真"
   },
   "sim_force": {
     "vecu-core": "1.1 SIL 平台",
@@ -606,7 +614,15 @@
     "open-car-dynamics": "2.5 车辆动力学仿真",
     "3d-road-geometry-coupling": "2.5 车辆动力学仿真",
     "gptireukf": "2.5 车辆动力学仿真",
-    "tire_parameter_and_uncertainty_estimation": "2.5 车辆动力学仿真"
+    "tire_parameter_and_uncertainty_estimation": "2.5 车辆动力学仿真",
+    "alpasim": "2.2 生成式仿真",
+    "alpagym": "2.2 生成式仿真",
+    "alpamayo": "2.2 生成式仿真",
+    "alpamayo1.5": "2.2 生成式仿真",
+    "alpamayo2": "2.2 生成式仿真",
+    "alpamayo2-edge": "2.2 生成式仿真",
+    "alpamayo-recipes": "2.2 生成式仿真",
+    "alpamayo-coc-autolabeler": "2.2 生成式仿真"
   },
   "test_force": {
     "opensbt-core": "3.1 测试验证框架",

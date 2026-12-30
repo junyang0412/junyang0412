@@ -99,7 +99,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 #### 2.2 生成式仿真（世界模型 / 3DGS）/ Generative simulation
 
-> NVIDIA Cosmos 系列单独成串：平台与推理框架、Transfer1 世界到世界转换、AV 样例工具包、cookbook、Drive-Dreams 合成数据、OmniDreams × AlpaSim 闭环、Evaluator 评测；其后是 3DGS / NeRF 的场景重建与渲染栈。
+> NVIDIA Cosmos 系列单独成串：平台与推理框架、Transfer1 世界到世界转换、AV 样例工具包、cookbook、Drive-Dreams 合成数据、OmniDreams × AlpaSim 闭环、Evaluator 评测；另列 AlpaSim / Alpamayo 一档（闭环仿真器、RL 训练台、四代 VLA 策略、微调 recipe、CoC 标注）；其后是 3DGS / NeRF 的场景重建与渲染栈。
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
@@ -110,6 +110,14 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [cosmos-cookbook](https://github.com/junyang0412/cosmos-cookbook) ⑂ | Cosmos 生态的后训练脚本与样例 | Post-training scripts and samples for NVIDIA Cosmos |
 | [cosmos-drive-dreams](https://github.com/junyang0412/cosmos-drive-dreams) ⑂ | Cosmos-Drive-Dreams：用世界基础模型规模化生成驾驶合成数据 | Scalable synthetic driving data generation with world foundation models |
 | [cosmos-dreams-alpasim](https://github.com/junyang0412/cosmos-dreams-alpasim) ⑂ | OmniDreams × AlpaSim：基于真实数据 rollout 的闭环自动驾驶仿真 | Closed-loop AD simulation with OmniDreams on AlpaSim |
+| [alpasim](https://github.com/junyang0412/alpasim) ⑂ | AlpaSim：NVIDIA 开源的车端 AV 闭环研究仿真器——微服务 + gRPC 组件化，渲染器可插（默认 NuRec 神经重建，可换 OmniDreams / Cosmos3 Sim-Auto 视频模型），带传感器噪声与状态化视频渲染 | AlpaSim — modular, lightweight, data-driven closed-loop AV simulator |
+| [alpagym](https://github.com/junyang0412/alpagym) ⑂ | AlpaGym：端到端驾驶策略的强化学习框架——AlpaSim 当环境、Cosmos-RL 当分布式 rollout 与训练器，策略按自己开出的结果学 | AlpaGym — RL framework for end-to-end AD policies |
+| [alpamayo](https://github.com/junyang0412/alpamayo) ⑂ | Alpamayo 1 Nano：10B 推理型 VLA 驾驶模型，轨迹与因果推理（Chain-of-Causation）成对输出 | Alpamayo 1 Nano — 10B reasoning VLA model with Chain-of-Causation |
+| [alpamayo1.5](https://github.com/junyang0412/alpamayo1.5) ⑂ | Alpamayo 1.5 Nano：RL 增强推理，加导航引导与视觉问答 | Alpamayo 1.5 Nano — RL-enhanced reasoning, navigation guidance, VQA |
+| [alpamayo2](https://github.com/junyang0412/alpamayo2) ⑂ | Alpamayo 2 Super：开放 34B 多任务 AV 基础模型 | Alpamayo 2 Super — open 34B multi-task foundation model |
+| [alpamayo2-edge](https://github.com/junyang0412/alpamayo2-edge) ⑂ | Alpamayo 2 Edge：2B 车端推理 VLA，自适应推理产出轨迹与因果解释，面向微调与高效部署 | Alpamayo 2 Edge — 2B in-vehicle reasoning VLA model |
+| [alpamayo-recipes](https://github.com/junyang0412/alpamayo-recipes) ⑂ | Alpamayo 开发枢纽：微调、RL 后训练、量化、部署的现成 recipe | Developer hub for Alpamayo recipes (fine-tune / RFT / quantization / deployment) |
+| [alpamayo-coc-autolabeler](https://github.com/junyang0412/alpamayo-coc-autolabeler) ⑂ | CoC 自动标注流水线：从原始驾驶片段生成因果推理标签与 meta-action | CoC Autolabeler — autolabeling pipeline for CoC reasoning |
 | [cosmos-data-factory](https://github.com/junyang0412/cosmos-data-factory) ⑂ | 面向 Physical AI 的合成数据生成工作流 | Synthetic data generation workflows for Physical AI |
 | [cosmos-evaluator](https://github.com/junyang0412/cosmos-evaluator) ⑂ | 对生成视频做自动评测与打分的系统 | Automated evaluation and grading for synthetic video |
 | [gaussian-splatting](https://github.com/junyang0412/gaussian-splatting) ⑂ | 3DGS 原始参考实现：实时辐射场渲染 | Original reference implementation of 3D Gaussian Splatting |
@@ -125,6 +133,8 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [procedure-world-sim](https://github.com/junyang0412/procedure-world-sim) | 程序化生成世界 / 场景的仿真 | Procedural world simulation |
 | [SynTiSC](https://github.com/junyang0412/SynTiSC) | 交通场景合成与生成实验 | Synthetic traffic scenario experiments |
 | [FM-for-Scenario-Generation-Analysis](https://github.com/junyang0412/FM-for-Scenario-Generation-Analysis) | 用基础模型做驾驶场景生成与分析的论文清单 | Foundation models for driving-scenario generation (paper list) |
+
+> 上游参考——**AlpaSim / Alpamayo 生成式闭环**：AlpaSim 是外壳（微服务 + gRPC，渲染器可插：默认 [NuRec](https://docs.nvidia.com/nurec/) 神经重建，可切 OmniDreams / Cosmos3 Sim-Auto 视频模型）；Alpamayo 1 → 1.5 → 2 / 2-Edge 是被驱动的 VLA 策略（10B 推理 → RL 增强推理 + 导航 / 问答 → 34B 多任务 → 2B 车端）；AlpaGym 用 AlpaSim 当环境、Cosmos-RL 当训练器把 RL 闭环接起来；[alpamayo-recipes](https://github.com/NVlabs/alpamayo-recipes) 是这几代的微调 / RFT / 量化 / 部署 recipe 集，[alpamayo-coc-autolabeler](https://github.com/NVlabs/alpamayo-coc-autolabeler) 产 CoC 标注喂训练。AlpaSim 除 Alpamayo 系外还支持 VaVAM、LTFv6 等外部策略；与 2.4 的 [autowarefoundation/alpamayo-autoware](https://github.com/autowarefoundation/alpamayo-autoware) 是同一策略在 ROS 2 / Autoware 侧的落地。
 
 #### 2.3 传感器仿真模型 / Sensor simulation models
 
