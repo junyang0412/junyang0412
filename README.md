@@ -178,13 +178,12 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [nnodely](https://github.com/junyang0412/nnodely) ⑂ | 模型结构化神经网络（MSNN）：把物理结构（状态、输入、非线性项）直接编码进网络拓扑，用于物理系统建模与控制 | Model-structured neural network framework for modeling and control of physical systems |
 | [nnodely-applications](https://github.com/junyang0412/nnodely-applications) ⑂ | nnodely / MSNN 的应用集：把模型结构化网络落到具体物理系统案例上 | Applications of model-structured neural networks using nnodely |
 | [warp](https://github.com/junyang0412/warp) ⑂ | NVIDIA Warp：面向加速仿真、数据生成与空间计算的 Python 框架（JIT 到 CUDA，天然支持可微） | A Python framework for accelerated simulation, data generation and spatial computing |
-| [Genesis](https://github.com/junyang0412/Genesis) ⑂ | Genesis：面向通用机器人与具身智能的物理引擎 / 生成式世界（可微仿真栈） | A generative world for general-purpose robotics and embodied AI learning |
-| [newton](https://github.com/junyang0412/newton) ⑂ | NVIDIA Newton：构建在 Warp 之上的开源 GPU 加速物理引擎，面向机器人学 | Open-source GPU-accelerated physics engine built upon NVIDIA Warp |
-| [mujoco_warp](https://github.com/junyang0412/mujoco_warp) ⑂ | MuJoCo Warp：MuJoCo 的 GPU 优化版本，专为 NVIDIA 硬件设计 | GPU-optimized version of the MuJoCo physics simulator for NVIDIA hardware |
 
 > 外部参考——**降阶模型 ROM / 代理模型 / PINN**：[DeepXDE](https://github.com/lululxvi/deepxde)（PINN、fPINN、DeepONet 等物理知情神经网络的库，`lululxvi`）。
 >
-> 外部参考——**可微仿真**：[JAX](https://github.com/jax-ml/jax)（可微、可 JIT、可自动并行的数值底座，Waymax / jax-md / jax-cfd 都建在它上面）；NVIDIA Warp、Genesis 见上表。
+> 外部参考——**可微仿真**：[JAX](https://github.com/jax-ml/jax)（可微、可 JIT、可自动并行的数值底座，Waymax / jax-md / jax-cfd 都建在它上面）；NVIDIA Warp 见上表。
+>
+> 外部参考——**GPU 并行物理引擎（Newton / MuJoCo Warp / Genesis）**：Genesis、NVIDIA Newton、MuJoCo Warp 按「机器人物理引擎」口径收录在[机器人索引 · 3.1 传统物理仿真平台](index/robotics.md)，此处只作交叉引用 —— [Genesis](https://github.com/junyang0412/Genesis)、[newton](https://github.com/junyang0412/newton)、[mujoco_warp](https://github.com/junyang0412/mujoco_warp)。
 >
 > 外部参考——**基于 AI 的模型降阶**：[SINDy4Engineers](https://github.com/paullililili/SINDy4Engineers)（上表 fork 的原仓）。
 >
