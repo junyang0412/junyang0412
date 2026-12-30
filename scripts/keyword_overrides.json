@@ -138,6 +138,11 @@
     "SilKit_py_scenario_runner": "1.1 SIL 平台",
     "autra": "1.1 SIL 平台"
   },
+  "forks": {
+    "前端、应用与工具链": [
+      "desktop"
+    ]
+  },
   "sdv_sub": {
     "4.8 车规 Hypervisor 与虚拟化": [
       "hypervisor",
