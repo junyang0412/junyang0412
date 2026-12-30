@@ -28,47 +28,6 @@ FILES = [
 ]
 
 
-_FLYNC_ROW = (
-    "| [FLYNC](https://github.com/junyang0412/FLYNC) ⑂ "
-    "| Technica Engineering 的 FLYNC（FLexible YAML-based Network Configuration）：用 YAML 描述整车网络配置，"
-    "配套 schema 与 SDK，做分层校验、配置即代码与 CI 集成 "
-    "| FLYNC — FLexible Yaml-based Network Configuration: repository-native, configuration-as-code model and SDK for vehicle networks |"
-)
-
-_FLYNC_ANCHOR = "\n\n#### 4.4 中间件 · S-CORE 软件栈"
-
-
-def _add_flync_rules() -> None:
-    """一次性迁移：FLYNC 落入 4.3 通信中间件（幂等）。"""
-    path = os.path.join(ROOT, "scripts/keyword_overrides.json")
-    if not os.path.exists(path):
-        return
-    with open(path, encoding="utf-8") as fh:
-        src = fh.read()
-    if '"FLYNC": "4.3 中间件 · 通信' in src:
-        return
-    sub_anchor = '      "up-cpp"\n    ],'
-    sub_new = '      "up-cpp",\n      "flync"\n    ],'
-    force_anchor = '    "mbse-handbook": "4.7 MBSE 与建模"\n  }, '
-    force_anchor = force_anchor.rstrip()
-    force_new = (
-        '    "mbse-handbook": "4.7 MBSE 与建模",\n'
-        '    "FLYNC": "4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）"\n  },'
-    )
-    if sub_anchor in src and force_anchor in src:
-        src = src.replace(sub_anchor, sub_new, 1).replace(force_anchor, force_new, 1)
-        with open(path, "w", encoding="utf-8") as fh:
-            fh.write(src)
-        print("keyword_overrides.json 已补 FLYNC 规则")
-
-
-def patch_flync(text: str) -> str:
-    """一次性迁移：把 FLYNC 补进 4.3 通信策展表（幂等）。"""
-    if "FLYNC" in text or _FLYNC_ANCHOR not in text:
-        return text
-    return text.replace(_FLYNC_ANCHOR, "\n" + _FLYNC_ROW + _FLYNC_ANCHOR, 1)
-
-
 def count(path: str) -> int:
     if not os.path.exists(path):
         return 0
@@ -96,8 +55,6 @@ def main() -> None:
         print("README 缺少 STATS 标记，跳过")
         return
     new = re.sub(re.escape(START) + r".*?" + re.escape(END), block, text, flags=re.S)
-    _add_flync_rules()
-    new = patch_flync(new)
     if new != text:
         with open(README, "w", encoding="utf-8") as fh:
             fh.write(new)
