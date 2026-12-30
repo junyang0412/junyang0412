@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1203 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1204 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -666,7 +666,7 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（306）
+## SDV平台软件（307）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
@@ -675,7 +675,7 @@
 | 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 119 |
 | 4.4 中间件 · S-CORE 软件栈 | 8 |
 | 4.5 中间件 · 数据抽象层（KUKSA / VSS） | 22 |
-| 4.6 中间件 · 运行时与编排 | 16 |
+| 4.6 中间件 · 运行时与编排 | 17 |
 | 4.7 MBSE 与建模 | 5 |
 | 4.8 车规 Hypervisor 与虚拟化 | 25 |
 | 4.9 标定与诊断 | 22 |
@@ -909,7 +909,7 @@
 | [vss-gui-tool](https://github.com/junyang0412/vss-gui-tool) ⑂ | — |
 | [vss-tools](https://github.com/junyang0412/vss-tools) ⑂ | Software for working with VSS (https://github.com/COVESA/vehicle_signal_specification) |
 
-### 4.6 中间件 · 运行时与编排（16）
+### 4.6 中间件 · 运行时与编排（17）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -926,6 +926,7 @@
 | [leda-contrib-self-update-agent](https://github.com/junyang0412/leda-contrib-self-update-agent) ⑂ | Eclipse Leda - Self Update Agent (SUA) |
 | [leda-example-applications](https://github.com/junyang0412/leda-example-applications) ⑂ | Vehicle application examples and use cases for Eclipse Leda, Velocitas, Kuksa |
 | [leda-utils](https://github.com/junyang0412/leda-utils) ⑂ | Convenience scripts for Eclipse Leda quickstart tutorials |
+| [pullpiri](https://github.com/junyang0412/pullpiri) ⑂ | Eclipse Pullpiri provides efficient vehicle service orchestrator framework to realize the potential benefits of cloud n… |
 | [sdv-runtime](https://github.com/junyang0412/sdv-runtime) ⑂ | — |
 | [timpani26](https://github.com/junyang0412/timpani26) ⑂ | Eclipse timpani provides Distributed real-time scheduling system with time-triggered execution capabilities  with AI Wo… |
 | [vision_pilot_model_recipes](https://github.com/junyang0412/vision_pilot_model_recipes) ⑂ | Inference, containerization and middleware recipes for Vision Pilot related AI models |

@@ -247,7 +247,6 @@
 - [pluto](https://github.com/junyang0412/pluto) ⑂ — PLUTO: Push the Limit of Imitation Learning-based Planning for Autonomous Driving
 - [PreMAT-Vehicle-Models](https://github.com/junyang0412/PreMAT-Vehicle-Models) ⑂ — A repository for evaluating different dynamic vehicle models
 - [pt2matsim](https://github.com/junyang0412/pt2matsim) ⑂ — Package to create a multi-modal MATSim network and schedule from public transit data (GTFS or HAFAS…
-- [pullpiri](https://github.com/junyang0412/pullpiri) ⑂ — Eclipse Pullpiri provides efficient vehicle service orchestrator framework to realize the potential…
 - [py123d](https://github.com/junyang0412/py123d) ⑂ — 123D: A Unified Library for Multi-Modal Autonomous Driving Data
 - [python-matsim](https://github.com/junyang0412/python-matsim) ⑂ — A simple python API to interact with the MATSim simulation
 - [Qwen-Drive-1.0](https://github.com/junyang0412/Qwen-Drive-1.0) ⑂ — An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving
@@ -314,6 +313,7 @@
 - [vehicle_captain_its_lib_c_cxx](https://github.com/junyang0412/vehicle_captain_its_lib_c_cxx) ⑂ — Library for ETSI V2X messages
 - [vehicle_captain_routing_core](https://github.com/junyang0412/vehicle_captain_routing_core) ⑂ — V2X & V2N Routing Software
 - [VehicleInterfaces](https://github.com/junyang0412/VehicleInterfaces) ⑂ — Free (standard conforming) library for interface definitions and architectures for vehicle system m…
+- [vel](https://github.com/junyang0412/vel) ⑂ — The Vehicle Evidence Layer supplies the necessary evidence to OEM layers for managing OEM decisions.
 - [VideoActionModel](https://github.com/junyang0412/VideoActionModel) ⑂ — VaViM and VaVAM: Autonomous Driving through Video Generative Modeling (official repository).
 - [view-of-delft-dataset](https://github.com/junyang0412/view-of-delft-dataset) ⑂ — This repository shares the documentation and development kit of the View of Delft automotive datase…
 - [vista](https://github.com/junyang0412/vista) ⑂ — Data-driven simulation for training and evaluating full-scale autonomous vehicles.
