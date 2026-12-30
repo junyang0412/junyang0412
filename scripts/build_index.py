@@ -378,8 +378,13 @@ SCENE_SUB: Dict[str, List[str]] = {
         "real2sim", "real-to-sim", "photorealistic", "photo-realistic",
         "hybrid simulation", "splat + carla", "closed-loop render",
     ],
+    "2.5 动力学仿真": [
+        "differentiable sim", "differentiable physics", "pinn", "physics-informed",
+        "reduced order", "reduced-order", "model order reduction", "surrogate model",
+        "model-structured", "sindy", "gpu-parallel", "multibody",
+    ],
 }
-SCENE_FALLBACK = "2.5 其他场景、交通与地图工具"
+SCENE_FALLBACK = "2.6 其他场景、交通与地图工具"
 SCENE_FORCE: Dict[str, str] = {}
 
 # 「3. 测试验证与数据记录」组按验证环节再分二级子类
@@ -409,7 +414,7 @@ SUB_GROUPS: Dict[str, Tuple[Dict[str, List[str]], str, str]] = {
     "1. 算法": (ROBO_ALGO_SUB, ROBO_ALGO_FALLBACK, "《机器人应用综述》第 1 章"),
     "3. 场景仿真": (ROBO_SIM_SUB, ROBO_SIM_FALLBACK, "《机器人应用综述》第 3 章"),
     "4. 数据闭环": (ROBO_DATA_SUB, ROBO_DATA_FALLBACK, "《机器人应用综述》第 4 章"),
-    SCENE_CAT: (SCENE_SUB, SCENE_FALLBACK, "仿真范式（传统 / 生成式 / 传感器模型 / 混合）"),
+    SCENE_CAT: (SCENE_SUB, SCENE_FALLBACK, "仿真范式（传统 / 生成式 / 传感器模型 / 混合 / 动力学）"),
     TEST_CAT: (TEST_SUB, TEST_FALLBACK, "验证环节（测试框架 / 功能安全 / 数据采集）"),
 }
 SUB_FORCE: Dict[str, Dict[str, str]] = {

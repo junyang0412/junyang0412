@@ -220,7 +220,14 @@
     "terasim-deploy": "场景生成与传感器仿真",
     "carla2real": "场景生成与传感器仿真",
     "terasim-mcity-2.0": "场景生成与传感器仿真",
-    "cread": "测试验证与数据记录"
+    "cread": "测试验证与数据记录",
+    "sindy4engineers": "场景生成与传感器仿真",
+    "nnodely": "场景生成与传感器仿真",
+    "nnodely-applications": "场景生成与传感器仿真",
+    "warp": "场景生成与传感器仿真",
+    "genesis": "场景生成与传感器仿真",
+    "newton": "场景生成与传感器仿真",
+    "mujoco_warp": "场景生成与传感器仿真"
   },
   "sim_force": {
     "vecu-core": "1.1 SIL 平台",
@@ -569,7 +576,14 @@
     "carla2real": "2.4 传统和生成式仿真结合",
     "terasim": "2.4 传统和生成式仿真结合",
     "terasim-deploy": "2.4 传统和生成式仿真结合",
-    "terasim-mcity-2.0": "2.4 传统和生成式仿真结合"
+    "terasim-mcity-2.0": "2.4 传统和生成式仿真结合",
+    "sindy4engineers": "2.5 动力学仿真",
+    "nnodely": "2.5 动力学仿真",
+    "nnodely-applications": "2.5 动力学仿真",
+    "warp": "2.5 动力学仿真",
+    "genesis": "2.5 动力学仿真",
+    "newton": "2.5 动力学仿真",
+    "mujoco_warp": "2.5 动力学仿真"
   },
   "test_force": {
     "opensbt-core": "3.1 测试验证框架",
