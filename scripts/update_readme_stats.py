@@ -28,6 +28,72 @@ FILES = [
 ]
 
 
+_DSE_ROWS = """
+| [dse.sdp](https://github.com/junyang0412/dse.sdp) ⑂ | DSE 的仿真开发平台：把模型、网络与工具链组装成一体化的系统级仿真 | Simulation Development Platform of the Dynamic Simulation Environment Core Platform |
+| [dse.fmi](https://github.com/junyang0412/dse.fmi) ⑂ | DSE 的 FMI 支持库（FMU 导入 / 导出与联合仿真） | FMI Libraries of the Dynamic Simulation Environment Core Platform |
+| [dse.modelc](https://github.com/junyang0412/dse.modelc) ⑂ | DSE 的 Model C 库：模型描述的 C 侧接口与模型运行支撑 | Model C Library of the Dynamic Simulation Environment Core Platform |
+| [dse.clib](https://github.com/junyang0412/dse.clib) ⑂ | DSE 的 C 基础库：各模块共用的数据结构与工具函数 | C Library of the Dynamic Simulation Environment Core Platform |
+| [dse.network](https://github.com/junyang0412/dse.network) ⑂ | DSE 的网络模型：描述总线 / 拓扑与节点连接关系 | Network Model of the Dynamic Simulation Environment Core Platform |
+| [dse.ncodec](https://github.com/junyang0412/dse.ncodec) ⑂ | DSE 的网络编解码库：报文的打包与解析 | Network Codec Library of the Dynamic Simulation Environment (DSE) Core Platform |
+| [dse.standards](https://github.com/junyang0412/dse.standards) ⑂ | DSE 的标准扩展：对接 FMI 之外的行业标准 | Standards Extensions supporting the Dynamic Simulation Environment Core Platform |
+| [dse.schemas](https://github.com/junyang0412/dse.schemas) ⑂ | DSE 配置与模型描述文件的 schema 定义 | Schemas of the Dynamic Simulation Environment Core Platform |
+| [dse.agents](https://github.com/junyang0412/dse.agents) ⑂ | DSE 的代理工具与 MCP 服务器：用 AI 代理驱动仿真环境的运维 | Agentic tools and MCP servers of the Dynamic Simulation Environment (DSE) Core Platform |
+| [dse.doc](https://github.com/junyang0412/dse.doc) ⑂ | DSE 的官方文档 | Documentation of the Dynamic Simulation Environment Core Platform |"""  # noqa: E501
+
+_DSE_ANCHOR = "\n\n#### 1.2 HIL 平台"
+
+_DSE_FORCE = [
+    "dse.sdp",
+    "dse.fmi",
+    "dse.modelc",
+    "dse.clib",
+    "dse.network",
+    "dse.ncodec",
+    "dse.standards",
+    "dse.schemas",
+    "dse.agents",
+    "dse.doc",
+]
+
+_DSE_DROP = '    "dse.agents": "8.3 AI Native SDLC",\n'
+
+
+def _add_dse_rules() -> None:
+    """一次性迁移：DSE 全家族落入 1.1 SIL 平台（幂等）。"""
+    for rel in ("scripts/build_index.py", "scripts/keyword_overrides.json"):
+        path = os.path.join(ROOT, rel)
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding="utf-8") as fh:
+            src = fh.read()
+        if _DSE_DROP in src:
+            src = src.replace(_DSE_DROP, "", 1)
+        if rel.endswith(".json"):
+            anchor = '    "autra": "1.1 SIL 平台"\n  },'
+            added = '    "autra": "1.1 SIL 平台",\n' + ",\n".join(
+                f'    "{name}": "1.1 SIL 平台"' for name in _DSE_FORCE
+            ) + "\n  },"
+            if anchor in src:
+                src = src.replace(anchor, added, 1)
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(src)
+    print("DSE 规则已写入分类脚本")
+
+
+def patch_dse(text: str) -> str:
+    """一次性迁移：DSE 家族补进 1.1 策展表，并从 8.3 表里摘掉 dse.agents（幂等）。"""
+    if "dse.sdp" in text or _DSE_ANCHOR not in text:
+        return text
+    text = re.sub(
+        r"^\| \[dse\.agents\][^\n]*Agentic tools and MCP servers of the Dynamic Simulation Environment \(DSE\) Core Platform \|\n",
+        "",
+        text,
+        count=1,
+        flags=re.M,
+    )
+    return text.replace(_DSE_ANCHOR, _DSE_ROWS + _DSE_ANCHOR, 1)
+
+
 def count(path: str) -> int:
     if not os.path.exists(path):
         return 0
@@ -55,6 +121,8 @@ def main() -> None:
         print("README 缺少 STATS 标记，跳过")
         return
     new = re.sub(re.escape(START) + r".*?" + re.escape(END), block, text, flags=re.S)
+    _add_dse_rules()
+    new = patch_dse(new)
     if new != text:
         with open(README, "w", encoding="utf-8") as fh:
             fh.write(new)
