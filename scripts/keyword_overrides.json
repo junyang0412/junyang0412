@@ -131,7 +131,8 @@
     "CyberLLM": "AI 安全与测评",
     "SDV": "AI 安全与测评",
     "SDMetrics": "AI 安全与测评",
-    "vision_pilot_model_recipes": "感知与融合"
+    "vision_pilot_model_recipes": "感知与融合",
+    "CANdevStudio": "标准与工具链"
   },
   "sim_force": {
     "vecu-core": "1.1 SIL 平台",
