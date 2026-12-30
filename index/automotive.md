@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1304 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1305 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -400,7 +400,7 @@
 | [vtd_interface](https://github.com/junyang0412/vtd_interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |
 
-## 场景生成与传感器仿真（303）
+## 场景生成与传感器仿真（304）
 
 | 子类（按仿真范式（传统 / 生成式 / 传感器模型 / 混合 / 动力学）） | 数量 |
 | --- | --- |
@@ -408,7 +408,7 @@
 | 2.2 生成式仿真（世界模型 / 3DGS） | 56 |
 | 2.3 传感器仿真模型 | 14 |
 | 2.4 传统和生成式仿真结合 | 8 |
-| 2.5 车辆动力学仿真 | 17 |
+| 2.5 车辆动力学仿真 | 18 |
 | 2.6 其他场景、交通与地图工具 | 196 |
 
 ### 2.1 传统仿真引擎（UE / Unreal）（12）
@@ -521,13 +521,14 @@
 | [TeraSim-Deploy](https://github.com/junyang0412/TeraSim-Deploy) ⑂ | — |
 | [TeraSim-Mcity-2.0](https://github.com/junyang0412/TeraSim-Mcity-2.0) ⑂ | TeraSim open-source academic version with co-simulation |
 
-### 2.5 车辆动力学仿真（17）
+### 2.5 车辆动力学仿真（18）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [chrono](https://github.com/junyang0412/chrono) ⑂ | High-performance C++ library for multiphysics and multibody dynamics simulations |
 | [chrono-collision](https://github.com/junyang0412/chrono-collision) ⑂ | — |
 | [chrono-HIL](https://github.com/junyang0412/chrono-HIL) ⑂ | A Chrono-Based, Large-Scale, and High-Performance traffic and driving simulation middleware. |
+| [chrono-projects](https://github.com/junyang0412/chrono-projects) ⑂ | — |
 | [chrono-projects](https://github.com/junyang0412/chrono-projects) ⑂ | — |
 | [chrono-rag](https://github.com/junyang0412/chrono-rag) ⑂ | Local code search and cited answers for Project Chrono and PyChrono, grounded in Chrono's own code, demos and docs. CLI… |
 | [chrono-ros-bridge](https://github.com/junyang0412/chrono-ros-bridge) ⑂ | — |
