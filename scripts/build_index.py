@@ -6,7 +6,7 @@
 
 归类规则：关键词命中（仓库名 / 描述 / topics），汽车优先于机器人，命中即不重复。
 「SDV平台软件」组按《SDV平台软件综述》的章节再分二级子类，个别仓库用 SDV_FORCE 直接指定。
-「软件生命周期管理（SDLC）」组分 XaC（一切皆是代码）与需求跟踪管理两条子线，个别仓库用 SDLC_FORCE 指定。
+「软件生命周期管理（SDLC）」组分 XaC（一切皆是代码）、需求跟踪管理、AI Native SDLC 三条子线，个别仓库用 SDLC_FORCE 指定。
 「机器人」组按《机器人应用综述》的章节组织主分类与二级子类（域边界由 ROBO_DOMAIN 保持）；
 个别仓库需要强制归位时，用 overrides 中的 automotive_force / robotics_force。
 「仿真与 SIL/HIL 平台」组按《基于VECU的SIL开发综述》《HIL Farm》再分二级子类。
@@ -134,7 +134,7 @@ SDV_FALLBACK = "4.17 其他 SDV 资源"
 
 SDLC_CAT = "软件生命周期管理（SDLC）"
 
-# 「8. 软件生命周期管理（SDLC）」组：XaC 与需求跟踪两条子线
+# 「8. 软件生命周期管理（SDLC）」组：XaC / 需求跟踪 / AI Native SDLC 三条子线
 SDLC_SUB: Dict[str, List[str]] = {
     "8.1 XaC · 一切都是代码": [
         "xac", "as code", "confugami", "metaconfigurator", "meta-config", "sphinx-needs",
@@ -144,8 +144,13 @@ SDLC_SUB: Dict[str, List[str]] = {
         "trlc", "lobster", "requirement", "traceab", "traceability", "trace link",
         "doors", "polarion", "codebeamer", "jama",
     ],
+    "8.3 AI Native SDLC": [
+        "spec-driven", "spec driven", "spec kit", "openspec", "ai sdlc", "adlc",
+        "agentic", "coding agent", "agents.md", "ai-native", "ai native", "ai-assisted",
+        "mcp", "llm-driven",
+    ],
 }
-SDLC_FALLBACK = "8.3 其他生命周期工具"
+SDLC_FALLBACK = "8.4 其他生命周期工具"
 
 SDLC_FORCE: Dict[str, str] = {
     "confugami": "8.1 XaC · 一切都是代码",
@@ -154,6 +159,13 @@ SDLC_FORCE: Dict[str, str] = {
     "cyberllm": "8.1 XaC · 一切都是代码",
     "trlc": "8.2 需求跟踪管理",
     "lobster": "8.2 需求跟踪管理",
+    "spec-kit": "8.3 AI Native SDLC",
+    "openspec": "8.3 AI Native SDLC",
+    "adlc-discovery-tool": "8.3 AI Native SDLC",
+    "agentic-hil": "8.3 AI Native SDLC",
+    "simulink-agentic-toolkit": "8.3 AI Native SDLC",
+    "dse.agents": "8.3 AI Native SDLC",
+    "agents.md": "8.3 AI Native SDLC",
 }
 
 # 综述明确提到的仓库 → 直接指定子类（键为小写仓库名）
@@ -190,7 +202,6 @@ SDV_FORCE: Dict[str, str] = {
     "v-drivetwin-virtual-ecu-digital-twin-adas-software-in-the-loop-platform": "4.10 SDV 虚拟验证平台",
     "attractor": "4.11 基于 AI 的 Dark Factory",
     "attractor-software-factory": "4.11 基于 AI 的 Dark Factory",
-    "adlc-discovery-tool": "4.11 基于 AI 的 Dark Factory",
     "forge-c": "4.11 基于 AI 的 Dark Factory",
     "rust-bindgen": "4.12 Rust 生态与车规 Rust",
     "egui": "4.12 Rust 生态与车规 Rust",
@@ -239,7 +250,7 @@ SIM_SUB: Dict[str, List[str]] = {
         "openhtf", "testbench", "test bench", "test rig", "kvaser", "kria",
         "radar test bench", "rtbessential",
         # 第 1 章实时可视化 / 数据记录
-        "nominal", "instro", "daqiri",
+        "nominal", "instro", "daqi̇ri",
         # 第 3 章 RDMA 与远程 IO
         "rdma", "metaroce", "open-rdma",
     ],

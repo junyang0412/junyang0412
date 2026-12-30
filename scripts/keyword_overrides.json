@@ -295,5 +295,32 @@
     "agent-dev-env",
     "open-amp",
     "body-ecu"
-  ]
+  ],
+  "sdlc_sub": {
+    "8.3 AI Native SDLC": [
+      "spec-driven",
+      "spec driven",
+      "spec kit",
+      "openspec",
+      "ai sdlc",
+      "adlc",
+      "agentic",
+      "coding agent",
+      "agents.md",
+      "ai-native",
+      "ai native",
+      "ai-assisted",
+      "mcp",
+      "llm-driven"
+    ]
+  },
+  "sdlc_force": {
+    "spec-kit": "8.3 AI Native SDLC",
+    "OpenSpec": "8.3 AI Native SDLC",
+    "adlc-discovery-tool": "8.3 AI Native SDLC",
+    "agentic-hil": "8.3 AI Native SDLC",
+    "simulink-agentic-toolkit": "8.3 AI Native SDLC",
+    "dse.agents": "8.3 AI Native SDLC",
+    "agents.md": "8.3 AI Native SDLC"
+  }
 }
