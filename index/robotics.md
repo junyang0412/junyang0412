@@ -1,16 +1,16 @@
 # 机器人相关仓库索引 / Robotics index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 315 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 314 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 1. 算法（187）
+## 1. 算法（186）
 
 | 子类（按《机器人应用综述》第 1 章） | 数量 |
 | --- | --- |
 | 1.1 嵌入式 LINUX 与实时系统 | 14 |
-| 1.2 中间件与 ROS 生态 | 108 |
+| 1.2 中间件与 ROS 生态 | 107 |
 | 1.3 AI 与边缘基础设施 | 34 |
 | 1.4 其他算法 | 31 |
 
@@ -33,7 +33,7 @@
 | [ros_communication_devcontainer](https://github.com/junyang0412/ros_communication_devcontainer) ⑂ | Ein Docker-basiertes Tool zur Synchronisation von ROS-Topics über Linux-Maschinen, optimiert für die Fernsteuerung auto… |
 | [rtamt4ros](https://github.com/junyang0412/rtamt4ros) ⑂ | Real-time monitoring tool for ROS applications that uses the rtamt library |
 
-### 1.2 中间件与 ROS 生态（108）
+### 1.2 中间件与 ROS 生态（107）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -58,7 +58,6 @@
 | [carma-platform](https://github.com/junyang0412/carma-platform) ⑂ | CARMA Platform is built on robot operating system (ROS) and utilizes open source software (OSS) that enables Cooperativ… |
 | [cartographer_ros](https://github.com/junyang0412/cartographer_ros) ⑂ | Provides ROS integration for Cartographer. |
 | [choreonoid_ros](https://github.com/junyang0412/choreonoid_ros) ⑂ | ROS package to use Choreonoid as a ROS node |
-| [chrono-ros-bridge](https://github.com/junyang0412/chrono-ros-bridge) ⑂ | — |
 | [composer](https://github.com/junyang0412/composer) ⑂ | Composer is the ROS orchestration functionality is provided as extensions |
 | [core](https://github.com/junyang0412/core) ⑂ | Muto common library (ROS) - Edge Devices |
 | [ctrlx-automation-sdk-ros2](https://github.com/junyang0412/ctrlx-automation-sdk-ros2) ⑂ | ctrlX AUTOMATION Software Development Kit for ROS 2 |

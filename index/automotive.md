@@ -1,16 +1,16 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1293 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1302 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（373）
+## 仿真与 SIL/HIL 平台（372）
 
 | 子类（按《基于VECU的SIL开发综述》《HIL Farm》章节） | 数量 |
 | --- | --- |
 | 1.1 SIL 平台 | 101 |
-| 1.2 HIL 平台 | 27 |
+| 1.2 HIL 平台 | 26 |
 | 1.3 其他仿真与场景工具 | 245 |
 
 ### 1.1 SIL 平台（101）
@@ -119,13 +119,12 @@
 | [VPSim](https://github.com/junyang0412/VPSim) ⑂ | VPSim is a digital architecture design environment used to speed up design space exploration (DSE) through simulation a… |
 | [vsp](https://github.com/junyang0412/vsp) ⑂ | VCML Session C++ API |
 
-### 1.2 HIL 平台（27）
+### 1.2 HIL 平台（26）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [adas-replay-hil-image-shim](https://github.com/junyang0412/adas-replay-hil-image-shim) ⑂ | Public repo to distribute ADAS Replay HIL image sender shim binaries |
 | [autosd-rpi4-jumpstarter](https://github.com/junyang0412/autosd-rpi4-jumpstarter) ⑂ | Automates flashing and testing AutoSD on Raspberry Pi 4 using Jumpstarter |
-| [chrono-HIL](https://github.com/junyang0412/chrono-HIL) ⑂ | A Chrono-Based, Large-Scale, and High-Performance traffic and driving simulation middleware. |
 | [daqiri](https://github.com/junyang0412/daqiri) ⑂ | DAQIRI connects high bandwidth streaming sensor data to the NVIDIA software ecosystem and is part of NVIDIA's Holoscan… |
 | [dutctl](https://github.com/junyang0412/dutctl) ⑂ | DUT Control is an abstraction layer for remote hardware access |
 | [EA_Battery_MDF](https://github.com/junyang0412/EA_Battery_MDF) ⑂ | This repository provides a model deployment framework (MDF) for real-time lithium-ion battery model utilization in CAN-… |
@@ -401,7 +400,7 @@
 | [vtd_interface](https://github.com/junyang0412/vtd_interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |
 
-## 场景生成与传感器仿真（292）
+## 场景生成与传感器仿真（302）
 
 | 子类（按仿真范式（传统 / 生成式 / 传感器模型 / 混合 / 动力学）） | 数量 |
 | --- | --- |
@@ -409,8 +408,8 @@
 | 2.2 生成式仿真（世界模型 / 3DGS） | 56 |
 | 2.3 传感器仿真模型 | 14 |
 | 2.4 传统和生成式仿真结合 | 8 |
-| 2.5 动力学仿真 | 5 |
-| 2.6 其他场景、交通与地图工具 | 197 |
+| 2.5 车辆动力学仿真 | 16 |
+| 2.6 其他场景、交通与地图工具 | 196 |
 
 ### 2.1 传统仿真引擎（UE / Unreal）（12）
 
@@ -522,17 +521,28 @@
 | [TeraSim-Deploy](https://github.com/junyang0412/TeraSim-Deploy) ⑂ | — |
 | [TeraSim-Mcity-2.0](https://github.com/junyang0412/TeraSim-Mcity-2.0) ⑂ | TeraSim open-source academic version with co-simulation |
 
-### 2.5 动力学仿真（5）
+### 2.5 车辆动力学仿真（16）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
+| [chrono](https://github.com/junyang0412/chrono) ⑂ | High-performance C++ library for multiphysics and multibody dynamics simulations |
+| [chrono-collision](https://github.com/junyang0412/chrono-collision) ⑂ | — |
+| [chrono-HIL](https://github.com/junyang0412/chrono-HIL) ⑂ | A Chrono-Based, Large-Scale, and High-Performance traffic and driving simulation middleware. |
+| [chrono-projects](https://github.com/junyang0412/chrono-projects) ⑂ | — |
+| [chrono-ros-bridge](https://github.com/junyang0412/chrono-ros-bridge) ⑂ | — |
+| [chrono-unity](https://github.com/junyang0412/chrono-unity) ⑂ | Chrono-Unity integration |
+| [chrono-unreal](https://github.com/junyang0412/chrono-unreal) ⑂ | Chrono - Unreal engine integration |
+| [gym-chrono](https://github.com/junyang0412/gym-chrono) ⑂ | Custom OpenAI Gym environments based on PyChrono |
+| [gym-chronoV2](https://github.com/junyang0412/gym-chronoV2) ⑂ | — |
+| [HILchrono](https://github.com/junyang0412/HILchrono) ⑂ | Code associated with human-in-the-loop experiments built off Chrono |
 | [motrix-forge](https://github.com/junyang0412/motrix-forge) ⑂ | An efficient articulated physics world editing tool to create, edit, and configure — precisely describing the kinematic… |
 | [nnodely](https://github.com/junyang0412/nnodely) ⑂ | Model-structured neural network framework for modeling and control of physical systems. nnodely is part of a big projec… |
 | [nnodely-applications](https://github.com/junyang0412/nnodely-applications) ⑂ | Applications of Model-Structured Neural Networks using nnodely |
+| [Real-Driving-Data-Driven-Vehicle-Dynamics-and-Powertrain-Analysis-based-on-ECU-Signals](https://github.com/junyang0412/Real-Driving-Data-Driven-Vehicle-Dynamics-and-Powertrain-Analysis-based-on-ECU-Signals) ⑂ | This presentsn an automated data analysis tool for the analysis of vehicle dynamics and electric powertrain efficiency.… |
 | [SINDy4Engineers](https://github.com/junyang0412/SINDy4Engineers) ⑂ | An interactive SINDy (Sparse Identification of Nonlinear Dynamics) tutorial designed around engineering applications. |
 | [warp](https://github.com/junyang0412/warp) ⑂ | A Python framework for accelerated simulation, data generation and spatial computing. |
 
-### 2.6 其他场景、交通与地图工具（197）
+### 2.6 其他场景、交通与地图工具（196）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -658,7 +668,6 @@
 | [RadarRami](https://github.com/junyang0412/RadarRami) ⑂ | PerCollECT for Radar Sensors: https://percollect.github.io/RadarRami/ |
 | [RadSimReal](https://github.com/junyang0412/RadSimReal) ⑂ | RadSimReal: Bridging the Gap Between Synthetic and Real Data in Radar Object Detection With Simulation (CVPR 2024) |
 | [rai2](https://github.com/junyang0412/rai2) ⑂ | RAI is a multi-vendor agent framework for robotics, utilizing Langchain and ROS 2 tools to perform complex actions, def… |
-| [Real-Driving-Data-Driven-Vehicle-Dynamics-and-Powertrain-Analysis-based-on-ECU-Signals](https://github.com/junyang0412/Real-Driving-Data-Driven-Vehicle-Dynamics-and-Powertrain-Analysis-based-on-ECU-Signals) ⑂ | This presentsn an automated data analysis tool for the analysis of vehicle dynamics and electric powertrain efficiency.… |
 | [Reflection-Based-Radar-Object-Model](https://github.com/junyang0412/Reflection-Based-Radar-Object-Model) ⑂ | All issues, discussions etc. on mirror: https://gitlab.com/tuda-fzd/perception-sensor-modeling/reflection-based-radar-o… |
 | [RESCO](https://github.com/junyang0412/RESCO) ⑂ | Reinforcement Learning Benchmarks for Traffic Signal Control (RESCO) |
 | [rmf_simulation](https://github.com/junyang0412/rmf_simulation) ⑂ | Support plugins for simulating RMF scenarios |

@@ -1,14 +1,14 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2416 个未进入汽车 / 机器人索引的公开仓库（其中 2404 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2408 个未进入汽车 / 机器人索引的公开仓库（其中 2396 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
 | 车载生态、SDV 与 V2X | 295 |
-| 仿真、渲染与 3D | 277 |
+| 仿真、渲染与 3D | 269 |
 | AI、LLM 与智能体 | 248 |
 | 嵌入式、内核与虚拟化 | 101 |
 | 通信与网络 | 61 |
@@ -317,7 +317,7 @@
 - [xrslam_c-](https://github.com/junyang0412/xrslam_c-) ⑂ — OpenXRLab Visual-inertial SLAM Toolbox and Benchmark
 - [YabLoc](https://github.com/junyang0412/YabLoc) ⑂ — Open source visual localization for self-driving vehicles
 
-## 仿真、渲染与 3D（277）
+## 仿真、渲染与 3D（269）
 
 - [3d-road-geometry-coupling](https://github.com/junyang0412/3d-road-geometry-coupling) ⑂ — Tool zur Modellierung von Fahrdynamik auf dreidimensionalen Strassen mit zweidimensionalen Fahrdyna…
 - [3d-tiles-tools](https://github.com/junyang0412/3d-tiles-tools) ⑂ — —
@@ -351,12 +351,7 @@
 - [centauro-simulator](https://github.com/junyang0412/centauro-simulator) ⑂ — CENTAURO model for simulation
 - [cesium-terrain-builder-docker](https://github.com/junyang0412/cesium-terrain-builder-docker) ⑂ — Dockerfile for the geo-data/cesium-terrain-builder app with quantized mesh support.
 - [cesium-unreal](https://github.com/junyang0412/cesium-unreal) ⑂ — Bringing the 3D geospatial ecosystem to Unreal Engine
-- [chrono](https://github.com/junyang0412/chrono) ⑂ — High-performance C++ library for multiphysics and multibody dynamics simulations
-- [chrono-collision](https://github.com/junyang0412/chrono-collision) ⑂ — —
-- [chrono-projects](https://github.com/junyang0412/chrono-projects) ⑂ — —
 - [chrono-rag](https://github.com/junyang0412/chrono-rag) ⑂ — Local code search and cited answers for Project Chrono and PyChrono, grounded in Chrono's own code,…
-- [chrono-unity](https://github.com/junyang0412/chrono-unity) ⑂ — Chrono-Unity integration
-- [chrono-unreal](https://github.com/junyang0412/chrono-unreal) ⑂ — Chrono - Unreal engine integration
 - [ChronoEdit](https://github.com/junyang0412/ChronoEdit) ⑂ — [ICLR 2026] ChronoEdit: Towards Temporal Reasoning for Image Editing and World Simulation
 - [city-dreamer](https://github.com/junyang0412/city-dreamer) ⑂ — The official implementation of "CityDreamer: Compositional Generative Model of Unbounded 3D Cities"…
 - [Crane3D-simple-visualization-ue4](https://github.com/junyang0412/Crane3D-simple-visualization-ue4) ⑂ — —
@@ -404,12 +399,9 @@
 - [GPULightmass](https://github.com/junyang0412/GPULightmass) ⑂ — Luoshuang's GPULightmass for UE4
 - [graspit](https://github.com/junyang0412/graspit) ⑂ — The GraspIt! simulator
 - [GreenPipes](https://github.com/junyang0412/GreenPipes) ⑂ — An asynchronous pipe implementation for the Task Parallel Library
-- [gym-chrono](https://github.com/junyang0412/gym-chrono) ⑂ — Custom OpenAI Gym environments based on PyChrono
-- [gym-chronoV2](https://github.com/junyang0412/gym-chronoV2) ⑂ — —
 - [harfang3d](https://github.com/junyang0412/harfang3d) ⑂ — HARFANG 3D source code public repository
 - [harmonizer](https://github.com/junyang0412/harmonizer) ⑂ — NVIDIA Harmonizer enhances Omniverse NuRec renderings through artifact correction and temporally co…
 - [HEngine](https://github.com/junyang0412/HEngine) ⑂ — HEngine - 2D/3D Game Engine written in C++20
-- [HILchrono](https://github.com/junyang0412/HILchrono) ⑂ — Code associated with human-in-the-loop experiments built off Chrono
 - [HoudiniEngineForUnreal](https://github.com/junyang0412/HoudiniEngineForUnreal) ⑂ — Houdini Engine Plugin for Unreal Engine.
 - [image-render-actions-std-blender](https://github.com/junyang0412/image-render-actions-std-blender) ⑂ — Standard Blender actions for the image-render automation system
 - [image-render-automation](https://github.com/junyang0412/image-render-automation) ⑂ — Automation base functionality for image-render modules
