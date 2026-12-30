@@ -311,7 +311,8 @@
     "genode": "4.2 操作系统 OS / Operating systems & RTOS",
     "ariel-os": "4.2 操作系统 OS / Operating systems & RTOS",
     "Super-Simple-Tasker": "4.2 操作系统 OS / Operating systems & RTOS",
-    "aos-miosix": "4.2 操作系统 OS / Operating systems & RTOS"
+    "aos-miosix": "4.2 操作系统 OS / Operating systems & RTOS",
+    "vehicle-api": "4.5 中间件 · 数据抽象层（KUKSA / VSS）"
   },
   "exclude_auto": [
     "FluidSystemComponents",
