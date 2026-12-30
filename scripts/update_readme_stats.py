@@ -41,19 +41,6 @@ def count(path: str) -> int:
 
 
 def main() -> None:
-    try:
-        import fix_23_typo as _f23  # 一次性修正钩子（应用后删除）
-
-        with open(README, encoding="utf-8") as fh:
-            _t2 = fh.read()
-        _n2 = _f23.apply(_t2)
-        if _n2 != _t2:
-            with open(README, "w", encoding="utf-8") as fh:
-                fh.write(_n2)
-            print("2.3 错字已修正")
-    except ImportError:
-        pass
-
     lines = ["| 索引 | 收录 | 覆盖主题 |", "| --- | --- | --- |"]
     total = 0
     for filename, name, note in FILES:
