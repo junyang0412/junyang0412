@@ -139,7 +139,17 @@
     "sil-ecu-virtualization": "1.1 SIL 平台",
     "SilKit_py": "1.1 SIL 平台",
     "SilKit_py_scenario_runner": "1.1 SIL 平台",
-    "autra": "1.1 SIL 平台"
+    "autra": "1.1 SIL 平台",
+    "dse.sdp": "1.1 SIL 平台",
+    "dse.fmi": "1.1 SIL 平台",
+    "dse.modelc": "1.1 SIL 平台",
+    "dse.clib": "1.1 SIL 平台",
+    "dse.network": "1.1 SIL 平台",
+    "dse.ncodec": "1.1 SIL 平台",
+    "dse.standards": "1.1 SIL 平台",
+    "dse.schemas": "1.1 SIL 平台",
+    "dse.agents": "1.1 SIL 平台",
+    "dse.doc": "1.1 SIL 平台"
   },
   "forks": {
     "前端、应用与工具链": [
@@ -392,7 +402,6 @@
     "adlc-discovery-tool": "8.3 AI Native SDLC",
     "agentic-hil": "8.3 AI Native SDLC",
     "simulink-agentic-toolkit": "8.3 AI Native SDLC",
-    "dse.agents": "8.3 AI Native SDLC",
     "agents.md": "8.3 AI Native SDLC",
     "attractor": "8.3 AI Native SDLC",
     "attractor-software-factory": "8.3 AI Native SDLC",

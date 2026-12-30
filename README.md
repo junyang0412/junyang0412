@@ -40,6 +40,16 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [sil-ecu-virtualization](https://github.com/junyang0412/sil-ecu-virtualization) ⑂ | 纯开源 SIL ECU 虚拟化栈：桩 RTE → 队列 RTE → 真实 CAN → FMI 3.0 / FMU 联合仿真七级演进 | Open-source SIL ECU virtualization stack: stub RTE → queue RTE → real CAN → FMI 3.0 / FMU co-simulation |
 | [SilKit_py](https://github.com/junyang0412/SilKit_py) ⑂ | Vector SIL Kit 的 Python 绑定（pybind11）：用 Python 写仿真参与者、交换数据、跑自动化仿真测试 | Python bindings for Vector SIL Kit via pybind11 |
 | [SilKit_py_scenario_runner](https://github.com/junyang0412/SilKit_py_scenario_runner) ⑂ | 基于 SilKit_py 的场景运行器：仿真时间调度 + pytest 断言校验参与者行为（ECU 无关） | ECU-independent Python scenario runner for SIL Kit on top of SilKit_py, with pytest assertions |
+| [dse.sdp](https://github.com/junyang0412/dse.sdp) ⑂ | DSE 的仿真开发平台：把模型、网络与工具链组装成一体化的系统级仿真 | Simulation Development Platform of the Dynamic Simulation Environment Core Platform |
+| [dse.fmi](https://github.com/junyang0412/dse.fmi) ⑂ | DSE 的 FMI 支持库（FMU 导入 / 导出与联合仿真） | FMI Libraries of the Dynamic Simulation Environment Core Platform |
+| [dse.modelc](https://github.com/junyang0412/dse.modelc) ⑂ | DSE 的 Model C 库：模型描述的 C 侧接口与模型运行支撑 | Model C Library of the Dynamic Simulation Environment Core Platform |
+| [dse.clib](https://github.com/junyang0412/dse.clib) ⑂ | DSE 的 C 基础库：各模块共用的数据结构与工具函数 | C Library of the Dynamic Simulation Environment Core Platform |
+| [dse.network](https://github.com/junyang0412/dse.network) ⑂ | DSE 的网络模型：描述总线 / 拓扑与节点连接关系 | Network Model of the Dynamic Simulation Environment Core Platform |
+| [dse.ncodec](https://github.com/junyang0412/dse.ncodec) ⑂ | DSE 的网络编解码库：报文的打包与解析 | Network Codec Library of the Dynamic Simulation Environment (DSE) Core Platform |
+| [dse.standards](https://github.com/junyang0412/dse.standards) ⑂ | DSE 的标准扩展：对接 FMI 之外的行业标准 | Standards Extensions supporting the Dynamic Simulation Environment Core Platform |
+| [dse.schemas](https://github.com/junyang0412/dse.schemas) ⑂ | DSE 配置与模型描述文件的 schema 定义 | Schemas of the Dynamic Simulation Environment Core Platform |
+| [dse.agents](https://github.com/junyang0412/dse.agents) ⑂ | DSE 的代理工具与 MCP 服务器：用 AI 代理驱动仿真环境的运维 | Agentic tools and MCP servers of the Dynamic Simulation Environment (DSE) Core Platform |
+| [dse.doc](https://github.com/junyang0412/dse.doc) ⑂ | DSE 的官方文档 | Documentation of the Dynamic Simulation Environment Core Platform |
 
 #### 1.2 HIL 平台 / Hardware-in-the-loop platforms
 
@@ -452,7 +462,6 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [adlc-discovery-tool](https://github.com/junyang0412/adlc-discovery-tool) ⑂ | DataArt 的 AI SDLC 落地脚手架：一次 bootstrap 生成客户化的 AI-SDLC 发现与交付工作流，免去每次从零搭 | Client-agnostic starter kit for AI SDLC discovery engagements |
 | [agentic-hil](https://github.com/junyang0412/agentic-hil) ⑂ | 让编码代理直接在被测硬件上开发固件：真实板卡作为验收门禁，把 HIL 变成代理链路的最后一环 | Let your coding agent develop firmware on the real board, with the hardware as the gate |
 | [simulink-agentic-toolkit](https://github.com/junyang0412/simulink-agentic-toolkit) ⑂ | Simulink 的 Agentic Toolkit：给 AI 代理配齐操作 Simulink 模型所需的工具与领域知识 | The Simulink Agentic Toolkit gives AI agents the tools and expertise to work with Simulink |
-| [dse.agents](https://github.com/junyang0412/dse.agents) ⑂ | DSE Core Platform（动态仿真环境）的代理工具与 MCP 服务器，用代理驱动仿真环境运维 | Agentic tools and MCP servers of the Dynamic Simulation Environment (DSE) Core Platform |
 | [agents.md](https://github.com/junyang0412/agents.md) ⑂ | AGENTS.md：给编码代理看的开放格式说明文件（构建、测试、约定），代理换人也能照做 | AGENTS.md — a simple, open format for guiding coding agents |
 | [attractor](https://github.com/junyang0412/attractor) ⑂ | StrongDM 思路的 AI 驱动软件工厂：把规格、流水线与校验点写成可执行图（DOT），代理按图产出代码，人只看结果与校验点 | A Software Factory for AI-driven development, based on StrongDM's approach |
 | [attractor-software-factory](https://github.com/junyang0412/attractor-software-factory) ⑂ | strongdm/attractor 的克隆，外加 5 条新 DOT 流水线蓝图与成套文档，用来讲清「软件工厂」怎么搭、怎么验收 | Clone of strongdm/attractor with 5 new DOT pipelines and extensive documentation |

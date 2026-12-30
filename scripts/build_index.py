@@ -160,7 +160,6 @@ SDLC_FORCE: Dict[str, str] = {
     "adlc-discovery-tool": "8.3 AI Native SDLC",
     "agentic-hil": "8.3 AI Native SDLC",
     "simulink-agentic-toolkit": "8.3 AI Native SDLC",
-    "dse.agents": "8.3 AI Native SDLC",
     "agents.md": "8.3 AI Native SDLC",
     "attractor": "8.3 AI Native SDLC",
     "attractor-software-factory": "8.3 AI Native SDLC",
