@@ -188,8 +188,11 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [chrono-HIL](https://github.com/junyang0412/chrono-HIL) ⑂ | 基于 Chrono 的大规模高性能交通与驾驶仿真（原在 1.2 HIL 平台，按车辆动力学口径移入本档） | A Chrono-based, large-scale, high-performance traffic and driving simulation |
 | [chrono-ros-bridge](https://github.com/junyang0412/chrono-ros-bridge) ⑂ | Chrono 与 ROS 的桥接（原在机器人索引 1.2 中间件与 ROS 生态） | ROS bridge for Project Chrono |
 | [chrono-rag](https://github.com/junyang0412/chrono-rag) ⑂ | 面向 Project Chrono / PyChrono 的本地代码检索与带引用问答（RAG），查源码与用法 | Local code search and cited answers for Project Chrono and PyChrono |
+| [Open-Car-Dynamics](https://github.com/junyang0412/Open-Car-Dynamics) ⑂ | TUMFTM 的车辆动力学多体仿真 C++ 库（Open Car Dynamics）：「按需细致、但尽量简单」的模块化建模，提供 Python / ROS 2 绑定、实验性 MATLAB 绑定，并用 Indy Autonomous Challenge 的 AV21 赛车实测数据做过验证 | C++ Implementation of a Multibody Vehicle Dynamics Simulation (TUMFTM) |
 
 > 外部参考——**Project Chrono 生态**：[Project Chrono 官网](https://projectchrono.org/)、[Chrono::Vehicle 模块文档](https://api.projectchrono.org/vehicle_index.html)（轮胎 / 悬架 / 转向 / 动力总成 / 路面与驾驶循环，可做 HIL 与实时车辆动力学）、[PyChrono 文档](https://api.projectchrono.org/pychrono_introduction.html)。
+>
+> 外部参考——**Open Car Dynamics（TUMFTM）**：上游原仓 [TUMFTM/Open-Car-Dynamics](https://github.com/TUMFTM/Open-Car-Dynamics)（Apache 2.0，C++20 / CMake / Docker；ROS 2 Humble & Jazzy、Ubuntu 22.04 & 24.04；论文 IV 2024 `10.1109/IV55156.2024.10588858`，软件归档 `10.5281/zenodo.21893356`）。
 >
 > 外部参考——**降阶模型 ROM / 代理模型 / PINN**：[DeepXDE](https://github.com/lululxvi/deepxde)（PINN、fPINN、DeepONet 等物理知情神经网络的库，`lululxvi`）。
 >
