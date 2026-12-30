@@ -154,6 +154,10 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [halos-safe](https://github.com/junyang0412/halos-safe) ⑂ | NVIDIA Halos SAFE：加速自动驾驶安全验证的安全评估框架 | NVIDIA Halos SAFE — safety evaluation framework that accelerates AV validation |
 | [halos-outside-in-safety](https://github.com/junyang0412/halos-outside-in-safety) ⑂ | NVIDIA Halos Outside-In Safety：用路侧 / 外部传感器扩展车端感知的安全蓝图 | NVIDIA Halos Outside-In Safety Blueprint — extends vehicle perception with external infrastructure sensors |
 | [halos-data-science](https://github.com/junyang0412/halos-data-science) ⑂ | NVIDIA Halos Data Science：把仿真与验证数据结合的统计分析工具 | NVIDIA Halos Data Science — statistical tools combining simulation and validation data |
+| [autonomy_evaluation](https://github.com/junyang0412/autonomy_evaluation) ⑂ | Autonomy.Evaluation：Autonomy.Benchmarks 里的指标驱动评测——对任意 ROS 被测系统（数据集回放 / 闭环仿真 / 实车）按场景算出 3D 检测、轨迹偏差、临界度（TTC / THW / PET）、规则符合度、进度与舒适度等指标，产出基准证据 | Metrics-based evidence generation for benchmarking automated driving deployments on arbitrary ROS systems under test |
+| [autonomy_datasets](https://github.com/junyang0412/autonomy_datasets) ⑂ | Autonomy.Datasets：把 Waymo、nuScenes、MAN TruckScenes、NVIDIA Alpamayo、Zenseact、TUM Traffic、FZI-AURA 等异构驾驶数据集统一成 ROS 2 接口（预切 Rosbag），供 Autonomy.Evaluation 直接评测 | Unified ROS 2 interface making heterogeneous automated driving datasets available for evaluation |
+
+> 上游参考：thinking-cars 的 [autonomy_evaluation](https://github.com/thinking-cars/autonomy_evaluation)（指标驱动的 AD 基准评测）与 [autonomy_datasets](https://github.com/thinking-cars/autonomy_datasets)（异构数据集统一 ROS 2 接口），本页两个同名仓库均为其 fork；该组织另有 4 个仓（autoware_multi_object_tracker、autoware_lidar_centerpoint、focalformer3d_detector、alpamayo2_foundation_model）尚未 fork，暂作参考。
 
 ### 4. SDV 平台软件 / SDV platform software
 

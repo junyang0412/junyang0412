@@ -192,7 +192,9 @@
     "lidar-nerf": "场景生成与传感器仿真",
     "nerf-lidar": "场景生成与传感器仿真",
     "nerf_and_beyond_docs": "场景生成与传感器仿真",
-    "agent-testing-framework": "AI 安全与测评"
+    "agent-testing-framework": "AI 安全与测评",
+    "autonomy_evaluation": "测试验证与数据记录",
+    "autonomy_datasets": "测试验证与数据记录"
   },
   "sim_force": {
     "vecu-core": "1.1 SIL 平台",
