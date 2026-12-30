@@ -304,8 +304,7 @@
     "genode": "4.2 操作系统 OS / Operating systems & RTOS",
     "ariel-os": "4.2 操作系统 OS / Operating systems & RTOS",
     "Super-Simple-Tasker": "4.2 操作系统 OS / Operating systems & RTOS",
-    "aos-miosix": "4.2 操作系统 OS / Operating systems & RTOS",
-    "openDuT-playground": "4.15 自动测试软件"
+    "aos-miosix": "4.2 操作系统 OS / Operating systems & RTOS"
   },
   "exclude_auto": [
     "FluidSystemComponents",
