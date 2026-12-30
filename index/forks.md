@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2505 个未进入汽车 / 机器人索引的公开仓库（其中 2492 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2500 个未进入汽车 / 机器人索引的公开仓库（其中 2487 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -13,11 +13,11 @@
 | 嵌入式、内核与虚拟化 | 102 |
 | 通信与网络 | 62 |
 | 云原生、数据与基础设施 | 84 |
-| 编程语言与基础库 | 287 |
+| 编程语言与基础库 | 286 |
 | 数学、算法与建模 | 29 |
 | 前端、应用与工具链 | 187 |
 | 教程、数据集与学习资料 | 92 |
-| 其他 / 未分类 | 801 |
+| 其他 / 未分类 | 797 |
 
 ## 车载生态、SDV 与 V2X（312）
 
@@ -1146,7 +1146,7 @@
 - [zsvirt](https://github.com/junyang0412/zsvirt) ⑂ — Core IaaS engine and cloud infrastructure foundation of ZSvirt
 - [zvec](https://github.com/junyang0412/zvec) ⑂ — A lightweight, lightning-fast, in-process vector database
 
-## 编程语言与基础库（287）
+## 编程语言与基础库（286）
 
 - [abp](https://github.com/junyang0412/abp) ⑂ — Open Source Web Application Framework for ASP.NET Core. Offers an opinionated architecture to build…
 - [ACMSimPy](https://github.com/junyang0412/ACMSimPy) ⑂ — AC Machine Simulation in Python
@@ -1285,7 +1285,6 @@
 - [libcitygml](https://github.com/junyang0412/libcitygml) ⑂ — C++ Library for CityGML Parsing and Visualization
 - [libicsneo](https://github.com/junyang0412/libicsneo) ⑂ — Intrepid Control Systems device communication library
 - [libphenom](https://github.com/junyang0412/libphenom) ⑂ — An eventing framework for building high performance and high scalability systems in C.
-- [libvcpu](https://github.com/junyang0412/libvcpu) ⑂ — Library with convenience function to work with vCPUs on L4Re
 - [linear](https://github.com/junyang0412/linear) ⑂ — Tools, SDK's and plugins for Linear
 - [liteparse](https://github.com/junyang0412/liteparse) ⑂ — A fast, helpful, and open-source document parser
 - [LLM4Onto](https://github.com/junyang0412/LLM4Onto) ⑂ — LLM4Onto is a framework for preparing and evaluating ontology datasets for large language model tra…
@@ -1753,7 +1752,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（801）
+## 其他 / 未分类（797）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -2131,7 +2130,6 @@
 - [kura](https://github.com/junyang0412/kura) ⑂ — —
 - [l3pilot-aeb-adf](https://github.com/junyang0412/l3pilot-aeb-adf) ⑂ — —
 - [l3pilot-cdf](https://github.com/junyang0412/l3pilot-cdf) ⑂ — L3Pilot Common Data Format
-- [l4re-core](https://github.com/junyang0412/l4re-core) ⑂ — The core components of the L4Re operating system.
 - [l5kit](https://github.com/junyang0412/l5kit) ⑂ — L5Kit - https://woven.toyota
 - [labview-cyclonedx-sbom](https://github.com/junyang0412/labview-cyclonedx-sbom) ⑂ — VI Package for producing SBOMs for LabVIEW Code
 - [LabVIEW-Multiwork-Thread-Example](https://github.com/junyang0412/LabVIEW-Multiwork-Thread-Example) ⑂ — 启动多线程Worker的范例
@@ -2470,7 +2468,6 @@
 - [TheBigRanch](https://github.com/junyang0412/TheBigRanch) ⑂ — The large ranch
 - [thorin](https://github.com/junyang0412/thorin) ⑂ — The Higher-Order Intermediate Representation
 - [tier4_ad_api_adaptor](https://github.com/junyang0412/tier4_ad_api_adaptor) ⑂ — —
-- [tinit](https://github.com/junyang0412/tinit) ⑂ — L4Re component that brings up the system on resource constrained platforms
 - [Tinker-Twins](https://github.com/junyang0412/Tinker-Twins) ⑂ — Personal Repository for Tinker Twins
 - [tinygrad](https://github.com/junyang0412/tinygrad) ⑂ — You like pytorch? You like micrograd? You love tinygrad! ❤️
 - [TinyRaytracer](https://github.com/junyang0412/TinyRaytracer) ⑂ — —
@@ -2498,7 +2495,6 @@
 - [tum_hal4sdv_safety_analysis](https://github.com/junyang0412/tum_hal4sdv_safety_analysis) ⑂ — —
 - [turtlebot3-UE](https://github.com/junyang0412/turtlebot3-UE) ⑂ — —
 - [turtlebot4](https://github.com/junyang0412/turtlebot4) ⑂ — Turtlebot4 common packages.
-- [tvmm](https://github.com/junyang0412/tvmm) ⑂ — Virtual machine monitor for the L4Re operating system when running on MPU based systems
 - [UC3](https://github.com/junyang0412/UC3) ⑂ — —
 - [ucx](https://github.com/junyang0412/ucx) ⑂ — Unified Communication X  (mailing list - https://elist.ornl.gov/mailman/listinfo/ucx-group)
 - [UEGrahpicsGuide](https://github.com/junyang0412/UEGrahpicsGuide) ⑂ — —
@@ -2511,7 +2507,6 @@
 - [upsim-ci](https://github.com/junyang0412/upsim-ci) ⑂ — —
 - [UrbanEV](https://github.com/junyang0412/UrbanEV) ⑂ — —
 - [UTM](https://github.com/junyang0412/UTM) ⑂ — Virtual machines for iOS and macOS
-- [uvmm](https://github.com/junyang0412/uvmm) ⑂ — Virtual machine monitor for L4Re
 - [v-platoon](https://github.com/junyang0412/v-platoon) ⑂ — —
 - [v2xsim_vistool](https://github.com/junyang0412/v2xsim_vistool) ⑂ — —
 - [V2Xverse](https://github.com/junyang0412/V2Xverse) ⑂ — —

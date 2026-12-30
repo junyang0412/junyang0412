@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1192 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1197 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -667,7 +667,7 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（304）
+## SDV平台软件（309）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
@@ -678,7 +678,7 @@
 | 4.5 中间件 · 数据抽象层（KUKSA / VSS） | 21 |
 | 4.6 中间件 · 运行时与编排 | 16 |
 | 4.7 MBSE 与建模 | 5 |
-| 4.8 车规 Hypervisor 与虚拟化 | 20 |
+| 4.8 车规 Hypervisor 与虚拟化 | 25 |
 | 4.9 标定与诊断 | 22 |
 | 4.10 SDV 虚拟验证平台 | 6 |
 | 4.11 基于 AI 的 Dark Factory | 4 |
@@ -941,7 +941,7 @@
 | [sdv_experiments](https://github.com/junyang0412/sdv_experiments) ⑂ | — |
 | [SoftwareDefinedVehicleModelingLanguage](https://github.com/junyang0412/SoftwareDefinedVehicleModelingLanguage) ⑂ | a simple DSL for SDV understandable timing Analysis |
 
-### 4.8 车规 Hypervisor 与虚拟化（20）
+### 4.8 车规 Hypervisor 与虚拟化（25）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -956,13 +956,18 @@
 | [hvisor](https://github.com/junyang0412/hvisor) ⑂ | minimal type-1 Rust Hypervisor for edge devices |
 | [jailhouse](https://github.com/junyang0412/jailhouse) ⑂ | Linux-based partitioning hypervisor |
 | [l4_virtio-net-switch](https://github.com/junyang0412/l4_virtio-net-switch) ⑂ | Virtual network switch for multiple VIRTIO network devices. |
+| [l4re-core](https://github.com/junyang0412/l4re-core) ⑂ | The core components of the L4Re operating system. |
 | [lib-coqoshv-smevent](https://github.com/junyang0412/lib-coqoshv-smevent) ⑂ | COQOS Hypervisor State Manager Event Library |
+| [libvcpu](https://github.com/junyang0412/libvcpu) ⑂ | Library with convenience function to work with vCPUs on L4Re |
 | [M3](https://github.com/junyang0412/M3) ⑂ | Microkernel-based system for heterogeneous manycores |
 | [NOVA](https://github.com/junyang0412/NOVA) ⑂ | NOVA Microhypervisor |
 | [qemu-gzvm](https://github.com/junyang0412/qemu-gzvm) ⑂ | MediaTek GenieZone Hypervisor for QEMU |
 | [remote-virtio-gpu](https://github.com/junyang0412/remote-virtio-gpu) ⑂ | A UnifiedHMI project to provide a client-server based rendering engine. |
 | [rtshyper](https://github.com/junyang0412/rtshyper) ⑂ | An embedded hypervisor for mixed-critical system based on Rust |
 | [safeg-auto](https://github.com/junyang0412/safeg-auto) ⑂ | Hypervisor for Automotive Control Systems |
+| [tinit](https://github.com/junyang0412/tinit) ⑂ | L4Re component that brings up the system on resource constrained platforms |
+| [tvmm](https://github.com/junyang0412/tvmm) ⑂ | Virtual machine monitor for the L4Re operating system when running on MPU based systems |
+| [uvmm](https://github.com/junyang0412/uvmm) ⑂ | Virtual machine monitor for L4Re |
 | [vdds](https://github.com/junyang0412/vdds) ⑂ | VDDS - The Virtio Ring Buffer & Shared Memory based DDS |
 | [xen](https://github.com/junyang0412/xen) ⑂ | Xen Hypervisor |
 
