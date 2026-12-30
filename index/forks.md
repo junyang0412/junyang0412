@@ -15,9 +15,9 @@
 | 云原生、数据与基础设施 | 84 |
 | 编程语言与基础库 | 287 |
 | 数学、算法与建模 | 29 |
-| 前端、应用与工具链 | 185 |
+| 前端、应用与工具链 | 187 |
 | 教程、数据集与学习资料 | 92 |
-| 其他 / 未分类 | 803 |
+| 其他 / 未分类 | 801 |
 
 ## 车载生态、SDV 与 V2X（312）
 
@@ -1468,7 +1468,7 @@
 - [Tire_Parameter_and_Uncertainty_Estimation](https://github.com/junyang0412/Tire_Parameter_and_Uncertainty_Estimation) ⑂ — Tire Parameter and Uncertainty Estimation for Real-World Data with Bayesian Optimization
 - [WelSimAutoTests](https://github.com/junyang0412/WelSimAutoTests) ⑂ — Regression test cases for WELSIM
 
-## 前端、应用与工具链（185）
+## 前端、应用与工具链（187）
 
 - [algorithm-visualizer](https://github.com/junyang0412/algorithm-visualizer) ⑂ — :fireworks:Interactive Online Platform that Visualizes Algorithms from Code
 - [allure3](https://github.com/junyang0412/allure3) ⑂ — Allure Report is a flexible multi-language test report tool to show you a detailed representation o…
@@ -1530,6 +1530,7 @@
 - [GMAT-NASA](https://github.com/junyang0412/GMAT-NASA) ⑂ — 基于NASA的开源软件General Mission Analysis Tool（GMAT）的行星际转移轨道算例
 - [gsn2x](https://github.com/junyang0412/gsn2x) ⑂ — Tool to create graphical representations of Goal Structuring Notations from YAML.
 - [GTL](https://github.com/junyang0412/GTL) ⑂ — GTL Template Language
+- [headunit-desktop](https://github.com/junyang0412/headunit-desktop) ⑂ — HeadUnit Desktop is a car PC software built with Qt 5 and QML
 - [HesaiLidar_DriveWorks_Plugin](https://github.com/junyang0412/HesaiLidar_DriveWorks_Plugin) ⑂ — —
 - [Hippy](https://github.com/junyang0412/Hippy) ⑂ — Hippy is designed to easily build cross-platform dynamic apps. 👏
 - [hopsan](https://github.com/junyang0412/hopsan) ⑂ — Hopsan is a free multi-domain system simulation tool developed at the division of Fluid and mechatr…
@@ -1557,6 +1558,7 @@
 - [newton-asv](https://github.com/junyang0412/newton-asv) ⑂ — airspeed velocity dashboard for Newton
 - [next-ai-draw-io](https://github.com/junyang0412/next-ai-draw-io) ⑂ — A next.js web application that integrates AI capabilities with draw.io diagrams. This app allows yo…
 - [niveristand-communications-bus-template](https://github.com/junyang0412/niveristand-communications-bus-template) ⑂ — Template custom device for using communications buses in VeriStand
+- [noctalia](https://github.com/junyang0412/noctalia) ⑂ — A sleek, customizable desktop shell crafted for Wayland.
 - [noVNC](https://github.com/junyang0412/noVNC) ⑂ — VNC client web application
 - [ns3-lena-nb](https://github.com/junyang0412/ns3-lena-nb) ⑂ — This repository includes LENA-NB, an NB-IoT extension to ns-3.
 - [ogre-audiovideo](https://github.com/junyang0412/ogre-audiovideo) ⑂ — plugins for theora video playback and openAL audio
@@ -1751,7 +1753,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（803）
+## 其他 / 未分类（801）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -2078,7 +2080,6 @@
 - [hd-map-asset-example](https://github.com/junyang0412/hd-map-asset-example) ⑂ — —
 - [hdlcoder-support-package-for-nifpga-hardware](https://github.com/junyang0412/hdlcoder-support-package-for-nifpga-hardware) ⑂ — —
 - [hdr-imaging](https://github.com/junyang0412/hdr-imaging) ⑂ — HDR Imaging with Local and Global Tonemapping
-- [headunit-desktop](https://github.com/junyang0412/headunit-desktop) ⑂ — HeadUnit Desktop is a car PC software built with Qt 5 and QML
 - [heimlig](https://github.com/junyang0412/heimlig) ⑂ — —
 - [helios](https://github.com/junyang0412/helios) ⑂ — —
 - [hephaestus](https://github.com/junyang0412/hephaestus) ⑂ — Hephaestus project main repository
@@ -2215,7 +2216,6 @@
 - [Newton-Lightwheel](https://github.com/junyang0412/Newton-Lightwheel) ⑂ — —
 - [nextfoam-cfd](https://github.com/junyang0412/nextfoam-cfd) ⑂ — NextFOAM-2405 ;  changes until May 21 2024 are applied.
 - [NixOS-WSL](https://github.com/junyang0412/NixOS-WSL) ⑂ — NixOS on WSL(2) [maintainer=@nzbr]
-- [noctalia](https://github.com/junyang0412/noctalia) ⑂ — A sleek, customizable desktop shell crafted for Wayland.
 - [node-nfqueue](https://github.com/junyang0412/node-nfqueue) ⑂ — —
 - [node-red](https://github.com/junyang0412/node-red) ⑂ — Low-code programming for event-driven applications
 - [ns3-federate](https://github.com/junyang0412/ns3-federate) ⑂ — —
