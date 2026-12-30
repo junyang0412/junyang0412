@@ -28,29 +28,6 @@ FILES = [
 ]
 
 
-_RENAME_OLD = "4.6 中间件 · 运行时与编排"
-_RENAME_NEW = "4.6 中间件 · 车端运行时与编排"
-
-
-def _rename_sections(text: str) -> str:
-    return text.replace(_RENAME_OLD, _RENAME_NEW)
-
-
-def _rename_files() -> None:
-    """一次性迁移：把 4.6 子类名同步改到分类脚本里（幂等）。"""
-    for rel in ("scripts/build_index.py", "scripts/keyword_overrides.json"):
-        path = os.path.join(ROOT, rel)
-        if not os.path.exists(path):
-            continue
-        with open(path, encoding="utf-8") as fh:
-            src = fh.read()
-        if _RENAME_OLD not in src:
-            continue
-        with open(path, "w", encoding="utf-8") as fh:
-            fh.write(_rename_sections(src))
-        print(f"{rel} 子类名已更新")
-
-
 def count(path: str) -> int:
     if not os.path.exists(path):
         return 0
@@ -78,8 +55,6 @@ def main() -> None:
         print("README 缺少 STATS 标记，跳过")
         return
     new = re.sub(re.escape(START) + r".*?" + re.escape(END), block, text, flags=re.S)
-    _rename_files()
-    new = _rename_sections(new)
     if new != text:
         with open(README, "w", encoding="utf-8") as fh:
             fh.write(new)
