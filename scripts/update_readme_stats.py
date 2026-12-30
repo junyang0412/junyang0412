@@ -28,23 +28,6 @@ FILES = [
 ]
 
 
-# === 一次性迁移：新增 4.14 商用车 SDV 平台 参考块 ===
-README_4_14_ANCHOR = "#### 4.15 自动测试软件 / Test automation software"
-README_4_14_BLOCK = '#### 4.14 商用车 SDV 平台 / Commercial-vehicle SDV platforms\n\n> 本组在索引中暂无仓库（本账号没有商用车 SDV 平台类代码）；下列为整车厂与项目侧的外部参考。\n\n卡车厂的 OS 与平台底座：\n\n- [TRATON ONE OS](https://traton.com/en/newsroom/press-releases/the-traton-group-and-applied-intuition-announce-traton-one-os.html) — 2026-03-31 慕尼黑 / 桑尼维尔发布，TRATON 四品牌（Scania、MAN、International、Volkswagen Truck & Bus）新车的 SDV 平台，与 Applied Intuition 联合开发\n- [Coretura](https://www.coretura.com/) — Volvo 与 Daimler Truck 合资的商用车软件公司，一套可跨卡车、工程机械、客车的基座（硬件 + 中间件 + 开发套件 + API 框架）\n- [Eclipse VAMUS](https://projects.eclipse.org/proposals/eclipse-vamus) — Cummins 发起、Eclipse 基金会孵化的 Vehicle Adaptive Motion Unification System：为跨域车辆运动协同定义可复用应用框架与标准接口，同时保留各子系统独立保护与供应商私有控制算法\n\n研究与示范项目：\n\n- [helyOS Framework](https://github.com/helyOSFramework) — Fraunhofer IVI 的微服务与任务编排器（helyos_core、agent SDK、JS SDK、Slim 仿真器、logistics-center-demo 等 6 个仓库）\n- [Fraunhofer IVI](https://github.com/FraunhoferIVI) — 弗劳恩霍夫交通与基础设施研究所的 GitHub 组织（20 个仓库）\n- [ZEFES](https://zefes.eu/project/) — EU 42 个月示范项目（2023-01 起，预算 €3901 万、EU 资助 €2319 万）：长途重载 BEV / FCEV 的跨边境真实运营示范\n\n'
-README_4_14_OLD_STAT = "（4.15 小节只列外部工具参考）"
-README_4_14_NEW_STAT = "（4.14 与 4.15 小节只列外部参考链接）"
-
-
-def patch_4_14(text: str) -> str:
-    if "#### 4.14 商用车 SDV 平台" in text:
-        return text
-    if README_4_14_ANCHOR not in text:
-        return text
-    text = text.replace(README_4_14_ANCHOR, README_4_14_BLOCK + README_4_14_ANCHOR, 1)
-    text = text.replace(README_4_14_OLD_STAT, README_4_14_NEW_STAT, 1)
-    return text
-# === 迁移段结束 ===
-
 def count(path: str) -> int:
     if not os.path.exists(path):
         return 0
@@ -72,7 +55,6 @@ def main() -> None:
         print("README 缺少 STATS 标记，跳过")
         return
     new = re.sub(re.escape(START) + r".*?" + re.escape(END), block, text, flags=re.S)
-    new = patch_4_14(new)
     if new != text:
         with open(README, "w", encoding="utf-8") as fh:
             fh.write(new)
