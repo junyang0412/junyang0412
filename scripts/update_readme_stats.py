@@ -42,15 +42,15 @@ def count(path: str) -> int:
 
 def main() -> None:
     try:
-        import add_23_twinradar as _a23  # 一次性迁移钩子（应用后删除）
+        import fix_23_typo as _f23  # 一次性修正钩子（应用后删除）
 
         with open(README, encoding="utf-8") as fh:
-            _t = fh.read()
-        _n = _a23.apply(_t)
-        if _n != _t:
+            _t2 = fh.read()
+        _n2 = _f23.apply(_t2)
+        if _n2 != _t2:
             with open(README, "w", encoding="utf-8") as fh:
-                fh.write(_n)
-            print("README 2.3 已补 TwinRadar / AuRaSim 参考行")
+                fh.write(_n2)
+            print("2.3 错字已修正")
     except ImportError:
         pass
 
