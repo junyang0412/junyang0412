@@ -40,6 +40,19 @@ def count(path: str) -> int:
 
 
 def main() -> None:
+    try:
+        import add_determion_ref as _dr  # 一次性迁移钩子（应用后删除）
+
+        with open(README, encoding="utf-8") as fh:
+            _t = fh.read()
+        _n = _dr.apply(_t)
+        if _n != _t:
+            with open(README, "w", encoding="utf-8") as fh:
+                fh.write(_n)
+            print("README 3.1 已补 Determinon Solutions 链接")
+    except ImportError:
+        pass
+
     lines = ["| 索引 | 收录 | 覆盖主题 |", "| --- | --- | --- |"]
     total = 0
     for filename, name, note in FILES:
