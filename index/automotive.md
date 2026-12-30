@@ -666,7 +666,7 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（313）
+## SDV平台软件（312）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
@@ -675,7 +675,7 @@
 | 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 119 |
 | 4.4 中间件 · S-CORE 软件栈 | 8 |
 | 4.5 中间件 · 数据抽象层（KUKSA / VSS） | 22 |
-| 4.6 中间件 · 运行时与编排 | 24 |
+| 4.6 中间件 · 运行时与编排 | 23 |
 | 4.7 MBSE 与建模 | 5 |
 | 4.8 车规 Hypervisor 与虚拟化 | 25 |
 | 4.9 标定与诊断 | 22 |
@@ -909,7 +909,7 @@
 | [vss-gui-tool](https://github.com/junyang0412/vss-gui-tool) ⑂ | — |
 | [vss-tools](https://github.com/junyang0412/vss-tools) ⑂ | Software for working with VSS (https://github.com/COVESA/vehicle_signal_specification) |
 
-### 4.6 中间件 · 运行时与编排（24）
+### 4.6 中间件 · 运行时与编排（23）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -936,7 +936,6 @@
 | [symphony](https://github.com/junyang0412/symphony) ⑂ | Symphony project |
 | [symphony-target-example-rust](https://github.com/junyang0412/symphony-target-example-rust) ⑂ | Example implementation of Eclipse Symphony Target using Rust |
 | [timpani26](https://github.com/junyang0412/timpani26) ⑂ | Eclipse timpani provides Distributed real-time scheduling system with time-triggered execution capabilities  with AI Wo… |
-| [vision_pilot_model_recipes](https://github.com/junyang0412/vision_pilot_model_recipes) ⑂ | Inference, containerization and middleware recipes for Vision Pilot related AI models |
 
 ### 4.7 MBSE 与建模（5）
 
@@ -1165,7 +1164,7 @@ _暂无_
 | [Wireshark-iLinkRT](https://github.com/junyang0412/Wireshark-iLinkRT) ⑂ | The iLinkRT_Proto.lua dissector enables Wireshark to dissect ASAM iLinkRT frames.  By this it is easy possible to inter… |
 | [YALMIP](https://github.com/junyang0412/YALMIP) ⑂ | MATLAB toolbox for optimization modeling |
 
-## 感知与融合（143）
+## 感知与融合（144）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1309,6 +1308,7 @@ _暂无_
 | [vio_data_simulation](https://github.com/junyang0412/vio_data_simulation) ⑂ | Generate imu data and feature in camera frame. You can use this data to test your VINS. |
 | [VirtualGEVCam](https://github.com/junyang0412/VirtualGEVCam) ⑂ | Virtual GigE Vision Camera |
 | [virtualradar](https://github.com/junyang0412/virtualradar) ⑂ | Open-Source Millimeter-Wave Radar Simulation Framework by Institute of Smart System Technologies, University of Klagenf… |
+| [vision_pilot_model_recipes](https://github.com/junyang0412/vision_pilot_model_recipes) ⑂ | Inference, containerization and middleware recipes for Vision Pilot related AI models |
 | [Wonder3D](https://github.com/junyang0412/Wonder3D) ⑂ | Single Image to 3D using Cross-Domain Diffusion |
 | [zed-open-capture](https://github.com/junyang0412/zed-open-capture) ⑂ | Low level Linux camera driver for the ZED USB3 stereo cameras. API docs available here: |
 | [ZF-4DRadar-Dataset](https://github.com/junyang0412/ZF-4DRadar-Dataset) ⑂ | ZF 4D Radar Dataset for Autonomous Driving |
