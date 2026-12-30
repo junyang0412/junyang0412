@@ -609,7 +609,11 @@ def fetch_repos() -> List[dict]:
             break
         repos.extend(r for r in batch if not r.get("private"))
         page += 1
-    return repos
+    # 分页按 updated 排序时同一仓库可能落在两页边界上，按名字去重避免索引里出现重复行
+    seen: Dict[str, dict] = {}
+    for r in repos:
+        seen.setdefault((r.get("name") or "").lower(), r)
+    return list(seen.values())
 
 
 def haystack(repo: dict) -> str:

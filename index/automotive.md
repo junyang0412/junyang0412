@@ -5,13 +5,13 @@
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（372）
+## 仿真与 SIL/HIL 平台（373）
 
 | 子类（按《基于VECU的SIL开发综述》《HIL Farm》章节） | 数量 |
 | --- | --- |
 | 1.1 SIL 平台 | 101 |
 | 1.2 HIL 平台 | 26 |
-| 1.3 其他仿真与场景工具 | 245 |
+| 1.3 其他仿真与场景工具 | 246 |
 
 ### 1.1 SIL 平台（101）
 
@@ -150,7 +150,7 @@
 | [Virtual-HIL-Framework](https://github.com/junyang0412/Virtual-HIL-Framework) ⑂ | A Virtual Hardware-in-the-Loop (HIL) testing framework demonstrating automotive ECU testing with Robot Framework, UV, a… |
 | [xyce-typhoon-hil-interface](https://github.com/junyang0412/xyce-typhoon-hil-interface) ⑂ | — |
 
-### 1.3 其他仿真与场景工具（245）
+### 1.3 其他仿真与场景工具（246）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -311,6 +311,7 @@
 | [mujoco_playground](https://github.com/junyang0412/mujoco_playground) ⑂ | An open-source library for GPU-accelerated robot learning and sim-to-real transfer. |
 | [Multi-Objective-Robust-Design](https://github.com/junyang0412/Multi-Objective-Robust-Design) ⑂ | Multi-Objective Robust Design tool created to be used with DoEs in the CarMaker vehicle dynamics simulation environment |
 | [MultiDrive](https://github.com/junyang0412/MultiDrive) ⑂ | MultiDrive is a co-simulation framework bridging 2D and 3D driving simulators for multi-fidelity (MF) validation of aut… |
+| [munich-sumo-scenario](https://github.com/junyang0412/munich-sumo-scenario) ⑂ | Calibrated SUMO scenario of Munich’s city center (11.5 km², 309 km of roads, 164 signalized intersections) with a synth… |
 | [OEDR-for-autonomous-vehicle](https://github.com/junyang0412/OEDR-for-autonomous-vehicle) ⑂ | We have used supervised machine learning and computer vision techniques to develop an Object and Event Detection and Re… |
 | [OFFIS-SimLink](https://github.com/junyang0412/OFFIS-SimLink) ⑂ | Open Virtual Platform - Matlab/Simulink co-simulation |
 | [OMSimulator](https://github.com/junyang0412/OMSimulator) ⑂ | The OpenModelica FMI & SSP-based co-simulation environment. |
@@ -400,7 +401,7 @@
 | [vtd_interface](https://github.com/junyang0412/vtd_interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |
 
-## 场景生成与传感器仿真（304）
+## 场景生成与传感器仿真（303）
 
 | 子类（按仿真范式（传统 / 生成式 / 传感器模型 / 混合 / 动力学）） | 数量 |
 | --- | --- |
@@ -408,7 +409,7 @@
 | 2.2 生成式仿真（世界模型 / 3DGS） | 56 |
 | 2.3 传感器仿真模型 | 14 |
 | 2.4 传统和生成式仿真结合 | 8 |
-| 2.5 车辆动力学仿真 | 18 |
+| 2.5 车辆动力学仿真 | 17 |
 | 2.6 其他场景、交通与地图工具 | 196 |
 
 ### 2.1 传统仿真引擎（UE / Unreal）（12）
@@ -521,14 +522,13 @@
 | [TeraSim-Deploy](https://github.com/junyang0412/TeraSim-Deploy) ⑂ | — |
 | [TeraSim-Mcity-2.0](https://github.com/junyang0412/TeraSim-Mcity-2.0) ⑂ | TeraSim open-source academic version with co-simulation |
 
-### 2.5 车辆动力学仿真（18）
+### 2.5 车辆动力学仿真（17）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [chrono](https://github.com/junyang0412/chrono) ⑂ | High-performance C++ library for multiphysics and multibody dynamics simulations |
 | [chrono-collision](https://github.com/junyang0412/chrono-collision) ⑂ | — |
 | [chrono-HIL](https://github.com/junyang0412/chrono-HIL) ⑂ | A Chrono-Based, Large-Scale, and High-Performance traffic and driving simulation middleware. |
-| [chrono-projects](https://github.com/junyang0412/chrono-projects) ⑂ | — |
 | [chrono-projects](https://github.com/junyang0412/chrono-projects) ⑂ | — |
 | [chrono-rag](https://github.com/junyang0412/chrono-rag) ⑂ | Local code search and cited answers for Project Chrono and PyChrono, grounded in Chrono's own code, demos and docs. CLI… |
 | [chrono-ros-bridge](https://github.com/junyang0412/chrono-ros-bridge) ⑂ | — |
