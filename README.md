@@ -13,8 +13,8 @@
 | --- | --- | --- |
 | [汽车 / Automotive](index/automotive.md) | 1274 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真（2.1–2.4）、测试验证、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
 | [机器人 / Robotics](index/robotics.md) | 317 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
-| [其余 / Others](index/forks.md) | 2428 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
-| **合计** | **4019** | 全部公开仓库（含 fork），自动归类、每周重建 |
+| [其余 / Others](index/forks.md) | 2429 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
+| **合计** | **4020** | 全部公开仓库（含 fork），自动归类、每周重建 |
 <!-- STATS:END -->
 
 This page curates the **50 original repos**; all remaining public repos (incl. forks) are auto-classified into the three index files above and rebuilt weekly.

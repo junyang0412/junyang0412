@@ -748,12 +748,12 @@
 | 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 120 |
 | 4.4 中间件 · S-CORE 软件栈 | 8 |
 | 4.5 中间件 · 数据抽象层（KUKSA / VSS） | 22 |
-| 4.6 中间件 · 车端运行时与编排 | 22 |
+| 4.6 中间件 · 车端运行时与编排 | 23 |
 | 4.7 MBSE 与建模 | 13 |
 | 4.8 车规 Hypervisor 与虚拟化 | 25 |
 | 4.9 标定与诊断 | 22 |
 | 4.10 SDV 虚拟验证平台 | 11 |
-| 4.11 Rust 生态与车规 Rust | 13 |
+| 4.11 Rust 生态与车规 Rust | 12 |
 | 4.12 云端平台与 AI 编排 | 4 |
 | 4.13 SDV 项目与参考栈 | 10 |
 | 4.14 商用车 SDV 平台 | 0 |
@@ -983,7 +983,7 @@
 | [vss-gui-tool](https://github.com/junyang0412/vss-gui-tool) ⑂ | — |
 | [vss-tools](https://github.com/junyang0412/vss-tools) ⑂ | Software for working with VSS (https://github.com/COVESA/vehicle_signal_specification) |
 
-### 4.6 中间件 · 车端运行时与编排（22）
+### 4.6 中间件 · 车端运行时与编排（23）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1007,6 +1007,7 @@
 | [pullpiri](https://github.com/junyang0412/pullpiri) ⑂ | Eclipse Pullpiri provides efficient vehicle service orchestrator framework to realize the potential benefits of cloud n… |
 | [pullpiri-dashboard](https://github.com/junyang0412/pullpiri-dashboard) ⑂ | The Pullpiri Dashboard is a UI interface for Pullpiri project. |
 | [sdv-runtime](https://github.com/junyang0412/sdv-runtime) ⑂ | — |
+| [ssam](https://github.com/junyang0412/ssam) ⑂ | SSAM is a solution developed to enable fast execution of container-native apps and continuous runtime integrity verific… |
 | [symphony-target-example-rust](https://github.com/junyang0412/symphony-target-example-rust) ⑂ | Example implementation of Eclipse Symphony Target using Rust |
 | [timpani26](https://github.com/junyang0412/timpani26) ⑂ | Eclipse timpani provides Distributed real-time scheduling system with time-triggered execution capabilities  with AI Wo… |
 
@@ -1101,7 +1102,7 @@
 | [xverse-platform](https://github.com/junyang0412/xverse-platform) ⑂ | — |
 | [xverse-studio](https://github.com/junyang0412/xverse-studio) ⑂ | User friendly tool to operate X-verse |
 
-### 4.11 Rust 生态与车规 Rust（13）
+### 4.11 Rust 生态与车规 Rust（12）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1114,7 +1115,6 @@
 | [embassy](https://github.com/junyang0412/embassy) ⑂ | Modern embedded framework, using Rust and async. |
 | [rune](https://github.com/junyang0412/rune) ⑂ | Rune: Native UI framework |
 | [rust-bindgen](https://github.com/junyang0412/rust-bindgen) ⑂ | Automatically generates Rust FFI bindings to C (and some C++) libraries. |
-| [ssam](https://github.com/junyang0412/ssam) ⑂ | SSAM is a solution developed to enable fast execution of container-native apps and continuous runtime integrity verific… |
 | [tokio](https://github.com/junyang0412/tokio) ⑂ | A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ... |
 | [uds_stack](https://github.com/junyang0412/uds_stack) ⑂ | Workspace repository for the MicroVision UDS Stack |
 | [veecle-os](https://github.com/junyang0412/veecle-os) ⑂ | Veecle Operating System for system development. |
