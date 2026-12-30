@@ -28,24 +28,27 @@ FILES = [
 ]
 
 
-_OVAPI_ANCHOR = (
-    "| [mifsa](https://github.com/junyang0412/mifsa) | 面向 SOA 的车载中间件框架 "
-    "| Middleware framework for SOA-based automotive |"
-)
-_OVAPI_ROW = (
-    "| [openvehicle-api](https://github.com/junyang0412/openvehicle-api) ⑂ "
-    "| Eclipse Open Vehicle API：C++ 框架，把车辆功能写成可组合的「服务 / 应用」，"
-    "经 CAN socket 或 SIL Kit 收发车内信号 "
-    "| Eclipse Open Vehicle API — C++ framework for composable vehicle functions and "
-    "services, talking to in-vehicle signals over CAN sockets or SIL Kit |"
-)
+_RENAME_OLD = "4.6 中间件 · 运行时与编排"
+_RENAME_NEW = "4.6 中间件 · 车端运行时与编排"
 
 
-def patch_ovapi(text: str) -> str:
-    """一次性迁移：把 openvehicle-api 补进 4.1 策展表（幂等）。"""
-    if "openvehicle-api" in text or _OVAPI_ANCHOR not in text:
-        return text
-    return text.replace(_OVAPI_ANCHOR, _OVAPI_ANCHOR + "\n" + _OVAPI_ROW, 1)
+def _rename_sections(text: str) -> str:
+    return text.replace(_RENAME_OLD, _RENAME_NEW)
+
+
+def _rename_files() -> None:
+    """一次性迁移：把 4.6 子类名同步改到分类脚本里（幂等）。"""
+    for rel in ("scripts/build_index.py", "scripts/keyword_overrides.json"):
+        path = os.path.join(ROOT, rel)
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding="utf-8") as fh:
+            src = fh.read()
+        if _RENAME_OLD not in src:
+            continue
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(_rename_sections(src))
+        print(f"{rel} 子类名已更新")
 
 
 def count(path: str) -> int:
@@ -75,7 +78,8 @@ def main() -> None:
         print("README 缺少 STATS 标记，跳过")
         return
     new = re.sub(re.escape(START) + r".*?" + re.escape(END), block, text, flags=re.S)
-    new = patch_ovapi(new)
+    _rename_files()
+    new = _rename_sections(new)
     if new != text:
         with open(README, "w", encoding="utf-8") as fh:
             fh.write(new)
