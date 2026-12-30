@@ -190,7 +190,8 @@
       "uprotocol",
       "up-rust",
       "up-tck",
-      "up-cpp"
+      "up-cpp",
+      "flync"
     ],
     "4.15 自动测试软件": [
       "testrigor",
@@ -357,7 +358,8 @@
     "capella-model-explorer": "4.7 MBSE 与建模",
     "capella-context-diagrams-demonstrator": "4.7 MBSE 与建模",
     "capella-polarion": "4.7 MBSE 与建模",
-    "mbse-handbook": "4.7 MBSE 与建模"
+    "mbse-handbook": "4.7 MBSE 与建模",
+    "FLYNC": "4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）"
   },
   "exclude_auto": [
     "FluidSystemComponents",

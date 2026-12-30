@@ -148,6 +148,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [up-zenoh-example-cpp](https://github.com/junyang0412/up-zenoh-example-cpp) ⑂ | 用 up-client-zenoh-cpp 的 C++ 示例应用与服务 | C++ example application and service that utilizes up-client-zenoh-cpp |
 | [up-vsomeip-helloworld](https://github.com/junyang0412/up-vsomeip-helloworld) ⑂ | COVESA uServices 的 HelloWorld 机械臂示例 | COVESA/uServices HelloWorld example |
 | [service-to-signal](https://github.com/junyang0412/service-to-signal) ⑂ | Eclipse uProtocol 的 service-to-signal 蓝图示例 | service-to-signal blueprint showcasing Eclipse uProtocol |
+| [FLYNC](https://github.com/junyang0412/FLYNC) ⑂ | Technica Engineering 的 FLYNC（FLexible YAML-based Network Configuration）：用 YAML 描述整车网络配置，配套 schema 与 SDK，做分层校验、配置即代码与 CI 集成 | FLYNC — FLexible Yaml-based Network Configuration: repository-native, configuration-as-code model and SDK for vehicle networks |
 
 #### 4.4 中间件 · S-CORE 软件栈 / Eclipse S-CORE stack
 
