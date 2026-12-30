@@ -40,6 +40,14 @@ def count(path: str) -> int:
 
 
 def main() -> None:
+    try:
+        import move4_test_group as _m4  # 一次性迁移钩子（应用后删除）
+
+        with open(README, encoding="utf-8") as fh:
+            _m4.apply(fh.read())
+    except ImportError:
+        pass
+
     lines = ["| 索引 | 收录 | 覆盖主题 |", "| --- | --- | --- |"]
     total = 0
     for filename, name, note in FILES:
