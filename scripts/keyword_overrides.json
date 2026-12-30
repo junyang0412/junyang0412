@@ -211,7 +211,8 @@
     "asam-cmp-modules": "测试验证与数据记录",
     "event_detector_db_recording": "测试验证与数据记录",
     "event_detector_examples": "测试验证与数据记录",
-    "event_detector_recording_trigger": "测试验证与数据记录"
+    "event_detector_recording_trigger": "测试验证与数据记录",
+    "dynamic-obstacle-parking-env": "场景生成与传感器仿真"
   },
   "sim_force": {
     "vecu-core": "1.1 SIL 平台",
@@ -552,7 +553,8 @@
     "neural-sim-nerf": "2.2 生成式仿真（世界模型 / 3DGS）",
     "lidar-nerf": "2.2 生成式仿真（世界模型 / 3DGS）",
     "nerf-lidar": "2.2 生成式仿真（世界模型 / 3DGS）",
-    "nerf_and_beyond_docs": "2.2 生成式仿真（世界模型 / 3DGS）"
+    "nerf_and_beyond_docs": "2.2 生成式仿真（世界模型 / 3DGS）",
+    "dynamic-obstacle-parking-env": "2.1 传统仿真引擎（UE / Unreal）"
   },
   "test_force": {
     "opensbt-core": "3.1 测试验证框架",

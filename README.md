@@ -93,6 +93,9 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [eg4u](https://github.com/junyang0412/eg4u) ⑂ | EG4U：为 UE4 生成虚拟环境的插件 | Environment generator for Unreal |
 | [es4u](https://github.com/junyang0412/es4u) ⑂ | ES4U：在 UE5 里搭建与回放仿真场景的插件 | Environment simulator for Unreal Engine 5 |
 | [OpenDRIVE-1](https://github.com/junyang0412/OpenDRIVE-1) ⑂ | UE 的 OpenDRIVE 路网插件 | Unreal Engine OpenDRIVE plugin |
+| [dynamic-obstacle-parking-env](https://github.com/junyang0412/dynamic-obstacle-parking-env) ⑂ | DOPE：基于 CARLA 的端到端自动泊车评测环境——用动态障碍 NPC（驶出车位 / 跟随 / 对向逼近）构造对抗式泊车场景（Bosch Research，ICRA 2026 Workshop） | DOPE — CARLA-based evaluation framework for end-to-end autonomous parking with dynamic obstacle NPCs |
+
+> 上游参考：[boschresearch/dynamic-obstacle-parking-env](https://github.com/boschresearch/dynamic-obstacle-parking-env) — Bosch Research 的 DOPE，思路源自 [e2e-parking-carla](https://github.com/qintonguav/e2e-parking-carla)，但为独立重实现并扩展了动态障碍评测流程。
 
 #### 2.2 生成式仿真（世界模型 / 3DGS）/ Generative simulation
 
