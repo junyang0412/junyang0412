@@ -38,6 +38,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for i in 1 2 3; do
+            python scripts/fix_scene22.py || true
             python scripts/build_index.py || exit 1
             python scripts/update_readme_stats.py || exit 1
             git add -A index README.md scripts
