@@ -672,7 +672,7 @@
 | 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 119 |
 | 4.4 中间件 · S-CORE 软件栈 | 8 |
 | 4.5 中间件 · 数据抽象层（KUKSA / VSS） | 22 |
-| 4.6 中间件 · 运行时与编排 | 22 |
+| 4.6 中间件 · 车端运行时与编排 | 22 |
 | 4.7 MBSE 与建模 | 5 |
 | 4.8 车规 Hypervisor 与虚拟化 | 25 |
 | 4.9 标定与诊断 | 22 |
@@ -906,7 +906,7 @@
 | [vss-gui-tool](https://github.com/junyang0412/vss-gui-tool) ⑂ | — |
 | [vss-tools](https://github.com/junyang0412/vss-tools) ⑂ | Software for working with VSS (https://github.com/COVESA/vehicle_signal_specification) |
 
-### 4.6 中间件 · 运行时与编排（22）
+### 4.6 中间件 · 车端运行时与编排（22）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
