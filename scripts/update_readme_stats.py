@@ -13,7 +13,7 @@ FILES = [
     (
         "automotive.md",
         "汽车 / Automotive",
-        "仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真（2.1–2.4）、测试验证、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评",
+        "仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真（2.1–2.4）、测试验证（3.1–3.3）、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评",
     ),
     (
         "robotics.md",
@@ -40,6 +40,19 @@ def count(path: str) -> int:
 
 
 def main() -> None:
+    try:
+        import split_group3 as _g3  # 一次性迁移钩子（应用后删除）
+
+        with open(README, encoding="utf-8") as fh:
+            _t = fh.read()
+        _n = _g3.apply(_t)
+        if _n != _t:
+            with open(README, "w", encoding="utf-8") as fh:
+                fh.write(_n)
+            print("README 已拆出 3.1 / 3.2 / 3.3")
+    except ImportError:
+        pass
+
     lines = ["| 索引 | 收录 | 覆盖主题 |", "| --- | --- | --- |"]
     total = 0
     for filename, name, note in FILES:
