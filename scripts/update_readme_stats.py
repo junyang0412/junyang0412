@@ -106,6 +106,26 @@ def patch_sdv_410_hephaestus(text: str) -> str:
     return text
 
 
+# ---- 一次性迁移块 3：4.10 外部参考补 eclipse-hephaestus 组织（幂等，跑完一次后可删） ----
+_H10_EXT_ANCHOR = (
+    "- [Motodemy](https://motodemy.com/) — AUTOSAR、ECU 开发、UDS 诊断与 SDV 架构的在线课程平台\n"
+)
+_H10_EXT_ROWS = (
+    "- [Eclipse SDV Hephaestus（GitHub 组织）](https://github.com/eclipse-hephaestus) — Hephaestus 项目的代码组织："
+    "官网、Automotive API Framework、rules_bdeg、OpenSOVD Core 等 4 个仓（另含 .github / .eclipsefdn 基建）\n"
+    "- [hephaestus（上游官网仓）](https://github.com/eclipse-hephaestus/hephaestus) — 本页第一个仓库的上游：Hugo + Solstice 主题的官网源\n"
+    "- [autoapiframework](https://github.com/eclipse-hephaestus/autoapiframework) — Eclipse Automotive API Framework：SOA 接口基座，由 Chips JU / Shift2SDV（GA 101194245）资助\n"
+    "- [rules_bdeg](https://github.com/eclipse-hephaestus/rules_bdeg) — Bazel Dependency Export Generator：把 Bazel 的 C++ 依赖导出成 CMake 包\n"
+    "- [opensovd-core](https://github.com/eclipse-hephaestus/opensovd-core) — Eclipse OpenSOVD Core 诊断底座（SOVD 服务端核心；本人 opensovd 三仓在 4.9，此处因同属本组织而列出）\n"
+)
+
+
+def patch_sdv_410_hephaestus_org(text: str) -> str:
+    if "github.com/eclipse-hephaestus" not in text and _H10_EXT_ANCHOR in text:
+        text = text.replace(_H10_EXT_ANCHOR, _H10_EXT_ANCHOR + _H10_EXT_ROWS, 1)
+    return text
+
+
 def main() -> None:
     lines = ["| 索引 | 收录 | 覆盖主题 |", "| --- | --- | --- |"]
     total = 0
@@ -124,6 +144,7 @@ def main() -> None:
     new = re.sub(re.escape(START) + r".*?" + re.escape(END), block, text, flags=re.S)
     new = patch_sdv_410(new)
     new = patch_sdv_410_hephaestus(new)
+    new = patch_sdv_410_hephaestus_org(new)
     if new != text:
         with open(README, "w", encoding="utf-8") as fh:
             fh.write(new)
