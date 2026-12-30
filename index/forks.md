@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2496 个未进入汽车 / 机器人索引的公开仓库（其中 2483 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2495 个未进入汽车 / 机器人索引的公开仓库（其中 2482 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -17,7 +17,7 @@
 | 数学、算法与建模 | 29 |
 | 前端、应用与工具链 | 187 |
 | 教程、数据集与学习资料 | 92 |
-| 其他 / 未分类 | 796 |
+| 其他 / 未分类 | 795 |
 
 ## 车载生态、SDV 与 V2X（312）
 
@@ -1749,7 +1749,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（796）
+## 其他 / 未分类（795）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -1993,7 +1993,6 @@
 - [ecal-core](https://github.com/junyang0412/ecal-core) ⑂ — The one and only core
 - [ecalcore](https://github.com/junyang0412/ecalcore) ⑂ — —
 - [ecaludp](https://github.com/junyang0412/ecaludp) ⑂ — Ecal UDP
-- [eclipse-autosd](https://github.com/junyang0412/eclipse-autosd) ⑂ — —
 - [eclipse-baselibs-os](https://github.com/junyang0412/eclipse-baselibs-os) ⑂ — —
 - [edc-blockchain-broker](https://github.com/junyang0412/edc-blockchain-broker) ⑂ — TP 1: Fork of the Eclipse Dataspace Connector (EDC) that extends the EDC with blockchain brokering…
 - [edgar_digital_twin](https://github.com/junyang0412/edgar_digital_twin) ⑂ — —

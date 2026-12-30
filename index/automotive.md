@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1202 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1203 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -666,12 +666,12 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（305）
+## SDV平台软件（306）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
 | 4.1 中间件 · 应用层接口 | 2 |
-| 4.2 操作系统 OS / Operating systems & RTOS | 45 |
+| 4.2 操作系统 OS / Operating systems & RTOS | 46 |
 | 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 119 |
 | 4.4 中间件 · S-CORE 软件栈 | 8 |
 | 4.5 中间件 · 数据抽象层（KUKSA / VSS） | 22 |
@@ -694,7 +694,7 @@
 | [mifsa](https://github.com/junyang0412/mifsa) | A middleware framework for SOA-based automotive |
 | [application-framework](https://github.com/junyang0412/application-framework) ⑂ | — |
 
-### 4.2 操作系统 OS / Operating systems & RTOS（45）
+### 4.2 操作系统 OS / Operating systems & RTOS（46）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -704,6 +704,7 @@
 | [challenge-threadx-and-beyond](https://github.com/junyang0412/challenge-threadx-and-beyond) ⑂ | Eclipse ThreadX is the first and only open source Real-Time Operating System (RTOS) certified for safety-critical appli… |
 | [contiki](https://github.com/junyang0412/contiki) ⑂ | The official git repository for Contiki, the open source OS for the Internet of Things |
 | [cyberQNX](https://github.com/junyang0412/cyberQNX) ⑂ | — |
+| [eclipse-autosd](https://github.com/junyang0412/eclipse-autosd) ⑂ | — |
 | [edge-impulse-sdk-zephyr](https://github.com/junyang0412/edge-impulse-sdk-zephyr) ⑂ | Edge Impulse SDK Zephyr module |
 | [Embedded-AI](https://github.com/junyang0412/Embedded-AI) ⑂ | A hands-on learning project demonstrating Embedded AI (TinyML) deployment on STM32F4 microcontrollers. Combines FreeRTO… |
 | [erika3](https://github.com/junyang0412/erika3) ⑂ | ERIKA Enterprise v3 RTOS |
