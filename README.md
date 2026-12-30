@@ -185,6 +185,9 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | SU2（CFD 求解器）的回归测试用例集 | Test cases for SU2 |
 | [FC-Planner](https://github.com/junyang0412/FC-Planner) ⑂ | FC-Planner：面向空中覆盖的高效全局规划器（ICRA 2024 UAV 最佳论文提名）——注意是「覆盖路径规划」，与测试覆盖率同名不同义，暂列此处待归位 | Efficient global planner for aerial coverage |
 | [EA_Battery_SPMparameterization](https://github.com/junyang0412/EA_Battery_SPMparameterization) ⑂ | 降阶电化学锂电池模型：为快充控制预测不可测的电池内部状态（建模 / 参数化向，暂列此处） | Reduced-order electrochemical Li-ion battery model for fast-charging control |
+| [CREAD](https://github.com/junyang0412/CREAD) ⑂ | CREAD：协同红队的 ADS 测试研究原型——在 HighwayEnv 里用多智能体（感知模糊器 + 变形验证器 + QD 式黑板编排）对比不同测试架构，做可归因的消融 | CREAD — collaborative red teaming for ADS testing in HighwayEnv (multi-agent, metamorphic validation, ablation) |
+
+> 上游参考：[ruizhengu/CREAD](https://github.com/ruizhengu/CREAD) — 研究原型，当前重点是多智能体协同测试器（黑板共享 + QD 式调度）与简单非协同基线的消融对比。
 
 > 上游参考：[ast-fortiss-tum/simfusion](https://github.com/ast-fortiss-tum/simfusion) — fortiss 与 TUM 自动化软件测试组（AST）的 SimFusion 复现包，论文见 ICSE'27。
 

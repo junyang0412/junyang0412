@@ -219,7 +219,8 @@
     "terasim": "场景生成与传感器仿真",
     "terasim-deploy": "场景生成与传感器仿真",
     "carla2real": "场景生成与传感器仿真",
-    "terasim-mcity-2.0": "场景生成与传感器仿真"
+    "terasim-mcity-2.0": "场景生成与传感器仿真",
+    "cread": "测试验证与数据记录"
   },
   "sim_force": {
     "vecu-core": "1.1 SIL 平台",
@@ -605,6 +606,7 @@
     "asam-cmp-modules": "3.3 数据采集",
     "event_detector_db_recording": "3.3 数据采集",
     "event_detector_examples": "3.3 数据采集",
-    "event_detector_recording_trigger": "3.3 数据采集"
+    "event_detector_recording_trigger": "3.3 数据采集",
+    "cread": "3.1 测试验证框架"
   }
 }
