@@ -1,1 +1,334 @@
-X
+# Jun Yang
+
+> 汽车电子 / 自动驾驶仿真测试 / 机器人软件
+> Automotive E/E · AD simulation & test · Robotics software
+
+主页只策展 **50 个原创仓库**（48 公开 + 2 私有）：汽车 36 · 机器人 7 · 工具与实验 7，另附 51 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
+其余全部公开仓库由脚本按主题自动归类，三份索引每周一自动重建：
+
+> 🗂 [汽车索引](index/automotive.md) · [机器人索引](index/robotics.md) · [其余仓库索引](index/forks.md) · 生成脚本 [scripts/build_index.py](scripts/build_index.py)
+
+<!-- STATS:START -->
+| 索引 | 收录 | 覆盖主题 |
+| --- | --- | --- |
+| [汽车 / Automotive](index/automotive.md) | 1154 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真、测试验证、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8 组）、AI 安全与测评 |
+| [机器人 / Robotics](index/robotics.md) | 320 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
+| [其余 / Others](index/forks.md) | 2542 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
+| **合计** | **4016** | 全部公开仓库（含 fork），自动归类、每周重建 |
+<!-- STATS:END -->
+
+This page curates the **50 original repos**; all remaining public repos (incl. forks) are auto-classified into the three index files above and rebuilt weekly.
+
+---
+
+## 🚗 汽车 / Automotive
+
+### 1. 仿真与 SIL/HIL 平台 / Simulation & SIL-HIL platforms
+
+> 本节按《基于VECU的SIL开发综述》《HIL Farm》的章节设二级子类，完整清单见 [汽车索引 · 仿真与 SIL/HIL 平台](index/automotive.md)。
+
+#### 1.1 SIL 平台 / Software-in-the-loop platforms
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [openxilenv](https://github.com/junyang0412/openxilenv) | Eclipse OpenXilEnv 的 XIL 环境（vECU + 残余总线仿真） | Eclipse OpenXilEnv (XIL) workspace for vECU / residual-bus simulation |
+| [openxilenv-2](https://github.com/junyang0412/openxilenv-2) ⑂ | OpenXilEnv 工作分支 | OpenXilEnv working copy |
+| [veos-cosim-client](https://github.com/junyang0412/veos-cosim-client) | dSPACE VEOS 联合仿真客户端库 | Shared library for dSPACE VEOS co-simulation clients |
+| [sil-backend](https://github.com/junyang0412/sil-backend) | SIL 云端仿真后端（FastAPI + PostgreSQL + MinIO） | SIL cloud simulation backend (FastAPI + PostgreSQL + MinIO) |
+| [dongxin-sil-platform](https://github.com/junyang0412/dongxin-sil-platform) | SIL 平台前端 | SIL platform front-end |
+| [vecu-core](https://github.com/junyang0412/vecu-core) ⑂ | 确定性 vECU 运行时：AUTOSAR ECU 的 C 代码编成共享库，在 tick 驱动的 Rust 运行时里执行，自带 24 个 BSW 模块桩 | Deterministic virtual ECU runtime — runs AUTOSAR ECU C-code as a shared library inside a tick-based Rust runtime |
+| [sil-ecu-virtualization](https://github.com/junyang0412/sil-ecu-virtualization) ⑂ | 纯开源 SIL ECU 虚拟化栈：桩 RTE → 队列 RTE → 真实 CAN → FMI 3.0 / FMU 联合仿真七级演进 | Open-source SIL ECU virtualization stack: stub RTE → queue RTE → real CAN → FMI 3.0 / FMU co-simulation |
+| [SilKit_py](https://github.com/junyang0412/SilKit_py) ⑂ | Vector SIL Kit 的 Python 绑定（pybind11）：用 Python 写仿真参与者、交换数据、跑自动化仿真测试 | Python bindings for Vector SIL Kit via pybind11 |
+| [SilKit_py_scenario_runner](https://github.com/junyang0412/SilKit_py_scenario_runner) ⑂ | 基于 SilKit_py 的场景运行器：仿真时间调度 + pytest 断言校验参与者行为（ECU 无关） | ECU-independent Python scenario runner for SIL Kit on top of SilKit_py, with pytest assertions |
+
+#### 1.2 HIL 平台 / Hardware-in-the-loop platforms
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [jumpstarter](https://github.com/junyang0412/jumpstarter) ⑂ | 硬件在环测试与刷写自动化框架（CNCF Sandbox） | Hardware-in-the-loop testing & flashing automation (CNCF Sandbox) |
+| [jumpstarter2](https://github.com/junyang0412/jumpstarter2) ⑂ | Jumpstarter 项目工作分支 | Jumpstarter project working copy |
+| [jumpstarter-lab-config](https://github.com/junyang0412/jumpstarter-lab-config) ⑂ | Jumpstarter 实验台配置 | Lab configuration for Jumpstarter |
+| [autosd-rpi4-jumpstarter](https://github.com/junyang0412/autosd-rpi4-jumpstarter) ⑂ | 用 Jumpstarter 在树莓派 4 上刷写与测试 AutoSD | Flashing & testing AutoSD on Raspberry Pi 4 with Jumpstarter |
+| [opendut](https://github.com/junyang0412/opendut) ⑂ | Eclipse openDuT：跨网络透明测试 ECU | Eclipse openDuT — test ECUs across networks transparently |
+| [openDuT-playground](https://github.com/junyang0412/openDuT-playground) ⑂ | openDuT 试验场 | openDuT playground |
+
+#### 1.3 其他仿真与场景工具 / Simulation & scenario tools
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [esmini](https://github.com/junyang0412/esmini) | OpenX（OpenDRIVE/OpenSCENARIO）场景仿真的封装 | Wrapper around esmini for OpenX scenario simulation |
+| [FMIKit-Simulink_fork_CarMaker](https://github.com/junyang0412/FMIKit-Simulink_fork_CarMaker) | Simulink FMI 与 CarMaker 联仿的定制分支 | FMIKit-Simulink fork for CarMaker co-simulation |
+| [carla-RGL](https://github.com/junyang0412/carla-RGL) | CARLA 接入 RGL 渲染器 | CARLA with the RGL renderer |
+| [carla_autoware_bridge](https://github.com/junyang0412/carla_autoware_bridge) | Autoware.ai 与 CARLA 的桥接 | Integration of Autoware.ai with CARLA |
+| [openroadsim](https://github.com/junyang0412/openroadsim) | 车载信息娱乐与信号级测试的模块化仿真框架 | Modular simulation framework for automotive infotainment and signal-level testing |
+| [SodaSimProto](https://github.com/junyang0412/SodaSimProto) | SodaSim 仿真的接口定义（proto） | Protobuf interfaces for SodaSim |
+| [MSight](https://github.com/junyang0412/MSight) | MSight 各组件的集成仓库 | Umbrella repo bringing all MSight pieces together |
+
+### 2. 场景生成与传感器仿真 / Scenario generation & sensor simulation
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [SynTiSC](https://github.com/junyang0412/SynTiSC) | 交通场景合成与生成实验 | Synthetic traffic scenario experiments |
+| [procedure-world-sim](https://github.com/junyang0412/procedure-world-sim) | 程序化生成世界/场景的仿真 | Procedural world simulation |
+| [FM-for-Scenario-Generation-Analysis](https://github.com/junyang0412/FM-for-Scenario-Generation-Analysis) | 自动驾驶场景生成与分析的大模型论文清单（持续更新） | Curated papers on foundation models for driving-scenario generation |
+| [Physics_Based_Weather_Models](https://github.com/junyang0412/Physics_Based_Weather_Models) | 物理驱动的天气模型（用于传感器仿真） | Physics-based weather models for sensor simulation |
+| [Physics_Based_Weather_Models2](https://github.com/junyang0412/Physics_Based_Weather_Models2) | 天气模型工作的续作 | Successor of the weather-model work |
+
+### 3. 测试验证与数据记录 / Validation & data recording
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [opensbt-core](https://github.com/junyang0412/opensbt-core) | 基于搜索的自动驾驶系统测试框架 | Search-based testing framework for automated driving |
+| [SAInT](https://github.com/junyang0412/SAInT) | 在环灵敏度分析交互工具 | Interactive tool for sensitivity analysis in the loop |
+| [dssad-host](https://github.com/junyang0412/dssad-host) | GB 44497-2024 的 L3+ 自动驾驶数据记录系统（DSSAD）上位机 | Host tool for DSSAD per GB 44497-2024 |
+| [halos-safe](https://github.com/junyang0412/halos-safe) ⑂ | NVIDIA Halos SAFE：加速自动驾驶安全验证的安全评估框架 | NVIDIA Halos SAFE — safety evaluation framework that accelerates AV validation |
+| [halos-outside-in-safety](https://github.com/junyang0412/halos-outside-in-safety) ⑂ | NVIDIA Halos Outside-In Safety：用路侧 / 外部传感器扩展车端感知的安全蓝图 | NVIDIA Halos Outside-In Safety Blueprint — extends vehicle perception with external infrastructure sensors |
+| [halos-data-science](https://github.com/junyang0412/halos-data-science) ⑂ | NVIDIA Halos Data Science：把仿真与验证数据结合的统计分析工具 | NVIDIA Halos Data Science — statistical tools combining simulation and validation data |
+
+### 4. SDV 平台软件 / SDV platform software
+
+> 本节按《SDV平台软件综述》章节设二级子类，完整清单见 [汽车索引 · SDV 平台软件](index/automotive.md)。人工策展 4.1–4.8；4.9–4.15（SDV 虚拟验证平台、Dark Factory、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、自动测试软件）与 4.16 其他 SDV 资源仅在索引中列出。XaC（一切皆是代码）已从这里迁到第 8 组 8.1。
+
+#### 4.1 中间件 · 应用层接口 / Application-layer APIs
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [mifsa](https://github.com/junyang0412/mifsa) | 面向 SOA 的车载中间件框架 | Middleware framework for SOA-based automotive |
+
+#### 4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）/ Communication middleware
+
+> 本子类里 Eclipse uProtocol 系列单独成串（索引中共 14 个）：规范 / 核心 API / SDK 在底层，语言库（Rust、C++）、TCK、Zenoh 与 SOME/IP 传输、Linux uPlatform、模拟器在上层，Blueprint 示例如尾声。TSN 与 SOME/IP / DDS 的互通实验也在这一节。
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [someip-video-streaming-app](https://github.com/junyang0412/someip-video-streaming-app) | 基于 SOME/IP 的摄像头视频流示例 | Stream webcam video between two SOME/IP apps |
+| [IDL2DDS](https://github.com/junyang0412/IDL2DDS) | IDL 到 DDS 的接口转换 | IDL to DDS tooling |
+| [TSN-INSIM](https://github.com/junyang0412/TSN-INSIM) ⑂ | INSIM：面向 TSN 车载网络的模块化仿真平台（车载以太网拓扑、门控调度、流量注入） | INSIM — modular simulation platform for TSN-based in-vehicle networks |
+| [OpenAvnu](https://github.com/junyang0412/OpenAvnu) ⑂ | Avnu 维护的 AVB/TSN 协议栈参考实现（gPTP、FQTSS、SRP、MSRP） | OpenAvnu — Avnu-sponsored AVB/TSN stack reference implementation (gPTP, FQTSS, SRP, MSRP) |
+| [dds-tsn](https://github.com/junyang0412/dds-tsn) ⑂ | NXP 的 DDS + TSN 集成示例：把 DDS 发布订阅流量跑在 TSN 时间敏感网络上，演示优先级、流量整形与门控调度的组合 | Example project of DDS-TSN integration |
+| [uprotocol-spec](https://github.com/junyang0412/uprotocol-spec) ⑂ | uProtocol 规范：uTransport / uAttributes / 命名与路由约定 | uProtocol Specifications |
+| [uprotocol-core-api](https://github.com/junyang0412/uprotocol-core-api) ⑂ | uProtocol 核心 API 定义（protobuf） | uProtocol core API (protobuf definitions) |
+| [uprotocol-sdk-cpp](https://github.com/junyang0412/uprotocol-sdk-cpp) ⑂ | uProtocol 的 C++ SDK | uProtocol C++ SDK |
+| [up-rust](https://github.com/junyang0412/up-rust) ⑂ | uProtocol 的 Rust 语言库：uPClient / uTransport 抽象与类型系统 | uProtocol Language Specific Library for Rust |
+| [up-cpp-client](https://github.com/junyang0412/up-cpp-client) ⑂ | uProtocol 的 C++ 客户端（CAN Translator 场景） | uProtocol C++ client for CAN Translator |
+| [up-tck](https://github.com/junyang0412/up-tck) ⑂ | uProtocol 测试兼容性套件：校验各语言实现行为一致 | uProtocol Test Compatibility Kit |
+| [up-client-zenoh-cpp](https://github.com/junyang0412/up-client-zenoh-cpp) ⑂ | 连到 Zenoh 版 uTransport 的 C++ 客户端 | C++ client library to connect to the zenoh implementation of uProtocol |
+| [up-transport-vsomeip-rust](https://github.com/junyang0412/up-transport-vsomeip-rust) ⑂ | 基于 vsomeip（SOME/IP）的 Rust uPClient | Rust uPClient for vsomeip (SOME/IP) |
+| [up-client-vsomeip-cpp](https://github.com/junyang0412/up-client-vsomeip-cpp) ⑂ | 基于 vsomeip 的 C++ uPClient | C++ uPClient for vsomeip (SOME/IP) |
+| [uprotocol-platform-linux-zenoh](https://github.com/junyang0412/uprotocol-platform-linux-zenoh) ⑂ | 基于 Zenoh uTransport 的 Linux uPlatform | Linux uPlatform based off the Zenoh uTransport |
+| [up-simulator](https://github.com/junyang0412/up-simulator) ⑂ | uProtocol 模拟器：模拟 zenoh / android / cloud 等其他实现，便于端到端联调 | Simulator implementation of uProtocol to simulate other implementations |
+| [up-zenoh-example-cpp](https://github.com/junyang0412/up-zenoh-example-cpp) ⑂ | 用 up-client-zenoh-cpp 的 C++ 示例应用与服务 | C++ example application and service that utilizes up-client-zenoh-cpp |
+| [up-vsomeip-helloworld](https://github.com/junyang0412/up-vsomeip-helloworld) ⑂ | COVESA uServices 的 HelloWorld 机械臂示例 | COVESA/uServices HelloWorld example |
+| [service-to-signal](https://github.com/junyang0412/service-to-signal) ⑂ | Eclipse uProtocol 的 service-to-signal 蓝图示例 | service-to-signal blueprint showcasing Eclipse uProtocol |
+
+#### 4.3 中间件 · S-CORE 软件栈 / Eclipse S-CORE stack
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [s-core-poc](https://github.com/junyang0412/s-core-poc) | Eclipse S-CORE 模块与 Pullpiri/Timpani 集成 PoC | PoC integrating S-CORE modules with Pullpiri/Timpani |
+| [score](https://github.com/junyang0412/score) ⑂ | Eclipse S-CORE 主仓库（软件定义汽车的 Rust 核心栈） | Eclipse S-CORE main repository |
+| [reference_integration](https://github.com/junyang0412/reference_integration) ⑂ | S-CORE 参考集成仓库（各组件整合） | S-CORE reference integration repository |
+| [tooling](https://github.com/junyang0412/tooling) ⑂ | Eclipse S-CORE 工具链仓库 | Tooling for Eclipse S-CORE |
+| [docs-as-code](https://github.com/junyang0412/docs-as-code) ⑂ | Eclipse S-CORE 文档即代码工具 | Docs-as-code tooling for Eclipse S-CORE |
+| [score_virtualization](https://github.com/junyang0412/score_virtualization) ⑂ | S-CORE 的 QEMU 虚拟化运行环境 | QEMU virtualization for S-CORE |
+| [TCK](https://github.com/junyang0412/TCK) ⑂ | S-CORE Verified 技术兼容性测试套件 | Eclipse S-CORE Verified — Technology Compatibility Kit |
+| [s-core_bot](https://github.com/junyang0412/s-core_bot) ⑂ | S-CORE 聊天机器人 | Chat bot for S-CORE |
+
+#### 4.4 中间件 · 数据抽象层（KUKSA / VSS）/ Data abstraction layer
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [kuksa.val](https://github.com/junyang0412/kuksa.val) ⑂ | KUKSA.val：基于 VSS 的车辆信号数据代理 | KUKSA.val — VSS-based vehicle signal data broker |
+| [kuksa-databroker](https://github.com/junyang0412/kuksa-databroker) ⑂ | KUKSA databroker 服务 | KUKSA databroker service |
+| [kuksa-can-provider](https://github.com/junyang0412/kuksa-can-provider) ⑂ | CAN 信号到 KUKSA/VSS 的映射 | Maps CAN signals into KUKSA/VSS |
+| [vehicle_signal_specification](https://github.com/junyang0412/vehicle_signal_specification) ⑂ | VSS 规范本体：COVESA 定义的车端数据模型（信号树、类型、单位） | VSS spec — COVESA's standardized vehicle data model (signal tree, types, units) |
+| [vss-tools](https://github.com/junyang0412/vss-tools) ⑂ | VSS 工具链：vspec 编译、overlay 处理与格式导出（YAML / binary / JSON / CSV） | VSS tooling — vspec compiler, overlay handling and export to YAML/binary/JSON/CSV |
+| [ifex](https://github.com/junyang0412/ifex) ⑂ | COVESA IFEX：接口描述格式互转框架（IFEX core model） | COVESA IFEX — Interface Exchange Framework for converting interface/API descriptions |
+| [Unreal-car-simulation-demo](https://github.com/junyang0412/Unreal-car-simulation-demo) ⑂ | Unreal 引擎内用 VSS 数据驱动的整车仿真 Demo | Car simulation inside Unreal Engine driven by VSS data |
+
+#### 4.5 中间件 · 运行时与编排 / Runtime & orchestration
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [TIMPANI](https://github.com/junyang0412/TIMPANI) | 时间触发的工作负载调度器 | Time-triggered workload scheduler |
+| [edms-examples](https://github.com/junyang0412/edms-examples) | ETAS 确定性中间件（EDMS）入门示例 | Tutorials for the ETAS Deterministic Middleware Solution |
+| [leda](https://github.com/junyang0412/leda) ⑂ | Eclipse Leda：基于 Yocto 的 SDV.EDGE 发行版 | Eclipse Leda — Yocto-based SDV.EDGE image |
+| [leda-example-applications](https://github.com/junyang0412/leda-example-applications) ⑂ | Leda / Velocitas / Kuksa 的车载应用示例 | Vehicle app examples for Leda, Velocitas and Kuksa |
+| [eclipse-sdv-e2e-demo-blueprint](https://github.com/junyang0412/eclipse-sdv-e2e-demo-blueprint) ⑂ | Eclipse SDV 端到端演示蓝图 | Eclipse SDV end-to-end demo blueprint |
+
+#### 4.6 MBSE 与建模 / MBSE & modeling
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [ascet](https://github.com/junyang0412/ascet) | ASCET-DEVELOPER 社区资料 | ASCET-DEVELOPER community |
+| [ascet-workflows-demo](https://github.com/junyang0412/ascet-workflows-demo) | ASCET 在 CI/CD 流水线中的用法 | Using ASCET-DEVELOPER in a CI/CD pipeline |
+| [tum_hal4sdv_model_mapper](https://github.com/junyang0412/tum_hal4sdv_model_mapper) ⑂ | TUM 的 HAL4SDV 模型映射器：用 LLM 在 Ecore/XMI 与 SysML v2 之间做模型转换，配 PyEcore / SysML v2 实例与元模型校验器 | LLM-driven model mapping and validation between Ecore/XMI and SysML v2 |
+| [SoftwareDefinedVehicleModelingLanguage](https://github.com/junyang0412/SoftwareDefinedVehicleModelingLanguage) ⑂ | SDVML：面向 SDV 的时序建模 DSL（EPL-2.0），把功能链与 HAL 的时序约束写成可分析的规范 | SDVML — a simple DSL for SDV understandable timing analysis |
+| [mrtccsl](https://github.com/junyang0412/mrtccsl) ⑂ | MRTCCSL 工具链（OCaml）：CCSL 及其随机 / 模块化 / 实时扩展的解析、仿真出 trace、符号分析与行为调试 | MRTCCSL toolset (OCaml) — CCSL with stochastic, modular and real-time extensions: parsing, simulation, symbolic analysis |
+| [sdv_experiments](https://github.com/junyang0412/sdv_experiments) ⑂ | HAL / SDV 时序实验：CADP 概率查询算 deadline miss 风险、从 trace 抽反应时间，用例为 AEB | Timing experiments for HAL / SDV: CADP probabilistic queries, reaction-time extraction from traces (AEBS use case) |
+
+#### 4.7 车规 Hypervisor 与虚拟化 / Automotive hypervisors & virtualization
+
+> 能独立作为量产平台的 hypervisor / 分离内核 / 微内核归这里，纯仿真组件（QEMU、SystemC、ISS、模拟器）留在第 1 组。
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [gunyah-hypervisor](https://github.com/junyang0412/gunyah-hypervisor) ⑂ | 高通 Gunyah：面向强安全与模块化的 Type-1 虚拟机监控器 | Gunyah is a Type-1 hypervisor designed for strong security, performance and modularity. |
+| [gunyah-c-runtime](https://github.com/junyang0412/gunyah-c-runtime) ⑂ | Gunyah 裸机 VM 的精简 C 运行时 | A small C runtime for bare-metal VMs on the Gunyah Hypervisor. |
+| [gunyah-resource-manager](https://github.com/junyang0412/gunyah-resource-manager) ⑂ | Gunyah 的 Root VM 资源管理器 | A Root VM supporting virtualization with the Gunyah Hypervisor. |
+| [acrn-hypervisor](https://github.com/junyang0412/acrn-hypervisor) ⑂ | Intel 主导的 ACRN 虚拟机监控器 | Project ACRN hypervisor |
+| [NOVA](https://github.com/junyang0412/NOVA) ⑂ | NOVA 微虚拟机监控器（x86 微内核式） | NOVA Microhypervisor |
+| [xen](https://github.com/junyang0412/xen) ⑂ | Xen 虚拟机监控器 | Xen Hypervisor |
+| [hexagon-hypervisor](https://github.com/junyang0412/hexagon-hypervisor) ⑂ | 高通 Hexagon 处理器上的轻量 OS / Hypervisor（h2） | Hexagon Hypervisor (AKA h2) is a light weight OS / Hypervisor for the Qualcomm Hexagon processor family |
+| [lib-coqoshv-smevent](https://github.com/junyang0412/lib-coqoshv-smevent) ⑂ | COQOS Hypervisor 状态管理事件库 | COQOS Hypervisor State Manager Event Library |
+| [jailhouse](https://github.com/junyang0412/jailhouse) ⑂ | 基于 Linux 的静态分区虚拟机监控器 | Linux-based partitioning hypervisor |
+| [bao-hypervisor](https://github.com/junyang0412/bao-hypervisor) ⑂ | Bao 轻量静态分区虚拟机监控器 | Bao, a Lightweight Static Partitioning Hypervisor |
+| [hvisor](https://github.com/junyang0412/hvisor) ⑂ | 面向边缘设备的极简 Type-1 Rust 虚拟机监控器 | Minimal type-1 Rust hypervisor for edge devices |
+| [safeg-auto](https://github.com/junyang0412/safeg-auto) ⑂ | 面向汽车控制系统的虚拟机监控器 | Hypervisor for Automotive Control Systems |
+| [rtshyper](https://github.com/junyang0412/rtshyper) ⑂ | 基于 Rust 的混合关键系统嵌入式虚拟机监控器 | An embedded hypervisor for mixed-critical system based on Rust |
+| [l4_virtio-net-switch](https://github.com/junyang0412/l4_virtio-net-switch) ⑂ | 多 VIRTIO 网卡的虚拟网络交换机 | Virtual network switch for multiple VIRTIO network devices |
+| [remote-virtio-gpu](https://github.com/junyang0412/remote-virtio-gpu) ⑂ | UnifiedHMI 的 virtio-gpu 客户端 / 服务端渲染 | Client-server rendering engine from the UnifiedHMI project |
+| [qemu-gzvm](https://github.com/junyang0412/qemu-gzvm) ⑂ | MediaTek GenieZone 虚拟化的 QEMU 支持 | MediaTek GenieZone Hypervisor for QEMU |
+| [a653rs](https://github.com/junyang0412/a653rs) ⑂ | ARINC 653 分区抽象库（与 hypervisor 无关的分区编程） | Arinc653 abstraction library for hypervisor independent partition programming |
+| [vdds](https://github.com/junyang0412/vdds) ⑂ | 基于 virtio 环形缓冲区与共享内存的 DDS | VDDS — Virtio ring buffer & shared-memory based DDS |
+| [M3](https://github.com/junyang0412/M3) ⑂ | TU Dresden 的 M3 微内核（异构众核上的微内核系统） | Microkernel-based system for heterogeneous manycores |
+| [fiasco](https://github.com/junyang0412/fiasco) ⑂ | Fiasco.OC 微内核（L4Re 运行时系统的基础） | The development version of the Fiasco.OC microkernel |
+| [phoenix-rtos-kernel](https://github.com/junyang0412/phoenix-rtos-kernel) ⑂ | Phoenix-RTOS 微内核 | Phoenix-RTOS microkernel repository |
+| [seL4](https://github.com/junyang0412/seL4) ⑂ | seL4 微内核（形式化验证的分离内核） | The seL4 microkernel |
+| [microkit](https://github.com/junyang0412/microkit) ⑂ | seL4 上的轻量 OS 框架 | A simple operating system framework for the seL4 microkernel |
+| [lionsos](https://github.com/junyang0412/lionsos) ⑂ | 基于 seL4 的安全操作系统 | A secure, fast and adaptable OS based on the seL4 microkernel |
+| [sddf](https://github.com/junyang0412/sddf) ⑂ | seL4 设备驱动框架 | Interfaces, libraries and tools for writing device drivers for seL4 |
+| [seL4-nix-utils](https://github.com/junyang0412/seL4-nix-utils) ⑂ | seL4 生态的 Nix 构建工具 | Nix tooling for the seL4 microkernel & ecosystem |
+| [rust-sel4](https://github.com/junyang0412/rust-sel4) ⑂ | seL4 用户态的 Rust 支持 | Rust support for seL4 userspace |
+
+#### 4.8 标定与诊断 / Calibration & diagnostics
+
+> 按《SDV平台软件综述》归位：SOVD / ODX / UDS / XCP 等诊断与标定工具链集中在这里（索引里共 21 个，下面只列策展过的一部分）。
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [opensovd](https://github.com/junyang0412/opensovd) ⑂ | Eclipse OpenSOVD 主仓库：SOVD（ISO 17978）服务端与参考实现 | Eclipse OpenSOVD main repository |
+| [OpenSOVD-flash-client](https://github.com/junyang0412/OpenSOVD-flash-client) ⑂ | 开源 SOVD 诊断与刷写客户端 | A modern, open-source SOVD (ISO 17978) diagnostic and flashing client for the Eclipse OpenSOVD ecosystem |
+| [OpenSOVD-native-server](https://github.com/junyang0412/OpenSOVD-native-server) ⑂ | OpenSOVD 原生服务端实现（Rust） | Native OpenSOVD server implementation |
+| [fault-lib](https://github.com/junyang0412/fault-lib) ⑂ | OpenSOVD 故障库：DTC 与故障处理逻辑 | OpenSOVD Fault Library |
+| [CANexus-Studio](https://github.com/junyang0412/CANexus-Studio) ⑂ | 跨平台 CAN 工程工具：CANopen 网络浏览器 + 报文分析 | Cross-platform CAN engineering app with a CANopen network explorer |
+| [xcp-studio](https://github.com/junyang0412/xcp-studio) ⑂ | Windows 优先的 ECU 测量与标定工作站（Rust XCP/CAN 后端 + React UI） | Windows-first ECU measurement & calibration workstation (Rust XCP backend, React UI) |
+
+### 5. 标准、数据与工具链 / Standards, data & toolchain
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [ASAM-ODS-Interfaces](https://github.com/junyang0412/ASAM-ODS-Interfaces) | ASAM ODS 标准的 Protobuf 接口 | Protocol Buffer files from the ASAM ODS standard |
+| [infofile-utils](https://github.com/junyang0412/infofile-utils) | IPG infofile 的读写工具 | Reader/writer utilities for IPG Automotive infofiles |
+| [matlab-kalman-filters](https://github.com/junyang0412/matlab-kalman-filters) | 支持代码生成的 MATLAB 卡尔曼滤波实现 | Kalman filters in MATLAB with code generation |
+| [linux](https://github.com/junyang0412/linux) | 高通车载平台 Linux BSP 镜像 | Mirror of the Qualcomm automotive Linux BSP |
+
+### 6. 感知与融合 / Perception & fusion
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [cm_Camera_LiDAR_Fusion](https://github.com/junyang0412/cm_Camera_LiDAR_Fusion) | 相机–激光雷达融合（SKKU × IPG 项目） | Camera–LiDAR fusion (SKKU × IPG project) |
+| [CM_Camera_Radar_Fusion](https://github.com/junyang0412/CM_Camera_Radar_Fusion) | 相机–毫米波雷达融合（2022 Co-Deep） | Camera–radar fusion (2022 Co-Deep) |
+
+### 7. 出行应用原型 / Mobility app prototypes
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [erzmobil-directus](https://github.com/junyang0412/erzmobil-directus) | 出行服务的 Directus 内容后端 | Directus backend for the ErzMobil service |
+| [erzmobil-driver-app](https://github.com/junyang0412/erzmobil-driver-app) | 司机端应用 | Driver app |
+| [wayve_avl](https://github.com/junyang0412/wayve_avl) | Wayve 相关的自动驾驶实验 | Wayve-related autonomous driving experiments |
+
+### 8. 软件生命周期管理（SDLC）/ Software lifecycle management
+
+> 本节按两条子线组织：**XaC（一切皆是代码）** 把配置、文档、模型都当作可版本化、可 CI 的代码资产；**需求跟踪管理** 负责需求与测试之间的可追溯链路。完整清单见 [汽车索引 · 软件生命周期管理](index/automotive.md)。
+
+#### 8.1 XaC · 一切都是代码 / Everything-as-code
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [confugami](https://github.com/junyang0412/confugami) ⑂ | Vector 的 Confµgami：树状配置格式（ARXML 一类）的配置与定义编辑工具链，让 ECU 配置像代码一样可审阅、可 diff | Confµgami — configuration and definition editing tooling for tree-structured configuration formats |
+| [meta-configurator](https://github.com/junyang0412/meta-configurator) ⑂ | MetaConfigurator：JSON Schema 编辑器与表单生成器，可由 schema 反向生成代码与文档 | MetaConfigurator — JSON Schema editor and form generator that can also generate code and documentation from schemas |
+| [sphinx-needs](https://github.com/junyang0412/sphinx-needs) ⑂ | Sphinx-Needs：把需求直接写进 Sphinx 文档，做链接、状态与追溯，让文档本身成为需求源 | Sphinx-Needs — adds needs/requirements to Sphinx |
+
+#### 8.2 需求跟踪管理 / Requirements & traceability
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [trlc](https://github.com/junyang0412/trlc) ⑂ | BMW 的 TRLC：Treat Requirements Like Code，需求与测试用 DSL 写，可 AST 级检查、可 diff、可跑 CI | TRLC — Treat Requirements Like Code |
+| [lobster](https://github.com/junyang0412/lobster) ⑂ | BMW 的 Lobster：轻量级可追溯性证据报告生成器，把需求 ↔ 代码 ↔ 测试的链路汇成一份可审报告 | Lobster — Lightweight Open BMW Software Traceability Evidence Report |
+| [capella-rm-bridge](https://github.com/junyang0412/capella-rm-bridge) ⑂ | Capella 与外部需求管理工具（DOORS、Polarion 等）之间的桥接 | Bridge between Capella and external Requirements Management tools |
+| [SSPTraceability](https://github.com/junyang0412/SSPTraceability) ⑂ | ASAM SSP 可追溯性分层标准的原型实现 | Prototyping of an SSP Traceability Layered Standard |
+| [SSPTraceabilityExamples](https://github.com/junyang0412/SSPTraceabilityExamples) ⑂ | 上述 SSP 可追溯性规范的示例工程 | Examples for the SSP Traceability Specification |
+| [mobstr-dataset](https://github.com/junyang0412/mobstr-dataset) ⑂ | MobSTr 数据集：面向安全关键系统的模型化安全保证与可追溯性工件 | The MobSTr dataset — model-based safety assurance and traceability artifacts for safety-critical systems |
+
+> 索引里另有「8.3 其他生命周期工具」作为兜底子类（当前 0 个），用于承接 ASPICE、进程与发布管理等暂未细分的内容。
+
+### 9. AI 安全与测评 / AI safety & evaluation
+
+> 把 AI 安全（对抗、越狱、护栏、红队）与 AI 测评（模型评测、合成数据质量与保真度）合并成一组。索引当前收录 10 个——下面是点名的 6 个，其余由关键词自动扩展（archestra、mcp-context-forge、loop-engineering 等），完整清单见 [汽车索引 · AI 安全与测评](index/automotive.md)。
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [CyberLLM](https://github.com/junyang0412/CyberLLM) ⑂ | 面向汽车网络安全的 LLM 多智能体框架，做异常检测与受控响应 | CyberLLM — LLM agents for automotive cybersecurity |
+| [SDV](https://github.com/junyang0412/SDV) ⑂ | Synthetic Data Vault：表格与时序合成数据的生成器母项目（`sdv-dev` 组织的代表仓库） | SDV — Synthetic Data Vault, generators for tabular and time-series synthetic data |
+| [SDMetrics](https://github.com/junyang0412/SDMetrics) ⑂ | 合成数据集的质量与有效性度量（MIT Data to AI Lab 出品，对应 `dai.lids.mit.edu` 那条测评工具线） | Metrics to evaluate quality and efficacy of synthetic datasets |
+| [deepeval](https://github.com/junyang0412/deepeval) ⑂ | LLM 评测框架：指标、测试用例与 CI 化评测 | The LLM evaluation framework |
+| [langwatch](https://github.com/junyang0412/langwatch) ⑂ | LLM 评测与 AI agent 测试平台 | Platform for LLM evaluations and AI agent testing |
+| [T3MP3ST](https://github.com/junyang0412/T3MP3ST) ⑂ | 自主红队平台：多智能体攻击性安全元框架 | Autonomous red-teaming platform; multi-agent offensive-security meta-harness |
+
+---
+
+## 🤖 机器人 / Robotics
+
+> 本节按《机器人应用综述》章节组织（算法 / 动力学仿真 / 场景仿真 / 数据闭环 / 功能安全 / 控制器 / 电机），完整清单见 [机器人索引](index/robotics.md)。
+
+### 1. 算法 / Algorithms
+
+#### 1.2 中间件与 ROS 生态 / Middleware & ROS ecosystem
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [rai](https://github.com/junyang0412/rai) | ROS 2 中的自然语言智能体：场景编排与实时控制 | Conversational agents in ROS 2 with scenario building and real-time control |
+| [event_detector](https://github.com/junyang0412/event_detector) | ROS 2 的模块化事件检测框架 | Modular event detection framework for ROS 2 |
+| [meta-piccolo](https://github.com/junyang0412/meta-piccolo) | Piccolo 机器人软件框架的元仓库 | Meta repository for the Piccolo framework |
+| [Piccolo-Examples](https://github.com/junyang0412/Piccolo-Examples) | Piccolo 示例集合 | Piccolo examples |
+
+#### 1.3 AI 与边缘基础设施 / AI & edge infrastructure
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [runai-samples](https://github.com/junyang0412/runai-samples) | Run:ai GPU 编排示例 | Run:ai GPU orchestration samples |
+| [xserver](https://github.com/junyang0412/xserver) | C++ 高并发服务器框架 | High-concurrency C++ server framework |
+
+### 6. 机器人控制器 / Robot controllers
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [orogen-ctrl_lib](https://github.com/junyang0412/orogen-ctrl_lib) | Rock 框架下 WBC 控制器库的 orogen 接口 | Rock (orogen) interface for the WBC controller library |
+
+---
+
+## 🧰 工具与实验 / Toolbox
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [work_ppt](https://github.com/junyang0412/work_ppt) | AI 生成 PPT 的 Web 应用 | AI PPT web app |
+| [design-system](https://github.com/junyang0412/design-system) | Voxel 设计系统的组件库 | Component library for the Voxel design system |
+| [rag-skill](https://github.com/junyang0412/rag-skill) | 基于 Obsidian 知识库的 RAG 技能实验 | RAG skill experiments over an Obsidian vault |
+| [skills-create-applications-with-the-copilot-cli](https://github.com/junyang0412/skills-create-applications-with-the-copilot-cli) | Copilot CLI 练习项目 | Exercise: apps with the Copilot CLI |
+| [flake-pilot](https://github.com/junyang0412/flake-pilot) | 容器化应用的运行时注册与控制工具 | Registration/control utility for apps launched by a runtime engine |
+| [testdemo](https://github.com/junyang0412/testdemo) | 早期 Web 实验 | Early web experiment |
+| [agent](https://github.com/junyang0412/agent) | Agent 方向草稿仓库 | Draft repo for agent experiments |
+
+---
+
+## 关于分类 / About this index
+
+- 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 51 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
+- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 9 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 16 个二级子类（4.1–4.16，含 4.6 MBSE、4.7 车规 Hypervisor、4.8 标定与诊断与兜底的 4.16）；第 8 组「软件生命周期管理（SDLC）」分「8.1 XaC · 一切都是代码」「8.2 需求跟踪管理」，另配兜底的「8.3 其他生命周期工具」；第 9 组「AI 安全与测评」收 AI 安全 / 对抗 / 红队与模型评测、合成数据测评类仓库）、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
+- This page is a hand-curated list of 50 original projects plus 51 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
+- 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
+- 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
+- To reclassify, edit the keyword tables in the script; the next workflow run rebuilds the index and the stats above.
+
+_Last updated: 2026-12-30_
