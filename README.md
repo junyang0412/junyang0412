@@ -197,8 +197,24 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [halos-data-science](https://github.com/junyang0412/halos-data-science) ⑂ | NVIDIA Halos Data Science：把仿真与验证数据结合起来的统计分析工具，用于压缩不确定度 | Halos Data Science — statistical tools combining simulation and validation data |
 | [FrequencyResponseAutomation](https://github.com/junyang0412/FrequencyResponseAutomation) ⑂ | 用 TAM API 自动化扫频（频率响应）测量的最小示例 | Minimal example automating frequency-response measurement via TAM API |
 | [MimicNow](https://github.com/junyang0412/MimicNow) ⑂ | MimicNow：借世界模型课程在数分钟内完成大规模、全覆盖的动作捕捉 | Full-coverage large-scale motion tracking via world-model curricula |
+| [databeam](https://github.com/junyang0412/databeam) ⑂ | DataBeam：面向复杂测量场景的 DAQ 框架（多源测量任务的采集编排） | A DAQ framework to enable complex measurement scenarios |
+| [kura](https://github.com/junyang0412/kura) ⑂ | Kura：以 VSS 为中心的车载信号处理、数据管理与 C/S 通信平台（Rust，gRPC 服务 + 可插拔数据库后端） | VSS-centred vehicle signal processing, data management and client/server platform (Rust, gRPC) |
+| [jblambda](https://github.com/junyang0412/jblambda) ⑂ | 边缘部署的 ROS 2 lambda：按事件智能触发自动驾驶数据记录的轻量构件 | Edge-deployed ROS 2 lambdas for event-based data recording |
+| [omega-prime](https://github.com/junyang0412/omega-prime) ⑂ | Omega-Prime：真值交通数据的数据模型、数据格式与 Python 库（MCAP 容器） | Data model, data format and Python library for ground-truth traffic data |
+| [ASAM-CMP-Modules](https://github.com/junyang0412/ASAM-CMP-Modules) ⑂ | ASAM CMP 的 Capture Module 与 Data Sink 参考实现（openDAQ 功能块形式） | ASAM CMP Capture Module and Data Sink openDAQ function blocks |
+| [event_detector_db_recording](https://github.com/junyang0412/event_detector_db_recording) ⑂ | ROS 2 event detector 框架的 action 插件：把缓冲区数据写入数据库 | Action plugin writing buffered data from the event detector into a database |
+| [event_detector_recording_trigger](https://github.com/junyang0412/event_detector_recording_trigger) ⑂ | ROS 2 event detector 的 action 插件：命中事件时触发一个或多个节点的 rosbag 录制 | Action plugin triggering rosbag recording on one or more nodes |
+| [event_detector_examples](https://github.com/junyang0412/event_detector_examples) ⑂ | ROS 2 event detector 框架的使用示例 | Examples for using the ROS 2 event detector framework |
 
 > 上游参考：thinking-cars 的 [autonomy_evaluation](https://github.com/thinking-cars/autonomy_evaluation)（指标驱动的 AD 基准评测，3.1）与 [autonomy_datasets](https://github.com/thinking-cars/autonomy_datasets)（异构数据集统一 ROS 2 接口，3.3）；该组织另有 4 个仓（autoware_multi_object_tracker、autoware_lidar_centerpoint、focalformer3d_detector、alpamayo2_foundation_model）尚未 fork。
+
+> 外部参考——**ASAM CMP**：[ASAM CMP 标准页](https://www.asam.net/standards/detail/cmp/)（Capture Module Protocol，采集模块与接收端的统一协议，AUTOSAR / SOME-IP 时代的测量采集底座）。
+>
+> 外部参考——**数据格式**：[omega-prime-trajdata](https://github.com/ika-rwth-aachen/omega-prime-trajdata)（基于 betterproto2 的 trajdata fork + 转 Omega-Prime 的转换器）、[omega-prime-ros](https://github.com/ika-rwth-aachen/omega-prime-ros)（Docker 化的 ROS 2 Bag → Omega-Prime MCAP 转换）、原仓 [ika-rwth-aachen/omega-prime](https://github.com/ika-rwth-aachen/omega-prime)。
+>
+> 外部参考——**ROS 下事件记录软件**：[ika-rwth-aachen/event_detector](https://github.com/ika-rwth-aachen/event_detector)（ROS 2 事件检测框架本体，本账号 fork 在「感知与融合」组）。
+>
+> 外部参考——**采集与日志平台**：[Kvaser Edge Platform](https://www.kvaser.cn/kvaser-edge-platform/)（车载数据记录与远程诊断的边缘平台）、[Sonatus FastLane](https://www.sonatus.com/products/fastlane-platform/)（车端数据采集与云端分发平台）、[virtual-vehicle/databeam](https://github.com/virtual-vehicle/databeam) 原仓。
 
 ### 4. SDV 平台软件 / SDV platform software
 

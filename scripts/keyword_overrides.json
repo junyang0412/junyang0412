@@ -203,7 +203,15 @@
     "adas-sotif-validation-copilot": "测试验证与数据记录",
     "seeunsafe": "测试验证与数据记录",
     "automotive-claude-code-agents": "测试验证与数据记录",
-    "deepeval": "测试验证与数据记录"
+    "deepeval": "测试验证与数据记录",
+    "databeam": "测试验证与数据记录",
+    "kura": "测试验证与数据记录",
+    "jblambda": "测试验证与数据记录",
+    "omega-prime": "测试验证与数据记录",
+    "asam-cmp-modules": "测试验证与数据记录",
+    "event_detector_db_recording": "测试验证与数据记录",
+    "event_detector_examples": "测试验证与数据记录",
+    "event_detector_recording_trigger": "测试验证与数据记录"
   },
   "sim_force": {
     "vecu-core": "1.1 SIL 平台",
@@ -573,6 +581,14 @@
     "seeunsafe": "3.2 功能安全与预期功能安全",
     "automotive-claude-code-agents": "3.2 功能安全与预期功能安全",
     "deepeval": "3.2 功能安全与预期功能安全",
-    "evidently": "3.2 功能安全与预期功能安全"
+    "evidently": "3.2 功能安全与预期功能安全",
+    "databeam": "3.3 数据采集",
+    "kura": "3.3 数据采集",
+    "jblambda": "3.3 数据采集",
+    "omega-prime": "3.3 数据采集",
+    "asam-cmp-modules": "3.3 数据采集",
+    "event_detector_db_recording": "3.3 数据采集",
+    "event_detector_examples": "3.3 数据采集",
+    "event_detector_recording_trigger": "3.3 数据采集"
   }
 }
