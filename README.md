@@ -87,7 +87,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ### 4. SDV 平台软件 / SDV platform software
 
-> 本节按《SDV平台软件综述》章节设二级子类，完整清单见 [汽车索引 · SDV 平台软件](index/automotive.md)。人工策展 4.1–4.9；4.10–4.15（SDV 虚拟验证平台、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、自动测试软件）与 4.16 其他 SDV 资源随索引列出（4.14 与 4.15 小节只列外部参考链接）。XaC（一切皆是代码）已从这里迁到第 8 组 8.1；原 4.11「基于 AI 的 Dark Factory」整组已并入 8.3 AI Native SDLC。
+> 本节按《SDV平台软件综述》章节设二级子类，完整清单见 [汽车索引 · SDV 平台软件](index/automotive.md)。人工策展 4.1–4.9；4.10–4.15（SDV 虚拟验证平台、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、自动测试软件）与 4.16 其他 SDV 资源随索引列出（4.13–4.15 小节另附外部参考链接）。XaC（一切皆是代码）已从这里迁到第 8 组 8.1；原 4.11「基于 AI 的 Dark Factory」整组已并入 8.3 AI Native SDLC。
 
 #### 4.1 中间件 · 应用层接口 / Application-layer APIs
 
@@ -243,6 +243,15 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [fault-lib](https://github.com/junyang0412/fault-lib) ⑂ | OpenSOVD 故障库：DTC 与故障处理逻辑 | OpenSOVD Fault Library |
 | [CANexus-Studio](https://github.com/junyang0412/CANexus-Studio) ⑂ | 跨平台 CAN 工程工具：CANopen 网络浏览器 + 报文分析 | Cross-platform CAN engineering app with a CANopen network explorer |
 | [xcp-studio](https://github.com/junyang0412/xcp-studio) ⑂ | Windows 优先的 ECU 测量与标定工作站（Rust XCP/CAN 后端 + React UI） | Windows-first ECU measurement & calibration workstation (Rust XCP backend, React UI) |
+
+#### 4.13 SDV 项目与参考栈 / SDV projects & reference stacks
+
+> 本组 10 个仓库在索引里列出；下面另附 Eclipse SDV Hackathon 各届的 GitHub 组织作为参考（这些仓库都不在本账号下，不进索引）。
+
+- [Eclipse-SDV-Hackathon-Chapter-Two](https://github.com/Eclipse-SDV-Hackathon-Chapter-Two) — 第二届（25 个仓库）：官方赛题 + 参赛作品，如 challenge-maestro、challenge-play-by-wire、maestro
+- [Eclipse-SDV-Hackathon-Chapter-Three](https://github.com/Eclipse-SDV-Hackathon-Chapter-Three) — 第三届（32 个仓库）：赛题、SolutionPlan 模板与各队作品
+- [Eclipse-SDV-Hackathon-Chapter-Four](https://github.com/Eclipse-SDV-Hackathon-Chapter-Four) — 第四届（26 个仓库）：含 OpenSOVD-CDA、commercial-sdv-stack、opendut 等赛题与作品
+- [Eclipse-SDV-Hackathon-Accenture](https://github.com/Eclipse-SDV-Hackathon-Accenture) — Accenture 主办的场次（21 个仓库）：HackTheCar 系列、FleetFlow、fleet-management 等
 
 #### 4.14 商用车 SDV 平台 / Commercial-vehicle SDV platforms
 
