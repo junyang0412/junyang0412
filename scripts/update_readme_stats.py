@@ -28,6 +28,42 @@ FILES = [
 ]
 
 
+# === 一次性迁移：新增 4.15 自动测试软件 策展块（可重复执行，完成后删除本段） ===
+README_4_15_ANCHOR = "### 5. 标准、数据与工具链 / Standards, data & toolchain"
+README_4_15_OLD = "人工策展 4.1–4.9；4.10–4.15（SDV 虚拟验证平台、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、自动测试软件）与 4.16 其他 SDV 资源仅在索引中列出。"
+README_4_15_NEW = "人工策展 4.1–4.9 与 4.15；4.10–4.14（SDV 虚拟验证平台、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台）与 4.16 其他 SDV 资源仅在索引中列出。"
+README_4_15_BLOCK = """#### 4.15 自动测试软件 / Test automation software
+
+> 本组唯一的人工策展块（4.10–4.14 与 4.16 只在索引里列出）。本仓只有 openDuT 试验场一个仓库，其余是外部工具与参考。
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [openDuT-playground](https://github.com/junyang0412/openDuT-playground) ⑂ | Eclipse SDV HackFest Esslingen 2026 的 openDuT 试验场：把 DUT、测试机与网络拓扑拼成可复用的 HIL 测试环境 | Eclipse openDuT playground from the Eclipse SDV HackFest |
+
+外部工具与参考 / External tools：
+
+- [testRigor](https://testrigor.com/) — 用自然语言写用例的无代码 AI 测试平台
+- [Zephyr（SmartBear）](https://www.testmanagement.com/zephyr/) — Jira 生态里的测试管理（Zephyr Squad / Scale）
+- [TestRail](https://www.testrail.com/platform/) — 测试用例、执行与报告管理
+- [Testmo](https://www.testmo.com/) — 测试管理一体化（用例、执行、里程碑）
+- [Testmu AI（原 LambdaTest）](https://www.testmuai.com/) — AI 驱动的跨浏览器 / 真机测试云
+- [ast-fortiss-tum](https://github.com/ast-fortiss-tum) — fortiss / TUM 自动化软件测试组的 GitHub 组织（车载测试研究代码）
+- [AiTestManagement](https://github.com/AiTestManagement) — 测试管理方向的 GitHub 账号（3 个仓库）
+- [Wirasm/jelly](https://github.com/Wirasm/jelly) — 实际定位是「让 agent 给人类演示 live app、等人类决策」，不是测试自动化，暂列此处备查
+
+"""
+
+
+def patch_4_15(text: str) -> str:
+    if "#### 4.15 自动测试软件" in text:
+        return text
+    if README_4_15_ANCHOR not in text:
+        return text
+    text = text.replace(README_4_15_ANCHOR, README_4_15_BLOCK + README_4_15_ANCHOR, 1)
+    text = text.replace(README_4_15_OLD, README_4_15_NEW, 1)
+    return text
+# === 迁移段结束 ===
+
 def count(path: str) -> int:
     if not os.path.exists(path):
         return 0
@@ -55,6 +91,7 @@ def main() -> None:
         print("README 缺少 STATS 标记，跳过")
         return
     new = re.sub(re.escape(START) + r".*?" + re.escape(END), block, text, flags=re.S)
+    new = patch_4_15(new)
     if new != text:
         with open(README, "w", encoding="utf-8") as fh:
             fh.write(new)
