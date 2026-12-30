@@ -666,7 +666,7 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（308）
+## SDV平台软件（305）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
@@ -680,13 +680,12 @@
 | 4.8 车规 Hypervisor 与虚拟化 | 25 |
 | 4.9 标定与诊断 | 22 |
 | 4.10 SDV 虚拟验证平台 | 6 |
-| 4.11 基于 AI 的 Dark Factory | 3 |
-| 4.12 Rust 生态与车规 Rust | 10 |
-| 4.13 云端平台与 AI 编排 | 4 |
-| 4.14 SDV 项目与参考栈 | 10 |
-| 4.15 商用车 SDV 平台 | 0 |
-| 4.16 自动测试软件 | 0 |
-| 4.17 其他 SDV 资源 | 11 |
+| 4.11 Rust 生态与车规 Rust | 10 |
+| 4.12 云端平台与 AI 编排 | 4 |
+| 4.13 SDV 项目与参考栈 | 10 |
+| 4.14 商用车 SDV 平台 | 0 |
+| 4.15 自动测试软件 | 0 |
+| 4.16 其他 SDV 资源 | 11 |
 
 ### 4.1 中间件 · 应用层接口（3）
 
@@ -1008,15 +1007,7 @@
 | [taktflow-embedded-production](https://github.com/junyang0412/taktflow-embedded-production) ⑂ | Taktflow Embedded Production — ARXML architecture, codegen tooling, production configs |
 | [V-DriveTwin-Virtual-ECU-Digital-Twin-ADAS-Software-in-the-Loop-Platform](https://github.com/junyang0412/V-DriveTwin-Virtual-ECU-Digital-Twin-ADAS-Software-in-the-Loop-Platform) ⑂ | V-DriveTwin is a software-defined vehicle simulation platform featuring Virtual ECUs, virtual CAN communication, digita… |
 
-### 4.11 基于 AI 的 Dark Factory（3）
-
-| 仓库 / Repo | 说明 |
-| --- | --- |
-| [attractor](https://github.com/junyang0412/attractor) ⑂ | A Software Factory for AI-driven development, based on StrongDM's approach |
-| [attractor-software-factory](https://github.com/junyang0412/attractor-software-factory) ⑂ | Attractor software factory - clone of strongdm/attractor with implementation, 5 new DOT pipelines, and extensive docume… |
-| [forge-c](https://github.com/junyang0412/forge-c) ⑂ | — |
-
-### 4.12 Rust 生态与车规 Rust（10）
+### 4.11 Rust 生态与车规 Rust（10）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1031,7 +1022,7 @@
 | [uds_stack](https://github.com/junyang0412/uds_stack) ⑂ | Workspace repository for the MicroVision UDS Stack |
 | [veecle-os](https://github.com/junyang0412/veecle-os) ⑂ | Veecle Operating System for system development. |
 
-### 4.13 云端平台与 AI 编排（4）
+### 4.12 云端平台与 AI 编排（4）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1040,7 +1031,7 @@
 | [ocx-fiftyshades](https://github.com/junyang0412/ocx-fiftyshades) ⑂ | OCX26 Fity |
 | [symphony](https://github.com/junyang0412/symphony) ⑂ | Symphony project |
 
-### 4.14 SDV 项目与参考栈（10）
+### 4.13 SDV 项目与参考栈（10）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1055,15 +1046,15 @@
 | [SDV-oridori](https://github.com/junyang0412/SDV-oridori) ⑂ | — |
 | [valiants_TracingAndDebugging](https://github.com/junyang0412/valiants_TracingAndDebugging) ⑂ | team repository for tracing and debugging SDV Hackathon Challenge |
 
-### 4.15 商用车 SDV 平台（0）
+### 4.14 商用车 SDV 平台（0）
 
 _暂无_
 
-### 4.16 自动测试软件（0）
+### 4.15 自动测试软件（0）
 
 _暂无_
 
-### 4.17 其他 SDV 资源（11）
+### 4.16 其他 SDV 资源（11）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1333,13 +1324,13 @@ _暂无_
 | [REVOL-E-TION](https://github.com/junyang0412/REVOL-E-TION) ⑂ | Site level energy system optimization model toolbox for investigations of EV fleet integration and management strategies |
 | [RIDE](https://github.com/junyang0412/RIDE) ⑂ | Test data editor for Robot Framework |
 
-## 软件生命周期管理（SDLC）（16）
+## 软件生命周期管理（SDLC）（19）
 
 | 子类（按汽车软件生命周期管理分工） | 数量 |
 | --- | --- |
 | 8.1 XaC · 一切都是代码 | 3 |
 | 8.2 需求跟踪管理 | 6 |
-| 8.3 AI Native SDLC | 7 |
+| 8.3 AI Native SDLC | 10 |
 | 8.4 其他生命周期工具 | 0 |
 
 ### 8.1 XaC · 一切都是代码（3）
@@ -1361,14 +1352,17 @@ _暂无_
 | [SSPTraceabilityExamples](https://github.com/junyang0412/SSPTraceabilityExamples) ⑂ | Examples for the SSP Traceability Specification |
 | [trlc](https://github.com/junyang0412/trlc) ⑂ | Treat Requirements Like Code |
 
-### 8.3 AI Native SDLC（7）
+### 8.3 AI Native SDLC（10）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [adlc-discovery-tool](https://github.com/junyang0412/adlc-discovery-tool) ⑂ | DataArt's client-agnostic starter kit for AI SDLC discovery engagements — bootstrap once (/bootstrap-client), get a wor… |
 | [agentic-hil](https://github.com/junyang0412/agentic-hil) ⑂ | Let your coding agent develop firmware on the real board, with the hardware as the gate. |
 | [agents.md](https://github.com/junyang0412/agents.md) ⑂ | AGENTS.md — a simple, open format for guiding coding agents |
+| [attractor](https://github.com/junyang0412/attractor) ⑂ | A Software Factory for AI-driven development, based on StrongDM's approach |
+| [attractor-software-factory](https://github.com/junyang0412/attractor-software-factory) ⑂ | Attractor software factory - clone of strongdm/attractor with implementation, 5 new DOT pipelines, and extensive docume… |
 | [dse.agents](https://github.com/junyang0412/dse.agents) ⑂ | Agentic tools and MCP servers of the Dynamic Simulation Environment (DSE) Core Platform. |
+| [forge-c](https://github.com/junyang0412/forge-c) ⑂ | — |
 | [OpenSpec](https://github.com/junyang0412/OpenSpec) ⑂ | Spec-driven development (SDD) for AI coding assistants. |
 | [simulink-agentic-toolkit](https://github.com/junyang0412/simulink-agentic-toolkit) ⑂ | The Simulink Agentic Toolkit gives your AI agent both the tools and the expertise to work effectively with Simulink and… |
 | [spec-kit](https://github.com/junyang0412/spec-kit) ⑂ | 💫 Toolkit to help you get started with Spec-Driven Development |

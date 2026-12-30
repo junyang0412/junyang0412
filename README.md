@@ -11,7 +11,7 @@
 <!-- STATS:START -->
 | 索引 | 收录 | 覆盖主题 |
 | --- | --- | --- |
-| [汽车 / Automotive](index/automotive.md) | 1201 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真、测试验证、SDV 平台软件（17 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
+| [汽车 / Automotive](index/automotive.md) | 1201 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真、测试验证、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
 | [机器人 / Robotics](index/robotics.md) | 319 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
 | [其余 / Others](index/forks.md) | 2496 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
 | **合计** | **4016** | 全部公开仓库（含 fork），自动归类、每周重建 |
@@ -87,7 +87,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ### 4. SDV 平台软件 / SDV platform software
 
-> 本节按《SDV平台软件综述》章节设二级子类，完整清单见 [汽车索引 · SDV 平台软件](index/automotive.md)。人工策展 4.1–4.9；4.10–4.16（SDV 虚拟验证平台、Dark Factory、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、自动测试软件）与 4.17 其他 SDV 资源仅在索引中列出。XaC（一切皆是代码）已从这里迁到第 8 组 8.1。
+> 本节按《SDV平台软件综述》章节设二级子类，完整清单见 [汽车索引 · SDV 平台软件](index/automotive.md)。人工策展 4.1–4.9；4.10–4.15（SDV 虚拟验证平台、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、自动测试软件）与 4.16 其他 SDV 资源仅在索引中列出。XaC（一切皆是代码）已从这里迁到第 8 组 8.1；原 4.11「基于 AI 的 Dark Factory」整组已并入 8.3 AI Native SDLC。
 
 #### 4.1 中间件 · 应用层接口 / Application-layer APIs
 
@@ -293,7 +293,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 #### 8.3 AI Native SDLC / AI-native software lifecycle
 
-接下来不写代码、先写规格：代理在规格、任务清单与仓库约定（规范文件、MCP 工具）约束下改动代码，评审变成「规格是否对齐」而不是「代码是否好看」。索引当前收录 7 个。
+接下来不写代码、先写规格：代理在规格、任务清单与仓库约定（规范文件、MCP 工具）约束下改动代码，评审变成「规格是否对齐」而不是「代码是否好看」。索引当前收录 10 个（含原 4.11「基于 AI 的 Dark Factory」整组并入）。
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
@@ -304,6 +304,9 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [simulink-agentic-toolkit](https://github.com/junyang0412/simulink-agentic-toolkit) ⑂ | Simulink 的 Agentic Toolkit：给 AI 代理配齐操作 Simulink 模型所需的工具与领域知识 | The Simulink Agentic Toolkit gives AI agents the tools and expertise to work with Simulink |
 | [dse.agents](https://github.com/junyang0412/dse.agents) ⑂ | DSE Core Platform（动态仿真环境）的代理工具与 MCP 服务器，用代理驱动仿真环境运维 | Agentic tools and MCP servers of the Dynamic Simulation Environment (DSE) Core Platform |
 | [agents.md](https://github.com/junyang0412/agents.md) ⑂ | AGENTS.md：给编码代理看的开放格式说明文件（构建、测试、约定），代理换人也能照做 | AGENTS.md — a simple, open format for guiding coding agents |
+| [attractor](https://github.com/junyang0412/attractor) ⑂ | StrongDM 思路的 AI 驱动软件工厂：把规格、流水线与校验点写成可执行图（DOT），代理按图产出代码，人只看结果与校验点 | A Software Factory for AI-driven development, based on StrongDM's approach |
+| [attractor-software-factory](https://github.com/junyang0412/attractor-software-factory) ⑂ | strongdm/attractor 的克隆，外加 5 条新 DOT 流水线蓝图与成套文档，用来讲清「软件工厂」怎么搭、怎么验收 | Clone of strongdm/attractor with 5 new DOT pipelines and extensive documentation |
+| [forge-c](https://github.com/junyang0412/forge-c) ⑂ | jnsagai/forge-c 的上游 fork（Python，仓库本身没写描述），Dark Factory 整组并入 8.3 时随之迁来 | Fork of jnsagai/forge-c (no description upstream) |
 
 > 索引里另有「8.4 其他生命周期工具」作为兜底子类（当前 0 个），用于承接 ASPICE、进程与发布管理等暂未细分的内容。
 
@@ -369,7 +372,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 ## 关于分类 / About this index
 
 - 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 51 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
-- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 9 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 17 个二级子类（4.1–4.17，含 4.2 操作系统 OS / RTOS、4.7 MBSE、4.8 车规 Hypervisor、4.9 标定与诊断与兜底的 4.17）；第 8 组「软件生命周期管理（SDLC）」分「8.1 XaC · 一切都是代码」「8.2 需求跟踪管理」「8.3 AI Native SDLC」，另配兜底的「8.4 其他生命周期工具」；第 9 组「AI 安全与测评」收 AI 安全 / 对抗 / 红队与模型评测、合成数据测评类仓库）、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
+- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 9 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 16 个二级子类（4.1–4.16，含 4.2 操作系统 OS / RTOS、4.7 MBSE、4.8 车规 Hypervisor、4.9 标定与诊断与兜底的 4.16）；第 8 组「软件生命周期管理（SDLC）」分「8.1 XaC · 一切都是代码」「8.2 需求跟踪管理」「8.3 AI Native SDLC」，另配兜底的「8.4 其他生命周期工具」；第 9 组「AI 安全与测评」收 AI 安全 / 对抗 / 红队与模型评测、合成数据测评类仓库）、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
 - This page is a hand-curated list of 50 original projects plus 51 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
 - 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
 - 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
