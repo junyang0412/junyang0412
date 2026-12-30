@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2426 个未进入汽车 / 机器人索引的公开仓库（其中 2414 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2425 个未进入汽车 / 机器人索引的公开仓库（其中 2413 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -17,7 +17,7 @@
 | 数学、算法与建模 | 28 |
 | 前端、应用与工具链 | 182 |
 | 教程、数据集与学习资料 | 90 |
-| 其他 / 未分类 | 780 |
+| 其他 / 未分类 | 779 |
 
 ## 车载生态、SDV 与 V2X（297）
 
@@ -1695,7 +1695,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（780）
+## 其他 / 未分类（779）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -1919,7 +1919,6 @@
 - [dsaApplicationProcessSyncFunction](https://github.com/junyang0412/dsaApplicationProcessSyncFunction) ⑂ — —
 - [DSAC-v2](https://github.com/junyang0412/DSAC-v2) ⑂ — DSAC-v2;  DSAC-T; DASC; Distributional Soft Actor-Critic
 - [Dymola-resources](https://github.com/junyang0412/Dymola-resources) ⑂ — Documents, information, and other resources for the Dymola product.
-- [dynamic-obstacle-parking-env](https://github.com/junyang0412/dynamic-obstacle-parking-env) ⑂ — —
 - [DynamicCity](https://github.com/junyang0412/DynamicCity) ⑂ — [ICLR 2025 Spotlight] Official implementation for "DynamicCity: Large-Scale 4D Occupancy Generation…
 - [DynamicStabilization](https://github.com/junyang0412/DynamicStabilization) ⑂ — Dynamic Stabilization for jittery videos based on visual image features.
 - [e-bike-city](https://github.com/junyang0412/e-bike-city) ⑂ — —

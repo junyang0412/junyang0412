@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1282 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1283 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -403,16 +403,16 @@
 | [vtd_interface](https://github.com/junyang0412/vtd_interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |
 
-## 场景生成与传感器仿真（280）
+## 场景生成与传感器仿真（281）
 
 | 子类（按仿真范式（传统引擎 / 生成式 / 传感器模型）） | 数量 |
 | --- | --- |
-| 2.1 传统仿真引擎（UE / Unreal） | 11 |
+| 2.1 传统仿真引擎（UE / Unreal） | 12 |
 | 2.2 生成式仿真（世界模型 / 3DGS） | 57 |
 | 2.3 传感器仿真模型 | 14 |
 | 2.4 其他场景、交通与地图工具 | 198 |
 
-### 2.1 传统仿真引擎（UE / Unreal）（11）
+### 2.1 传统仿真引擎（UE / Unreal）（12）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -420,6 +420,7 @@
 | [carla](https://github.com/junyang0412/carla) ⑂ | Open-source simulator for autonomous driving research. |
 | [Cosys-AirSim](https://github.com/junyang0412/Cosys-AirSim) ⑂ | AirSim is a simulator for drones, cars and more, built on Unreal Engine. We expand it with new implementations and sens… |
 | [deepdrive-sim](https://github.com/junyang0412/deepdrive-sim) ⑂ | Deepdrive Unreal project and Python bindings |
+| [dynamic-obstacle-parking-env](https://github.com/junyang0412/dynamic-obstacle-parking-env) ⑂ | — |
 | [eg4u](https://github.com/junyang0412/eg4u) ⑂ | EG4U - Environment Generator for Unreal: Plugin for UnrealEngine 4.26 to create virtual environments from OpenDRIVE and… |
 | [es4u](https://github.com/junyang0412/es4u) ⑂ | ES4U (Environment Simulator for Unreal) is a plugin for Unreal Engine 5 that helps create and simulate detailed environ… |
 | [matrix](https://github.com/junyang0412/matrix) ⑂ | Matrix is an advanced simulation platform that integrates MuJoCo, Unreal Engine 5, and CARLA to provide high-fidelity,… |
