@@ -1,19 +1,19 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1210 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1212 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（377）
+## 仿真与 SIL/HIL 平台（374）
 
 | 子类（按《基于VECU的SIL开发综述》《HIL Farm》章节） | 数量 |
 | --- | --- |
-| 1.1 SIL 平台 | 94 |
+| 1.1 SIL 平台 | 91 |
 | 1.2 HIL 平台 | 27 |
 | 1.3 其他仿真与场景工具 | 256 |
 
-### 1.1 SIL 平台（94）
+### 1.1 SIL 平台（91）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -108,9 +108,6 @@
 | [viper](https://github.com/junyang0412/viper) ⑂ | An Eclipse 4 RCP based GUI to interact with SystemC simulators |
 | [VPSim](https://github.com/junyang0412/VPSim) ⑂ | VPSim is a digital architecture design environment used to speed up design space exploration (DSE) through simulation a… |
 | [vsp](https://github.com/junyang0412/vsp) ⑂ | VCML Session C++ API |
-| [xverse-blueprints](https://github.com/junyang0412/xverse-blueprints) ⑂ | — |
-| [xverse-platform](https://github.com/junyang0412/xverse-platform) ⑂ | — |
-| [xverse-studio](https://github.com/junyang0412/xverse-studio) ⑂ | User friendly tool to operate X-verse |
 
 ### 1.2 HIL 平台（27）
 
@@ -666,7 +663,7 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（311）
+## SDV平台软件（316）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
@@ -679,7 +676,7 @@
 | 4.7 MBSE 与建模 | 5 |
 | 4.8 车规 Hypervisor 与虚拟化 | 25 |
 | 4.9 标定与诊断 | 22 |
-| 4.10 SDV 虚拟验证平台 | 5 |
+| 4.10 SDV 虚拟验证平台 | 10 |
 | 4.11 Rust 生态与车规 Rust | 10 |
 | 4.12 云端平台与 AI 编排 | 3 |
 | 4.13 SDV 项目与参考栈 | 10 |
@@ -1004,15 +1001,20 @@
 | [xcp-studio](https://github.com/junyang0412/xcp-studio) ⑂ | — |
 | [XCPlite](https://github.com/junyang0412/XCPlite) ⑂ | Simple implementation of the ASAM XCP on Ethernet (UDP) protocol |
 
-### 4.10 SDV 虚拟验证平台（5）
+### 4.10 SDV 虚拟验证平台（10）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [Masonry](https://github.com/junyang0412/Masonry) ⑂ | Multibody simulation of masonry structures using Chono::Engine middleware |
+| [nexosim](https://github.com/junyang0412/nexosim) ⑂ | High-performance asynchronous computation framework for system simulation |
 | [sdv_lab](https://github.com/junyang0412/sdv_lab) ⑂ | Simulate a realistic, modular, and cyber-physical Software-Defined Vehicle (SDV) development environment where teams ca… |
 | [taktflow-eclipsesdv-testing](https://github.com/junyang0412/taktflow-eclipsesdv-testing) ⑂ | Eclipse SDV testing framework for Taktflow Systems - QNX-based Pi platform testing with Eclipse SDV toolchain |
 | [taktflow-embedded-production](https://github.com/junyang0412/taktflow-embedded-production) ⑂ | Taktflow Embedded Production — ARXML architecture, codegen tooling, production configs |
 | [V-DriveTwin-Virtual-ECU-Digital-Twin-ADAS-Software-in-the-Loop-Platform](https://github.com/junyang0412/V-DriveTwin-Virtual-ECU-Digital-Twin-ADAS-Software-in-the-Loop-Platform) ⑂ | V-DriveTwin is a software-defined vehicle simulation platform featuring Virtual ECUs, virtual CAN communication, digita… |
+| [virtual-engineering-workbench](https://github.com/junyang0412/virtual-engineering-workbench) ⑂ | Virtual Engineering Workbench (VEW) is a platform for deploying and managing self-service virtual engineering workbench… |
+| [xverse-blueprints](https://github.com/junyang0412/xverse-blueprints) ⑂ | — |
+| [xverse-platform](https://github.com/junyang0412/xverse-platform) ⑂ | — |
+| [xverse-studio](https://github.com/junyang0412/xverse-studio) ⑂ | User friendly tool to operate X-verse |
 
 ### 4.11 Rust 生态与车规 Rust（10）
 

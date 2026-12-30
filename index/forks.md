@@ -1,14 +1,14 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2489 个未进入汽车 / 机器人索引的公开仓库（其中 2476 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2487 个未进入汽车 / 机器人索引的公开仓库（其中 2474 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
 | 车载生态、SDV 与 V2X | 311 |
-| 仿真、渲染与 3D | 296 |
+| 仿真、渲染与 3D | 295 |
 | AI、LLM 与智能体 | 251 |
 | 嵌入式、内核与虚拟化 | 102 |
 | 通信与网络 | 62 |
@@ -17,7 +17,7 @@
 | 数学、算法与建模 | 29 |
 | 前端、应用与工具链 | 185 |
 | 教程、数据集与学习资料 | 92 |
-| 其他 / 未分类 | 795 |
+| 其他 / 未分类 | 794 |
 
 ## 车载生态、SDV 与 V2X（311）
 
@@ -333,7 +333,7 @@
 - [xrslam_c-](https://github.com/junyang0412/xrslam_c-) ⑂ — OpenXRLab Visual-inertial SLAM Toolbox and Benchmark
 - [YabLoc](https://github.com/junyang0412/YabLoc) ⑂ — Open source visual localization for self-driving vehicles
 
-## 仿真、渲染与 3D（296）
+## 仿真、渲染与 3D（295）
 
 - [3d-road-geometry-coupling](https://github.com/junyang0412/3d-road-geometry-coupling) ⑂ — Tool zur Modellierung von Fahrdynamik auf dreidimensionalen Strassen mit zweidimensionalen Fahrdyna…
 - [3d-tiles-tools](https://github.com/junyang0412/3d-tiles-tools) ⑂ — —
@@ -478,7 +478,6 @@
 - [neuralsim](https://github.com/junyang0412/neuralsim) ⑂ — neuralsim: 3D surface reconstruction and simulation based on 3D neural rendering.
 - [neurecon](https://github.com/junyang0412/neurecon) ⑂ — Multi-view 3D reconstruction using neural rendering. Unofficial implementation of UNISURF, VolSDF,…
 - [newton-dynamics](https://github.com/junyang0412/newton-dynamics) ⑂ — Newton Dynamics is an integrated solution for real time simulation of physics environments.
-- [nexosim](https://github.com/junyang0412/nexosim) ⑂ — High-performance asynchronous computation framework for system simulation
 - [nos3](https://github.com/junyang0412/nos3) ⑂ — NASA Operational Simulator for Space Systems
 - [nr3d_lib](https://github.com/junyang0412/nr3d_lib) ⑂ — Modules, operators and utilities for 3D neural rendering in single-object, multi-object, categorica…
 - [NuRec](https://github.com/junyang0412/NuRec) ⑂ — NVIDIA Omniverse NuRec provides neural reconstruction APIs and libraries to reconstruct and render…
@@ -1743,7 +1742,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（795）
+## 其他 / 未分类（794）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -2508,7 +2507,6 @@
 - [vendor_infineon_chips_aurix_illd_tc4x_Libraries](https://github.com/junyang0412/vendor_infineon_chips_aurix_illd_tc4x_Libraries) ⑂ — —
 - [VIAME](https://github.com/junyang0412/VIAME) ⑂ — Video and Image Analytics for Multiple Environments
 - [Video-T1](https://github.com/junyang0412/Video-T1) ⑂ — [ICCV 2025] Video-T1: Test-Time Scaling for Video Generation
-- [virtual-engineering-workbench](https://github.com/junyang0412/virtual-engineering-workbench) ⑂ — Virtual Engineering Workbench (VEW) is a platform for deploying and managing self-service virtual e…
 - [virtualgl](https://github.com/junyang0412/virtualgl) ⑂ — Main VirtualGL repository
 - [visp](https://github.com/junyang0412/visp) ⑂ — Open Source Visual Servoing Platform
 - [VitAI-Demo](https://github.com/junyang0412/VitAI-Demo) ⑂ — —
