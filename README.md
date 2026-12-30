@@ -11,7 +11,7 @@
 <!-- STATS:START -->
 | 索引 | 收录 | 覆盖主题 |
 | --- | --- | --- |
-| [汽车 / Automotive](index/automotive.md) | 1283 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真（2.1–2.4）、测试验证（3.1–3.3）、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
+| [汽车 / Automotive](index/automotive.md) | 1283 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真（2.1–2.5）、测试验证（3.1–3.3）、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
 | [机器人 / Robotics](index/robotics.md) | 315 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
 | [其余 / Others](index/forks.md) | 2425 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
 | **合计** | **4023** | 全部公开仓库（含 fork），自动归类、每周重建 |
@@ -76,7 +76,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ### 2. 场景生成与传感器仿真 / Scenario generation & sensor simulation
 
-> 按仿真范式分三档策展：2.1 传统引擎（Unreal / UE 生态）、2.2 生成式（世界模型 / 3DGS / NeRF）、2.3 传感器仿真模型；交通流、地图与场景库工具收在 2.4。完整清单见 [汽车索引 · 场景生成与传感器仿真](index/automotive.md)。
+> 按仿真范式分四档策展：2.1 传统引擎（Unreal / UE 生态）、2.2 生成式（世界模型 / 3DGS / NeRF）、2.3 传感器仿真模型、2.4 传统与生成式结合（实时照片级重建 + 确定性仿真闭环）；交通流、地图与场景库工具收在 2.5。完整清单见 [汽车索引 · 场景生成与传感器仿真](index/automotive.md)。
 
 #### 2.1 传统仿真引擎（UE / Unreal）/ Conventional simulation engines
 
@@ -143,9 +143,30 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [Physics_Based_Weather_Models](https://github.com/junyang0412/Physics_Based_Weather_Models) | 物理驱动的天气模型（雨雾雪对传感器的影响） | Physics-based weather models for sensor simulation |
 | [Physics_Based_Weather_Models2](https://github.com/junyang0412/Physics_Based_Weather_Models2) | 上述天气模型工作的续作 | Successor of the weather-model work |
 
-#### 2.4 其他场景、交通与地图工具 / Other scenario, traffic & map tools
+#### 2.4 传统和生成式仿真结合 / Hybrid simulation (traditional + generative)
 
-> 交通流仿真、场景库 / 基准、OpenDRIVE / OpenSCENARIO 地图与场景编辑等工具由索引自动列出，见 [汽车索引](index/automotive.md) 的 2.4 小节。
+> 这一类把「物理引擎 / CARLA 跑逻辑」与「世界模型 / 3DGS 出画面」拼在一起：用确定性仿真器保证闭环可控与可复现，用生成式重建补上照片级视觉与长尾场景。
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [auto_e2e](https://github.com/junyang0412/auto_e2e) ⑂ | Autoware 的端到端 AI 驾驶模型（E2E）：把感知到控制收进一个网络，仿真端需要同时供得上画面与闭环反馈 | Autoware's open-source end-to-end AI driving model |
+| [HUGSIM](https://github.com/junyang0412/HUGSIM) ⑂ | HUGSIM：实时、照片级真实且闭环的驾驶仿真器（3DGS 重建场景 + 车辆动力学闭环） | HUGSIM — real-time, photo-realistic and closed-loop driving simulator |
+| [3dgs_io](https://github.com/junyang0412/3dgs_io) ⑂ | 3DGS 数据的读写库：glTF（KHR_gaussian_splatting）、3D Tiles、SPZ、PLY，并定义 splatsim 的场景 / 轨迹 schema | Python library for reading and writing 3D Gaussian Splatting data |
+| [edgar_digital_twin](https://github.com/junyang0412/edgar_digital_twin) ⑂ | TUM EDGAR 研究车的数字孪生：车辆参数与行为模型，可在 2D / 3D 仿真环境里复现实车 | Digital twin of the TUM EDGAR research vehicle |
+| [CARLA2Real](https://github.com/junyang0412/CARLA2Real) ⑂ | 实时提升 CARLA 的照片真实感：在确定性仿真栈上叠加增强渲染，是「传统 + 生成式」的典型拼法 | Enhances the photorealism of the CARLA simulator in real time |
+| [TeraSim](https://github.com/junyang0412/TeraSim) ⑂ | TeraSim：用生成式仿真挖掘未知不安全事件（Mcity / 密歇根大学交通实验室） | Discover unknown unsafe events via generative simulation |
+| [TeraSim-Deploy](https://github.com/junyang0412/TeraSim-Deploy) ⑂ | TeraSim 的部署包：把生成式场景生成与 SUMO 交通流、闭环评测接起来跑 | Deployment bundle for TeraSim |
+| [TeraSim-Mcity-2.0](https://github.com/junyang0412/TeraSim-Mcity-2.0) ⑂ | TeraSim 开源学术版 2.0：带联合仿真（co-simulation）的场景生成能力 | TeraSim open-source academic version with co-simulation |
+
+> 上游与外部参考——**AUTO_E2E / 生成式场景**：[autowarefoundation/auto_e2e#140](https://github.com/autowarefoundation/auto_e2e/issues/140)（E2E 模型与仿真器对接的讨论，这一档最直接的动机）；[qingpowuwu/emd](https://github.com/qingpowuwu/emd)（ICCV 2025，显式运动建模的街景高斯泼溅）；[valeoai/HUGSIM_garage](https://github.com/valeoai/HUGSIM_garage)（HUGSIM 的 garage 场景版）；[tier4/splatsim](https://github.com/tier4/splatsim)（3DGS 仿真器，带 DDS 与 CARLA 集成）；[autowarefoundation/alpamayo-autoware](https://github.com/autowarefoundation/alpamayo-autoware)（Alpamayo 端到端模型的 ROS 2 节点）。
+>
+> 外部参考——**TeraSim**：[TeraSim 落地页](https://michigan-traffic-lab.github.io/TeraSim-Landing-Page/)、[SAFER Drive](https://www.saferdrive.ai/)、[TeraSim 下载页](https://unlab.tech/nano_downloads/terasim/)、原仓 [michigan-traffic-lab/TeraSim](https://github.com/michigan-traffic-lab/TeraSim)。
+>
+> 外部参考——**SimForge**：[SimForge](https://simforge.io/)、[SimForge Helios](https://simforge.ai/helios)（合成数据与场景生成产品线）。
+
+#### 2.5 其他场景、交通与地图工具 / Other scenario, traffic & map tools
+
+> 交通流仿真、场景库 / 基准、OpenDRIVE / OpenSCENARIO 地图与场景编辑等工具由索引自动列出，见 [汽车索引](index/automotive.md) 的 2.5 小节。
 
 ### 3. 测试验证与数据记录 / Validation & data recording
 

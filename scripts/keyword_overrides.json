@@ -212,7 +212,12 @@
     "event_detector_db_recording": "测试验证与数据记录",
     "event_detector_examples": "测试验证与数据记录",
     "event_detector_recording_trigger": "测试验证与数据记录",
-    "dynamic-obstacle-parking-env": "场景生成与传感器仿真"
+    "dynamic-obstacle-parking-env": "场景生成与传感器仿真",
+    "auto_e2e": "场景生成与传感器仿真",
+    "hugsim": "场景生成与传感器仿真",
+    "edgar_digital_twin": "场景生成与传感器仿真",
+    "terasim": "场景生成与传感器仿真",
+    "terasim-deploy": "场景生成与传感器仿真"
   },
   "sim_force": {
     "vecu-core": "1.1 SIL 平台",
@@ -520,7 +525,7 @@
     "gaussian-splatting-lightning": "2.2 生成式仿真（世界模型 / 3DGS）",
     "gsplat": "2.2 生成式仿真（世界模型 / 3DGS）",
     "3dgrut": "2.2 生成式仿真（世界模型 / 3DGS）",
-    "3dgs_io": "2.2 生成式仿真（世界模型 / 3DGS）",
+    "3dgs_io": "2.4 传统和生成式仿真结合",
     "3dgstream": "2.2 生成式仿真（世界模型 / 3DGS）",
     "3dgaussiansplugin-demo": "2.2 生成式仿真（世界模型 / 3DGS）",
     "xv3dgs-ueplugin": "2.2 生成式仿真（世界模型 / 3DGS）",
@@ -554,7 +559,14 @@
     "lidar-nerf": "2.2 生成式仿真（世界模型 / 3DGS）",
     "nerf-lidar": "2.2 生成式仿真（世界模型 / 3DGS）",
     "nerf_and_beyond_docs": "2.2 生成式仿真（世界模型 / 3DGS）",
-    "dynamic-obstacle-parking-env": "2.1 传统仿真引擎（UE / Unreal）"
+    "dynamic-obstacle-parking-env": "2.1 传统仿真引擎（UE / Unreal）",
+    "auto_e2e": "2.4 传统和生成式仿真结合",
+    "hugsim": "2.4 传统和生成式仿真结合",
+    "edgar_digital_twin": "2.4 传统和生成式仿真结合",
+    "carla2real": "2.4 传统和生成式仿真结合",
+    "terasim": "2.4 传统和生成式仿真结合",
+    "terasim-deploy": "2.4 传统和生成式仿真结合",
+    "terasim-mcity-2.0": "2.4 传统和生成式仿真结合"
   },
   "test_force": {
     "opensbt-core": "3.1 测试验证框架",
