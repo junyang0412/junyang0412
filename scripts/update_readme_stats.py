@@ -41,6 +41,19 @@ def count(path: str) -> int:
 
 
 def main() -> None:
+    try:
+        import add_eathlete_matsim as _ea  # 一次性钩子（应用后删除）
+
+        with open(README, encoding="utf-8") as fh:
+            _t = fh.read()
+        _n = _ea.apply(_t)
+        if _n != _t:
+            with open(README, "w", encoding="utf-8") as fh:
+                fh.write(_n)
+            print("README 已把 eathlete-matsim 列入 4.14")
+    except ImportError:
+        pass
+
     lines = ["| 索引 | 收录 | 覆盖主题 |", "| --- | --- | --- |"]
     total = 0
     for filename, name, note in FILES:
