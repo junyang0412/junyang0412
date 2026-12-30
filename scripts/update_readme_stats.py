@@ -39,38 +39,6 @@ def count(path: str) -> int:
     return 0
 
 
-# --- 一次性迁移：原 4.11「基于 AI 的 Dark Factory」整组并入 8.3 AI Native SDLC --------
-SDV_NOTE_OLD = "人工策展 4.1–4.9；4.10–4.16（SDV 虚拟验证平台、Dark Factory、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、自动测试软件）与 4.17 其他 SDV 资源仅在索引中列出。XaC（一切皆是代码）已从这里迁到第 8 组 8.1。"
-SDV_NOTE_NEW = "人工策展 4.1–4.9；4.10–4.15（SDV 虚拟验证平台、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、自动测试软件）与 4.16 其他 SDV 资源仅在索引中列出。XaC（一切皆是代码）已从这里迁到第 8 组 8.1；原 4.11「基于 AI 的 Dark Factory」整组已并入 8.3 AI Native SDLC。"
-
-ABOUT_OLD = "再分 17 个二级子类（4.1–4.17，含 4.2 操作系统 OS / RTOS、4.7 MBSE、4.8 车规 Hypervisor、4.9 标定与诊断与兜底的 4.17）"
-ABOUT_NEW = "再分 16 个二级子类（4.1–4.16，含 4.2 操作系统 OS / RTOS、4.7 MBSE、4.8 车规 Hypervisor、4.9 标定与诊断与兜底的 4.16）"
-
-SDLC_COUNT_OLD = "索引当前收录 7 个。"
-SDLC_COUNT_NEW = "索引当前收录 10 个（含原 4.11「基于 AI 的 Dark Factory」整组并入）。"
-
-SDLC_ANCHOR = "| [agents.md](https://github.com/junyang0412/agents.md) ⑂ | AGENTS.md：给编码代理看的开放格式说明文件（构建、测试、约定），代理换人也能照做 | AGENTS.md — a simple, open format for guiding coding agents |\n"
-SDLC_ROWS = (
-    "| [attractor](https://github.com/junyang0412/attractor) ⑂ | StrongDM 思路的 AI 驱动软件工厂：把规格、流水线与校验点写成可执行图（DOT），代理按图产出代码，人只看结果与校验点 | A Software Factory for AI-driven development, based on StrongDM's approach |\n"
-    "| [attractor-software-factory](https://github.com/junyang0412/attractor-software-factory) ⑂ | strongdm/attractor 的克隆，外加 5 条新 DOT 流水线蓝图与成套文档，用来讲清「软件工厂」怎么搭、怎么验收 | Clone of strongdm/attractor with 5 new DOT pipelines and extensive documentation |\n"
-    "| [forge-c](https://github.com/junyang0412/forge-c) ⑂ | jnsagai/forge-c 的上游 fork（Python，仓库本身没写描述），Dark Factory 整组并入 8.3 时随之迁来 | Fork of jnsagai/forge-c (no description upstream) |\n"
-)
-
-
-def patch_dark_factory(text: str) -> str:
-    if "attractor-software-factory](https://github.com/junyang0412/attractor-software-factory)" in text:
-        return text
-    if SDV_NOTE_OLD in text:
-        text = text.replace(SDV_NOTE_OLD, SDV_NOTE_NEW)
-    if ABOUT_OLD in text:
-        text = text.replace(ABOUT_OLD, ABOUT_NEW)
-    if SDLC_COUNT_OLD in text:
-        text = text.replace(SDLC_COUNT_OLD, SDLC_COUNT_NEW)
-    if SDLC_ANCHOR in text:
-        text = text.replace(SDLC_ANCHOR, SDLC_ANCHOR + SDLC_ROWS)
-    return text
-
-
 def main() -> None:
     lines = ["| 索引 | 收录 | 覆盖主题 |", "| --- | --- | --- |"]
     total = 0
@@ -87,7 +55,6 @@ def main() -> None:
         print("README 缺少 STATS 标记，跳过")
         return
     new = re.sub(re.escape(START) + r".*?" + re.escape(END), block, text, flags=re.S)
-    new = patch_dark_factory(new)
     if new != text:
         with open(README, "w", encoding="utf-8") as fh:
             fh.write(new)
