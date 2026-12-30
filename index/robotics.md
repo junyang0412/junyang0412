@@ -1,7 +1,7 @@
 # 机器人相关仓库索引 / Robotics index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 317 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 316 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -308,13 +308,13 @@ _暂无_
 | [skills-nvidia](https://github.com/junyang0412/skills-nvidia) ⑂ | Agent Skills for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotic… |
 | [timor-python](https://github.com/junyang0412/timor-python) ⑂ | The Toolbox for Industrial Modular Robotics (Timor) is a python library for model generation and simulation of modular… |
 
-## 4. 数据闭环（18）
+## 4. 数据闭环（17）
 
 | 子类（按《机器人应用综述》第 4 章） | 数量 |
 | --- | --- |
 | 4.1 仿真训练部署平台 | 6 |
 | 4.2 数据层（标注与展示） | 1 |
-| 4.3 数据资产 | 10 |
+| 4.3 数据资产 | 9 |
 | 4.4 模型生成工具与其他 | 1 |
 
 ### 4.1 仿真训练部署平台（6）
@@ -334,12 +334,11 @@ _暂无_
 | --- | --- |
 | [rerun](https://github.com/junyang0412/rerun) ⑂ | Visualize, query, and stream to train on multimodal robotics data. |
 
-### 4.3 数据资产（10）
+### 4.3 数据资产（9）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [a2d2_ros_preparer](https://github.com/junyang0412/a2d2_ros_preparer) ⑂ | Prepares the Audi Autonomous Driving Dataset (A2D2) for ROS |
-| [autonomy_datasets](https://github.com/junyang0412/autonomy_datasets) ⑂ | Unified ROS 2 Interface for automated driving datasets |
 | [bagzel](https://github.com/junyang0412/bagzel) ⑂ | Bagzel is a Bazel extension for efficient and reproducible construction of structured datasets from ROS 1 and ROS 2 bag… |
 | [img2bag](https://github.com/junyang0412/img2bag) ⑂ | Command-line utility for converting images to ROS2 bag files |
 | [IsaacCapture](https://github.com/junyang0412/IsaacCapture) ⑂ | Shared capture infrastructure for teleoperation and egocentric data. |

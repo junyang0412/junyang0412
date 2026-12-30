@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1274 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1276 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -716,12 +716,14 @@
 | [xodr2nxgpd](https://github.com/junyang0412/xodr2nxgpd) ⑂ | A converter from OpenDRIVE to NetworkX and GeoPandas |
 | [xweather-agent-skills](https://github.com/junyang0412/xweather-agent-skills) ⑂ | Agent skills for the Xweather developer platform when working with Xweather services. |
 
-## 测试验证与数据记录（18）
+## 测试验证与数据记录（20）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [dssad-host](https://github.com/junyang0412/dssad-host) | DSSAD 数据提取及分析软件 - 基于 GB 44497-2024 标准的 L3+ 自动驾驶数据记录系统上位机 |
 | [asammdf](https://github.com/junyang0412/asammdf) ⑂ | Fast Python reader and editor for ASAM MDF / MF4 (Measurement Data Format) files |
+| [autonomy_datasets](https://github.com/junyang0412/autonomy_datasets) ⑂ | Unified ROS 2 Interface for automated driving datasets |
+| [autonomy_evaluation](https://github.com/junyang0412/autonomy_evaluation) ⑂ | Autonomy.Evaluation generates the metrics-based evidence for benchmarking automated driving deployments. |
 | [coverage-emse-24](https://github.com/junyang0412/coverage-emse-24) ⑂ | This repository holds the implementation and evaluation results of the study in the paper: "Can Search-Based Testing wi… |
 | [EA_Battery_SPMparameterization](https://github.com/junyang0412/EA_Battery_SPMparameterization) ⑂ | Electrochemical lithium-ion battery model of reduced-order to predict unmeasurable cell states for fast charging contro… |
 | [efmi-testcases](https://github.com/junyang0412/efmi-testcases) ⑂ | Official eFMI test cases for demonstrating and evaluating eFMI tooling. |
