@@ -28,6 +28,20 @@ FILES = [
 ]
 
 
+# === 一次性迁移：4.6 追加 BlueChi 外部参考注记 ===
+README_4_6_ANCHOR = "#### 4.7 MBSE 与建模 / MBSE & modeling"
+README_4_6_BLOCK = '> 外部参考（本账号暂无对应仓库）：[Eclipse BlueChi](https://github.com/eclipse-bluechi/bluechi) — 基于 systemd 的多节点服务控制器，面向节点数固定、需要满足功能安全等高监管要求的场景。BlueChi 相关仓库 fork 过来后会自动落入本组。\n\n'
+
+
+def patch_4_6(text: str) -> str:
+    if "Eclipse BlueChi" in text:
+        return text
+    if README_4_6_ANCHOR not in text:
+        return text
+    text = text.replace(README_4_6_ANCHOR, README_4_6_BLOCK + README_4_6_ANCHOR, 1)
+    return text
+# === 迁移段结束 ===
+
 def count(path: str) -> int:
     if not os.path.exists(path):
         return 0
@@ -55,6 +69,7 @@ def main() -> None:
         print("README 缺少 STATS 标记，跳过")
         return
     new = re.sub(re.escape(START) + r".*?" + re.escape(END), block, text, flags=re.S)
+    new = patch_4_6(new)
     if new != text:
         with open(README, "w", encoding="utf-8") as fh:
             fh.write(new)
