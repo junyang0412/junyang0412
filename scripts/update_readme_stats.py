@@ -126,6 +126,88 @@ def patch_sdv_410_hephaestus_org(text: str) -> str:
     return text
 
 
+# ---- 一次性迁移块 4：新增 4.11 Rust 生态与车规 Rust 小节（幂等，跑完一次后可删） ----
+_S4_INTRO_OLD2 = (
+    "人工策展 4.1–4.10；4.11–4.15（Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、"
+    "自动测试软件）与 4.16 其他 SDV 资源随索引列出（4.10、4.13–4.15 小节另附外部参考链接）。"
+)
+_S4_INTRO_NEW2 = (
+    "人工策展 4.1–4.11；4.12–4.15（云端 AI 编排、SDV 项目与参考栈、商用车平台、"
+    "自动测试软件）与 4.16 其他 SDV 资源随索引列出（4.10、4.11、4.13–4.15 小节另附外部参考链接）。"
+)
+
+_S411_BLOCK = """#### 4.11 Rust 生态与车规 Rust / Rust ecosystem & automotive Rust
+
+> 索引里共 13 个，下面全列；外部工作组、组织与资料按主题附后。这条线的主干是「安全关键编码规范 → no_std 驱动与协议栈 → 异步运行时 → 图形 / 工具 UI」。
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [ace](https://github.com/junyang0412/ace) ⑂ | 车载通信引擎（Automotive Communication Engine） | Automotive Communication Engine |
+| [adlt](https://github.com/junyang0412/adlt) ⑂ | 读写 DLT 诊断日志 / 追踪文件的 Rust 库与工具 | Library and tools to handle automotive DLT (diagnostic log- and trace-) files in Rust |
+| [ariel-os](https://github.com/junyang0412/ariel-os) ⑂ | Ariel OS：Rust 写的安全、内存安全的低功耗 IoT 库操作系统 | Ariel OS — library OS for secure, memory-safe, low-power IoT, written in Rust |
+| [bevy](https://github.com/junyang0412/bevy) ⑂ | Bevy：数据驱动的 Rust 引擎，ECS 架构 | A refreshingly simple data-driven game engine built in Rust |
+| [bw-r-drivers-tc37x](https://github.com/junyang0412/bw-r-drivers-tc37x) ⑂ | Bluewind 的 AURIX TC37x 外设驱动（车规 MCU 上跑 Rust） | Rust TC37x drivers by Bluewind |
+| [egui](https://github.com/junyang0412/egui) ⑂ | egui：即时模式 GUI，web 与原生同构 | egui — easy-to-use immediate mode GUI in Rust that runs on both web and native |
+| [embassy](https://github.com/junyang0412/embassy) ⑂ | Embassy：基于 Rust async 的嵌入式框架 | Modern embedded framework, using Rust and async |
+| [rune](https://github.com/junyang0412/rune) ⑂ | Rune：Native UI 框架（脚本驱动的原生 UI） | Rune — Native UI framework |
+| [rust-bindgen](https://github.com/junyang0412/rust-bindgen) ⑂ | 自动生成 C / C++ 的 Rust FFI 绑定 | Automatically generates Rust FFI bindings to C (and some C++) libraries |
+| [ssam](https://github.com/junyang0412/ssam) ⑂ | 面向 OCI 容器的快速启动与持续运行时完整性校验 | Solution for fast execution of container-native apps and continuous runtime integrity verification |
+| [tokio](https://github.com/junyang0412/tokio) ⑂ | Rust 异步运行时（I/O、网络、调度） | A runtime for writing reliable asynchronous applications with Rust |
+| [uds_stack](https://github.com/junyang0412/uds_stack) ⑂ | 纯 Rust 的 UDS 诊断栈（ISO 14229 / ISO 13400），no_std、免分配 | A Rust implementation of the UDS diagnostic stack (ISO 14229 / ISO 13400), no_std at the core |
+| [veecle-os](https://github.com/junyang0412/veecle-os) ⑂ | Veecle OS：面向系统开发的 Rust 运行时 | Veecle Operating System for system development |
+
+主题索引 / Themed links：
+
+**Rust 安全 / Safety-critical Rust**
+
+- [Safety Critical Rust Consortium](https://github.com/Safety-Critical-Rust-Consortium) — 安全关键 Rust 联盟（3 个仓：coding-guidelines、consortium、rfcs），车规 Rust 的编码规范来源
+- [rust-sig](https://github.com/rust-sig) — Eclipse SDV 工作组下的 Rust SIG：协调车规 Rust 的用法、共识与经验共享
+- [s2e-systems](https://github.com/s2e-systems) — 荷兰 S2E Software Systems（11 个仓）：dust-dds、dds-rtps、dds-xtypes 等 Rust 实现的 DDS 栈，以及 ROS 2 的 rmw 绑定
+- [S2E 官网](https://www.s2e-systems.com/) — 抓取时返回空响应，仅作入口保留
+
+**容器 OCI**
+
+- [mobis-oss/ssam](https://github.com/mobis-oss/ssam) — 本页 ssam 的上游：容器原生应用快速启动 + 运行时完整性校验
+
+**Rust UI**
+
+- [anomalyco/rune](https://github.com/anomalyco/rune) — 本页 rune 的上游
+
+**Rust 与 C 混合编程**
+
+- [rust-lang/rust-bindgen](https://github.com/rust-lang/rust-bindgen) — 本页 rust-bindgen 的上游；车规常见的「C 驱动 / AUTOSAR 代码 + Rust 业务层」桥接方式
+
+**异步与应用开发框架**
+
+- [tokio-rs](https://github.com/tokio-rs) — Tokio 组织（48 个仓）：tokio、mio、tracing、tonic 等异步基座
+- [Embassy](https://embassy.dev/) — 嵌入式 async 框架官网（embassy-executor / time / net 等）
+- [veecle/veecle-os](https://github.com/veecle/veecle-os) — 本页 veecle-os 的上游
+- [ariel-os（组织）](https://github.com/ariel-os) — Ariel OS 组织（30 个仓），Rust 库操作系统与板级支持
+
+**Bevy ECS 与图形 / 空间可视化**
+
+- [bevy-book（中文）](https://zhanghandong.github.io/bevy-book/) — Bevy 引擎中文书，讲 ECS 与渲染组织方式
+- [bevyengine/bevy](https://github.com/bevyengine/bevy) — 本页 bevy 的上游
+- [revy（Rerun 的 Bevy 集成示例）](https://rerun.io/examples/integrations/revy) — 把 Bevy 的 ECS 世界直接接到 Rerun 可视化
+- [SpatialEngine（Foresight Spatial Labs）](https://www.fslabs.ca/spatialengine) — 面向大属性数据集的响应式空间应用（原生 / web / 服务端）
+- [Nominal](https://nominal.io/) — 硬件测试的实时遥测平台（站点有 Cloudflare 防护，正文未直接核实）
+- [公众号文章（Rust 图形 / ECS 方向）](https://mp.weixin.qq.com/s/2Gpx-aR5pGNRvo8jqIa8Tg) — 链接由你提供，正文需在微信内打开
+- [emilk/egui](https://github.com/emilk/egui) — 本页 egui 的上游；Rust 里最常用的即时模式 GUI
+
+**Robius：Rust 多平台应用开发**
+
+- [Project Robius](https://github.com/project-robius) — 「Multi-platform Application Development in Rust」社区（公开仓 51 个，核心 robius / matrix-rust-sdk / Makepad 打包与移动端工具链）
+
+"""
+
+
+def patch_sdv_411(text: str) -> str:
+    text = text.replace(_S4_INTRO_OLD2, _S4_INTRO_NEW2)
+    if "#### 4.11 Rust 生态与车规 Rust" not in text and _S410_ANCHOR in text:
+        text = text.replace(_S410_ANCHOR, _S411_BLOCK + _S410_ANCHOR, 1)
+    return text
+
+
 def main() -> None:
     lines = ["| 索引 | 收录 | 覆盖主题 |", "| --- | --- | --- |"]
     total = 0
@@ -145,6 +227,7 @@ def main() -> None:
     new = patch_sdv_410(new)
     new = patch_sdv_410_hephaestus(new)
     new = patch_sdv_410_hephaestus_org(new)
+    new = patch_sdv_411(new)
     if new != text:
         with open(README, "w", encoding="utf-8") as fh:
             fh.write(new)
