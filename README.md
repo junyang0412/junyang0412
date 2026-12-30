@@ -13,8 +13,8 @@
 | --- | --- | --- |
 | [汽车 / Automotive](index/automotive.md) | 1273 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真（2.1–2.4）、测试验证、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
 | [机器人 / Robotics](index/robotics.md) | 317 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
-| [其余 / Others](index/forks.md) | 2428 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
-| **合计** | **4018** | 全部公开仓库（含 fork），自动归类、每周重建 |
+| [其余 / Others](index/forks.md) | 2429 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
+| **合计** | **4019** | 全部公开仓库（含 fork），自动归类、每周重建 |
 <!-- STATS:END -->
 
 This page curates the **50 original repos**; all remaining public repos (incl. forks) are auto-classified into the three index files above and rebuilt weekly.
@@ -532,7 +532,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ### 9. AI 安全与测评 / AI safety & evaluation
 
-> 把 AI 安全（对抗、越狱、护栏、红队）与 AI 测评（模型评测、合成数据质量与保真度）合并成一组。索引当前收录 10 个——下面是点名的 6 个，其余由关键词自动扩展（archestra、mcp-context-forge、loop-engineering 等），完整清单见 [汽车索引 · AI 安全与测评](index/automotive.md)。
+> 把 AI 安全（对抗、越狱、护栏、红队）与 AI 测评（模型评测、合成数据质量与保真度）合并成一组。索引当前收录 11 个——下面是点名的 7 个，其余由关键词自动扩展（archestra、mcp-context-forge、loop-engineering 等），完整清单见 [汽车索引 · AI 安全与测评](index/automotive.md)。
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
@@ -541,6 +541,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [SDMetrics](https://github.com/junyang0412/SDMetrics) ⑂ | 合成数据集的质量与有效性度量（MIT Data to AI Lab 出品，对应 `dai.lids.mit.edu` 那条测评工具线） | Metrics to evaluate quality and efficacy of synthetic datasets |
 | [deepeval](https://github.com/junyang0412/deepeval) ⑂ | LLM 评测框架：指标、测试用例与 CI 化评测 | The LLM evaluation framework |
 | [langwatch](https://github.com/junyang0412/langwatch) ⑂ | LLM 评测与 AI agent 测试平台 | Platform for LLM evaluations and AI agent testing |
+| [agent-testing-framework](https://github.com/junyang0412/agent-testing-framework) ⑂ | 奔驰（Mercedes-Benz）的 LLM agent 预集成测试框架：用 mock 的车辆 API（VAPI）调用评估 agent 的精确率 / 召回率 / F1 / 时延 / 超时率与多余调用，是 AI agent 上车前的准入评测 | Pre-integration testing framework for evaluating LLM-based agents before they interact with real vehicle functions through Vehicle APIs (VAPIs) |
 | [T3MP3ST](https://github.com/junyang0412/T3MP3ST) ⑂ | 自主红队平台：多智能体攻击性安全元框架 | Autonomous red-teaming platform; multi-agent offensive-security meta-harness |
 
 ---

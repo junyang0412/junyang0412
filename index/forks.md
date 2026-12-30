@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2428 个未进入汽车 / 机器人索引的公开仓库（其中 2415 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2429 个未进入汽车 / 机器人索引的公开仓库（其中 2416 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -9,7 +9,7 @@
 | --- | --- |
 | 车载生态、SDV 与 V2X | 301 |
 | 仿真、渲染与 3D | 277 |
-| AI、LLM 与智能体 | 249 |
+| AI、LLM 与智能体 | 250 |
 | 嵌入式、内核与虚拟化 | 101 |
 | 通信与网络 | 60 |
 | 云原生、数据与基础设施 | 83 |
@@ -603,7 +603,7 @@
 - [ZeroEngine](https://github.com/junyang0412/ZeroEngine) ⑂ — Renderer based on DX12 from zero.
 - [zpc](https://github.com/junyang0412/zpc) ⑂ — zenus parallel computing library for zenus physics-based simulations
 
-## AI、LLM 与智能体（249）
+## AI、LLM 与智能体（250）
 
 - [ADSafetyPilot](https://github.com/junyang0412/ADSafetyPilot) ⑂ — AI-Powered AD Safety Engineering Copilot — FuSa + SOTIF + CyberSec + China Standards + DFM Data
 - [ag-ui](https://github.com/junyang0412/ag-ui) ⑂ — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
@@ -655,6 +655,7 @@
 - [Bench2Drive-VL](https://github.com/junyang0412/Bench2Drive-VL) ⑂ — Adapting VLMs to Bench2Drive.
 - [bisheng](https://github.com/junyang0412/bisheng) ⑂ — BISHENG is an open LLM devops platform for next generation Enterprise AI applications. Powerful and…
 - [blockify-agentic-data-optimization](https://github.com/junyang0412/blockify-agentic-data-optimization) ⑂ — Blockify: Agentic data optimization for enterprise RAG and agentic search. Blockify replaces naive…
+- [blume](https://github.com/junyang0412/blume) ⑂ — The open-source docs framework for humans and agents.
 - [book-to-skill](https://github.com/junyang0412/book-to-skill) ⑂ — Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you…
 - [boost](https://github.com/junyang0412/boost) ⑂ — Laravel-focused MCP server for augmenting your AI powered local development experience.
 - [CANoe-mcp](https://github.com/junyang0412/CANoe-mcp) ⑂ — —
