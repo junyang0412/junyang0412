@@ -11,10 +11,10 @@
 <!-- STATS:START -->
 | 索引 | 收录 | 覆盖主题 |
 | --- | --- | --- |
-| [汽车 / Automotive](index/automotive.md) | 1201 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真、测试验证、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
+| [汽车 / Automotive](index/automotive.md) | 1202 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真、测试验证、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
 | [机器人 / Robotics](index/robotics.md) | 319 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
 | [其余 / Others](index/forks.md) | 2496 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
-| **合计** | **4016** | 全部公开仓库（含 fork），自动归类、每周重建 |
+| **合计** | **4017** | 全部公开仓库（含 fork），自动归类、每周重建 |
 <!-- STATS:END -->
 
 This page curates the **50 original repos**; all remaining public repos (incl. forks) are auto-classified into the three index files above and rebuilt weekly.
@@ -293,7 +293,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 #### 8.3 AI Native SDLC / AI-native software lifecycle
 
-接下来不写代码、先写规格：代理在规格、任务清单与仓库约定（规范文件、MCP 工具）约束下改动代码，评审变成「规格是否对齐」而不是「代码是否好看」。索引当前收录 10 个（含原 4.11「基于 AI 的 Dark Factory」整组并入）。
+接下来不写代码、先写规格：代理在规格、任务清单与仓库约定（规范文件、MCP 工具）约束下改动代码，评审变成「规格是否对齐」而不是「代码是否好看」。索引当前收录 11 个（含原 4.11「基于 AI 的 Dark Factory」整组并入）。
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
@@ -307,6 +307,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [attractor](https://github.com/junyang0412/attractor) ⑂ | StrongDM 思路的 AI 驱动软件工厂：把规格、流水线与校验点写成可执行图（DOT），代理按图产出代码，人只看结果与校验点 | A Software Factory for AI-driven development, based on StrongDM's approach |
 | [attractor-software-factory](https://github.com/junyang0412/attractor-software-factory) ⑂ | strongdm/attractor 的克隆，外加 5 条新 DOT 流水线蓝图与成套文档，用来讲清「软件工厂」怎么搭、怎么验收 | Clone of strongdm/attractor with 5 new DOT pipelines and extensive documentation |
 | [forge-c](https://github.com/junyang0412/forge-c) ⑂ | jnsagai/forge-c 的上游 fork（Python，仓库本身没写描述），Dark Factory 整组并入 8.3 时随之迁来 | Fork of jnsagai/forge-c (no description upstream) |
+| [nexum-e2e-sandbox](https://github.com/junyang0412/nexum-e2e-sandbox) ⑂ | nexum-next/nexum-e2e-sandbox 的 fork：Hub + Client 端到端验收沙箱，`node scripts/verify.mjs` 跑完全部 e2e 用例，为代理编排链路的交付做验收兜底 | Sandbox repository for Hub + Client end-to-end acceptance |
 
 > 索引里另有「8.4 其他生命周期工具」作为兜底子类（当前 0 个），用于承接 ASPICE、进程与发布管理等暂未细分的内容。
 
