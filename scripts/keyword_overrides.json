@@ -332,7 +332,7 @@
     "application-framework": "4.1 中间件 · 应用层接口",
     "eclipse-autosd": "4.2 操作系统 OS / Operating systems & RTOS",
     "pullpiri": "4.6 中间件 · 运行时与编排",
-    "symphony": "4.6 中间件 · 运行时与编排",
+    "symphony": "4.12 云端平台与 AI 编排",
     "symphony-target-example-rust": "4.6 中间件 · 运行时与编排",
     "pullpiri-dashboard": "4.6 中间件 · 运行时与编排",
     "ankaios": "4.6 中间件 · 运行时与编排",
