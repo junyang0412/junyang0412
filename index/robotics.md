@@ -1,7 +1,7 @@
 # 机器人相关仓库索引 / Robotics index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 315 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 312 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -234,16 +234,16 @@
 | [simbody](https://github.com/junyang0412/simbody) ⑂ | High-performance C++ multibody dynamics/physics library for simulating articulated biomechanical and mechanical systems… |
 | [UniLab](https://github.com/junyang0412/UniLab) ⑂ | UniLab: Contract-driven infrastructure for robot learning across physics backends and hardware |
 
-## 3. 场景仿真（46）
+## 3. 场景仿真（43）
 
 | 子类（按《机器人应用综述》第 3 章） | 数量 |
 | --- | --- |
-| 3.1 传统物理仿真平台 | 35 |
+| 3.1 传统物理仿真平台 | 32 |
 | 3.2 基于世界模型生成式仿真平台 | 1 |
 | 3.3 传感器仿真 | 0 |
 | 3.4 其他场景仿真 | 10 |
 
-### 3.1 传统物理仿真平台（35）
+### 3.1 传统物理仿真平台（32）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -254,7 +254,6 @@
 | [drake](https://github.com/junyang0412/drake) ⑂ | Model-based design and verification for robotics. |
 | [engineai_robot_simulation_runtime](https://github.com/junyang0412/engineai_robot_simulation_runtime) ⑂ | EngineAI Robotics Simulation Runtime |
 | [f1tenth_gym_ros](https://github.com/junyang0412/f1tenth_gym_ros) ⑂ | Containerized ROS communication bridge for F1TENTH gym environment. |
-| [Genesis](https://github.com/junyang0412/Genesis) ⑂ | A generative world for general-purpose robotics & embodied AI learning. |
 | [human-robot-gym](https://github.com/junyang0412/human-robot-gym) ⑂ | — |
 | [iGibson](https://github.com/junyang0412/iGibson) ⑂ | A Simulation Environment to train Robots in Large Realistic Interactive Scenes |
 | [isaac-os](https://github.com/junyang0412/isaac-os) ⑂ | The NVIDIA-native robotics stack for deploying humanoids, mobile robots and manipulators. |
@@ -272,8 +271,6 @@
 | [moveit_drake](https://github.com/junyang0412/moveit_drake) ⑂ | Experimental repository for Moveit2 - Drake integration |
 | [mujoco](https://github.com/junyang0412/mujoco) ⑂ | Multi-Joint dynamics with Contact. A general purpose physics simulator. |
 | [mujoco_menagerie](https://github.com/junyang0412/mujoco_menagerie) ⑂ | A collection of high-quality models for the MuJoCo physics engine, curated by Google DeepMind. |
-| [mujoco_warp](https://github.com/junyang0412/mujoco_warp) ⑂ | GPU-optimized version of the MuJoCo physics simulator, designed for NVIDIA hardware. |
-| [newton](https://github.com/junyang0412/newton) ⑂ | An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists an… |
 | [pedsim_ros](https://github.com/junyang0412/pedsim_ros) ⑂ | Pedestrian simulator powered by the social force model |
 | [RGLGazeboPlugin](https://github.com/junyang0412/RGLGazeboPlugin) ⑂ | — |
 | [rotors_simulator](https://github.com/junyang0412/rotors_simulator) ⑂ | RotorS is a UAV gazebo simulator |

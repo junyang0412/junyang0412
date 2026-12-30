@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1289 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1296 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -401,15 +401,16 @@
 | [vtd_interface](https://github.com/junyang0412/vtd_interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |
 
-## 场景生成与传感器仿真（288）
+## 场景生成与传感器仿真（295）
 
-| 子类（按仿真范式（传统 / 生成式 / 传感器模型 / 混合）） | 数量 |
+| 子类（按仿真范式（传统 / 生成式 / 传感器模型 / 混合 / 动力学）） | 数量 |
 | --- | --- |
 | 2.1 传统仿真引擎（UE / Unreal） | 12 |
 | 2.2 生成式仿真（世界模型 / 3DGS） | 56 |
 | 2.3 传感器仿真模型 | 14 |
 | 2.4 传统和生成式仿真结合 | 8 |
-| 2.5 其他场景、交通与地图工具 | 198 |
+| 2.5 动力学仿真 | 8 |
+| 2.6 其他场景、交通与地图工具 | 197 |
 
 ### 2.1 传统仿真引擎（UE / Unreal）（12）
 
@@ -521,7 +522,20 @@
 | [TeraSim-Deploy](https://github.com/junyang0412/TeraSim-Deploy) ⑂ | — |
 | [TeraSim-Mcity-2.0](https://github.com/junyang0412/TeraSim-Mcity-2.0) ⑂ | TeraSim open-source academic version with co-simulation |
 
-### 2.5 其他场景、交通与地图工具（198）
+### 2.5 动力学仿真（8）
+
+| 仓库 / Repo | 说明 |
+| --- | --- |
+| [Genesis](https://github.com/junyang0412/Genesis) ⑂ | A generative world for general-purpose robotics & embodied AI learning. |
+| [motrix-forge](https://github.com/junyang0412/motrix-forge) ⑂ | An efficient articulated physics world editing tool to create, edit, and configure — precisely describing the kinematic… |
+| [mujoco_warp](https://github.com/junyang0412/mujoco_warp) ⑂ | GPU-optimized version of the MuJoCo physics simulator, designed for NVIDIA hardware. |
+| [newton](https://github.com/junyang0412/newton) ⑂ | An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists an… |
+| [nnodely](https://github.com/junyang0412/nnodely) ⑂ | Model-structured neural network framework for modeling and control of physical systems. nnodely is part of a big projec… |
+| [nnodely-applications](https://github.com/junyang0412/nnodely-applications) ⑂ | Applications of Model-Structured Neural Networks using nnodely |
+| [SINDy4Engineers](https://github.com/junyang0412/SINDy4Engineers) ⑂ | An interactive SINDy (Sparse Identification of Nonlinear Dynamics) tutorial designed around engineering applications. |
+| [warp](https://github.com/junyang0412/warp) ⑂ | A Python framework for accelerated simulation, data generation and spatial computing. |
+
+### 2.6 其他场景、交通与地图工具（197）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -604,7 +618,6 @@
 | [MetaScenario](https://github.com/junyang0412/MetaScenario) ⑂ | MetaScenario: A Framework for Driving Scenario Data Description, Storage and Indexing |
 | [MOBATSim](https://github.com/junyang0412/MOBATSim) ⑂ | MOBATSim (Model-based Autonomous Traffic Simulation Framework) |
 | [mosaic](https://github.com/junyang0412/mosaic) ⑂ | Eclipse MOSAIC is a Multi-Domain and Multi-Scale Simulation Framework for Automated and Connected Mobility Scenarios. |
-| [motrix-forge](https://github.com/junyang0412/motrix-forge) ⑂ | An efficient articulated physics world editing tool to create, edit, and configure — precisely describing the kinematic… |
 | [movsim](https://github.com/junyang0412/movsim) ⑂ | MovSim: multi-model open-source vehicular-traffic simulator |
 | [multi_sensor_calibration](https://github.com/junyang0412/multi_sensor_calibration) ⑂ | — |
 | [MultiCorrupt](https://github.com/junyang0412/MultiCorrupt) ⑂ | MultiCorrupt: A benchmark for robust multi-modal 3D object detection, evaluating LiDAR-Camera fusion models in autonomo… |

@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2420 个未进入汽车 / 机器人索引的公开仓库（其中 2408 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2416 个未进入汽车 / 机器人索引的公开仓库（其中 2404 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -9,14 +9,14 @@
 | --- | --- |
 | 车载生态、SDV 与 V2X | 295 |
 | 仿真、渲染与 3D | 277 |
-| AI、LLM 与智能体 | 250 |
+| AI、LLM 与智能体 | 248 |
 | 嵌入式、内核与虚拟化 | 101 |
 | 通信与网络 | 61 |
 | 云原生、数据与基础设施 | 83 |
-| 编程语言与基础库 | 278 |
+| 编程语言与基础库 | 277 |
 | 数学、算法与建模 | 28 |
 | 前端、应用与工具链 | 182 |
-| 教程、数据集与学习资料 | 90 |
+| 教程、数据集与学习资料 | 89 |
 | 其他 / 未分类 | 775 |
 
 ## 车载生态、SDV 与 V2X（295）
@@ -597,7 +597,7 @@
 - [ZeroEngine](https://github.com/junyang0412/ZeroEngine) ⑂ — Renderer based on DX12 from zero.
 - [zpc](https://github.com/junyang0412/zpc) ⑂ — zenus parallel computing library for zenus physics-based simulations
 
-## AI、LLM 与智能体（250）
+## AI、LLM 与智能体（248）
 
 - [ADSafetyPilot](https://github.com/junyang0412/ADSafetyPilot) ⑂ — AI-Powered AD Safety Engineering Copilot — FuSa + SOTIF + CyberSec + China Standards + DFM Data
 - [ag-ui](https://github.com/junyang0412/ag-ui) ⑂ — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
@@ -764,8 +764,6 @@
 - [NeMo-Agent-Toolkit](https://github.com/junyang0412/NeMo-Agent-Toolkit) ⑂ — The NVIDIA NeMo Agent toolkit is an open-source library for efficiently connecting and optimizing t…
 - [neural-stability](https://github.com/junyang0412/neural-stability) ⑂ — Code for running the implementations proposed in: Westny, T., Mohammadi, A., Jung, D. and Frisk, E.…
 - [neuralangelo](https://github.com/junyang0412/neuralangelo) ⑂ — Official implementation of "Neuralangelo: High-Fidelity Neural Surface Reconstruction" (CVPR 2023)
-- [nnodely](https://github.com/junyang0412/nnodely) ⑂ — Model-structured neural network framework for modeling and control of physical systems. nnodely is…
-- [nnodely-applications](https://github.com/junyang0412/nnodely-applications) ⑂ — Applications of Model-Structured Neural Networks using nnodely
 - [noether](https://github.com/junyang0412/noether) ⑂ — Deep-Learning framework for Engineering AI. Built on transformer building blocks, it delivers the f…
 - [obsidian-llm-wiki](https://github.com/junyang0412/obsidian-llm-wiki) ⑂ — Karpathy's LLM Wiki implementation plugin for Obsidian - multi-page knowledge generation with entit…
 - [Octop](https://github.com/junyang0412/Octop) ⑂ — A smarter, self-hosted AI assistant — multi-user, multi-agent.
@@ -1104,7 +1102,7 @@
 - [zsvirt](https://github.com/junyang0412/zsvirt) ⑂ — Core IaaS engine and cloud infrastructure foundation of ZSvirt
 - [zvec](https://github.com/junyang0412/zvec) ⑂ — A lightweight, lightning-fast, in-process vector database
 
-## 编程语言与基础库（278）
+## 编程语言与基础库（277）
 
 - [abp](https://github.com/junyang0412/abp) ⑂ — Open Source Web Application Framework for ASP.NET Core. Offers an opinionated architecture to build…
 - [ACMSimPy](https://github.com/junyang0412/ACMSimPy) ⑂ — AC Machine Simulation in Python
@@ -1375,7 +1373,6 @@
 - [vis4d](https://github.com/junyang0412/vis4d) ⑂ — A modular library for visual 4D scene understanding
 - [VTK](https://github.com/junyang0412/VTK) ⑂ — Mirror of Visualization Toolkit repository
 - [wamr-demo](https://github.com/junyang0412/wamr-demo) ⑂ — WAMR Runtime and tools adapted to interact with/support the ARENA
-- [warp](https://github.com/junyang0412/warp) ⑂ — A Python framework for accelerated simulation, data generation and spatial computing.
 - [whitebox-sdk](https://github.com/junyang0412/whitebox-sdk) ⑂ — R-Car S4 Whitebox SDK repository
 - [WindowsAppSDK](https://github.com/junyang0412/WindowsAppSDK) ⑂ — The Windows App SDK empowers all Windows desktop apps with modern Windows UI, APIs, and platform fe…
 - [wxWidgets](https://github.com/junyang0412/wxWidgets) ⑂ — Cross-Platform C++ GUI Library
@@ -1601,7 +1598,7 @@
 - [ZenUml](https://github.com/junyang0412/ZenUml) ⑂ — ZenUml is an online tool turning TEXT into UML sequence diagrams. This repository is used to track…
 - [zs-editor-imgui](https://github.com/junyang0412/zs-editor-imgui) ⑂ — —
 
-## 教程、数据集与学习资料（90）
+## 教程、数据集与学习资料（89）
 
 - [ai-hub-models](https://github.com/junyang0412/ai-hub-models) ⑂ — The Qualcomm® AI Hub Models are a collection of state-of-the-art machine learning models optimized…
 - [aimrt_samples](https://github.com/junyang0412/aimrt_samples) ⑂ — —
@@ -1671,7 +1668,6 @@
 - [SCANeR-Samples-Pack](https://github.com/junyang0412/SCANeR-Samples-Pack) ⑂ — —
 - [SiMOOD](https://github.com/junyang0412/SiMOOD) ⑂ — Repository of the paper "SiMOOD: evolutionary testing SiMulation with Out-Of-Distribution images" a…
 - [SimScale](https://github.com/junyang0412/SimScale) ⑂ — [CVPR 2026 Oral] Learning to Drive via Real-World Simulation at Scale
-- [SINDy4Engineers](https://github.com/junyang0412/SINDy4Engineers) ⑂ — An interactive SINDy (Sparse Identification of Nonlinear Dynamics) tutorial designed around enginee…
 - [sisci-smartio-examples](https://github.com/junyang0412/sisci-smartio-examples) ⑂ — —
 - [SpatialID](https://github.com/junyang0412/SpatialID) ⑂ — Generated spatial ID datasets for Japan
 - [spotlight](https://github.com/junyang0412/spotlight) ⑂ — Interactively explore unstructured datasets from your dataframe.
