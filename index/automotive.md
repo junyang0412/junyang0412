@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1305 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1307 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -401,7 +401,7 @@
 | [vtd_interface](https://github.com/junyang0412/vtd_interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |
 
-## 场景生成与传感器仿真（303）
+## 场景生成与传感器仿真（306）
 
 | 子类（按仿真范式（传统 / 生成式 / 传感器模型 / 混合 / 动力学）） | 数量 |
 | --- | --- |
@@ -409,7 +409,7 @@
 | 2.2 生成式仿真（世界模型 / 3DGS） | 56 |
 | 2.3 传感器仿真模型 | 14 |
 | 2.4 传统和生成式仿真结合 | 8 |
-| 2.5 车辆动力学仿真 | 17 |
+| 2.5 车辆动力学仿真 | 20 |
 | 2.6 其他场景、交通与地图工具 | 196 |
 
 ### 2.1 传统仿真引擎（UE / Unreal）（12）
@@ -522,10 +522,11 @@
 | [TeraSim-Deploy](https://github.com/junyang0412/TeraSim-Deploy) ⑂ | — |
 | [TeraSim-Mcity-2.0](https://github.com/junyang0412/TeraSim-Mcity-2.0) ⑂ | TeraSim open-source academic version with co-simulation |
 
-### 2.5 车辆动力学仿真（17）
+### 2.5 车辆动力学仿真（20）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
+| [3d-road-geometry-coupling](https://github.com/junyang0412/3d-road-geometry-coupling) ⑂ | Tool zur Modellierung von Fahrdynamik auf dreidimensionalen Strassen mit zweidimensionalen Fahrdynamikmodell |
 | [chrono](https://github.com/junyang0412/chrono) ⑂ | High-performance C++ library for multiphysics and multibody dynamics simulations |
 | [chrono-collision](https://github.com/junyang0412/chrono-collision) ⑂ | — |
 | [chrono-HIL](https://github.com/junyang0412/chrono-HIL) ⑂ | A Chrono-Based, Large-Scale, and High-Performance traffic and driving simulation middleware. |
@@ -534,6 +535,7 @@
 | [chrono-ros-bridge](https://github.com/junyang0412/chrono-ros-bridge) ⑂ | — |
 | [chrono-unity](https://github.com/junyang0412/chrono-unity) ⑂ | Chrono-Unity integration |
 | [chrono-unreal](https://github.com/junyang0412/chrono-unreal) ⑂ | Chrono - Unreal engine integration |
+| [GPTireUKF](https://github.com/junyang0412/GPTireUKF) ⑂ | Multidirectional Gaussian-Process Tire Models for Kalman Filtering in Vehicle Dynamics State Estimation |
 | [gym-chrono](https://github.com/junyang0412/gym-chrono) ⑂ | Custom OpenAI Gym environments based on PyChrono |
 | [gym-chronoV2](https://github.com/junyang0412/gym-chronoV2) ⑂ | — |
 | [HILchrono](https://github.com/junyang0412/HILchrono) ⑂ | Code associated with human-in-the-loop experiments built off Chrono |
@@ -543,6 +545,7 @@
 | [Open-Car-Dynamics](https://github.com/junyang0412/Open-Car-Dynamics) ⑂ | C++ Implementation of a Multibody Vehicle Dynamics Simulation |
 | [Real-Driving-Data-Driven-Vehicle-Dynamics-and-Powertrain-Analysis-based-on-ECU-Signals](https://github.com/junyang0412/Real-Driving-Data-Driven-Vehicle-Dynamics-and-Powertrain-Analysis-based-on-ECU-Signals) ⑂ | This presentsn an automated data analysis tool for the analysis of vehicle dynamics and electric powertrain efficiency.… |
 | [SINDy4Engineers](https://github.com/junyang0412/SINDy4Engineers) ⑂ | An interactive SINDy (Sparse Identification of Nonlinear Dynamics) tutorial designed around engineering applications. |
+| [Tire_Parameter_and_Uncertainty_Estimation](https://github.com/junyang0412/Tire_Parameter_and_Uncertainty_Estimation) ⑂ | Tire Parameter and Uncertainty Estimation for Real-World Data with Bayesian Optimization |
 
 ### 2.6 其他场景、交通与地图工具（196）
 
@@ -1233,7 +1236,7 @@ _暂无_
 | [stoetzms-can2x](https://github.com/junyang0412/stoetzms-can2x) ⑂ | can2x is a simple utility for connecting a CAN bus bidirectional with one or multiple CAN busses over the network using… |
 | [trellis](https://github.com/junyang0412/trellis) ⑂ | General purpose middleware framework for distributed applications |
 
-## 标准与工具链（82）
+## 标准与工具链（81）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1266,7 +1269,6 @@ _暂无_
 | [ert_linux](https://github.com/junyang0412/ert_linux) ⑂ | Simulink Embedded Coder target for Linux |
 | [ExternData](https://github.com/junyang0412/ExternData) ⑂ | :page_facing_up: Modelica library for data I/O of CSV, INI, JSON, MATLAB MAT, SSV, TIR, Excel XLS/XLSX and XML files |
 | [FMIKit-Simulink](https://github.com/junyang0412/FMIKit-Simulink) ⑂ | Import and export Functional Mock-up Units with Simulink |
-| [GPTireUKF](https://github.com/junyang0412/GPTireUKF) ⑂ | Multidirectional Gaussian-Process Tire Models for Kalman Filtering in Vehicle Dynamics State Estimation |
 | [IDEAS](https://github.com/junyang0412/IDEAS) ⑂ | Modelica library allowing simultaneous transient simulation of thermal and electrical systems at both building and feed… |
 | [inc_ecu_model](https://github.com/junyang0412/inc_ecu_model) ⑂ | Repository for an ECU model |
 | [InteractiveSimulation](https://github.com/junyang0412/InteractiveSimulation) ⑂ | Modelica library for interactive simulation |

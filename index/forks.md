@@ -1,20 +1,20 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2407 个未进入汽车 / 机器人索引的公开仓库（其中 2395 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2405 个未进入汽车 / 机器人索引的公开仓库（其中 2393 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
 | 车载生态、SDV 与 V2X | 295 |
-| 仿真、渲染与 3D | 268 |
+| 仿真、渲染与 3D | 267 |
 | AI、LLM 与智能体 | 248 |
 | 嵌入式、内核与虚拟化 | 101 |
 | 通信与网络 | 61 |
 | 云原生、数据与基础设施 | 83 |
 | 编程语言与基础库 | 277 |
-| 数学、算法与建模 | 28 |
+| 数学、算法与建模 | 27 |
 | 前端、应用与工具链 | 182 |
 | 教程、数据集与学习资料 | 89 |
 | 其他 / 未分类 | 775 |
@@ -317,9 +317,8 @@
 - [xrslam_c-](https://github.com/junyang0412/xrslam_c-) ⑂ — OpenXRLab Visual-inertial SLAM Toolbox and Benchmark
 - [YabLoc](https://github.com/junyang0412/YabLoc) ⑂ — Open source visual localization for self-driving vehicles
 
-## 仿真、渲染与 3D（268）
+## 仿真、渲染与 3D（267）
 
-- [3d-road-geometry-coupling](https://github.com/junyang0412/3d-road-geometry-coupling) ⑂ — Tool zur Modellierung von Fahrdynamik auf dreidimensionalen Strassen mit zweidimensionalen Fahrdyna…
 - [3d-tiles-tools](https://github.com/junyang0412/3d-tiles-tools) ⑂ — —
 - [6Img-to-3D](https://github.com/junyang0412/6Img-to-3D) ⑂ — [IV 2025, Oral] Official code of "6Img-to-3D: Few-Image Large-Scale Outdoor Novel View Synthesis"
 - [acl-ue4-plugin](https://github.com/junyang0412/acl-ue4-plugin) ⑂ — The official Animation Compression Library Unreal Engine 4 and 5 plugin
@@ -1373,7 +1372,7 @@
 - [zod1-sdk](https://github.com/junyang0412/zod1-sdk) ⑂ — Software Development Kit for the first version of Zenseact Open Dataset (ZOD) released in 2022
 - [zserio-tutorial-cpp](https://github.com/junyang0412/zserio-tutorial-cpp) ⑂ — C++ tutorial for the zserio serialization mechanism
 
-## 数学、算法与建模（28）
+## 数学、算法与建模（27）
 
 - [4DNeX](https://github.com/junyang0412/4DNeX) ⑂ — 4DNeX: Feed-Forward 4D Generative Modeling Made Easy
 - [blt](https://github.com/junyang0412/blt) ⑂ — Lattice-based integer linear programming solver
@@ -1401,7 +1400,6 @@
 - [SnowDepthEstimation](https://github.com/junyang0412/SnowDepthEstimation) ⑂ — —
 - [SpeedControlModule](https://github.com/junyang0412/SpeedControlModule) ⑂ — Case study of Modeling and Simulation for AI-based system
 - [sundials](https://github.com/junyang0412/sundials) ⑂ — Official development repository for SUNDIALS - a SUite of Nonlinear and DIfferential/ALgebraic equa…
-- [Tire_Parameter_and_Uncertainty_Estimation](https://github.com/junyang0412/Tire_Parameter_and_Uncertainty_Estimation) ⑂ — Tire Parameter and Uncertainty Estimation for Real-World Data with Bayesian Optimization
 - [WelSimAutoTests](https://github.com/junyang0412/WelSimAutoTests) ⑂ — Regression test cases for WELSIM
 
 ## 前端、应用与工具链（182）
