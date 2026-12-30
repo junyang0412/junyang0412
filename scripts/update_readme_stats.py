@@ -28,23 +28,6 @@ FILES = [
 ]
 
 
-# === 一次性迁移：4.15 改为纯参考链接（可重复执行，完成后删除本段） ===
-README_4_15_OLD_NOTE = "> 本组唯一的人工策展块（4.10–4.14 与 4.16 只在索引里列出）。本仓只有 openDuT 试验场一个仓库，其余是外部工具与参考。"
-README_4_15_NEW_NOTE = "> 本组在索引中暂无仓库（本账号没有归入自动测试软件类的库，openDuT 系仍在 1.2 HIL 平台）；下列仅为外部工具与参考。"
-README_4_15_OLD_TABLE = "| 仓库 / Repo | 说明（中） | Description (EN) |\n| --- | --- | --- |\n| [openDuT-playground](https://github.com/junyang0412/openDuT-playground) ⑂ | Eclipse SDV HackFest Esslingen 2026 的 openDuT 试验场：把 DUT、测试机与网络拓扑拼成可复用的 HIL 测试环境 | Eclipse openDuT playground from the Eclipse SDV HackFest |\n\n"
-README_4_15_OLD_STAT = "人工策展 4.1–4.9 与 4.15；4.10–4.14（SDV 虚拟验证平台、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台）与 4.16 其他 SDV 资源仅在索引中列出。"
-README_4_15_NEW_STAT = "人工策展 4.1–4.9；4.10–4.15（SDV 虚拟验证平台、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、自动测试软件）与 4.16 其他 SDV 资源随索引列出（4.15 小节只列外部工具参考）。"
-
-
-def patch_4_15_ref_only(text: str) -> str:
-    if README_4_15_NEW_NOTE in text:
-        return text
-    text = text.replace(README_4_15_OLD_TABLE, "", 1)
-    text = text.replace(README_4_15_OLD_NOTE, README_4_15_NEW_NOTE, 1)
-    text = text.replace(README_4_15_OLD_STAT, README_4_15_NEW_STAT, 1)
-    return text
-# === 迁移段结束 ===
-
 def count(path: str) -> int:
     if not os.path.exists(path):
         return 0
@@ -72,7 +55,6 @@ def main() -> None:
         print("README 缺少 STATS 标记，跳过")
         return
     new = re.sub(re.escape(START) + r".*?" + re.escape(END), block, text, flags=re.S)
-    new = patch_4_15_ref_only(new)
     if new != text:
         with open(README, "w", encoding="utf-8") as fh:
             fh.write(new)
