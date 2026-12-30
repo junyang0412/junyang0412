@@ -87,7 +87,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ### 4. SDV 平台软件 / SDV platform software
 
-> 本节按《SDV平台软件综述》章节设二级子类，完整清单见 [汽车索引 · SDV 平台软件](index/automotive.md)。人工策展 4.1–4.9 与 4.15；4.10–4.14（SDV 虚拟验证平台、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台）与 4.16 其他 SDV 资源仅在索引中列出。XaC（一切皆是代码）已从这里迁到第 8 组 8.1；原 4.11「基于 AI 的 Dark Factory」整组已并入 8.3 AI Native SDLC。
+> 本节按《SDV平台软件综述》章节设二级子类，完整清单见 [汽车索引 · SDV 平台软件](index/automotive.md)。人工策展 4.1–4.9；4.10–4.15（SDV 虚拟验证平台、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、自动测试软件）与 4.16 其他 SDV 资源随索引列出（4.15 小节只列外部工具参考）。XaC（一切皆是代码）已从这里迁到第 8 组 8.1；原 4.11「基于 AI 的 Dark Factory」整组已并入 8.3 AI Native SDLC。
 
 #### 4.1 中间件 · 应用层接口 / Application-layer APIs
 
@@ -246,11 +246,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 #### 4.15 自动测试软件 / Test automation software
 
-> 本组唯一的人工策展块（4.10–4.14 与 4.16 只在索引里列出）。本仓只有 openDuT 试验场一个仓库，其余是外部工具与参考。
-
-| 仓库 / Repo | 说明（中） | Description (EN) |
-| --- | --- | --- |
-| [openDuT-playground](https://github.com/junyang0412/openDuT-playground) ⑂ | Eclipse SDV HackFest Esslingen 2026 的 openDuT 试验场：把 DUT、测试机与网络拓扑拼成可复用的 HIL 测试环境 | Eclipse openDuT playground from the Eclipse SDV HackFest |
+> 本组在索引中暂无仓库（本账号没有归入自动测试软件类的库，openDuT 系仍在 1.2 HIL 平台）；下列仅为外部工具与参考。
 
 外部工具与参考 / External tools：
 

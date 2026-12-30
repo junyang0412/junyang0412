@@ -5,12 +5,12 @@
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（376）
+## 仿真与 SIL/HIL 平台（377）
 
 | 子类（按《基于VECU的SIL开发综述》《HIL Farm》章节） | 数量 |
 | --- | --- |
 | 1.1 SIL 平台 | 94 |
-| 1.2 HIL 平台 | 26 |
+| 1.2 HIL 平台 | 27 |
 | 1.3 其他仿真与场景工具 | 256 |
 
 ### 1.1 SIL 平台（94）
@@ -112,7 +112,7 @@
 | [xverse-platform](https://github.com/junyang0412/xverse-platform) ⑂ | — |
 | [xverse-studio](https://github.com/junyang0412/xverse-studio) ⑂ | User friendly tool to operate X-verse |
 
-### 1.2 HIL 平台（26）
+### 1.2 HIL 平台（27）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -137,6 +137,7 @@
 | [open-rdma](https://github.com/junyang0412/open-rdma) ⑂ | Get Started From Here. The main repo for the whole open-rdma project. Including introduction, hands-on guide, new event… |
 | [opendss-typhoon-hil-interface](https://github.com/junyang0412/opendss-typhoon-hil-interface) ⑂ | OpenDSS to Typhoon interface library |
 | [opendut](https://github.com/junyang0412/opendut) ⑂ | Test Electronic Control Units around the world in a transparent network. |
+| [openDuT-playground](https://github.com/junyang0412/openDuT-playground) ⑂ | — |
 | [openhtf](https://github.com/junyang0412/openhtf) ⑂ | The open-source hardware testing framework. |
 | [rtbessential2d](https://github.com/junyang0412/rtbessential2d) ⑂ | Radar Test Bench - Essential 2D Control Library |
 | [sunrise.integration_testbench](https://github.com/junyang0412/sunrise.integration_testbench) ⑂ | Testbench for integration of new systems in SUNRISE |
@@ -665,7 +666,7 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（306）
+## SDV平台软件（305）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
@@ -683,7 +684,7 @@
 | 4.12 云端平台与 AI 编排 | 4 |
 | 4.13 SDV 项目与参考栈 | 10 |
 | 4.14 商用车 SDV 平台 | 0 |
-| 4.15 自动测试软件 | 1 |
+| 4.15 自动测试软件 | 0 |
 | 4.16 其他 SDV 资源 | 11 |
 
 ### 4.1 中间件 · 应用层接口（3）
@@ -1049,11 +1050,9 @@
 
 _暂无_
 
-### 4.15 自动测试软件（1）
+### 4.15 自动测试软件（0）
 
-| 仓库 / Repo | 说明 |
-| --- | --- |
-| [openDuT-playground](https://github.com/junyang0412/openDuT-playground) ⑂ | — |
+_暂无_
 
 ### 4.16 其他 SDV 资源（11）
 
