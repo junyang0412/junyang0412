@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2428 个未进入汽车 / 机器人索引的公开仓库（其中 2416 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2429 个未进入汽车 / 机器人索引的公开仓库（其中 2417 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -17,7 +17,7 @@
 | 数学、算法与建模 | 28 |
 | 前端、应用与工具链 | 182 |
 | 教程、数据集与学习资料 | 90 |
-| 其他 / 未分类 | 780 |
+| 其他 / 未分类 | 781 |
 
 ## 车载生态、SDV 与 V2X（298）
 
@@ -1697,7 +1697,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（780）
+## 其他 / 未分类（781）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -1855,6 +1855,7 @@
 - [CppCon2022](https://github.com/junyang0412/CppCon2022) ⑂ — Slides and other materials from CppCon 2022
 - [CPPThreading](https://github.com/junyang0412/CPPThreading) ⑂ — share code of C++ multi-threading design patterns
 - [cpr-documentation](https://github.com/junyang0412/cpr-documentation) ⑂ — —
+- [CREAD](https://github.com/junyang0412/CREAD) ⑂ — —
 - [Credible-Simulation](https://github.com/junyang0412/Credible-Simulation) ⑂ — Credible Simulation Sources
 - [cregit](https://github.com/junyang0412/cregit) ⑂ — —
 - [crgeo-cl](https://github.com/junyang0412/crgeo-cl) ⑂ — —

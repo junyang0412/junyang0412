@@ -196,7 +196,10 @@
     "autonomy_evaluation": "测试验证与数据记录",
     "autonomy_datasets": "测试验证与数据记录",
     "simfusion": "测试验证与数据记录",
-    "opensbt-core": "测试验证与数据记录"
+    "opensbt-core": "测试验证与数据记录",
+    "llm-sotif": "测试验证与数据记录",
+    "evidently": "测试验证与数据记录",
+    "adas-validation-agent": "测试验证与数据记录"
   },
   "sim_force": {
     "vecu-core": "1.1 SIL 平台",
@@ -559,6 +562,13 @@
     "autonomy_datasets": "3.3 数据采集",
     "halos-data-science": "3.3 数据采集",
     "frequencyresponseautomation": "3.3 数据采集",
-    "mimicnow": "3.3 数据采集"
+    "mimicnow": "3.3 数据采集",
+    "adas-sotif-validation-copilot": "3.2 功能安全与预期功能安全",
+    "adas-validation-agent": "3.2 功能安全与预期功能安全",
+    "llm-sotif": "3.2 功能安全与预期功能安全",
+    "seeunsafe": "3.2 功能安全与预期功能安全",
+    "automotive-claude-code-agents": "3.2 功能安全与预期功能安全",
+    "deepeval": "3.2 功能安全与预期功能安全",
+    "evidently": "3.2 功能安全与预期功能安全"
   }
 }

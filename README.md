@@ -13,8 +13,8 @@
 | --- | --- | --- |
 | [汽车 / Automotive](index/automotive.md) | 1277 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真（2.1–2.4）、测试验证（3.1–3.3）、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
 | [机器人 / Robotics](index/robotics.md) | 316 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
-| [其余 / Others](index/forks.md) | 2428 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
-| **合计** | **4021** | 全部公开仓库（含 fork），自动归类、每周重建 |
+| [其余 / Others](index/forks.md) | 2429 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
+| **合计** | **4022** | 全部公开仓库（含 fork），自动归类、每周重建 |
 <!-- STATS:END -->
 
 This page curates the **50 original repos**; all remaining public repos (incl. forks) are auto-classified into the three index files above and rebuilt weekly.
@@ -173,6 +173,15 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [halos-safe](https://github.com/junyang0412/halos-safe) ⑂ | NVIDIA Halos SAFE：加速自动驾驶安全验证的安全评估框架，把 FuSa / SOTIF 的要求落成可审计的证据生产流程 | NVIDIA Halos SAFE — safety evaluation framework accelerating AV validation |
 | [halos-outside-in-safety](https://github.com/junyang0412/halos-outside-in-safety) ⑂ | NVIDIA Halos Outside-In Safety：用路侧 / 外部传感器扩展车端感知的安全蓝图，典型 SOTIF 思路（补足单车感知的盲区） | Halos Outside-In Safety Blueprint — extends perception with infrastructure sensors |
 | [PyTorchALFI](https://github.com/junyang0412/PyTorchALFI) ⑂ | PyTorch 应用级故障注入（ALFI）：在算子 / 模型层注入故障，验证 AI 组件的鲁棒性与安全边界 | Application-level fault injection for PyTorch |
+| [adas-sotif-validation-copilot](https://github.com/junyang0412/adas-sotif-validation-copilot) ⑂ | 闭环 AI copilot：自动做 SOTIF 失效分诊、给 OpenSCENARIO 场景打 schema 补丁，并驱动容器化的 esmini C++ 仿真跑回归 | Closed-loop AI copilot for automated SOTIF failure triage, OpenSCENARIO schema patching, and Dockerized esmini simulation |
+| [adas-validation-agent](https://github.com/junyang0412/adas-validation-agent) ⑂ | 对学习型 SAE L2 ACC 做 SOTIF 式仿真验证：测试前先冻结验收准则、按曝光加权估计风险，用 LLM agent 找失效并与随机搜索 / 网格搜索对标 | SOTIF-style validation of a learned L2 ACC with LLM-agent failure discovery benchmarked against random and grid search |
+| [LLM-SOTIF](https://github.com/junyang0412/LLM-SOTIF) ⑂ | 论文《A Comparative Evaluation of Large Vision-Language Models for 2D Object Detection under SOTIF Conditions》官方实现：比较 LVLM 在 SOTIF 条件下的 2D 检测能力 | Official implementation of the LVLM 2D detection comparison under SOTIF conditions |
+| [SeeUnsafe](https://github.com/junyang0412/SeeUnsafe) ⑂ | 融合语言与视觉做交通事故识别、推理与视觉定位——把真实事故场景转成 SOTIF 触发条件的语料来源 | Language + vision for traffic accident identification, reasoning, and visual grounding |
+| [automotive-claude-code-agents](https://github.com/junyang0412/automotive-claude-code-agents) ⑂ | 面向汽车软件工程的 Claude Code 子代理集合：ISO 26262、AUTOSAR、MISRA、网络安全与实时嵌入式约束（中文版见上游 `_CN` 仓） | Claude Code agents for automotive software engineering (ISO 26262 / AUTOSAR / MISRA / cybersecurity) |
+| [deepeval](https://github.com/junyang0412/deepeval) ⑂ | LLM 评测框架：把「模型输出是否符合预期」写成可回归的评测用例，用于安全证据与失效分诊结论的自动核对 | The LLM evaluation framework |
+| [evidently](https://github.com/junyang0412/evidently) ⑂ | 开源 ML / LLM 可观测性框架：评估、测试并监控模型输出与数据漂移 | Open-source ML and LLM observability — evaluate, test, and monitor |
+
+> 上游与外部参考：`adas-sotif-validation-copilot` 原仓 [vibhavpan/adas-sotif-validation-copilot](https://github.com/vibhavpan/adas-sotif-validation-copilot)（SOTIF 失效分诊 copilot）；`adas-validation-agent` 原仓 [janlucakaestle/adas-validation-agent](https://github.com/janlucakaestle/adas-validation-agent)；`automotive-claude-code-agents` 中文版上游 [BrianSong123/automotive-claude-code-agents_CN](https://github.com/BrianSong123/automotive-claude-code-agents_CN)；[AutoZYX-Labs](https://github.com/AutoZYX-Labs)（ADS 安全 / FuSa / SOTIF 组织，17 个仓）；[Evidently AI](https://github.com/evidentlyai)（ML/LLM 可观测性工具组织）；[DeepEval 官网](https://deepeval.com/)（LLM 评测指标与文档）。
 
 #### 3.3 数据采集 / Data acquisition & recording
 
@@ -566,14 +575,13 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ### 9. AI 安全与测评 / AI safety & evaluation
 
-> 把 AI 安全（对抗、越狱、护栏、红队）与 AI 测评（模型评测、合成数据质量与保真度）合并成一组。索引当前收录 11 个——下面是点名的 7 个，其余由关键词自动扩展（archestra、mcp-context-forge、loop-engineering 等），完整清单见 [汽车索引 · AI 安全与测评](index/automotive.md)。
+> 把 AI 安全（对抗、越狱、护栏、红队）与 AI 测评（模型评测、合成数据质量与保真度）合并成一组。索引当前收录 10 个——下面是点名的 6 个（`deepeval` 已按 LLM 失效分诊的用法迁到 3.2），其余由关键词自动扩展（archestra、mcp-context-forge、loop-engineering 等），完整清单见 [汽车索引 · AI 安全与测评](index/automotive.md)。
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
 | [CyberLLM](https://github.com/junyang0412/CyberLLM) ⑂ | 面向汽车网络安全的 LLM 多智能体框架，做异常检测与受控响应 | CyberLLM — LLM agents for automotive cybersecurity |
 | [SDV](https://github.com/junyang0412/SDV) ⑂ | Synthetic Data Vault：表格与时序合成数据的生成器母项目（`sdv-dev` 组织的代表仓库） | SDV — Synthetic Data Vault, generators for tabular and time-series synthetic data |
 | [SDMetrics](https://github.com/junyang0412/SDMetrics) ⑂ | 合成数据集的质量与有效性度量（MIT Data to AI Lab 出品，对应 `dai.lids.mit.edu` 那条测评工具线） | Metrics to evaluate quality and efficacy of synthetic datasets |
-| [deepeval](https://github.com/junyang0412/deepeval) ⑂ | LLM 评测框架：指标、测试用例与 CI 化评测 | The LLM evaluation framework |
 | [langwatch](https://github.com/junyang0412/langwatch) ⑂ | LLM 评测与 AI agent 测试平台 | Platform for LLM evaluations and AI agent testing |
 | [agent-testing-framework](https://github.com/junyang0412/agent-testing-framework) ⑂ | 奔驰（Mercedes-Benz）的 LLM agent 预集成测试框架：用 mock 的车辆 API（VAPI）调用评估 agent 的精确率 / 召回率 / F1 / 时延 / 超时率与多余调用，是 AI agent 上车前的准入评测 | Pre-integration testing framework for evaluating LLM-based agents before they interact with real vehicle functions through Vehicle APIs (VAPIs) |
 | [T3MP3ST](https://github.com/junyang0412/T3MP3ST) ⑂ | 自主红队平台：多智能体攻击性安全元框架 | Autonomous red-teaming platform; multi-agent offensive-security meta-harness |
