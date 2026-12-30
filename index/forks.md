@@ -1,15 +1,15 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2425 个未进入汽车 / 机器人索引的公开仓库（其中 2413 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2421 个未进入汽车 / 机器人索引的公开仓库（其中 2409 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 297 |
+| 车载生态、SDV 与 V2X | 295 |
 | 仿真、渲染与 3D | 277 |
-| AI、LLM 与智能体 | 249 |
+| AI、LLM 与智能体 | 250 |
 | 嵌入式、内核与虚拟化 | 101 |
 | 通信与网络 | 61 |
 | 云原生、数据与基础设施 | 83 |
@@ -17,9 +17,9 @@
 | 数学、算法与建模 | 28 |
 | 前端、应用与工具链 | 182 |
 | 教程、数据集与学习资料 | 90 |
-| 其他 / 未分类 | 779 |
+| 其他 / 未分类 | 776 |
 
-## 车载生态、SDV 与 V2X（297）
+## 车载生态、SDV 与 V2X（295）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -56,7 +56,6 @@
 - [Aslan](https://github.com/junyang0412/Aslan) ⑂ — Open source self-driving software for low speed environments
 - [asset-harvester](https://github.com/junyang0412/asset-harvester) ⑂ — Asset Harvester: Extracting 3D Assets from Autonomous Driving Logs for Simulation
 - [auto_drive](https://github.com/junyang0412/auto_drive) ⑂ — Open-source End-to-End AI model for ADAS L2/L2+ applications
-- [auto_e2e](https://github.com/junyang0412/auto_e2e) ⑂ — An open-source End-to-End AI model for self driving
 - [auto_steer](https://github.com/junyang0412/auto_steer) ⑂ — Open-source AI model for future driving path prediction
 - [AutoDRIVE](https://github.com/junyang0412/AutoDRIVE) ⑂ — An Integrated Cyber-Physical Ecosystem for Autonomous Driving Research and Education
 - [AutoDRIVE-AVLDC](https://github.com/junyang0412/AutoDRIVE-AVLDC) ⑂ — AutoDRIVE-AVL DRIVINGCUBE Development & Integration
@@ -157,7 +156,6 @@
 - [HERMES](https://github.com/junyang0412/HERMES) ⑂ — HERMES: A Unified Self-Driving World Model for Simultaneous 3D Scene Understanding and Generation
 - [HighwayEnv](https://github.com/junyang0412/HighwayEnv) ⑂ — A minimalist environment for decision-making in autonomous driving
 - [Holistic-Electric-Powertrain-Component-Design](https://github.com/junyang0412/Holistic-Electric-Powertrain-Component-Design) ⑂ — Holistic Electric Powertrain Component Design for Battery Electric Vehicles in an early Development…
-- [HUGSIM](https://github.com/junyang0412/HUGSIM) ⑂ — Official implementation of the paper "HUGSIM: A Real-Time, Photo-Realistic and Closed-Loop Simulato…
 - [Hybrid-electric-vehicle](https://github.com/junyang0412/Hybrid-electric-vehicle) ⑂ — —
 - [i4Driving-OpenSourceLibaryDataMining](https://github.com/junyang0412/i4Driving-OpenSourceLibaryDataMining) ⑂ — A selection of Open-source library for data mining techniques are linked in this repository.
 - [IEEE-MVC-2023](https://github.com/junyang0412/IEEE-MVC-2023) ⑂ — IEEE Motor Vehicles Challenge 2023
@@ -599,7 +597,7 @@
 - [ZeroEngine](https://github.com/junyang0412/ZeroEngine) ⑂ — Renderer based on DX12 from zero.
 - [zpc](https://github.com/junyang0412/zpc) ⑂ — zenus parallel computing library for zenus physics-based simulations
 
-## AI、LLM 与智能体（249）
+## AI、LLM 与智能体（250）
 
 - [ADSafetyPilot](https://github.com/junyang0412/ADSafetyPilot) ⑂ — AI-Powered AD Safety Engineering Copilot — FuSa + SOTIF + CyberSec + China Standards + DFM Data
 - [ag-ui](https://github.com/junyang0412/ag-ui) ⑂ — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
@@ -767,6 +765,7 @@
 - [neural-stability](https://github.com/junyang0412/neural-stability) ⑂ — Code for running the implementations proposed in: Westny, T., Mohammadi, A., Jung, D. and Frisk, E.…
 - [neuralangelo](https://github.com/junyang0412/neuralangelo) ⑂ — Official implementation of "Neuralangelo: High-Fidelity Neural Surface Reconstruction" (CVPR 2023)
 - [nnodely](https://github.com/junyang0412/nnodely) ⑂ — Model-structured neural network framework for modeling and control of physical systems. nnodely is…
+- [nnodely-applications](https://github.com/junyang0412/nnodely-applications) ⑂ — Applications of Model-Structured Neural Networks using nnodely
 - [noether](https://github.com/junyang0412/noether) ⑂ — Deep-Learning framework for Engineering AI. Built on transformer building blocks, it delivers the f…
 - [obsidian-llm-wiki](https://github.com/junyang0412/obsidian-llm-wiki) ⑂ — Karpathy's LLM Wiki implementation plugin for Obsidian - multi-page knowledge generation with entit…
 - [Octop](https://github.com/junyang0412/Octop) ⑂ — A smarter, self-hosted AI assistant — multi-user, multi-agent.
@@ -1695,7 +1694,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（779）
+## 其他 / 未分类（776）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -1930,7 +1929,6 @@
 - [ecaludp](https://github.com/junyang0412/ecaludp) ⑂ — Ecal UDP
 - [eclipse-baselibs-os](https://github.com/junyang0412/eclipse-baselibs-os) ⑂ — —
 - [edc-blockchain-broker](https://github.com/junyang0412/edc-blockchain-broker) ⑂ — TP 1: Fork of the Eclipse Dataspace Connector (EDC) that extends the EDC with blockchain brokering…
-- [edgar_digital_twin](https://github.com/junyang0412/edgar_digital_twin) ⑂ — —
 - [Efficiency_Models_of_Inverters_for_BMW_i3](https://github.com/junyang0412/Efficiency_Models_of_Inverters_for_BMW_i3) ⑂ — —
 - [egraphics](https://github.com/junyang0412/egraphics) ⑂ — —
 - [elmerfem](https://github.com/junyang0412/elmerfem) ⑂ — Official git repository of Elmer FEM software
@@ -2385,8 +2383,6 @@
 - [tasmas-symaware-base](https://github.com/junyang0412/tasmas-symaware-base) ⑂ — —
 - [tekUI](https://github.com/junyang0412/tekUI) ⑂ — Clone of tekUI project at http://hg.neoscientists.org/tekui
 - [TeleSculptor](https://github.com/junyang0412/TeleSculptor) ⑂ — TeleSculptor: Aerial Photogrammetry Application powered by KWIVER
-- [TeraSim](https://github.com/junyang0412/TeraSim) ⑂ — Discover Unknown Unsafe Events via Generative Simulation
-- [TeraSim-Deploy](https://github.com/junyang0412/TeraSim-Deploy) ⑂ — —
 - [TeraSim-Service](https://github.com/junyang0412/TeraSim-Service) ⑂ — HTTP service for TeraSim simulation control and monitor
 - [testdemo](https://github.com/junyang0412/testdemo) — —
 - [tezos](https://github.com/junyang0412/tezos) ⑂ — Mirror of the release branches for Tezos, a self-amending cryptographic ledger

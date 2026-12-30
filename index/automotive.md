@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1283 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1288 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -403,14 +403,15 @@
 | [vtd_interface](https://github.com/junyang0412/vtd_interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |
 
-## 场景生成与传感器仿真（281）
+## 场景生成与传感器仿真（286）
 
-| 子类（按仿真范式（传统引擎 / 生成式 / 传感器模型）） | 数量 |
+| 子类（按仿真范式（传统 / 生成式 / 传感器模型 / 混合）） | 数量 |
 | --- | --- |
 | 2.1 传统仿真引擎（UE / Unreal） | 12 |
-| 2.2 生成式仿真（世界模型 / 3DGS） | 57 |
+| 2.2 生成式仿真（世界模型 / 3DGS） | 56 |
 | 2.3 传感器仿真模型 | 14 |
-| 2.4 其他场景、交通与地图工具 | 198 |
+| 2.4 传统和生成式仿真结合 | 11 |
+| 2.5 其他场景、交通与地图工具 | 193 |
 
 ### 2.1 传统仿真引擎（UE / Unreal）（12）
 
@@ -429,13 +430,12 @@
 | [Sumo2Unreal](https://github.com/junyang0412/Sumo2Unreal) ⑂ | Convert Sumo .net.xml road network files into road geometry inside Unreal |
 | [ue_esmini_feature](https://github.com/junyang0412/ue_esmini_feature) ⑂ | GEMSTAR: Unreal Engine esmini Feature by DLR |
 
-### 2.2 生成式仿真（世界模型 / 3DGS）（57）
+### 2.2 生成式仿真（世界模型 / 3DGS）（56）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [3dGaussiansPlugin-Demo](https://github.com/junyang0412/3dGaussiansPlugin-Demo) ⑂ | UE5 Demo project for 3D Gaussians Plugin |
 | [3dgrut](https://github.com/junyang0412/3dgrut) ⑂ | Ray tracing and hybrid rasterization of Gaussian particles |
-| [3dgs_io](https://github.com/junyang0412/3dgs_io) ⑂ | — |
 | [3DGStream](https://github.com/junyang0412/3DGStream) ⑂ | Official repository for the CVPR 2024 paper "3DGStream: On-the-fly Training of 3D Gaussians for Efficient Streaming of… |
 | [4d-gaussian-splatting](https://github.com/junyang0412/4d-gaussian-splatting) ⑂ | [ICLR 2024] Real-time Photorealistic Dynamic Scene Representation and Rendering with 4D Gaussian Splatting |
 | [4DGaussians](https://github.com/junyang0412/4DGaussians) ⑂ | 4D Gaussian Splatting for Real-Time Dynamic Scene Rendering |
@@ -510,7 +510,23 @@
 | [SMSIWTDemo](https://github.com/junyang0412/SMSIWTDemo) ⑂ | Sensor Model SIWT Demo: Access Control Management using Tezos NFTs |
 | [Vecosim](https://github.com/junyang0412/Vecosim) ⑂ | Vehicle Co-Simulation Tool with Orchestration, Sensor Models and Visualization |
 
-### 2.4 其他场景、交通与地图工具（198）
+### 2.4 传统和生成式仿真结合（11）
+
+| 仓库 / Repo | 说明 |
+| --- | --- |
+| [3dgs_io](https://github.com/junyang0412/3dgs_io) ⑂ | — |
+| [auto_e2e](https://github.com/junyang0412/auto_e2e) ⑂ | An open-source End-to-End AI model for self driving |
+| [ditto-clients](https://github.com/junyang0412/ditto-clients) ⑂ | Eclipse Ditto™: Digital Twin framework - Client SDKs for Java and JavaScript |
+| [DTaaS](https://github.com/junyang0412/DTaaS) ⑂ | :factory: :left_right_arrow: :busts_in_silhouette: Digital Twin as a Service |
+| [edgar_digital_twin](https://github.com/junyang0412/edgar_digital_twin) ⑂ | — |
+| [HUGSIM](https://github.com/junyang0412/HUGSIM) ⑂ | Official implementation of the paper "HUGSIM: A Real-Time, Photo-Realistic and Closed-Loop Simulator for Autonomous Dri… |
+| [mcity-digital-twin](https://github.com/junyang0412/mcity-digital-twin) ⑂ | Digital twin of the University of Michigan’s Mcity Test Facility to support research and development of transportation… |
+| [opendrive-digital-twin-generator](https://github.com/junyang0412/opendrive-digital-twin-generator) ⑂ | Official implementation of "Digital Twin Automatic Reconstruction Based on LiDAR Measurements and OpenStreetMap in High… |
+| [simulation-bridge](https://github.com/junyang0412/simulation-bridge) ⑂ | Communication bridge for simulators, digital twins and physical twins |
+| [TeraSim](https://github.com/junyang0412/TeraSim) ⑂ | Discover Unknown Unsafe Events via Generative Simulation |
+| [TeraSim-Deploy](https://github.com/junyang0412/TeraSim-Deploy) ⑂ | — |
+
+### 2.5 其他场景、交通与地图工具（193）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -548,13 +564,11 @@
 | [cruise_scenario_concept](https://github.com/junyang0412/cruise_scenario_concept) ⑂ | Scenario concept for driving scenarios |
 | [cshargextcap](https://github.com/junyang0412/cshargextcap) ⑂ | [Edgeshark] Wireshark extcap plugin for container traffic capture live streaming. |
 | [DeepScenario](https://github.com/junyang0412/DeepScenario) ⑂ | DeepScenario: An Open Driving Scenario Dataset for Autonomous Driving System Testing |
-| [ditto-clients](https://github.com/junyang0412/ditto-clients) ⑂ | Eclipse Ditto™: Digital Twin framework - Client SDKs for Java and JavaScript |
 | [dora-benchmark](https://github.com/junyang0412/dora-benchmark) ⑂ | Benchmarking tool to evaluate dora-rs speed of communication witihin different scenarios  ⚡🚀💨🏃 |
 | [drawtonomy](https://github.com/junyang0412/drawtonomy) ⑂ | Whiteboard for Driving Scenarios🚗 |
 | [DReaM-Driver-Reaction-Model](https://github.com/junyang0412/DReaM-Driver-Reaction-Model) ⑂ | Find out more about DReaM at: https://driver-model.de: The Driver Reaction Model (DReaM) focuses on simulating "realist… |
 | [DriveSceneGen](https://github.com/junyang0412/DriveSceneGen) ⑂ | DriveSceneGen: Generating Diverse and Realistic Driving Scenarios from Scratch |
 | [dsc-toolkit](https://github.com/junyang0412/dsc-toolkit) ⑂ | A Python toolkit for working with DeepScenario data |
-| [DTaaS](https://github.com/junyang0412/DTaaS) ⑂ | :factory: :left_right_arrow: :busts_in_silhouette: Digital Twin as a Service |
 | [edgeshark](https://github.com/junyang0412/edgeshark) ⑂ | Discover and capture container network traffic from your comfy desktop Wireshark, using a containerized service and a W… |
 | [ensemble](https://github.com/junyang0412/ensemble) ⑂ | An API for implementing heterogeneous truck platooning in traffic simulators |
 | [EP-Diffuser](https://github.com/junyang0412/EP-Diffuser) ⑂ | A novel diffusion-based approach for traffic scene prediction and generation on the Argoverse 2 dataset. |
@@ -587,7 +601,6 @@
 | [matsim-berlin](https://github.com/junyang0412/matsim-berlin) ⑂ | The MATSim Open Berlin Scenario |
 | [mav_sensors](https://github.com/junyang0412/mav_sensors) ⑂ | — |
 | [Mcity-data-recording-toolkit](https://github.com/junyang0412/Mcity-data-recording-toolkit) ⑂ | A collection of scripts for data recording. Particular to the sensor setup at Mcity, but can be modified for general us… |
-| [mcity-digital-twin](https://github.com/junyang0412/mcity-digital-twin) ⑂ | Digital twin of the University of Michigan’s Mcity Test Facility to support research and development of transportation… |
 | [metadrive](https://github.com/junyang0412/metadrive) ⑂ | MetaDrive: Composing Diverse Scenarios for Generalizable Reinforcement Learning |
 | [metadrive-scenario](https://github.com/junyang0412/metadrive-scenario) ⑂ | This repo contains scenarios from different source for training and testing autonomous vehicles. |
 | [MetaScenario](https://github.com/junyang0412/MetaScenario) ⑂ | MetaScenario: A Framework for Driving Scenario Data Description, Storage and Indexing |
@@ -608,7 +621,6 @@
 | [Open-SymuVia](https://github.com/junyang0412/Open-SymuVia) ⑂ | A microscopic traffic simulator |
 | [OpenDRIVE](https://github.com/junyang0412/OpenDRIVE) ⑂ | A parser and interface to query OpenDRIVE (1.4 / 1.6). |
 | [opendrive-dataset-validation](https://github.com/junyang0412/opendrive-dataset-validation) ⑂ | — |
-| [opendrive-digital-twin-generator](https://github.com/junyang0412/opendrive-digital-twin-generator) ⑂ | Official implementation of "Digital Twin Automatic Reconstruction Based on LiDAR Measurements and OpenStreetMap in High… |
 | [opendrive-testfeld-a9](https://github.com/junyang0412/opendrive-testfeld-a9) ⑂ | — |
 | [opendrive-traffic-simulation](https://github.com/junyang0412/opendrive-traffic-simulation) ⑂ | — |
 | [OpenDRIVE2Unity3D](https://github.com/junyang0412/OpenDRIVE2Unity3D) ⑂ | — |
@@ -674,7 +686,6 @@
 | [SimDriver](https://github.com/junyang0412/SimDriver) ⑂ | A responsive driver model for traffic simulations to create exact and closed-loop microscopic traffic scenarios. |
 | [simple-scenario](https://github.com/junyang0412/simple-scenario) ⑂ | Quickly generate prototype test scenarios for automated driving |
 | [simple-simulation](https://github.com/junyang0412/simple-simulation) ⑂ | Execute simulation runs defined by simple-scenario to develop scenario-based testing methods |
-| [simulation-bridge](https://github.com/junyang0412/simulation-bridge) ⑂ | Communication bridge for simulators, digital twins and physical twins |
 | [Simultra](https://github.com/junyang0412/Simultra) ⑂ | Multiagent hybrid simulator of road traffic in Qt/C++ and OpenStreetMap. |
 | [SinD](https://github.com/junyang0412/SinD) ⑂ | SinD: a drone-based trajectory dataset for heterogeneous traffic at signalized intersections in China |
 | [sl-2-0-traffic-participant-model-repository-template](https://github.com/junyang0412/sl-2-0-traffic-participant-model-repository-template) ⑂ | Template repository: Clone and build your ASAM OSI traffic participant model. |
