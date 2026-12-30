@@ -87,7 +87,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ### 4. SDV 平台软件 / SDV platform software
 
-> 本节按《SDV平台软件综述》章节设二级子类，完整清单见 [汽车索引 · SDV 平台软件](index/automotive.md)。人工策展 4.1–4.8；4.9–4.15（SDV 虚拟验证平台、Dark Factory、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、自动测试软件）与 4.16 其他 SDV 资源仅在索引中列出。XaC（一切皆是代码）已从这里迁到第 8 组 8.1。
+> 本节按《SDV平台软件综述》章节设二级子类，完整清单见 [汽车索引 · SDV 平台软件](index/automotive.md)。人工策展 4.1–4.9；4.10–4.16（SDV 虚拟验证平台、Dark Factory、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、自动测试软件）与 4.17 其他 SDV 资源仅在索引中列出。XaC（一切皆是代码）已从这里迁到第 8 组 8.1。
 
 #### 4.1 中间件 · 应用层接口 / Application-layer APIs
 
@@ -95,7 +95,34 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | --- | --- | --- |
 | [mifsa](https://github.com/junyang0412/mifsa) | 面向 SOA 的车载中间件框架 | Middleware framework for SOA-based automotive |
 
-#### 4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）/ Communication middleware
+#### 4.2 操作系统 OS / Operating systems & RTOS
+
+> 车规与嵌入式操作系统集中在这里：seL4 微内核及其用户态生态、QNX、AUTOSAR / OSEK 实时内核，以及 FreeRTOS / Zephyr / ThreadX / NuttX / RT-Thread 等 RTOS 家族。索引里共 45 个，下面只列策展过的一部分。
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [seL4](https://github.com/junyang0412/seL4) ⑂ | seL4 微内核：形式化验证的分离内核，既能当 OS 也能当 hypervisor 的底座 | The seL4 microkernel |
+| [microkit](https://github.com/junyang0412/microkit) ⑂ | seL4 上的轻量 OS 框架 | A simple operating system framework for the seL4 microkernel |
+| [lionsos](https://github.com/junyang0412/lionsos) ⑂ | 基于 seL4 的安全操作系统 | A secure, fast and adaptable OS based on the seL4 microkernel |
+| [sddf](https://github.com/junyang0412/sddf) ⑂ | seL4 设备驱动框架 | Interfaces, libraries and tools for writing device drivers for seL4 |
+| [seL4-nix-utils](https://github.com/junyang0412/seL4-nix-utils) ⑂ | seL4 生态的 Nix 构建工具 | Nix tooling for the seL4 microkernel & ecosystem |
+| [rust-sel4](https://github.com/junyang0412/rust-sel4) ⑂ | seL4 用户态的 Rust 支持 | Rust support for seL4 userspace |
+| [linuxqvmguestshmdriver](https://github.com/junyang0412/linuxqvmguestshmdriver) ⑂ | QNX 侧的共享内存内核驱动（QNX host 与 Linux guest 互通） | Linux kernel driver to access QNX shared memory |
+| [cyberQNX](https://github.com/junyang0412/cyberQNX) ⑂ | QNX 相关实验仓库 | QNX-related experiments |
+| [trampoline](https://github.com/junyang0412/trampoline) ⑂ | AUTOSAR OS 的 POSIX 仿真环境：在 Linux 上跑 AUTOSAR OS，覆盖 OSEK/VDX 语义 | TRAMPOLINE — simulation environment for AUTOSAR operating systems |
+| [erika3](https://github.com/junyang0412/erika3) ⑂ | ERIKA Enterprise：OSEK/VDX 与 AUTOSAR 兼容的实时内核 | ERIKA Enterprise — OSEK/VDX & AUTOSAR-compliant RTOS |
+| [phoenix-rtos-kernel](https://github.com/junyang0412/phoenix-rtos-kernel) ⑂ | Phoenix-RTOS 微内核 | Phoenix-RTOS microkernel repository |
+| [FreeRTOS](https://github.com/junyang0412/FreeRTOS) ⑂ | FreeRTOS 实时内核 | FreeRTOS kernel |
+| [zephyr](https://github.com/junyang0412/zephyr) ⑂ | Zephyr RTOS | Zephyr RTOS |
+| [threadx](https://github.com/junyang0412/threadx) ⑂ | Eclipse ThreadX（原 Azure RTOS） | Eclipse ThreadX |
+| [nuttx](https://github.com/junyang0412/nuttx) ⑂ | Apache NuttX：面向 MCU 的 POSIX 风格 RTOS | Apache NuttX |
+| [rt-thread](https://github.com/junyang0412/rt-thread) ⑂ | RT-Thread 实时操作系统 | RT-Thread |
+| [genode](https://github.com/junyang0412/genode) ⑂ | Genode OS 框架：组件化 OS 与分离内核抽象 | Genode OS framework |
+| [RIOT](https://github.com/junyang0412/RIOT) ⑂ | RIOT：面向 IoT 的开源 OS | RIOT — the friendly IoT operating system |
+| [uC-OS3](https://github.com/junyang0412/uC-OS3) ⑂ | Micrium µC/OS-III | Micrium µC/OS-III |
+| [contiki](https://github.com/junyang0412/contiki) ⑂ | Contiki：IoT 操作系统 | Contiki OS |
+
+#### 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）/ Communication middleware
 
 > 本子类里 Eclipse uProtocol 系列单独成串（索引中共 14 个）：规范 / 核心 API / SDK 在底层，语言库（Rust、C++）、TCK、Zenoh 与 SOME/IP 传输、Linux uPlatform、模拟器在上层，Blueprint 示例收尾。TSN 与 SOME/IP / DDS 的互通实验也在这一节。
 
@@ -121,7 +148,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [up-vsomeip-helloworld](https://github.com/junyang0412/up-vsomeip-helloworld) ⑂ | COVESA uServices 的 HelloWorld 机械臂示例 | COVESA/uServices HelloWorld example |
 | [service-to-signal](https://github.com/junyang0412/service-to-signal) ⑂ | Eclipse uProtocol 的 service-to-signal 蓝图示例 | service-to-signal blueprint showcasing Eclipse uProtocol |
 
-#### 4.3 中间件 · S-CORE 软件栈 / Eclipse S-CORE stack
+#### 4.4 中间件 · S-CORE 软件栈 / Eclipse S-CORE stack
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
@@ -134,7 +161,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [TCK](https://github.com/junyang0412/TCK) ⑂ | S-CORE Verified 技术兼容性测试套件 | Eclipse S-CORE Verified — Technology Compatibility Kit |
 | [s-core_bot](https://github.com/junyang0412/s-core_bot) ⑂ | S-CORE 聊天机器人 | Chat bot for S-CORE |
 
-#### 4.4 中间件 · 数据抽象层（KUKSA / VSS）/ Data abstraction layer
+#### 4.5 中间件 · 数据抽象层（KUKSA / VSS）/ Data abstraction layer
 
 > 索引里共 21 个：KUKSA 全套（val / databroker / providers / services）、VSS 规范与工具链、IFEX，以及 W3C VISS 系列（automotive-viss2 / vehicle-information-service / vissr-integration）。
 
@@ -151,7 +178,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [vehicle-information-service](https://github.com/junyang0412/vehicle-information-service) ⑂ | W3C Vehicle Information Service 标准（VISS）的一个实现 | Implementation of the W3C Vehicle Information Service standard |
 | [vissr-integration](https://github.com/junyang0412/vissr-integration) ⑂ | VISSR 与数据层实时同步的概念验证示例（证明 VISS 可对接 VSS/KUKSA 一类数据源） | PoC demonstrating real-time synchronization between VISSR and the vehicle data layer |
 
-#### 4.5 中间件 · 运行时与编排 / Runtime & orchestration
+#### 4.6 中间件 · 运行时与编排 / Runtime & orchestration
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
@@ -161,7 +188,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [leda-example-applications](https://github.com/junyang0412/leda-example-applications) ⑂ | Leda / Velocitas / Kuksa 的车载应用示例 | Vehicle app examples for Leda, Velocitas and Kuksa |
 | [eclipse-sdv-e2e-demo-blueprint](https://github.com/junyang0412/eclipse-sdv-e2e-demo-blueprint) ⑂ | Eclipse SDV 端到端演示蓝图 | Eclipse SDV end-to-end demo blueprint |
 
-#### 4.6 MBSE 与建模 / MBSE & modeling
+#### 4.7 MBSE 与建模 / MBSE & modeling
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
@@ -172,9 +199,9 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [mrtccsl](https://github.com/junyang0412/mrtccsl) ⑂ | MRTCCSL 工具链（OCaml）：CCSL 及其随机 / 模块化 / 实时扩展的解析、仿真出 trace、符号分析与行为调试 | MRTCCSL toolset (OCaml) — CCSL with stochastic, modular and real-time extensions: parsing, simulation, symbolic analysis |
 | [sdv_experiments](https://github.com/junyang0412/sdv_experiments) ⑂ | HAL / SDV 时序实验：CADP 概率查询算 deadline miss 风险、从 trace 抽反应时间，用例为 AEB | Timing experiments for HAL / SDV: CADP probabilistic queries, reaction-time extraction from traces (AEBS use case) |
 
-#### 4.7 车规 Hypervisor 与虚拟化 / Automotive hypervisors & virtualization
+#### 4.8 车规 Hypervisor 与虚拟化 / Automotive hypervisors & virtualization
 
-> 能独立作为量产平台的 hypervisor / 分离内核 / 微内核归这里，纯仿真组件（QEMU、SystemC、ISS、模拟器）留在第 1 组。
+> 能独立作为量产平台的 hypervisor / 分离内核 / 微内核归这里，纯仿真组件（QEMU、SystemC、ISS、模拟器）留在第 1 组。seL4 微内核及其用户态生态（microkit / lionsos / sddf）已移到 4.2 操作系统 OS。
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
@@ -198,17 +225,10 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [vdds](https://github.com/junyang0412/vdds) ⑂ | 基于 virtio 环形缓冲区与共享内存的 DDS | VDDS — Virtio ring buffer & shared-memory based DDS |
 | [M3](https://github.com/junyang0412/M3) ⑂ | TU Dresden 的 M3 微内核（异构众核上的微内核系统） | Microkernel-based system for heterogeneous manycores |
 | [fiasco](https://github.com/junyang0412/fiasco) ⑂ | Fiasco.OC 微内核（L4Re 运行时系统的基础） | The development version of the Fiasco.OC microkernel |
-| [phoenix-rtos-kernel](https://github.com/junyang0412/phoenix-rtos-kernel) ⑂ | Phoenix-RTOS 微内核 | Phoenix-RTOS microkernel repository |
-| [seL4](https://github.com/junyang0412/seL4) ⑂ | seL4 微内核（形式化验证的分离内核） | The seL4 microkernel |
-| [microkit](https://github.com/junyang0412/microkit) ⑂ | seL4 上的轻量 OS 框架 | A simple operating system framework for the seL4 microkernel |
-| [lionsos](https://github.com/junyang0412/lionsos) ⑂ | 基于 seL4 的安全操作系统 | A secure, fast and adaptable OS based on the seL4 microkernel |
-| [sddf](https://github.com/junyang0412/sddf) ⑂ | seL4 设备驱动框架 | Interfaces, libraries and tools for writing device drivers for seL4 |
-| [seL4-nix-utils](https://github.com/junyang0412/seL4-nix-utils) ⑂ | seL4 生态的 Nix 构建工具 | Nix tooling for the seL4 microkernel & ecosystem |
-| [rust-sel4](https://github.com/junyang0412/rust-sel4) ⑂ | seL4 用户态的 Rust 支持 | Rust support for seL4 userspace |
 
-#### 4.8 标定与诊断 / Calibration & diagnostics
+#### 4.9 标定与诊断 / Calibration & diagnostics
 
-> 按《SDV平台软件综述》归位：SOVD / ODX / UDS / XCP 等诊断与标定工具链集中在这里（索引里共 21 个，下面只列策展过的一部分）。
+> 按《SDV平台软件综述》归位：SOVD / ODX / UDS / XCP 等诊断与标定工具链集中在这里（索引里共 22 个，下面只列策展过的一部分）。
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
@@ -330,7 +350,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 ## 关于分类 / About this index
 
 - 本页是人工策展的原创项目清单，共 50 个（含 2 个私有仓库），另外附了 51 个重点 fork（SIL/HIL、测试验证、SDV、S-CORE 与 E-E 方向）。
-- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 9 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 16 个二级子类（4.1–4.16，含 4.6 MBSE、4.7 车规 Hypervisor、4.8 标定与诊断与兜底的 4.16）；第 8 组「软件生命周期管理（SDLC）」分「8.1 XaC · 一切都是代码」「8.2 需求跟踪管理」，另配兜底的「8.3 其他生命周期工具」；第 9 组「AI 安全与测评」收 AI 安全 / 对抗 / 红队与模型评测、合成数据测评类仓库）、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
+- 其余公开仓库（绝大多数是 fork）在 [`index/`](index/) 下按主题自动归类：汽车 9 组（第 1 组「仿真与 SIL/HIL 平台」按《基于VECU的SIL开发综述》《HIL Farm》分「SIL 平台」「HIL 平台」，另加「其他仿真与场景工具」；第 4 组「SDV平台软件」按《SDV平台软件综述》再分 17 个二级子类（4.1–4.17，含 4.2 操作系统 OS / RTOS、4.7 MBSE、4.8 车规 Hypervisor、4.9 标定与诊断与兜底的 4.17）；第 8 组「软件生命周期管理（SDLC）」分「8.1 XaC · 一切都是代码」「8.2 需求跟踪管理」，另配兜底的「8.3 其他生命周期工具」；第 9 组「AI 安全与测评」收 AI 安全 / 对抗 / 红队与模型评测、合成数据测评类仓库）、机器人 7 组（按《机器人应用综述》章节，其中「算法」「场景仿真」「数据闭环」再分二级子类）、其余 10 组（车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料）；关键词没命中的归入「其他 / 未分类」。fork 以 ⑂ 标记。
 - This page is a hand-curated list of 50 original projects plus 51 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
 - 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
 - 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
