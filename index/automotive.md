@@ -5,13 +5,13 @@
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（376）
+## 仿真与 SIL/HIL 平台（375）
 
 | 子类（按《基于VECU的SIL开发综述》《HIL Farm》章节） | 数量 |
 | --- | --- |
 | 1.1 SIL 平台 | 101 |
 | 1.2 HIL 平台 | 27 |
-| 1.3 其他仿真与场景工具 | 248 |
+| 1.3 其他仿真与场景工具 | 247 |
 
 ### 1.1 SIL 平台（101）
 
@@ -151,7 +151,7 @@
 | [Virtual-HIL-Framework](https://github.com/junyang0412/Virtual-HIL-Framework) ⑂ | A Virtual Hardware-in-the-Loop (HIL) testing framework demonstrating automotive ECU testing with Robot Framework, UV, a… |
 | [xyce-typhoon-hil-interface](https://github.com/junyang0412/xyce-typhoon-hil-interface) ⑂ | — |
 
-### 1.3 其他仿真与场景工具（248）
+### 1.3 其他仿真与场景工具（247）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -165,7 +165,6 @@
 | [SodaSimProto](https://github.com/junyang0412/SodaSimProto) | — |
 | [3DSumo](https://github.com/junyang0412/3DSumo) ⑂ | This repository contains the 3D traffic visualization tool that was developed using SUMO and Unity |
 | [aa274_autoware_ws](https://github.com/junyang0412/aa274_autoware_ws) ⑂ | Hands-On example code for Sensor Fusion and Autonomous Driving Stack based on Autoware |
-| [adas-sotif-validation-copilot](https://github.com/junyang0412/adas-sotif-validation-copilot) ⑂ | Closed-loop AI copilot for automated SOTIF failure triage, OpenSCENARIO schema patching, and Dockerized esmini C++ simu… |
 | [ADAS_Carmaker](https://github.com/junyang0412/ADAS_Carmaker) ⑂ | A code repository designed to show the best GitHub has to offer. |
 | [adore2](https://github.com/junyang0412/adore2) ⑂ | Eclipse ADORe is a ROS 2 modular toolkit for decision making, planning, control and simulation of automated vehicles su… |
 | [adore_if_carla](https://github.com/junyang0412/adore_if_carla) ⑂ | Eclipse ADORe interface package, which establishes connection between ADORe and carla-simulator/ros-bridge |
@@ -404,14 +403,14 @@
 | [vtd_interface](https://github.com/junyang0412/vtd_interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |
 
-## 场景生成与传感器仿真（283）
+## 场景生成与传感器仿真（282）
 
 | 子类（按仿真范式（传统引擎 / 生成式 / 传感器模型）） | 数量 |
 | --- | --- |
 | 2.1 传统仿真引擎（UE / Unreal） | 11 |
 | 2.2 生成式仿真（世界模型 / 3DGS） | 57 |
 | 2.3 传感器仿真模型 | 14 |
-| 2.4 其他场景、交通与地图工具 | 201 |
+| 2.4 其他场景、交通与地图工具 | 200 |
 
 ### 2.1 传统仿真引擎（UE / Unreal）（11）
 
@@ -510,7 +509,7 @@
 | [SMSIWTDemo](https://github.com/junyang0412/SMSIWTDemo) ⑂ | Sensor Model SIWT Demo: Access Control Management using Tezos NFTs |
 | [Vecosim](https://github.com/junyang0412/Vecosim) ⑂ | Vehicle Co-Simulation Tool with Orchestration, Sensor Models and Visualization |
 
-### 2.4 其他场景、交通与地图工具（201）
+### 2.4 其他场景、交通与地图工具（200）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -668,7 +667,6 @@
 | [scenarionet](https://github.com/junyang0412/scenarionet) ⑂ | ScenarioNet: Scalable Traffic Scenario Management System for Autonomous Driving |
 | [ScenarioRiskQuantification](https://github.com/junyang0412/ScenarioRiskQuantification) ⑂ | — |
 | [Scenic](https://github.com/junyang0412/Scenic) ⑂ | A compiler and scene generator for the Scenic scenario description language. |
-| [SeeUnsafe](https://github.com/junyang0412/SeeUnsafe) ⑂ | Integrate language and vision for traffic accident identification, reasoning, and visual grounding |
 | [semantic-automotive-scenario-mining](https://github.com/junyang0412/semantic-automotive-scenario-mining) ⑂ | [IEEE IV 2026] Dataset and tools of the paper "Automotive Scenario Mining Using Semantic Graph Databases" |
 | [sensor-data-analyzer](https://github.com/junyang0412/sensor-data-analyzer) ⑂ | — |
 | [sensor_calib_tas](https://github.com/junyang0412/sensor_calib_tas) ⑂ | An Extrinsic Sensor Calibration Framework for Precise Probabilistic Joint Calibration of Camera, LiDAR, and Radar using… |
@@ -716,12 +714,12 @@
 | [xodr2nxgpd](https://github.com/junyang0412/xodr2nxgpd) ⑂ | A converter from OpenDRIVE to NetworkX and GeoPandas |
 | [xweather-agent-skills](https://github.com/junyang0412/xweather-agent-skills) ⑂ | Agent skills for the Xweather developer platform when working with Xweather services. |
 
-## 测试验证与数据记录（25）
+## 测试验证与数据记录（29）
 
 | 子类（按验证环节（测试框架 / 功能安全 / 数据采集）） | 数量 |
 | --- | --- |
 | 3.1 测试验证框架 | 9 |
-| 3.2 功能安全与预期功能安全 | 6 |
+| 3.2 功能安全与预期功能安全 | 10 |
 | 3.3 数据采集 | 10 |
 
 ### 3.1 测试验证框架（9）
@@ -738,16 +736,20 @@
 | [simfusion](https://github.com/junyang0412/simfusion) ⑂ | Replication package of the paper "SimFusion: Multi-Fidelity Simulation-based Testing of Automated Driving Systems" (ICS… |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-### 3.2 功能安全与预期功能安全（6）
+### 3.2 功能安全与预期功能安全（10）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
+| [adas-sotif-validation-copilot](https://github.com/junyang0412/adas-sotif-validation-copilot) ⑂ | Closed-loop AI copilot for automated SOTIF failure triage, OpenSCENARIO schema patching, and Dockerized esmini C++ simu… |
 | [adas-validation-agent](https://github.com/junyang0412/adas-validation-agent) ⑂ | SOTIF-style validation of a learned SAE Level 2 ACC in simulation: acceptance criteria fixed before testing, exposure-w… |
+| [automotive-claude-code-agents](https://github.com/junyang0412/automotive-claude-code-agents) ⑂ | Automotive software engineering is one of the most complex and regulated domains in the world. Engineers juggle **ISO 2… |
+| [deepeval](https://github.com/junyang0412/deepeval) ⑂ | The LLM Evaluation Framework |
 | [evidently](https://github.com/junyang0412/evidently) ⑂ | Evidently is ​​an open-source ML and LLM observability framework. Evaluate, test, and monitor any AI-powered system or… |
 | [halos-outside-in-safety](https://github.com/junyang0412/halos-outside-in-safety) ⑂ | NVIDIA Halos Outside-In Safety Blueprint extends robot perception beyond on-board sensors by using external infrastruct… |
 | [halos-safe](https://github.com/junyang0412/halos-safe) ⑂ | NVIDIA Halos SAFE is a safety evaluation framework that accelerates autonomous vehicle validation with simulation-based… |
 | [LLM-SOTIF](https://github.com/junyang0412/LLM-SOTIF) ⑂ | Official implementation of "A Comparative Evaluation of Large Vision-Language Models for 2D Object Detection under SOTI… |
 | [PyTorchALFI](https://github.com/junyang0412/PyTorchALFI) ⑂ | Application Level Fault Injection for Pytorch |
+| [SeeUnsafe](https://github.com/junyang0412/SeeUnsafe) ⑂ | Integrate language and vision for traffic accident identification, reasoning, and visual grounding |
 
 ### 3.3 数据采集（10）
 
@@ -764,13 +766,13 @@
 | [OpenXCP](https://github.com/junyang0412/OpenXCP) ⑂ | An open source XCP based measurement and calibration system for automotive ECUs |
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 
-## SDV平台软件（329）
+## SDV平台软件（328）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
 | 4.1 中间件 · 应用层接口 | 3 |
 | 4.2 操作系统 OS / Operating systems & RTOS | 45 |
-| 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 120 |
+| 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 119 |
 | 4.4 中间件 · S-CORE 软件栈 | 8 |
 | 4.5 中间件 · 数据抽象层（KUKSA / VSS） | 22 |
 | 4.6 中间件 · 车端运行时与编排 | 23 |
@@ -843,7 +845,7 @@
 | [zephyr-ci](https://github.com/junyang0412/zephyr-ci) ⑂ | Docker Image used to build the EtherCAT Master Stack Software EC-Master for Zephyr. |
 | [zephyr-samples-builder](https://github.com/junyang0412/zephyr-samples-builder) ⑂ | — |
 
-### 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）（120）
+### 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）（119）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -851,7 +853,6 @@
 | [someip-video-streaming-app](https://github.com/junyang0412/someip-video-streaming-app) | Stream videos from webcams between two someip apps |
 | [Adaptive-AUTOSAR](https://github.com/junyang0412/Adaptive-AUTOSAR) ⑂ | Adaptive Runtime AUTOSAR Linux Simulator |
 | [agnocast](https://github.com/junyang0412/agnocast) ⑂ | True Zero Copy Communication Middleware for Unsized ROS 2 Message Types. |
-| [automotive-claude-code-agents](https://github.com/junyang0412/automotive-claude-code-agents) ⑂ | Automotive software engineering is one of the most complex and regulated domains in the world. Engineers juggle **ISO 2… |
 | [AUTOSAR-AP](https://github.com/junyang0412/AUTOSAR-AP) ⑂ | AUTOSAR  Adaptive Platform By Vito |
 | [Autosar-Configurator](https://github.com/junyang0412/Autosar-Configurator) ⑂ | Autosar Configurator for ECU GUI based configuration, checking and code generation. |
 | [autosar-data](https://github.com/junyang0412/autosar-data) ⑂ | A rust crate to work with Autosar data (arxml) files |
@@ -1491,14 +1492,13 @@ _暂无_
 
 _暂无_
 
-## AI 安全与测评（11）
+## AI 安全与测评（10）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [agent-testing-framework](https://github.com/junyang0412/agent-testing-framework) ⑂ | The project provides a pre-integration testing framework for evaluating LLM-based agents before they are allowed to int… |
 | [archestra](https://github.com/junyang0412/archestra) ⑂ | Enterprise AI Platform with guardrails, MCP registry, gateway & orchestrator |
 | [CyberLLM](https://github.com/junyang0412/CyberLLM) ⑂ | LLM Agents for Cybersecurity |
-| [deepeval](https://github.com/junyang0412/deepeval) ⑂ | The LLM Evaluation Framework |
 | [langwatch](https://github.com/junyang0412/langwatch) ⑂ | The platform for LLM evaluations and AI agent testing |
 | [loop-engineering](https://github.com/junyang0412/loop-engineering) ⑂ | Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orc… |
 | [mcp-context-forge](https://github.com/junyang0412/mcp-context-forge) ⑂ | An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint w… |
