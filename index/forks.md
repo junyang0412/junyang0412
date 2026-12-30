@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2495 个未进入汽车 / 机器人索引的公开仓库（其中 2482 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2494 个未进入汽车 / 机器人索引的公开仓库（其中 2481 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -13,7 +13,7 @@
 | 嵌入式、内核与虚拟化 | 102 |
 | 通信与网络 | 62 |
 | 云原生、数据与基础设施 | 84 |
-| 编程语言与基础库 | 285 |
+| 编程语言与基础库 | 284 |
 | 数学、算法与建模 | 29 |
 | 前端、应用与工具链 | 187 |
 | 教程、数据集与学习资料 | 92 |
@@ -1144,7 +1144,7 @@
 - [zsvirt](https://github.com/junyang0412/zsvirt) ⑂ — Core IaaS engine and cloud infrastructure foundation of ZSvirt
 - [zvec](https://github.com/junyang0412/zvec) ⑂ — A lightweight, lightning-fast, in-process vector database
 
-## 编程语言与基础库（285）
+## 编程语言与基础库（284）
 
 - [abp](https://github.com/junyang0412/abp) ⑂ — Open Source Web Application Framework for ASP.NET Core. Offers an opinionated architecture to build…
 - [ACMSimPy](https://github.com/junyang0412/ACMSimPy) ⑂ — AC Machine Simulation in Python
@@ -1391,7 +1391,6 @@
 - [surround-view-system-introduction](https://github.com/junyang0412/surround-view-system-introduction) ⑂ — A full Python implementation for real car surround view system
 - [SustainML-Framework](https://github.com/junyang0412/SustainML-Framework) ⑂ — —
 - [SustainML-Library](https://github.com/junyang0412/SustainML-Library) ⑂ — Application Aware, Life-Cycle Oriented Model-Hardware Co-Design Framework for Sustainable, Energy E…
-- [symphony-target-example-rust](https://github.com/junyang0412/symphony-target-example-rust) ⑂ — Example implementation of Eclipse Symphony Target using Rust
 - [TAM__common](https://github.com/junyang0412/TAM__common) ⑂ — TUM Autonomous Motorsport \| Common Library: Common Functions and Packages used within the TUM Auto…
 - [tc37x-rt](https://github.com/junyang0412/tc37x-rt) ⑂ — Runtime for AURIX tc37x - demo-code provided by HighTec
 - [tcp_pubsub](https://github.com/junyang0412/tcp_pubsub) ⑂ — 📦 TCP based publish-subscribe library for C++ 🌐
