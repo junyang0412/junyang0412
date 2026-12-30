@@ -87,7 +87,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ### 4. SDV 平台软件 / SDV platform software
 
-> 本节按《SDV平台软件综述》章节设二级子类，完整清单见 [汽车索引 · SDV 平台软件](index/automotive.md)。人工策展 4.1–4.9；4.10–4.15（SDV 虚拟验证平台、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台、自动测试软件）与 4.16 其他 SDV 资源仅在索引中列出。XaC（一切皆是代码）已从这里迁到第 8 组 8.1；原 4.11「基于 AI 的 Dark Factory」整组已并入 8.3 AI Native SDLC。
+> 本节按《SDV平台软件综述》章节设二级子类，完整清单见 [汽车索引 · SDV 平台软件](index/automotive.md)。人工策展 4.1–4.9 与 4.15；4.10–4.14（SDV 虚拟验证平台、Rust 生态、云端 AI 编排、SDV 项目与参考栈、商用车平台）与 4.16 其他 SDV 资源仅在索引中列出。XaC（一切皆是代码）已从这里迁到第 8 组 8.1；原 4.11「基于 AI 的 Dark Factory」整组已并入 8.3 AI Native SDLC。
 
 #### 4.1 中间件 · 应用层接口 / Application-layer APIs
 
@@ -243,6 +243,25 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [fault-lib](https://github.com/junyang0412/fault-lib) ⑂ | OpenSOVD 故障库：DTC 与故障处理逻辑 | OpenSOVD Fault Library |
 | [CANexus-Studio](https://github.com/junyang0412/CANexus-Studio) ⑂ | 跨平台 CAN 工程工具：CANopen 网络浏览器 + 报文分析 | Cross-platform CAN engineering app with a CANopen network explorer |
 | [xcp-studio](https://github.com/junyang0412/xcp-studio) ⑂ | Windows 优先的 ECU 测量与标定工作站（Rust XCP/CAN 后端 + React UI） | Windows-first ECU measurement & calibration workstation (Rust XCP backend, React UI) |
+
+#### 4.15 自动测试软件 / Test automation software
+
+> 本组唯一的人工策展块（4.10–4.14 与 4.16 只在索引里列出）。本仓只有 openDuT 试验场一个仓库，其余是外部工具与参考。
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [openDuT-playground](https://github.com/junyang0412/openDuT-playground) ⑂ | Eclipse SDV HackFest Esslingen 2026 的 openDuT 试验场：把 DUT、测试机与网络拓扑拼成可复用的 HIL 测试环境 | Eclipse openDuT playground from the Eclipse SDV HackFest |
+
+外部工具与参考 / External tools：
+
+- [testRigor](https://testrigor.com/) — 用自然语言写用例的无代码 AI 测试平台
+- [Zephyr（SmartBear）](https://www.testmanagement.com/zephyr/) — Jira 生态里的测试管理（Zephyr Squad / Scale）
+- [TestRail](https://www.testrail.com/platform/) — 测试用例、执行与报告管理
+- [Testmo](https://www.testmo.com/) — 测试管理一体化（用例、执行、里程碑）
+- [Testmu AI（原 LambdaTest）](https://www.testmuai.com/) — AI 驱动的跨浏览器 / 真机测试云
+- [ast-fortiss-tum](https://github.com/ast-fortiss-tum) — fortiss / TUM 自动化软件测试组的 GitHub 组织（车载测试研究代码）
+- [AiTestManagement](https://github.com/AiTestManagement) — 测试管理方向的 GitHub 账号（3 个仓库）
+- [Wirasm/jelly](https://github.com/Wirasm/jelly) — 实际定位是「让 agent 给人类演示 live app、等人类决策」，不是测试自动化，暂列此处备查
 
 ### 5. 标准、数据与工具链 / Standards, data & toolchain
 
