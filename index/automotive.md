@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1273 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1274 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -1467,10 +1467,11 @@ _暂无_
 
 _暂无_
 
-## AI 安全与测评（10）
+## AI 安全与测评（11）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
+| [agent-testing-framework](https://github.com/junyang0412/agent-testing-framework) ⑂ | The project provides a pre-integration testing framework for evaluating LLM-based agents before they are allowed to int… |
 | [archestra](https://github.com/junyang0412/archestra) ⑂ | Enterprise AI Platform with guardrails, MCP registry, gateway & orchestrator |
 | [CyberLLM](https://github.com/junyang0412/CyberLLM) ⑂ | LLM Agents for Cybersecurity |
 | [deepeval](https://github.com/junyang0412/deepeval) ⑂ | The LLM Evaluation Framework |

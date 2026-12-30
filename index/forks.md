@@ -1,13 +1,13 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2429 个未进入汽车 / 机器人索引的公开仓库（其中 2416 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2428 个未进入汽车 / 机器人索引的公开仓库（其中 2415 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 301 |
+| 车载生态、SDV 与 V2X | 300 |
 | 仿真、渲染与 3D | 277 |
 | AI、LLM 与智能体 | 250 |
 | 嵌入式、内核与虚拟化 | 101 |
@@ -19,7 +19,7 @@
 | 教程、数据集与学习资料 | 90 |
 | 其他 / 未分类 | 779 |
 
-## 车载生态、SDV 与 V2X（301）
+## 车载生态、SDV 与 V2X（300）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -39,7 +39,6 @@
 - [adore_simulated_vehicle](https://github.com/junyang0412/adore_simulated_vehicle) ⑂ — —
 - [adore_visualizer](https://github.com/junyang0412/adore_visualizer) ⑂ — —
 - [ADS-Workshop](https://github.com/junyang0412/ADS-Workshop) ⑂ — Autonomous Driving Systems Workshop at SEA:ME Hackathon
-- [agent-testing-framework](https://github.com/junyang0412/agent-testing-framework) ⑂ — The project provides a pre-integration testing framework for evaluating LLM-based agents before the…
 - [AirMobiSim](https://github.com/junyang0412/AirMobiSim) ⑂ — AirMobiSim The open-source unmanned aerial vehicle simulation framework
 - [akm](https://github.com/junyang0412/akm) ⑂ — Automotive Knowledge Model
 - [alpagym](https://github.com/junyang0412/alpagym) ⑂ — AlpaGym is a reinforcement-learning framework for end-to-end autonomous-driving policies.
