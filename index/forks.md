@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2426 个未进入汽车 / 机器人索引的公开仓库（其中 2414 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2427 个未进入汽车 / 机器人索引的公开仓库（其中 2415 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -9,7 +9,7 @@
 | --- | --- |
 | 车载生态、SDV 与 V2X | 297 |
 | 仿真、渲染与 3D | 277 |
-| AI、LLM 与智能体 | 248 |
+| AI、LLM 与智能体 | 249 |
 | 嵌入式、内核与虚拟化 | 101 |
 | 通信与网络 | 61 |
 | 云原生、数据与基础设施 | 83 |
@@ -599,7 +599,7 @@
 - [ZeroEngine](https://github.com/junyang0412/ZeroEngine) ⑂ — Renderer based on DX12 from zero.
 - [zpc](https://github.com/junyang0412/zpc) ⑂ — zenus parallel computing library for zenus physics-based simulations
 
-## AI、LLM 与智能体（248）
+## AI、LLM 与智能体（249）
 
 - [ADSafetyPilot](https://github.com/junyang0412/ADSafetyPilot) ⑂ — AI-Powered AD Safety Engineering Copilot — FuSa + SOTIF + CyberSec + China Standards + DFM Data
 - [ag-ui](https://github.com/junyang0412/ag-ui) ⑂ — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
@@ -766,6 +766,7 @@
 - [NeMo-Agent-Toolkit](https://github.com/junyang0412/NeMo-Agent-Toolkit) ⑂ — The NVIDIA NeMo Agent toolkit is an open-source library for efficiently connecting and optimizing t…
 - [neural-stability](https://github.com/junyang0412/neural-stability) ⑂ — Code for running the implementations proposed in: Westny, T., Mohammadi, A., Jung, D. and Frisk, E.…
 - [neuralangelo](https://github.com/junyang0412/neuralangelo) ⑂ — Official implementation of "Neuralangelo: High-Fidelity Neural Surface Reconstruction" (CVPR 2023)
+- [nnodely](https://github.com/junyang0412/nnodely) ⑂ — Model-structured neural network framework for modeling and control of physical systems. nnodely is…
 - [noether](https://github.com/junyang0412/noether) ⑂ — Deep-Learning framework for Engineering AI. Built on transformer building blocks, it delivers the f…
 - [obsidian-llm-wiki](https://github.com/junyang0412/obsidian-llm-wiki) ⑂ — Karpathy's LLM Wiki implementation plugin for Obsidian - multi-page knowledge generation with entit…
 - [Octop](https://github.com/junyang0412/Octop) ⑂ — A smarter, self-hosted AI assistant — multi-user, multi-agent.

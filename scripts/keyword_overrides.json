@@ -199,7 +199,11 @@
     "opensbt-core": "测试验证与数据记录",
     "llm-sotif": "测试验证与数据记录",
     "evidently": "测试验证与数据记录",
-    "adas-validation-agent": "测试验证与数据记录"
+    "adas-validation-agent": "测试验证与数据记录",
+    "adas-sotif-validation-copilot": "测试验证与数据记录",
+    "seeunsafe": "测试验证与数据记录",
+    "automotive-claude-code-agents": "测试验证与数据记录",
+    "deepeval": "测试验证与数据记录"
   },
   "sim_force": {
     "vecu-core": "1.1 SIL 平台",
