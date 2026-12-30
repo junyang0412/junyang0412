@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1276 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1277 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -716,31 +716,50 @@
 | [xodr2nxgpd](https://github.com/junyang0412/xodr2nxgpd) ⑂ | A converter from OpenDRIVE to NetworkX and GeoPandas |
 | [xweather-agent-skills](https://github.com/junyang0412/xweather-agent-skills) ⑂ | Agent skills for the Xweather developer platform when working with Xweather services. |
 
-## 测试验证与数据记录（21）
+## 测试验证与数据记录（22）
+
+| 子类（按验证环节（测试框架 / 功能安全 / 数据采集）） | 数量 |
+| --- | --- |
+| 3.1 测试验证框架 | 9 |
+| 3.2 功能安全与预期功能安全 | 3 |
+| 3.3 数据采集 | 10 |
+
+### 3.1 测试验证框架（9）
+
+| 仓库 / Repo | 说明 |
+| --- | --- |
+| [opensbt-core](https://github.com/junyang0412/opensbt-core) | OpenSBT is a Modular Framework for Search-based Testing of Automated Driving Systems. This repo is mirroring https://gi… |
+| [autonomy_evaluation](https://github.com/junyang0412/autonomy_evaluation) ⑂ | Autonomy.Evaluation generates the metrics-based evidence for benchmarking automated driving deployments. |
+| [coverage-emse-24](https://github.com/junyang0412/coverage-emse-24) ⑂ | This repository holds the implementation and evaluation results of the study in the paper: "Can Search-Based Testing wi… |
+| [EA_Battery_SPMparameterization](https://github.com/junyang0412/EA_Battery_SPMparameterization) ⑂ | Electrochemical lithium-ion battery model of reduced-order to predict unmeasurable cell states for fast charging contro… |
+| [efmi-testcases](https://github.com/junyang0412/efmi-testcases) ⑂ | Official eFMI test cases for demonstrating and evaluating eFMI tooling. |
+| [FC-Planner](https://github.com/junyang0412/FC-Planner) ⑂ | An Efficient Gloabl Planner for Aerial Coverage (ICRA 2024 Best UAV Paper Award Finalist) |
+| [oss-fuzz](https://github.com/junyang0412/oss-fuzz) ⑂ | OSS-Fuzz - continuous fuzzing for open source software. |
+| [simfusion](https://github.com/junyang0412/simfusion) ⑂ | Replication package of the paper "SimFusion: Multi-Fidelity Simulation-based Testing of Automated Driving Systems" (ICS… |
+| [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
+
+### 3.2 功能安全与预期功能安全（3）
+
+| 仓库 / Repo | 说明 |
+| --- | --- |
+| [halos-outside-in-safety](https://github.com/junyang0412/halos-outside-in-safety) ⑂ | NVIDIA Halos Outside-In Safety Blueprint extends robot perception beyond on-board sensors by using external infrastruct… |
+| [halos-safe](https://github.com/junyang0412/halos-safe) ⑂ | NVIDIA Halos SAFE is a safety evaluation framework that accelerates autonomous vehicle validation with simulation-based… |
+| [PyTorchALFI](https://github.com/junyang0412/PyTorchALFI) ⑂ | Application Level Fault Injection for Pytorch |
+
+### 3.3 数据采集（10）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [dssad-host](https://github.com/junyang0412/dssad-host) | DSSAD 数据提取及分析软件 - 基于 GB 44497-2024 标准的 L3+ 自动驾驶数据记录系统上位机 |
 | [asammdf](https://github.com/junyang0412/asammdf) ⑂ | Fast Python reader and editor for ASAM MDF / MF4 (Measurement Data Format) files |
 | [autonomy_datasets](https://github.com/junyang0412/autonomy_datasets) ⑂ | Unified ROS 2 Interface for automated driving datasets |
-| [autonomy_evaluation](https://github.com/junyang0412/autonomy_evaluation) ⑂ | Autonomy.Evaluation generates the metrics-based evidence for benchmarking automated driving deployments. |
-| [coverage-emse-24](https://github.com/junyang0412/coverage-emse-24) ⑂ | This repository holds the implementation and evaluation results of the study in the paper: "Can Search-Based Testing wi… |
-| [EA_Battery_SPMparameterization](https://github.com/junyang0412/EA_Battery_SPMparameterization) ⑂ | Electrochemical lithium-ion battery model of reduced-order to predict unmeasurable cell states for fast charging contro… |
-| [efmi-testcases](https://github.com/junyang0412/efmi-testcases) ⑂ | Official eFMI test cases for demonstrating and evaluating eFMI tooling. |
 | [Fast-DDS-statistics-backend](https://github.com/junyang0412/Fast-DDS-statistics-backend) ⑂ | eProsima Fast DDS Statistics Backend is a C++ library that provides collection and procession the statistics measuremen… |
-| [FC-Planner](https://github.com/junyang0412/FC-Planner) ⑂ | An Efficient Gloabl Planner for Aerial Coverage (ICRA 2024 Best UAV Paper Award Finalist) |
 | [FrequencyResponseAutomation](https://github.com/junyang0412/FrequencyResponseAutomation) ⑂ | Minimal example on how to use the TAM API to automate the frequency response measurement |
 | [halos-data-science](https://github.com/junyang0412/halos-data-science) ⑂ | NVIDIA Halos Data Science provides statistical tools that combine simulation and validation data to reduce uncertainty… |
-| [halos-outside-in-safety](https://github.com/junyang0412/halos-outside-in-safety) ⑂ | NVIDIA Halos Outside-In Safety Blueprint extends robot perception beyond on-board sensors by using external infrastruct… |
-| [halos-safe](https://github.com/junyang0412/halos-safe) ⑂ | NVIDIA Halos SAFE is a safety evaluation framework that accelerates autonomous vehicle validation with simulation-based… |
 | [mdflib](https://github.com/junyang0412/mdflib) ⑂ | Implementation of the ASAM MDF data file. |
 | [MimicNow](https://github.com/junyang0412/MimicNow) ⑂ | MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula |
 | [OpenXCP](https://github.com/junyang0412/OpenXCP) ⑂ | An open source XCP based measurement and calibration system for automotive ECUs |
-| [oss-fuzz](https://github.com/junyang0412/oss-fuzz) ⑂ | OSS-Fuzz - continuous fuzzing for open source software. |
-| [PyTorchALFI](https://github.com/junyang0412/PyTorchALFI) ⑂ | Application Level Fault Injection for Pytorch |
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
-| [simfusion](https://github.com/junyang0412/simfusion) ⑂ | Replication package of the paper "SimFusion: Multi-Fidelity Simulation-based Testing of Automated Driving Systems" (ICS… |
-| [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
 ## SDV平台软件（329）
 
