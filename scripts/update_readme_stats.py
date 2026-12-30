@@ -40,19 +40,6 @@ def count(path: str) -> int:
 
 
 def main() -> None:
-    try:
-        import pin_sotif_32 as _p32  # 一次性迁移钩子（应用后删除）
-
-        with open(README, encoding="utf-8") as fh:
-            _t = fh.read()
-        _n = _p32.apply(_t)
-        if _n != _t:
-            with open(README, "w", encoding="utf-8") as fh:
-                fh.write(_n)
-            print("README 已更新 3.2 与第 9 章")
-    except ImportError:
-        pass
-
     lines = ["| 索引 | 收录 | 覆盖主题 |", "| --- | --- | --- |"]
     total = 0
     for filename, name, note in FILES:
