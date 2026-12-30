@@ -11,7 +11,7 @@
 <!-- STATS:START -->
 | 索引 | 收录 | 覆盖主题 |
 | --- | --- | --- |
-| [汽车 / Automotive](index/automotive.md) | 1276 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真（2.1–2.4）、测试验证、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
+| [汽车 / Automotive](index/automotive.md) | 1276 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真（2.1–2.4）、测试验证（3.1–3.3）、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
 | [机器人 / Robotics](index/robotics.md) | 316 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
 | [其余 / Others](index/forks.md) | 2429 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
 | **合计** | **4021** | 全部公开仓库（含 fork），自动归类、每周重建 |
@@ -146,21 +146,48 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ### 3. 测试验证与数据记录 / Validation & data recording
 
+> 按验证环节分三档：3.1 测试验证框架（用例、覆盖率、评测与证据生成）、3.2 功能安全与预期功能安全（FuSa / SOTIF 的安全评估与故障注入）、3.3 数据采集（MDF / XCP / 追踪设备与数据集接入）。完整清单见 [汽车索引 · 测试验证与数据记录](index/automotive.md)。
+
+#### 3.1 测试验证框架 / Test & validation frameworks
+
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
-| [opensbt-core](https://github.com/junyang0412/opensbt-core) | 基于搜索的自动驾驶系统测试框架 | Search-based testing framework for automated driving |
-| [SAInT](https://github.com/junyang0412/SAInT) | 在环灵敏度分析交互工具 | Interactive tool for sensitivity analysis in the loop |
-| [dssad-host](https://github.com/junyang0412/dssad-host) | GB 44497-2024 的 L3+ 自动驾驶数据记录系统（DSSAD）上位机 | Host tool for DSSAD per GB 44497-2024 |
-| [halos-safe](https://github.com/junyang0412/halos-safe) ⑂ | NVIDIA Halos SAFE：加速自动驾驶安全验证的安全评估框架 | NVIDIA Halos SAFE — safety evaluation framework that accelerates AV validation |
-| [halos-outside-in-safety](https://github.com/junyang0412/halos-outside-in-safety) ⑂ | NVIDIA Halos Outside-In Safety：用路侧 / 外部传感器扩展车端感知的安全蓝图 | NVIDIA Halos Outside-In Safety Blueprint — extends vehicle perception with external infrastructure sensors |
-| [halos-data-science](https://github.com/junyang0412/halos-data-science) ⑂ | NVIDIA Halos Data Science：把仿真与验证数据结合的统计分析工具 | NVIDIA Halos Data Science — statistical tools combining simulation and validation data |
-| [autonomy_evaluation](https://github.com/junyang0412/autonomy_evaluation) ⑂ | Autonomy.Evaluation：Autonomy.Benchmarks 里的指标驱动评测——对任意 ROS 被测系统（数据集回放 / 闭环仿真 / 实车）按场景算出 3D 检测、轨迹偏差、临界度（TTC / THW / PET）、规则符合度、进度与舒适度等指标，产出基准证据 | Metrics-based evidence generation for benchmarking automated driving deployments on arbitrary ROS systems under test |
-| [autonomy_datasets](https://github.com/junyang0412/autonomy_datasets) ⑂ | Autonomy.Datasets：把 Waymo、nuScenes、MAN TruckScenes、NVIDIA Alpamayo、Zenseact、TUM Traffic、FZI-AURA 等异构驾驶数据集统一成 ROS 2 接口（预切 Rosbag），供 Autonomy.Evaluation 直接评测 | Unified ROS 2 interface making heterogeneous automated driving datasets available for evaluation |
-| [simfusion](https://github.com/junyang0412/simfusion) ⑂ | SimFusion：低保真度（LoFi）与高保真度（HiFi）仿真协同的自动驾驶测试框架——训练一个预测器来编排测试在不同保真度仿真器上的执行，在保持结果质量的同时压低测试成本（fortiss / TUM AST 组，ICSE'27 论文复现包） | Multi-fidelity simulation-based testing of automated driving systems: a predictor orchestrates test execution across LoFi and HiFi simulators |
-
-> 上游参考：thinking-cars 的 [autonomy_evaluation](https://github.com/thinking-cars/autonomy_evaluation)（指标驱动的 AD 基准评测）与 [autonomy_datasets](https://github.com/thinking-cars/autonomy_datasets)（异构数据集统一 ROS 2 接口），本页两个同名仓库均为其 fork；该组织另有 4 个仓（autoware_multi_object_tracker、autoware_lidar_centerpoint、focalformer3d_detector、alpamayo2_foundation_model）尚未 fork，暂作参考。
+| [opensbt-core](https://github.com/junyang0412/opensbt-core) | OpenSBT：模块化的搜索式测试框架，对自动驾驶系统做基于搜索的测试（可对接 CARLA / Prescan） | OpenSBT — modular framework for search-based testing of AD systems |
+| [simfusion](https://github.com/junyang0412/simfusion) ⑂ | SimFusion：低保真度（LoFi）与高保真度（HiFi）仿真协同的 ADS 测试框架，用预测器编排测试放在哪一级保真度上执行（fortiss / TUM AST 组，ICSE'27 复现包） | Multi-fidelity simulation-based testing of automated driving systems |
+| [autonomy_evaluation](https://github.com/junyang0412/autonomy_evaluation) ⑂ | Autonomy.Evaluation：按场景算出 3D 检测、轨迹偏差、临界度（TTC / THW / PET）、规则符合度、进度与舒适度等指标，产出基准证据 | Metrics-based evidence generation for benchmarking AD deployments |
+| [coverage-emse-24](https://github.com/junyang0412/coverage-emse-24) ⑂ | EMSE 2024 论文《Can Search-Based Testing with Pareto Optimization Effectively Cover Failure-Revealing Test Inputs?》的复现包与评测结果 | Replication package of the EMSE'24 study on search-based testing coverage |
+| [oss-fuzz](https://github.com/junyang0412/oss-fuzz) ⑂ | OSS-Fuzz：开源软件的持续模糊测试基础设施（把 fuzzing 做成 CI 里的常态） | Continuous fuzzing for open source software |
+| [efmi-testcases](https://github.com/junyang0412/efmi-testcases) ⑂ | eFMI 官方测试用例集：用于演示与评估 eFMI 工具链的一致性 | Official eFMI test cases for evaluating eFMI tooling |
+| [TestCases](https://github.com/junyang0412/TestCases) ⑂ | SU2（CFD 求解器）的回归测试用例集 | Test cases for SU2 |
+| [FC-Planner](https://github.com/junyang0412/FC-Planner) ⑂ | FC-Planner：面向空中覆盖的高效全局规划器（ICRA 2024 UAV 最佳论文提名）——注意是「覆盖路径规划」，与测试覆盖率同名不同义，暂列此处待归位 | Efficient global planner for aerial coverage |
+| [EA_Battery_SPMparameterization](https://github.com/junyang0412/EA_Battery_SPMparameterization) ⑂ | 降阶电化学锂电池模型：为快充控制预测不可测的电池内部状态（建模 / 参数化向，暂列此处） | Reduced-order electrochemical Li-ion battery model for fast-charging control |
 
 > 上游参考：[ast-fortiss-tum/simfusion](https://github.com/ast-fortiss-tum/simfusion) — fortiss 与 TUM 自动化软件测试组（AST）的 SimFusion 复现包，论文见 ICSE'27。
+
+#### 3.2 功能安全与预期功能安全 / Functional safety & SOTIF
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [halos-safe](https://github.com/junyang0412/halos-safe) ⑂ | NVIDIA Halos SAFE：加速自动驾驶安全验证的安全评估框架，把 FuSa / SOTIF 的要求落成可审计的证据生产流程 | NVIDIA Halos SAFE — safety evaluation framework accelerating AV validation |
+| [halos-outside-in-safety](https://github.com/junyang0412/halos-outside-in-safety) ⑂ | NVIDIA Halos Outside-In Safety：用路侧 / 外部传感器扩展车端感知的安全蓝图，典型 SOTIF 思路（补足单车感知的盲区） | Halos Outside-In Safety Blueprint — extends perception with infrastructure sensors |
+| [PyTorchALFI](https://github.com/junyang0412/PyTorchALFI) ⑂ | PyTorch 应用级故障注入（ALFI）：在算子 / 模型层注入故障，验证 AI 组件的鲁棒性与安全边界 | Application-level fault injection for PyTorch |
+
+#### 3.3 数据采集 / Data acquisition & recording
+
+| 仓库 / Repo | 说明（中） | Description (EN) |
+| --- | --- | --- |
+| [asammdf](https://github.com/junyang0412/asammdf) ⑂ | ASAM MDF / MF4 测量数据文件的快速读写与编辑（Python） | Fast Python reader and editor for ASAM MDF / MF4 files |
+| [mdflib](https://github.com/junyang0412/mdflib) ⑂ | ASAM MDF 数据格式的 C++ 实现 | Implementation of the ASAM MDF data file |
+| [OpenXCP](https://github.com/junyang0412/OpenXCP) ⑂ | 开源 XCP 测量与标定系统，面向汽车 ECU | Open-source XCP measurement and calibration system for automotive ECUs |
+| [pytrace](https://github.com/junyang0412/pytrace) ⑂ | SEGGER J-Link / J-Trace 的 Python SDK：ETM 指令追踪、代码覆盖率、RTT / SWO 与目标控制 | Python SDK for J-Link / J-Trace — ETM trace, code coverage, RTT/SWO |
+| [dssad-host](https://github.com/junyang0412/dssad-host) | GB 44497-2024 的 L3+ 自动驾驶数据记录系统（DSSAD）上位机 | Host tool for DSSAD per GB 44497-2024 |
+| [Fast-DDS-statistics-backend](https://github.com/junyang0412/Fast-DDS-statistics-backend) ⑂ | eProsima Fast DDS 统计后端：采集并处理 DDS 通信的统计测量 | Fast DDS Statistics Backend — collection and procession of statistics |
+| [autonomy_datasets](https://github.com/junyang0412/autonomy_datasets) ⑂ | Autonomy.Datasets：把 Waymo、nuScenes、MAN TruckScenes、NVIDIA Alpamayo、Zenseact 等异构数据集统一成 ROS 2 接口（预切 Rosbag） | Unified ROS 2 interface for heterogeneous driving datasets |
+| [halos-data-science](https://github.com/junyang0412/halos-data-science) ⑂ | NVIDIA Halos Data Science：把仿真与验证数据结合起来的统计分析工具，用于压缩不确定度 | Halos Data Science — statistical tools combining simulation and validation data |
+| [FrequencyResponseAutomation](https://github.com/junyang0412/FrequencyResponseAutomation) ⑂ | 用 TAM API 自动化扫频（频率响应）测量的最小示例 | Minimal example automating frequency-response measurement via TAM API |
+| [MimicNow](https://github.com/junyang0412/MimicNow) ⑂ | MimicNow：借世界模型课程在数分钟内完成大规模、全覆盖的动作捕捉 | Full-coverage large-scale motion tracking via world-model curricula |
+
+> 上游参考：thinking-cars 的 [autonomy_evaluation](https://github.com/thinking-cars/autonomy_evaluation)（指标驱动的 AD 基准评测，3.1）与 [autonomy_datasets](https://github.com/thinking-cars/autonomy_datasets)（异构数据集统一 ROS 2 接口，3.3）；该组织另有 4 个仓（autoware_multi_object_tracker、autoware_lidar_centerpoint、focalformer3d_detector、alpamayo2_foundation_model）尚未 fork。
 
 ### 4. SDV 平台软件 / SDV platform software
 

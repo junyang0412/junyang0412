@@ -195,7 +195,8 @@
     "agent-testing-framework": "AI 安全与测评",
     "autonomy_evaluation": "测试验证与数据记录",
     "autonomy_datasets": "测试验证与数据记录",
-    "simfusion": "测试验证与数据记录"
+    "simfusion": "测试验证与数据记录",
+    "opensbt-core": "测试验证与数据记录"
   },
   "sim_force": {
     "vecu-core": "1.1 SIL 平台",
@@ -537,5 +538,27 @@
     "lidar-nerf": "2.2 生成式仿真（世界模型 / 3DGS）",
     "nerf-lidar": "2.2 生成式仿真（世界模型 / 3DGS）",
     "nerf_and_beyond_docs": "2.2 生成式仿真（世界模型 / 3DGS）"
+  },
+  "test_force": {
+    "opensbt-core": "3.1 测试验证框架",
+    "simfusion": "3.1 测试验证框架",
+    "autonomy_evaluation": "3.1 测试验证框架",
+    "coverage-emse-24": "3.1 测试验证框架",
+    "oss-fuzz": "3.1 测试验证框架",
+    "efmi-testcases": "3.1 测试验证框架",
+    "testcases": "3.1 测试验证框架",
+    "halos-safe": "3.2 功能安全与预期功能安全",
+    "halos-outside-in-safety": "3.2 功能安全与预期功能安全",
+    "pytorchalfi": "3.2 功能安全与预期功能安全",
+    "asammdf": "3.3 数据采集",
+    "mdflib": "3.3 数据采集",
+    "dssad-host": "3.3 数据采集",
+    "openxcp": "3.3 数据采集",
+    "pytrace": "3.3 数据采集",
+    "fast-dds-statistics-backend": "3.3 数据采集",
+    "autonomy_datasets": "3.3 数据采集",
+    "halos-data-science": "3.3 数据采集",
+    "frequencyresponseautomation": "3.3 数据采集",
+    "mimicnow": "3.3 数据采集"
   }
 }
