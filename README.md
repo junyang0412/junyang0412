@@ -188,6 +188,8 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [leda-example-applications](https://github.com/junyang0412/leda-example-applications) ⑂ | Leda / Velocitas / Kuksa 的车载应用示例 | Vehicle app examples for Leda, Velocitas and Kuksa |
 | [eclipse-sdv-e2e-demo-blueprint](https://github.com/junyang0412/eclipse-sdv-e2e-demo-blueprint) ⑂ | Eclipse SDV 端到端演示蓝图 | Eclipse SDV end-to-end demo blueprint |
 
+> 外部参考（本账号暂无对应仓库）：[Eclipse BlueChi](https://github.com/eclipse-bluechi/bluechi) — 基于 systemd 的多节点服务控制器，面向节点数固定、需要满足功能安全等高监管要求的场景。BlueChi 相关仓库 fork 过来后会自动落入本组。
+
 #### 4.7 MBSE 与建模 / MBSE & modeling
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
