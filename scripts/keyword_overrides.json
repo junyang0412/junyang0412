@@ -81,7 +81,11 @@
       "vehicle signal",
       "gptp",
       "802.1as",
-      "tsnkit"
+      "tsnkit",
+      "uprotocol",
+      "up-rust",
+      "up-tck",
+      "up-cpp"
     ],
     "AI 安全与测评": [
       "ai safety",
@@ -155,7 +159,11 @@
       "802.1as",
       "avb",
       "time-sensitive",
-      "time sensitive"
+      "time sensitive",
+      "uprotocol",
+      "up-rust",
+      "up-tck",
+      "up-cpp"
     ]
   },
   "sdv_force": {
@@ -207,7 +215,13 @@
     "gptp": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
     "sdv_experiments": "4.6 MBSE 与建模",
     "mrtccsl": "4.6 MBSE 与建模",
-    "SoftwareDefinedVehicleModelingLanguage": "4.6 MBSE 与建模"
+    "SoftwareDefinedVehicleModelingLanguage": "4.6 MBSE 与建模",
+    "up-cpp-client": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "up-rust": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "up-tck": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "uprotocol-core-api": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "uprotocol-sdk-cpp": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "uprotocol-spec": "4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）"
   },
   "exclude_auto": [
     "FluidSystemComponents",
