@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1288 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1289 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -724,21 +724,22 @@
 | [xodr2nxgpd](https://github.com/junyang0412/xodr2nxgpd) ⑂ | A converter from OpenDRIVE to NetworkX and GeoPandas |
 | [xweather-agent-skills](https://github.com/junyang0412/xweather-agent-skills) ⑂ | Agent skills for the Xweather developer platform when working with Xweather services. |
 
-## 测试验证与数据记录（37）
+## 测试验证与数据记录（38）
 
 | 子类（按验证环节（测试框架 / 功能安全 / 数据采集）） | 数量 |
 | --- | --- |
-| 3.1 测试验证框架 | 9 |
+| 3.1 测试验证框架 | 10 |
 | 3.2 功能安全与预期功能安全 | 10 |
 | 3.3 数据采集 | 18 |
 
-### 3.1 测试验证框架（9）
+### 3.1 测试验证框架（10）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [opensbt-core](https://github.com/junyang0412/opensbt-core) | OpenSBT is a Modular Framework for Search-based Testing of Automated Driving Systems. This repo is mirroring https://gi… |
 | [autonomy_evaluation](https://github.com/junyang0412/autonomy_evaluation) ⑂ | Autonomy.Evaluation generates the metrics-based evidence for benchmarking automated driving deployments. |
 | [coverage-emse-24](https://github.com/junyang0412/coverage-emse-24) ⑂ | This repository holds the implementation and evaluation results of the study in the paper: "Can Search-Based Testing wi… |
+| [CREAD](https://github.com/junyang0412/CREAD) ⑂ | — |
 | [EA_Battery_SPMparameterization](https://github.com/junyang0412/EA_Battery_SPMparameterization) ⑂ | Electrochemical lithium-ion battery model of reduced-order to predict unmeasurable cell states for fast charging contro… |
 | [efmi-testcases](https://github.com/junyang0412/efmi-testcases) ⑂ | Official eFMI test cases for demonstrating and evaluating eFMI tooling. |
 | [FC-Planner](https://github.com/junyang0412/FC-Planner) ⑂ | An Efficient Gloabl Planner for Aerial Coverage (ICRA 2024 Best UAV Paper Award Finalist) |
