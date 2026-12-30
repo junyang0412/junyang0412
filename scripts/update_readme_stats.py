@@ -39,17 +39,6 @@ def count(path: str) -> int:
     return 0
 
 
-# --- 一次性迁移：nexum-e2e-sandbox 行英文说明对齐仓库原文 -------------------------------
-NEXUM_EN_OLD = "| Sandbox repository for Hub + Client end-to-end acceptance |"
-NEXUM_EN_NEW = "| Nexum Hub + Client end-to-end acceptance sandbox |"
-
-
-def patch_nexum(text: str) -> str:
-    if NEXUM_EN_OLD in text:
-        text = text.replace(NEXUM_EN_OLD, NEXUM_EN_NEW)
-    return text
-
-
 def main() -> None:
     lines = ["| 索引 | 收录 | 覆盖主题 |", "| --- | --- | --- |"]
     total = 0
@@ -66,7 +55,6 @@ def main() -> None:
         print("README 缺少 STATS 标记，跳过")
         return
     new = re.sub(re.escape(START) + r".*?" + re.escape(END), block, text, flags=re.S)
-    new = patch_nexum(new)
     if new != text:
         with open(README, "w", encoding="utf-8") as fh:
             fh.write(new)
