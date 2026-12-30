@@ -76,7 +76,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 ### 2. 场景生成与传感器仿真 / Scenario generation & sensor simulation
 
-> 按仿真范式分五档策展：2.1 传统引擎（Unreal / UE 生态）、2.2 生成式（世界模型 / 3DGS / NeRF）、2.3 传感器仿真模型、2.4 传统与生成式结合（实时照片级重建 + 确定性仿真闭环）、2.5 动力学仿真（可微仿真 / 降阶与代理模型 / PINN）；交通流、地图与场景库工具收在 2.6。完整清单见 [汽车索引 · 场景生成与传感器仿真](index/automotive.md)。
+> 按仿真范式分五档策展：2.1 传统引擎（Unreal / UE 生态）、2.2 生成式（世界模型 / 3DGS / NeRF）、2.3 传感器仿真模型、2.4 传统与生成式结合（实时照片级重建 + 确定性仿真闭环）、2.5 车辆动力学仿真（Chrono 多体 / 可微仿真 / 降阶与代理模型 / PINN）；交通流、地图与场景库工具收在 2.6。完整清单见 [汽车索引 · 场景生成与传感器仿真](index/automotive.md)。
 
 #### 2.1 传统仿真引擎（UE / Unreal）/ Conventional simulation engines
 
@@ -168,9 +168,9 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 >
 > 外部参考——**SimForge**：[SimForge](https://simforge.io/)、[SimForge Helios](https://simforge.ai/helios)（合成数据与场景生成产品线）。
 
-#### 2.5 动力学仿真 / Dynamics simulation (differentiable / reduced-order)
+#### 2.5 车辆动力学仿真 / Vehicle dynamics simulation (Chrono / differentiable / reduced-order)
 
-> 这一档管「物理怎么算、算多快、算得多可导」：可微仿真把物理写进梯度图，降阶与代理模型（ROM / SINDy / MSNN / PINN）用数据把高维物理压成可实时求解的低维模型。
+> 这一档以车辆动力学为主：Project Chrono 的 Chrono::Vehicle 把轮胎、悬架、转向、动力总成与路面建成多体模型（可接 HIL、可跑实时）；可微仿真把物理写进梯度图；降阶与代理模型（ROM / SINDy / MSNN / PINN）用数据把高维物理压成可实时求解的低维模型。
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
@@ -178,7 +178,19 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [nnodely](https://github.com/junyang0412/nnodely) ⑂ | 模型结构化神经网络（MSNN）：把物理结构（状态、输入、非线性项）直接编码进网络拓扑，用于物理系统建模与控制 | Model-structured neural network framework for modeling and control of physical systems |
 | [nnodely-applications](https://github.com/junyang0412/nnodely-applications) ⑂ | nnodely / MSNN 的应用集：把模型结构化网络落到具体物理系统案例上 | Applications of model-structured neural networks using nnodely |
 | [warp](https://github.com/junyang0412/warp) ⑂ | NVIDIA Warp：面向加速仿真、数据生成与空间计算的 Python 框架（JIT 到 CUDA，天然支持可微） | A Python framework for accelerated simulation, data generation and spatial computing |
+| [chrono](https://github.com/junyang0412/chrono) ⑂ | Project Chrono：开源多物理场 / 多体动力学 C++ 引擎，含 Chrono::Vehicle 车辆模块（轮胎、悬架、转向、动力总成、路面） | High-performance C++ library for multiphysics and multibody dynamics simulation |
+| [chrono-collision](https://github.com/junyang0412/chrono-collision) ⑂ | Chrono 的碰撞检测配套（碰撞算法与性能分支） | Collision detection companion for Project Chrono |
+| [chrono-projects](https://github.com/junyang0412/chrono-projects) ⑂ | Chrono 示例与项目集 | Example projects built on Project Chrono |
+| [chrono-unity](https://github.com/junyang0412/chrono-unity) ⑂ | Chrono–Unity 集成：把多体动力学带进 Unity 场景 | Chrono-Unity integration |
+| [chrono-unreal](https://github.com/junyang0412/chrono-unreal) ⑂ | Chrono–Unreal 集成：在 UE 里驱动 Chrono 动力学 | Chrono - Unreal engine integration |
+| [gym-chrono](https://github.com/junyang0412/gym-chrono) ⑂ | 基于 PyChrono 的 OpenAI Gym 环境，用于强化学习训练 | Custom OpenAI Gym environments based on PyChrono |
+| [gym-chronoV2](https://github.com/junyang0412/gym-chronoV2) ⑂ | gym-chrono 的第二代环境集（PyChrono） | Second-generation gym environments on PyChrono |
+| [HILchrono](https://github.com/junyang0412/HILchrono) ⑂ | 人机在环（human-in-the-loop）实验代码，基于 Chrono | Code for human-in-the-loop experiments built off Chrono |
+| [chrono-HIL](https://github.com/junyang0412/chrono-HIL) ⑂ | 基于 Chrono 的大规模高性能交通与驾驶仿真（原在 1.2 HIL 平台，按车辆动力学口径移入本档） | A Chrono-based, large-scale, high-performance traffic and driving simulation |
+| [chrono-ros-bridge](https://github.com/junyang0412/chrono-ros-bridge) ⑂ | Chrono 与 ROS 的桥接（原在机器人索引 1.2 中间件与 ROS 生态） | ROS bridge for Project Chrono |
 
+> 外部参考——**Project Chrono 生态**：[Project Chrono 官网](https://projectchrono.org/)、[Chrono::Vehicle 模块文档](https://api.projectchrono.org/vehicle_index.html)（轮胎 / 悬架 / 转向 / 动力总成 / 路面与驾驶循环，可做 HIL 与实时车辆动力学）、[PyChrono 文档](https://api.projectchrono.org/pychrono_introduction.html)。
+>
 > 外部参考——**降阶模型 ROM / 代理模型 / PINN**：[DeepXDE](https://github.com/lululxvi/deepxde)（PINN、fPINN、DeepONet 等物理知情神经网络的库，`lululxvi`）。
 >
 > 外部参考——**可微仿真**：[JAX](https://github.com/jax-ml/jax)（可微、可 JIT、可自动并行的数值底座，Waymax / jax-md / jax-cfd 都建在它上面）；NVIDIA Warp 见上表。

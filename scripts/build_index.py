@@ -378,10 +378,11 @@ SCENE_SUB: Dict[str, List[str]] = {
         "real2sim", "real-to-sim", "photorealistic", "photo-realistic",
         "hybrid simulation", "splat + carla", "closed-loop render",
     ],
-    "2.5 动力学仿真": [
+    "2.5 车辆动力学仿真": [
         "differentiable sim", "differentiable physics", "pinn", "physics-informed",
         "reduced order", "reduced-order", "model order reduction", "surrogate model",
         "model-structured", "sindy", "gpu-parallel", "multibody",
+        "chrono", "vehicle dynamics", "tire model", "suspension", "powertrain",
     ],
 }
 SCENE_FALLBACK = "2.6 其他场景、交通与地图工具"

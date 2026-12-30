@@ -224,7 +224,17 @@
     "sindy4engineers": "场景生成与传感器仿真",
     "nnodely": "场景生成与传感器仿真",
     "nnodely-applications": "场景生成与传感器仿真",
-    "warp": "场景生成与传感器仿真"
+    "warp": "场景生成与传感器仿真",
+    "chrono": "场景生成与传感器仿真",
+    "chrono-collision": "场景生成与传感器仿真",
+    "chrono-projects": "场景生成与传感器仿真",
+    "chrono-unity": "场景生成与传感器仿真",
+    "chrono-unreal": "场景生成与传感器仿真",
+    "gym-chrono": "场景生成与传感器仿真",
+    "gym-chronov2": "场景生成与传感器仿真",
+    "hilchrono": "场景生成与传感器仿真",
+    "chrono-hil": "场景生成与传感器仿真",
+    "chrono-ros-bridge": "场景生成与传感器仿真"
   },
   "sim_force": {
     "vecu-core": "1.1 SIL 平台",
@@ -574,10 +584,20 @@
     "terasim": "2.4 传统和生成式仿真结合",
     "terasim-deploy": "2.4 传统和生成式仿真结合",
     "terasim-mcity-2.0": "2.4 传统和生成式仿真结合",
-    "sindy4engineers": "2.5 动力学仿真",
-    "nnodely": "2.5 动力学仿真",
-    "nnodely-applications": "2.5 动力学仿真",
-    "warp": "2.5 动力学仿真"
+    "sindy4engineers": "2.5 车辆动力学仿真",
+    "nnodely": "2.5 车辆动力学仿真",
+    "nnodely-applications": "2.5 车辆动力学仿真",
+    "warp": "2.5 车辆动力学仿真",
+    "chrono": "2.5 车辆动力学仿真",
+    "chrono-collision": "2.5 车辆动力学仿真",
+    "chrono-projects": "2.5 车辆动力学仿真",
+    "chrono-unity": "2.5 车辆动力学仿真",
+    "chrono-unreal": "2.5 车辆动力学仿真",
+    "gym-chrono": "2.5 车辆动力学仿真",
+    "gym-chronov2": "2.5 车辆动力学仿真",
+    "hilchrono": "2.5 车辆动力学仿真",
+    "chrono-hil": "2.5 车辆动力学仿真",
+    "chrono-ros-bridge": "2.5 车辆动力学仿真"
   },
   "test_force": {
     "opensbt-core": "3.1 测试验证框架",
