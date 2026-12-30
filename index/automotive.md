@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1307 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1308 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -809,7 +809,7 @@
 | [OpenXCP](https://github.com/junyang0412/OpenXCP) ⑂ | An open source XCP based measurement and calibration system for automotive ECUs |
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 
-## SDV平台软件（328）
+## SDV平台软件（329）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
@@ -826,7 +826,7 @@
 | 4.11 Rust 生态与车规 Rust | 12 |
 | 4.12 云端平台与 AI 编排 | 4 |
 | 4.13 SDV 项目与参考栈 | 10 |
-| 4.14 商用车 SDV 平台 | 0 |
+| 4.14 商用车 SDV 平台 | 1 |
 | 4.15 自动测试软件 | 0 |
 | 4.16 其他 SDV 资源 | 11 |
 
@@ -1212,9 +1212,11 @@
 | [SDV-oridori](https://github.com/junyang0412/SDV-oridori) ⑂ | — |
 | [valiants_TracingAndDebugging](https://github.com/junyang0412/valiants_TracingAndDebugging) ⑂ | team repository for tracing and debugging SDV Hackathon Challenge |
 
-### 4.14 商用车 SDV 平台（0）
+### 4.14 商用车 SDV 平台（1）
 
-_暂无_
+| 仓库 / Repo | 说明 |
+| --- | --- |
+| [eathlete-matsim](https://github.com/junyang0412/eathlete-matsim) ⑂ | Customized MATSIM version to simulate electric and automated trucks in Germany |
 
 ### 4.15 自动测试软件（0）
 

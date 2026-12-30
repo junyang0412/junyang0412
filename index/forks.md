@@ -7,11 +7,11 @@
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 295 |
+| 车载生态、SDV 与 V2X | 294 |
 | 仿真、渲染与 3D | 267 |
 | AI、LLM 与智能体 | 248 |
 | 嵌入式、内核与虚拟化 | 101 |
-| 通信与网络 | 61 |
+| 通信与网络 | 62 |
 | 云原生、数据与基础设施 | 83 |
 | 编程语言与基础库 | 277 |
 | 数学、算法与建模 | 27 |
@@ -19,7 +19,7 @@
 | 教程、数据集与学习资料 | 89 |
 | 其他 / 未分类 | 775 |
 
-## 车载生态、SDV 与 V2X（295）
+## 车载生态、SDV 与 V2X（294）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -140,7 +140,6 @@
 - [Driving-Intellenge-Evaluation-Framework](https://github.com/junyang0412/Driving-Intellenge-Evaluation-Framework) ⑂ — —
 - [DrivingGen](https://github.com/junyang0412/DrivingGen) ⑂ — [ICLR 2026] DrivingGen: A Comprehensive Benchmark for Generative Video World Models in Autonomous D…
 - [DrivingSphere](https://github.com/junyang0412/DrivingSphere) ⑂ — —
-- [eathlete-matsim](https://github.com/junyang0412/eathlete-matsim) ⑂ — Customized MATSIM version to simulate electric and automated trucks in Germany
 - [emqx](https://github.com/junyang0412/emqx) ⑂ — The most scalable open-source MQTT broker for IoT, IIoT, and connected vehicles
 - [End-to-end-Autonomous-Driving](https://github.com/junyang0412/End-to-end-Autonomous-Driving) ⑂ — All you need for End-to-end Autonomous Driving
 - [eqasim-java](https://github.com/junyang0412/eqasim-java) ⑂ — The eqasim framework features an integrated transport simulation environment. It is based on the ag…
@@ -942,7 +941,7 @@
 - [winboat](https://github.com/junyang0412/winboat) ⑂ — Run Windows apps on 🐧 Linux with ✨ seamless integration
 - [Xilinx-FPGA-PCIe-XDMA-Tutorial](https://github.com/junyang0412/Xilinx-FPGA-PCIe-XDMA-Tutorial) ⑂ — Xilinx FPGA PCIe 保姆级教程 ——基于 PCIe XDMA IP核
 
-## 通信与网络（61）
+## 通信与网络（62）
 
 - [ADS](https://github.com/junyang0412/ADS) ⑂ — Beckhoff protocol to communicate with TwinCAT devices.
 - [Async-BSD-Socket-Lib](https://github.com/junyang0412/Async-BSD-Socket-Lib) ⑂ — Non-blocking BSD (POSIX) network socket library over TCP/IP for Liunx
@@ -950,6 +949,7 @@
 - [avain](https://github.com/junyang0412/avain) ⑂ — A Modular Framework for the Automated Vulnerability Analysis in IP-based Networks
 - [bnet](https://github.com/junyang0412/bnet) ⑂ — Message oriented networking library using TCP transport.
 - [DCAF-Core](https://github.com/junyang0412/DCAF-Core) ⑂ — This repo contains the build file for DCAF Core, or the main installer for DCAF. This will be the p…
+- [eathlete](https://github.com/junyang0412/eathlete) ⑂ — Processing pipeline for simulating electric and automated road freight transport in Germany.
 - [GameNetworkingSockets](https://github.com/junyang0412/GameNetworkingSockets) ⑂ — Reliable & unreliable messages over UDP.  Robust message fragmentation & reassembly.  P2P networkin…
 - [gnuradio](https://github.com/junyang0412/gnuradio) ⑂ — GNU Radio – the Free and Open Software Radio Ecosystem
 - [GNURadio-mmWave](https://github.com/junyang0412/GNURadio-mmWave) ⑂ — The following GNURadio code is based on the proposed work in the paper: A. Schott, A. Ichkov, B. Ac…
