@@ -188,6 +188,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [HILchrono](https://github.com/junyang0412/HILchrono) ⑂ | 人机在环（human-in-the-loop）实验代码，基于 Chrono | Code for human-in-the-loop experiments built off Chrono |
 | [chrono-HIL](https://github.com/junyang0412/chrono-HIL) ⑂ | 基于 Chrono 的大规模高性能交通与驾驶仿真（原在 1.2 HIL 平台，按车辆动力学口径移入本档） | A Chrono-based, large-scale, high-performance traffic and driving simulation |
 | [chrono-ros-bridge](https://github.com/junyang0412/chrono-ros-bridge) ⑂ | Chrono 与 ROS 的桥接（原在机器人索引 1.2 中间件与 ROS 生态） | ROS bridge for Project Chrono |
+| [chrono-rag](https://github.com/junyang0412/chrono-rag) ⑂ | 面向 Project Chrono / PyChrono 的本地代码检索与带引用问答（RAG），查源码与用法 | Local code search and cited answers for Project Chrono and PyChrono |
 
 > 外部参考——**Project Chrono 生态**：[Project Chrono 官网](https://projectchrono.org/)、[Chrono::Vehicle 模块文档](https://api.projectchrono.org/vehicle_index.html)（轮胎 / 悬架 / 转向 / 动力总成 / 路面与驾驶循环，可做 HIL 与实时车辆动力学）、[PyChrono 文档](https://api.projectchrono.org/pychrono_introduction.html)。
 >
