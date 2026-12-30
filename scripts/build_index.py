@@ -492,6 +492,7 @@ ROBO_FORCE: Dict[str, str] = {
     "cruise_control": "6. 机器人控制器",
     "safe_drive": "1. 算法",
     "spot_ros2": "1. 算法",
+    "warp": "2. 机器人动力学仿真",
 }
 
 

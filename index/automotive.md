@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1303 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1304 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -1319,7 +1319,7 @@ _暂无_
 | [Wireshark-iLinkRT](https://github.com/junyang0412/Wireshark-iLinkRT) ⑂ | The iLinkRT_Proto.lua dissector enables Wireshark to dissect ASAM iLinkRT frames.  By this it is easy possible to inter… |
 | [YALMIP](https://github.com/junyang0412/YALMIP) ⑂ | MATLAB toolbox for optimization modeling |
 
-## 感知与融合（137）
+## 感知与融合（138）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1399,6 +1399,7 @@ _暂无_
 | [LSDM](https://github.com/junyang0412/LSDM) ⑂ | Dataset and Code for NeurIPS 2023 paper "Language-driven Scene Synthesis using Multi-conditional Diffusion Model." |
 | [Marigold](https://github.com/junyang0412/Marigold) ⑂ | [CVPR 2024 - Oral, Best Paper Award Candidate] Marigold: Repurposing Diffusion-Based Image Generators for Monocular Dep… |
 | [MaterialAnything](https://github.com/junyang0412/MaterialAnything) ⑂ | [CVPR 2025 Highlight] Material Anything: Generating Materials for Any 3D Object via Diffusion |
+| [MimicDuo](https://github.com/junyang0412/MimicDuo) ⑂ | MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes |
 | [mod_vehicle_dynamics_control](https://github.com/junyang0412/mod_vehicle_dynamics_control) ⑂ | TUM Roborace Team Software Stack - Path tracking control, velocity control, curvature control and state estimation. |
 | [MOTSFusion](https://github.com/junyang0412/MOTSFusion) ⑂ | MOTSFusion: Track to Reconstruct and Reconstruct to Track |
 | [NER-Net](https://github.com/junyang0412/NER-Net) ⑂ | Official repository for the CVPR 2024 paper, "Seeing Motion During Nighttime with Event Camera” |

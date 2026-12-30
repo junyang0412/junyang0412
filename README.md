@@ -11,10 +11,10 @@
 <!-- STATS:START -->
 | 索引 | 收录 | 覆盖主题 |
 | --- | --- | --- |
-| [汽车 / Automotive](index/automotive.md) | 1303 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真（2.1–2.6）、测试验证（3.1–3.3）、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
+| [汽车 / Automotive](index/automotive.md) | 1304 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真（2.1–2.6）、测试验证（3.1–3.3）、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
 | [机器人 / Robotics](index/robotics.md) | 314 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
 | [其余 / Others](index/forks.md) | 2407 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
-| **合计** | **4024** | 全部公开仓库（含 fork），自动归类、每周重建 |
+| **合计** | **4025** | 全部公开仓库（含 fork），自动归类、每周重建 |
 <!-- STATS:END -->
 
 This page curates the **50 original repos**; all remaining public repos (incl. forks) are auto-classified into the three index files above and rebuilt weekly.
@@ -177,7 +177,6 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [SINDy4Engineers](https://github.com/junyang0412/SINDy4Engineers) ⑂ | 面向工程师的 SINDy（稀疏非线性动力学辨识）交互教程：从数据里识别 ODE / PDE 项，得到可解释的降阶模型 | Interactive SINDy (sparse identification of nonlinear dynamics) tutorial for engineers |
 | [nnodely](https://github.com/junyang0412/nnodely) ⑂ | 模型结构化神经网络（MSNN）：把物理结构（状态、输入、非线性项）直接编码进网络拓扑，用于物理系统建模与控制 | Model-structured neural network framework for modeling and control of physical systems |
 | [nnodely-applications](https://github.com/junyang0412/nnodely-applications) ⑂ | nnodely / MSNN 的应用集：把模型结构化网络落到具体物理系统案例上 | Applications of model-structured neural networks using nnodely |
-| [warp](https://github.com/junyang0412/warp) ⑂ | NVIDIA Warp：面向加速仿真、数据生成与空间计算的 Python 框架（JIT 到 CUDA，天然支持可微） | A Python framework for accelerated simulation, data generation and spatial computing |
 | [chrono](https://github.com/junyang0412/chrono) ⑂ | Project Chrono：开源多物理场 / 多体动力学 C++ 引擎，含 Chrono::Vehicle 车辆模块（轮胎、悬架、转向、动力总成、路面） | High-performance C++ library for multiphysics and multibody dynamics simulation |
 | [chrono-collision](https://github.com/junyang0412/chrono-collision) ⑂ | Chrono 的碰撞检测配套（碰撞算法与性能分支） | Collision detection companion for Project Chrono |
 | [chrono-projects](https://github.com/junyang0412/chrono-projects) ⑂ | Chrono 示例与项目集 | Example projects built on Project Chrono |
@@ -194,7 +193,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 >
 > 外部参考——**降阶模型 ROM / 代理模型 / PINN**：[DeepXDE](https://github.com/lululxvi/deepxde)（PINN、fPINN、DeepONet 等物理知情神经网络的库，`lululxvi`）。
 >
-> 外部参考——**可微仿真**：[JAX](https://github.com/jax-ml/jax)（可微、可 JIT、可自动并行的数值底座，Waymax / jax-md / jax-cfd 都建在它上面）；NVIDIA Warp 见上表。
+> 外部参考——**可微仿真**：[JAX](https://github.com/jax-ml/jax)（可微、可 JIT、可自动并行的数值底座，Waymax / jax-md / jax-cfd 都建在它上面）；NVIDIA Warp 收录在[机器人索引 · 2. 机器人动力学仿真](index/robotics.md)。
 >
 > 外部参考——**GPU 并行物理引擎（Newton / MuJoCo Warp / Genesis）**：Genesis、NVIDIA Newton、MuJoCo Warp 按「机器人物理引擎」口径收录在[机器人索引 · 3.1 传统物理仿真平台](index/robotics.md)，此处只作交叉引用 —— [Genesis](https://github.com/junyang0412/Genesis)、[newton](https://github.com/junyang0412/newton)、[mujoco_warp](https://github.com/junyang0412/mujoco_warp)。
 >
