@@ -179,7 +179,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [vehicle-information-service](https://github.com/junyang0412/vehicle-information-service) ⑂ | W3C Vehicle Information Service 标准（VISS）的一个实现 | Implementation of the W3C Vehicle Information Service standard |
 | [vissr-integration](https://github.com/junyang0412/vissr-integration) ⑂ | VISSR 与数据层实时同步的概念验证示例（证明 VISS 可对接 VSS/KUKSA 一类数据源） | PoC demonstrating real-time synchronization between VISSR and the vehicle data layer |
 
-#### 4.6 中间件 · 运行时与编排 / Runtime & orchestration
+#### 4.6 中间件 · 车端运行时与编排 / Runtime & orchestration
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |

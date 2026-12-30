@@ -91,7 +91,7 @@ SDV_SUB: Dict[str, List[str]] = {
     "4.5 中间件 · 数据抽象层（KUKSA / VSS）": [
         "kuksa", "vss", "databroker", "vehicle signal",
     ],
-    "4.6 中间件 · 运行时与编排": [
+    "4.6 中间件 · 车端运行时与编排": [
         "timpani", "edms", "leda", "yocto", "velocitas", "orchestrat", "runtime", "sysmgr",
         "ota", "container", "mobis", "blueprint", "pullpiri",
     ],
@@ -191,11 +191,11 @@ SDV_FORCE: Dict[str, str] = {
     "kuksa.val": "4.5 中间件 · 数据抽象层（KUKSA / VSS）",
     "kuksa-databroker": "4.5 中间件 · 数据抽象层（KUKSA / VSS）",
     "kuksa-can-provider": "4.5 中间件 · 数据抽象层（KUKSA / VSS）",
-    "timpani": "4.6 中间件 · 运行时与编排",
-    "edms-examples": "4.6 中间件 · 运行时与编排",
-    "leda": "4.6 中间件 · 运行时与编排",
-    "leda-example-applications": "4.6 中间件 · 运行时与编排",
-    "eclipse-sdv-e2e-demo-blueprint": "4.6 中间件 · 运行时与编排",
+    "timpani": "4.6 中间件 · 车端运行时与编排",
+    "edms-examples": "4.6 中间件 · 车端运行时与编排",
+    "leda": "4.6 中间件 · 车端运行时与编排",
+    "leda-example-applications": "4.6 中间件 · 车端运行时与编排",
+    "eclipse-sdv-e2e-demo-blueprint": "4.6 中间件 · 车端运行时与编排",
     "taktflow-embedded-production": "4.10 SDV 虚拟验证平台",
     "taktflow-eclipsesdv-testing": "4.10 SDV 虚拟验证平台",
     "v-drivetwin-virtual-ecu-digital-twin-adas-software-in-the-loop-platform": "4.10 SDV 虚拟验证平台",
