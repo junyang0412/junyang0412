@@ -569,7 +569,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 #### 4.14 商用车 SDV 平台 / Commercial-vehicle SDV platforms
 
-> 本组在索引中暂无仓库（本账号没有商用车 SDV 平台类代码）；下列为整车厂与项目侧的外部参考。
+> 本组 1 个仓库在索引里列出；下列为整车厂与项目侧的外部参考。
 
 卡车厂的 OS 与平台底座：
 
@@ -579,6 +579,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 研究与示范项目：
 
+- [eathlete-matsim](https://github.com/junyang0412/eathlete-matsim) ⑂ — eATHLETE 项目的 MATSim 2025.0 改造版：用 MATSim 仿真德国电动 / 自动驾驶卡车货运，内置两种运营模式（枢纽换挂 SAE L4、点到点 SAE L0–L5），Java 21 + Maven / Docker 可跑通示例
 - [helyOS Framework](https://github.com/helyOSFramework) — Fraunhofer IVI 的微服务与任务编排器（helyos_core、agent SDK、JS SDK、Slim 仿真器、logistics-center-demo 等 6 个仓库）
 - [Fraunhofer IVI](https://github.com/FraunhoferIVI) — 弗劳恩霍夫交通与基础设施研究所的 GitHub 组织（20 个仓库）
 - [ZEFES](https://zefes.eu/project/) — EU 42 个月示范项目（2023-01 起，预算 €3901 万、EU 资助 €2319 万）：长途重载 BEV / FCEV 的跨边境真实运营示范
