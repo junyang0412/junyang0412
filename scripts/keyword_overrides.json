@@ -429,7 +429,8 @@
     "capella-context-diagrams-demonstrator": "4.7 MBSE 与建模",
     "capella-polarion": "4.7 MBSE 与建模",
     "mbse-handbook": "4.7 MBSE 与建模",
-    "FLYNC": "4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）"
+    "FLYNC": "4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
+    "ssam": "4.6 中间件 · 车端运行时与编排"
   },
   "exclude_auto": [
     "FluidSystemComponents",

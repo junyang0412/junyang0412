@@ -259,8 +259,11 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [leda](https://github.com/junyang0412/leda) ⑂ | Eclipse Leda：基于 Yocto 的 SDV.EDGE 发行版 | Eclipse Leda — Yocto-based SDV.EDGE image |
 | [leda-example-applications](https://github.com/junyang0412/leda-example-applications) ⑂ | Leda / Velocitas / Kuksa 的车载应用示例 | Vehicle app examples for Leda, Velocitas and Kuksa |
 | [eclipse-sdv-e2e-demo-blueprint](https://github.com/junyang0412/eclipse-sdv-e2e-demo-blueprint) ⑂ | Eclipse SDV 端到端演示蓝图 | Eclipse SDV end-to-end demo blueprint |
+| [ssam](https://github.com/junyang0412/ssam) ⑂ | SSAM：面向 OCI 容器的快速启动与持续运行时完整性校验（现代摩比斯 Hyundai Mobis 开源） | Solution for fast execution of container-native apps and continuous runtime integrity verification |
 
 > 外部参考（本账号暂无对应仓库）：[Eclipse BlueChi](https://github.com/eclipse-bluechi/bluechi) — 基于 systemd 的多节点服务控制器，面向节点数固定、需要满足功能安全等高监管要求的场景。BlueChi 相关仓库 fork 过来后会自动落入本组。
+
+> 上游参考：[mobis-oss/ssam](https://github.com/mobis-oss/ssam) — 现代摩比斯（Hyundai Mobis）开源，容器原生应用快速启动 + 运行时完整性校验；本页 ssam 即其 fork。
 
 #### 4.7 MBSE 与建模 / MBSE & modeling
 
@@ -364,7 +367,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 #### 4.11 Rust 生态与车规 Rust / Rust ecosystem & automotive Rust
 
-> 索引里共 13 个，下面全列；外部工作组、组织与资料按主题附后。这条线的主干是「安全关键编码规范 → no_std 驱动与协议栈 → 异步运行时 → 图形 / 工具 UI」。
+> 索引里共 12 个，下面全列；外部工作组、组织与资料按主题附后。这条线的主干是「安全关键编码规范 → no_std 驱动与协议栈 → 异步运行时 → 图形 / 工具 UI」。
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
@@ -377,7 +380,6 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [embassy](https://github.com/junyang0412/embassy) ⑂ | Embassy：基于 Rust async 的嵌入式框架 | Modern embedded framework, using Rust and async |
 | [rune](https://github.com/junyang0412/rune) ⑂ | Rune：Native UI 框架（脚本驱动的原生 UI） | Rune — Native UI framework |
 | [rust-bindgen](https://github.com/junyang0412/rust-bindgen) ⑂ | 自动生成 C / C++ 的 Rust FFI 绑定 | Automatically generates Rust FFI bindings to C (and some C++) libraries |
-| [ssam](https://github.com/junyang0412/ssam) ⑂ | 面向 OCI 容器的快速启动与持续运行时完整性校验 | Solution for fast execution of container-native apps and continuous runtime integrity verification |
 | [tokio](https://github.com/junyang0412/tokio) ⑂ | Rust 异步运行时（I/O、网络、调度） | A runtime for writing reliable asynchronous applications with Rust |
 | [uds_stack](https://github.com/junyang0412/uds_stack) ⑂ | 纯 Rust 的 UDS 诊断栈（ISO 14229 / ISO 13400），no_std、免分配 | A Rust implementation of the UDS diagnostic stack (ISO 14229 / ISO 13400), no_std at the core |
 | [veecle-os](https://github.com/junyang0412/veecle-os) ⑂ | Veecle OS：面向系统开发的 Rust 运行时 | Veecle Operating System for system development |
@@ -390,10 +392,6 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 - [rust-sig](https://github.com/rust-sig) — Eclipse SDV 工作组下的 Rust SIG：协调车规 Rust 的用法、共识与经验共享
 - [s2e-systems](https://github.com/s2e-systems) — 荷兰 S2E Software Systems（11 个仓）：dust-dds、dds-rtps、dds-xtypes 等 Rust 实现的 DDS 栈，以及 ROS 2 的 rmw 绑定
 - [S2E 官网](https://www.s2e-systems.com/) — 抓取时返回空响应，仅作入口保留
-
-**容器 OCI**
-
-- [mobis-oss/ssam](https://github.com/mobis-oss/ssam) — 本页 ssam 的上游：容器原生应用快速启动 + 运行时完整性校验
 
 **Rust UI**
 
