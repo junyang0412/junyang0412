@@ -1,7 +1,7 @@
 # 机器人相关仓库索引 / Robotics index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 320 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 319 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -361,7 +361,7 @@ _暂无_
 
 _暂无_
 
-## 6. 机器人控制器（59）
+## 6. 机器人控制器（58）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -382,7 +382,6 @@ _暂无_
 | [distortos](https://github.com/junyang0412/distortos) ⑂ | object-oriented C++ RTOS for microcontrollers |
 | [DLQR](https://github.com/junyang0412/DLQR) ⑂ | discrete LQR controller based on C++ |
 | [ebike](https://github.com/junyang0412/ebike) ⑂ | Enhancement and Benchmarking of Inverse Kinematics in Environments |
-| [Embedded-AI](https://github.com/junyang0412/Embedded-AI) ⑂ | A hands-on learning project demonstrating Embedded AI (TinyML) deployment on STM32F4 microcontrollers. Combines FreeRTO… |
 | [EthicalTrajectoryPlanning](https://github.com/junyang0412/EthicalTrajectoryPlanning) ⑂ | An Ethical Trajectory Planning Algorithm for Autonomous Vehicles |
 | [fiss_planner](https://github.com/junyang0412/fiss_planner) ⑂ | [RA-L 2022] FISS: A Trajectory Planning Framework using Fast Iterative Search and Sampling Strategy for Autonomous Driv… |
 | [FreeVS](https://github.com/junyang0412/FreeVS) ⑂ | FreeVS: Generative View Synthesis on Free Driving Trajectory |

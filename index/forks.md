@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2539 个未进入汽车 / 机器人索引的公开仓库（其中 2526 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2505 个未进入汽车 / 机器人索引的公开仓库（其中 2492 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -10,14 +10,14 @@
 | 车载生态、SDV 与 V2X | 312 |
 | 仿真、渲染与 3D | 296 |
 | AI、LLM 与智能体 | 253 |
-| 嵌入式、内核与虚拟化 | 123 |
+| 嵌入式、内核与虚拟化 | 102 |
 | 通信与网络 | 62 |
 | 云原生、数据与基础设施 | 84 |
-| 编程语言与基础库 | 293 |
+| 编程语言与基础库 | 287 |
 | 数学、算法与建模 | 29 |
-| 前端、应用与工具链 | 187 |
+| 前端、应用与工具链 | 185 |
 | 教程、数据集与学习资料 | 92 |
-| 其他 / 未分类 | 808 |
+| 其他 / 未分类 | 803 |
 
 ## 车载生态、SDV 与 V2X（312）
 
@@ -889,13 +889,11 @@
 - [Xinference](https://github.com/junyang0412/Xinference) ⑂ — Swap GPT for any LLM by changing a single line of code. Xinference lets you run open-source, speech…
 - [zonggeAgent](https://github.com/junyang0412/zonggeAgent) ⑂ — 基于 **.NET 9 + Semantic Kernel** 的通用型 AI 智能体桌面应用。聚合 OpenAI / DeepSeek / Claude 等多模型，支持插件热加载、SubAgent…
 
-## 嵌入式、内核与虚拟化（123）
+## 嵌入式、内核与虚拟化（102）
 
 - [a653rs-linux](https://github.com/junyang0412/a653rs-linux) ⑂ — —
 - [android-kernel-common](https://github.com/junyang0412/android-kernel-common) ⑂ — —
 - [android-kernel-common-modules-virtual-device](https://github.com/junyang0412/android-kernel-common-modules-virtual-device) ⑂ — —
-- [aos-miosix](https://github.com/junyang0412/aos-miosix) ⑂ — AOS course: embedded and real-time OS examples with Miosix
-- [aos_core_zephyr](https://github.com/junyang0412/aos_core_zephyr) ⑂ — Aos core application for Zephyr RTOS
 - [Avalonia](https://github.com/junyang0412/Avalonia) ⑂ — Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The most popular .NET Foun…
 - [bcm2835-mbox-driver](https://github.com/junyang0412/bcm2835-mbox-driver) ⑂ — Driver for the bcm2835 mailbox which can be found on Raspberry Pi 4.
 - [binwalk](https://github.com/junyang0412/binwalk) ⑂ — Firmware Analysis Tool
@@ -921,14 +919,12 @@
 - [ebcl_build_tools](https://github.com/junyang0412/ebcl_build_tools) ⑂ — EB corbos Linux SDK image build tools
 - [ebcl_dev_container](https://github.com/junyang0412/ebcl_dev_container) ⑂ — EB corbos Linux SDK dev container
 - [ecal-gpsd-client](https://github.com/junyang0412/ecal-gpsd-client) ⑂ — eCAL interface to the linux gps service daemon
-- [edge-impulse-sdk-zephyr](https://github.com/junyang0412/edge-impulse-sdk-zephyr) ⑂ — Edge Impulse SDK Zephyr module
 - [elos](https://github.com/junyang0412/elos) ⑂ — elos -- event logging and management with normalized output-format for Linux
 - [embassy](https://github.com/junyang0412/embassy) ⑂ — Modern embedded framework, using Rust and async.
 - [embed-ai-assist](https://github.com/junyang0412/embed-ai-assist) ⑂ — AI-assisted embedded development automation framework
 - [embed-ai-tool](https://github.com/junyang0412/embed-ai-tool) ⑂ — 面向 AI 编程助手的嵌入式开发技能集，为大模型提供 MCU 固件开发全流程能力。涵盖多工具链构建（Keil / IAR / CMake / PlatformIO）、烧录、GDB 调试、串口监视、M…
 - [embeddedRTPS-Linux](https://github.com/junyang0412/embeddedRTPS-Linux) ⑂ — —
 - [embeddedRTPS-STM32](https://github.com/junyang0412/embeddedRTPS-STM32) ⑂ — —
-- [erika3](https://github.com/junyang0412/erika3) ⑂ — ERIKA Enterprise v3 RTOS
 - [etl](https://github.com/junyang0412/etl) ⑂ — Embedded Template Library
 - [expo](https://github.com/junyang0412/expo) ⑂ — An open-source framework for making universal native apps with React. Expo runs on Android, iOS, an…
 - [fineftp-server](https://github.com/junyang0412/fineftp-server) ⑂ — 📦 C++ FTP Server Library for Windows 🪟, Linux 🐧 & more 💾
@@ -936,10 +932,6 @@
 - [fls](https://github.com/junyang0412/fls) ⑂ — An embedded target flashing tool that runs in linux
 - [foxbms-posix](https://github.com/junyang0412/foxbms-posix) ⑂ — foxBMS 2 POSIX port — runs BMS application on Linux via SocketCAN
 - [fprime](https://github.com/junyang0412/fprime) ⑂ — F' - A flight software and embedded systems framework
-- [fprime-zephyr](https://github.com/junyang0412/fprime-zephyr) ⑂ — Zephyr RTOS package
-- [FreeRTOS](https://github.com/junyang0412/FreeRTOS) ⑂ — 'Classic' FreeRTOS distribution.  Started as Git clone of FreeRTOS SourceForge SVN repo.  Submodule…
-- [FreeRTOS-Kernel](https://github.com/junyang0412/FreeRTOS-Kernel) ⑂ — FreeRTOS kernel files only, submoduled into https://github.com/FreeRTOS/FreeRTOS and various other…
-- [FreeRTOS-Kernel-Book](https://github.com/junyang0412/FreeRTOS-Kernel-Book) ⑂ — —
 - [fursoy-cpu](https://github.com/junyang0412/fursoy-cpu) ⑂ — 64-bit out-of-order superscalar RISC-V processor (RV64IMAFDV + Zba/Zbb) in SystemVerilog. Boots Lin…
 - [fzi-driver](https://github.com/junyang0412/fzi-driver) ⑂ — Fahrermodell, welches im Projekt SETLevel entwickelt wurde.
 - [gem5-riscv-ccc](https://github.com/junyang0412/gem5-riscv-ccc) ⑂ — A gem5 fork with rudimentary RISC-V Full System support and an custom extension interface. Extensio…
@@ -967,23 +959,18 @@
 - [mirage](https://github.com/junyang0412/mirage) ⑂ — MirageOS is a library operating system that constructs unikernels
 - [modern-embedded-programming-course](https://github.com/junyang0412/modern-embedded-programming-course) ⑂ — Companion repository to the "Modern Embedded Systems Programming" video course.
 - [Nancy](https://github.com/junyang0412/Nancy) ⑂ — Nancy是采用C++11编写的轻量Linux网络库。基于事件，扩展性强，可灵活定制，对TCP协议支持良好。
-- [netxduo](https://github.com/junyang0412/netxduo) ⑂ — Eclipse ThreadX - NetXDuo is an advanced, industrial-grade TCP/IP network stack designed specifical…
 - [ni-python-driver-community-examples](https://github.com/junyang0412/ni-python-driver-community-examples) ⑂ — This repo contains additional python examples for NI instrument drivers.
 - [nrf-hal](https://github.com/junyang0412/nrf-hal) ⑂ — A Rust HAL for the nRF family of devices
-- [nuttx](https://github.com/junyang0412/nuttx) ⑂ — Apache NuttX is a mature, real-time embedded operating system (RTOS)
 - [OOP-in-C](https://github.com/junyang0412/OOP-in-C) ⑂ — Simple and efficient implementation of OOP in C suitable for real-time embedded systems.
 - [open-amp](https://github.com/junyang0412/open-amp) ⑂ — The main OpenAMP library implementing RPMSG, Virtio, and Remoteproc for RTOS etc
 - [openocd](https://github.com/junyang0412/openocd) ⑂ — Official OpenOCD Read-Only Mirror (no pull requests)
 - [openpilot](https://github.com/junyang0412/openpilot) ⑂ — openpilot is an open source driver assistance system. openpilot performs the functions of Automated…
 - [OpenSML](https://github.com/junyang0412/OpenSML) ⑂ — Open Sources SoftMotion Light For CiA402 Servo Drivers
 - [opensocket](https://github.com/junyang0412/opensocket) ⑂ — Linux and Android use epoll, iOS and Mac use kqueue, Windows use IOCP(wepoll).other systems use sel…
-- [openthread-Google](https://github.com/junyang0412/openthread-Google) ⑂ — openthread module for Zephyr, not a mirror of the official openthread repository
 - [paperclip-desktop](https://github.com/junyang0412/paperclip-desktop) ⑂ — Paperclip Desktop is an unofficial Electron wrapper around Paperclip. It bundles Paperclip (via the…
-- [plo](https://github.com/junyang0412/plo) ⑂ — Phoenix-RTOS loader
 - [pytest-embedded](https://github.com/junyang0412/pytest-embedded) ⑂ — A pytest plugin that designed for embedded testing
 - [qpc](https://github.com/junyang0412/qpc) ⑂ — QP/C real-time embedded framework/RTOS for embedded systems based on active objects (actors) and hi…
 - [qpcpp](https://github.com/junyang0412/qpcpp) ⑂ — QP/C++ real-time embedded framework/RTOS for embedded systems based on active objects (actors) and…
-- [qpcpp-zephyr-app](https://github.com/junyang0412/qpcpp-zephyr-app) ⑂ — Example project and starting point for creating QP/C++-Zephyr applications.
 - [quickemu](https://github.com/junyang0412/quickemu) ⑂ — Quickly create and run optimised Windows, macOS and Linux virtual machines
 - [reactor-uc](https://github.com/junyang0412/reactor-uc) ⑂ — A lightweight reactor runtime targeted at distributed resource-constrained embedded systems
 - [real-time-edge-linux](https://github.com/junyang0412/real-time-edge-linux) ⑂ — PREEMPT_RT Linux for Real-time Edge Software
@@ -996,24 +983,16 @@
 - [riscv-vp-plusplus](https://github.com/junyang0412/riscv-vp-plusplus) ⑂ — RISCV-VP++ is a extended and improved successor of the RISC-V based Virtual Prototype (VP) RISC-V V…
 - [RISCV-VP2](https://github.com/junyang0412/RISCV-VP2) ⑂ — —
 - [RoboRacer-3DLiDAR](https://github.com/junyang0412/RoboRacer-3DLiDAR) ⑂ — This repository contains the drivers to directly include the Livox MID-360 into the existing RoboRa…
-- [rt-thread](https://github.com/junyang0412/rt-thread) ⑂ — RT-Thread is an open source IoT Real-Time Operating System (RTOS).
-- [rtos-docs](https://github.com/junyang0412/rtos-docs) ⑂ — —
 - [sharedstate](https://github.com/junyang0412/sharedstate) ⑂ — Application state in shared memory for python on GNU/Linux
 - [shim](https://github.com/junyang0412/shim) ⑂ — UEFI shim loader
 - [slimbootloader](https://github.com/junyang0412/slimbootloader) ⑂ — Visit http://slimbootloader.github.io for documentation
-- [Super-Simple-Tasker](https://github.com/junyang0412/Super-Simple-Tasker) ⑂ — Event-driven, preemptive, priority-based, hardware RTOS for ARM Cortex-M.
 - [swupdate](https://github.com/junyang0412/swupdate) ⑂ — Software Update for Embedded Systems
 - [tap-windows6](https://github.com/junyang0412/tap-windows6) ⑂ — Windows TAP driver (NDIS 6)
 - [tart](https://github.com/junyang0412/tart) ⑂ — macOS and Linux VMs on Apple Silicon to use in CI and other automations
-- [threadx](https://github.com/junyang0412/threadx) ⑂ — Azure RTOS ThreadX is an advanced real-time operating system (RTOS) designed specifically for deepl…
 - [tock-bootloader](https://github.com/junyang0412/tock-bootloader) ⑂ — Software bootloader for boards running Tock.
-- [uC-OS3](https://github.com/junyang0412/uC-OS3) ⑂ — µC/OS-III is a preemptive, highly portable, and scalable real-time kernel. Designed for ease of use…
 - [wg-osep](https://github.com/junyang0412/wg-osep) ⑂ — The Open-Source Engineering Process WG examines how software engineering processes can be used to f…
 - [winboat](https://github.com/junyang0412/winboat) ⑂ — Run Windows apps on 🐧 Linux with ✨ seamless integration
 - [Xilinx-FPGA-PCIe-XDMA-Tutorial](https://github.com/junyang0412/Xilinx-FPGA-PCIe-XDMA-Tutorial) ⑂ — Xilinx FPGA PCIe 保姆级教程 ——基于 PCIe XDMA IP核
-- [zephyr](https://github.com/junyang0412/zephyr) ⑂ — Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, sec…
-- [zephyr-ci](https://github.com/junyang0412/zephyr-ci) ⑂ — Docker Image used to build the EtherCAT Master Stack Software EC-Master for Zephyr.
-- [zephyr-samples-builder](https://github.com/junyang0412/zephyr-samples-builder) ⑂ — —
 
 ## 通信与网络（62）
 
@@ -1167,7 +1146,7 @@
 - [zsvirt](https://github.com/junyang0412/zsvirt) ⑂ — Core IaaS engine and cloud infrastructure foundation of ZSvirt
 - [zvec](https://github.com/junyang0412/zvec) ⑂ — A lightweight, lightning-fast, in-process vector database
 
-## 编程语言与基础库（293）
+## 编程语言与基础库（287）
 
 - [abp](https://github.com/junyang0412/abp) ⑂ — Open Source Web Application Framework for ASP.NET Core. Offers an opinionated architecture to build…
 - [ACMSimPy](https://github.com/junyang0412/ACMSimPy) ⑂ — AC Machine Simulation in Python
@@ -1183,7 +1162,6 @@
 - [aos_core_lib_cpp](https://github.com/junyang0412/aos_core_lib_cpp) ⑂ — Aos identity and access manager library
 - [aos_core_sm_cpp](https://github.com/junyang0412/aos_core_sm_cpp) ⑂ — —
 - [application-framework-vector](https://github.com/junyang0412/application-framework-vector) ⑂ — Vector Application Framework
-- [ariel-os](https://github.com/junyang0412/ariel-os) ⑂ — Ariel OS is a library operating system for secure, memory-safe, low-power Internet of Things, writt…
 - [arrow-rs](https://github.com/junyang0412/arrow-rs) ⑂ — Official Rust implementation of Apache Arrow
 - [asn1c](https://github.com/junyang0412/asn1c) ⑂ — The ASN.1 Compiler
 - [assimp_view](https://github.com/junyang0412/assimp_view) ⑂ — The Asset-Importer-Lib Viewer
@@ -1272,12 +1250,9 @@
 - [folly](https://github.com/junyang0412/folly) ⑂ — An open-source C++ library developed and used at Facebook.
 - [foxglove-sdk](https://github.com/junyang0412/foxglove-sdk) ⑂ — Multimodal visualization and data platform
 - [framework](https://github.com/junyang0412/framework) ⑂ — The open-source hardware test framework.
-- [FreeACT](https://github.com/junyang0412/FreeACT) ⑂ — FreeACT is a minimal Active Object (Actor) framework for FreeRTOS
-- [FreeRTOS-Plus-TCP](https://github.com/junyang0412/FreeRTOS-Plus-TCP) ⑂ — FreeRTOS-Plus-TCP library repository. +TCP files only. Submoduled into https://github.com/FreeRTOS/…
 - [fzi-aura-sdk](https://github.com/junyang0412/fzi-aura-sdk) ⑂ — A python SDK to access the data in the FZI-AURA dataset. The SDK makes the exported scene-oriented…
 - [gdal](https://github.com/junyang0412/gdal) ⑂ — GDAL is an open source X/MIT licensed translator library for raster and vector geospatial data form…
 - [geant4](https://github.com/junyang0412/geant4) ⑂ — Geant4 toolkit for the simulation of the passage of particles through matter - NIM A 506 (2003) 250…
-- [genode](https://github.com/junyang0412/genode) ⑂ — Genode OS Framework
 - [ghidra](https://github.com/junyang0412/ghidra) ⑂ — Ghidra is a software reverse engineering (SRE) framework
 - [gismo](https://github.com/junyang0412/gismo) ⑂ — G+Smo (pronounced gismo or gizmo) is a C++ library for isogeometric analysis (IGA). Geometry plus s…
 - [gr](https://github.com/junyang0412/gr) ⑂ — GR framework: a graphics library for visualisation applications
@@ -1429,8 +1404,6 @@
 - [ThermofluidStream](https://github.com/junyang0412/ThermofluidStream) ⑂ — The DLR Thermofluid Stream Library
 - [ThermoSysPro](https://github.com/junyang0412/ThermoSysPro) ⑂ — ThermoSysPro is a library providing model components in the disciplines of thermal hydraulics and i…
 - [threadpool](https://github.com/junyang0412/threadpool) ⑂ — threadpool is a cross-platform thread pool library based on boost C++ libraries.
-- [threadx-experiments](https://github.com/junyang0412/threadx-experiments) ⑂ — Demo code for Rust on ThreadX
-- [threadx-rust](https://github.com/junyang0412/threadx-rust) ⑂ — —
 - [thrust](https://github.com/junyang0412/thrust) ⑂ — The C++ parallel algorithms library.
 - [Tkinter-Designer](https://github.com/junyang0412/Tkinter-Designer) ⑂ — An easy and fast way to create a Python GUI 🐍
 - [top_uav_cpp](https://github.com/junyang0412/top_uav_cpp) ⑂ — Software-Tool zur analytischen Bestimmung zeitoptimaler Trajektorien für Multikopterdrohnen unter B…
@@ -1495,7 +1468,7 @@
 - [Tire_Parameter_and_Uncertainty_Estimation](https://github.com/junyang0412/Tire_Parameter_and_Uncertainty_Estimation) ⑂ — Tire Parameter and Uncertainty Estimation for Real-World Data with Bayesian Optimization
 - [WelSimAutoTests](https://github.com/junyang0412/WelSimAutoTests) ⑂ — Regression test cases for WELSIM
 
-## 前端、应用与工具链（187）
+## 前端、应用与工具链（185）
 
 - [algorithm-visualizer](https://github.com/junyang0412/algorithm-visualizer) ⑂ — :fireworks:Interactive Online Platform that Visualizes Algorithms from Code
 - [allure3](https://github.com/junyang0412/allure3) ⑂ — Allure Report is a flexible multi-language test report tool to show you a detailed representation o…
@@ -1557,7 +1530,6 @@
 - [GMAT-NASA](https://github.com/junyang0412/GMAT-NASA) ⑂ — 基于NASA的开源软件General Mission Analysis Tool（GMAT）的行星际转移轨道算例
 - [gsn2x](https://github.com/junyang0412/gsn2x) ⑂ — Tool to create graphical representations of Goal Structuring Notations from YAML.
 - [GTL](https://github.com/junyang0412/GTL) ⑂ — GTL Template Language
-- [headunit-desktop](https://github.com/junyang0412/headunit-desktop) ⑂ — HeadUnit Desktop is a car PC software built with Qt 5 and QML
 - [HesaiLidar_DriveWorks_Plugin](https://github.com/junyang0412/HesaiLidar_DriveWorks_Plugin) ⑂ — —
 - [Hippy](https://github.com/junyang0412/Hippy) ⑂ — Hippy is designed to easily build cross-platform dynamic apps. 👏
 - [hopsan](https://github.com/junyang0412/hopsan) ⑂ — Hopsan is a free multi-domain system simulation tool developed at the division of Fluid and mechatr…
@@ -1585,7 +1557,6 @@
 - [newton-asv](https://github.com/junyang0412/newton-asv) ⑂ — airspeed velocity dashboard for Newton
 - [next-ai-draw-io](https://github.com/junyang0412/next-ai-draw-io) ⑂ — A next.js web application that integrates AI capabilities with draw.io diagrams. This app allows yo…
 - [niveristand-communications-bus-template](https://github.com/junyang0412/niveristand-communications-bus-template) ⑂ — Template custom device for using communications buses in VeriStand
-- [noctalia](https://github.com/junyang0412/noctalia) ⑂ — A sleek, customizable desktop shell crafted for Wayland.
 - [noVNC](https://github.com/junyang0412/noVNC) ⑂ — VNC client web application
 - [ns3-lena-nb](https://github.com/junyang0412/ns3-lena-nb) ⑂ — This repository includes LENA-NB, an NB-IoT extension to ns-3.
 - [ogre-audiovideo](https://github.com/junyang0412/ogre-audiovideo) ⑂ — plugins for theora video playback and openAL audio
@@ -1780,7 +1751,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（808）
+## 其他 / 未分类（803）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -1928,7 +1899,6 @@
 - [conduit](https://github.com/junyang0412/conduit) ⑂ — Simplified Data Exchange for HPC Simulations
 - [Connector](https://github.com/junyang0412/Connector) ⑂ — EDC core services including data plane and control plane
 - [container-management](https://github.com/junyang0412/container-management) ⑂ — container-management
-- [contiki](https://github.com/junyang0412/contiki) ⑂ — The official git repository for Contiki, the open source OS for the Internet of Things
 - [controlOS](https://github.com/junyang0412/controlOS) ⑂ — —
 - [controlOS_demo](https://github.com/junyang0412/controlOS_demo) ⑂ — controlOS in action
 - [coopdet3d](https://github.com/junyang0412/coopdet3d) ⑂ — —
@@ -1960,7 +1930,6 @@
 - [curve](https://github.com/junyang0412/curve) ⑂ — —
 - [cviz](https://github.com/junyang0412/cviz) ⑂ — —
 - [cxdb](https://github.com/junyang0412/cxdb) ⑂ — —
-- [cyberQNX](https://github.com/junyang0412/cyberQNX) ⑂ — —
 - [d3](https://github.com/junyang0412/d3) ⑂ — Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada:
 - [dairlib](https://github.com/junyang0412/dairlib) ⑂ — —
 - [dakota](https://github.com/junyang0412/dakota) ⑂ — The core Dakota project
@@ -2109,6 +2078,7 @@
 - [hd-map-asset-example](https://github.com/junyang0412/hd-map-asset-example) ⑂ — —
 - [hdlcoder-support-package-for-nifpga-hardware](https://github.com/junyang0412/hdlcoder-support-package-for-nifpga-hardware) ⑂ — —
 - [hdr-imaging](https://github.com/junyang0412/hdr-imaging) ⑂ — HDR Imaging with Local and Global Tonemapping
+- [headunit-desktop](https://github.com/junyang0412/headunit-desktop) ⑂ — HeadUnit Desktop is a car PC software built with Qt 5 and QML
 - [heimlig](https://github.com/junyang0412/heimlig) ⑂ — —
 - [helios](https://github.com/junyang0412/helios) ⑂ — —
 - [hephaestus](https://github.com/junyang0412/hephaestus) ⑂ — Hephaestus project main repository
@@ -2162,7 +2132,6 @@
 - [l3pilot-cdf](https://github.com/junyang0412/l3pilot-cdf) ⑂ — L3Pilot Common Data Format
 - [l4re-core](https://github.com/junyang0412/l4re-core) ⑂ — The core components of the L4Re operating system.
 - [l5kit](https://github.com/junyang0412/l5kit) ⑂ — L5Kit - https://woven.toyota
-- [Lab-Project-FreeRTOS-POSIX](https://github.com/junyang0412/Lab-Project-FreeRTOS-POSIX) ⑂ — This repository contains FreeRTOS+POSIX source code, which could be consumed as a submodule.
 - [labview-cyclonedx-sbom](https://github.com/junyang0412/labview-cyclonedx-sbom) ⑂ — VI Package for producing SBOMs for LabVIEW Code
 - [LabVIEW-Multiwork-Thread-Example](https://github.com/junyang0412/LabVIEW-Multiwork-Thread-Example) ⑂ — 启动多线程Worker的范例
 - [Lagrange](https://github.com/junyang0412/Lagrange) ⑂ — —
@@ -2172,7 +2141,6 @@
 - [lcm](https://github.com/junyang0412/lcm) ⑂ — Lightweight Communications and Marshalling
 - [LeapVAD](https://github.com/junyang0412/LeapVAD) ⑂ — —
 - [lekiwi](https://github.com/junyang0412/lekiwi) ⑂ — —
-- [levelx](https://github.com/junyang0412/levelx) ⑂ — Eclipse ThreadX - LevelX Provides Flash Wear Leveling for FileX and Stand Alone purposes.
 - [lexy](https://github.com/junyang0412/lexy) ⑂ — C++ parsing DSL
 - [libadore](https://github.com/junyang0412/libadore) ⑂ — —
 - [libfaketime](https://github.com/junyang0412/libfaketime) ⑂ — libfaketime modifies the system time for a single application
@@ -2247,12 +2215,12 @@
 - [Newton-Lightwheel](https://github.com/junyang0412/Newton-Lightwheel) ⑂ — —
 - [nextfoam-cfd](https://github.com/junyang0412/nextfoam-cfd) ⑂ — NextFOAM-2405 ;  changes until May 21 2024 are applied.
 - [NixOS-WSL](https://github.com/junyang0412/NixOS-WSL) ⑂ — NixOS on WSL(2) [maintainer=@nzbr]
+- [noctalia](https://github.com/junyang0412/noctalia) ⑂ — A sleek, customizable desktop shell crafted for Wayland.
 - [node-nfqueue](https://github.com/junyang0412/node-nfqueue) ⑂ — —
 - [node-red](https://github.com/junyang0412/node-red) ⑂ — Low-code programming for event-driven applications
 - [ns3-federate](https://github.com/junyang0412/ns3-federate) ⑂ — —
 - [nuscenes-devkit1](https://github.com/junyang0412/nuscenes-devkit1) ⑂ — —
 - [nuscenes2mcap](https://github.com/junyang0412/nuscenes2mcap) ⑂ — Convert nuscenes data to mcap file format
-- [nuttx_openamp_open-amp](https://github.com/junyang0412/nuttx_openamp_open-amp) ⑂ — —
 - [oatpp-openssl](https://github.com/junyang0412/oatpp-openssl) ⑂ — OpenSSL adaptor for Oat++ applications
 - [OcclusionAwareMotionPlanning](https://github.com/junyang0412/OcclusionAwareMotionPlanning) ⑂ — —
 - [OccNet](https://github.com/junyang0412/OccNet) ⑂ — [ICCV 2023] OccNet: Scene as Occupancy
@@ -2324,7 +2292,6 @@
 - [OSTAR-Quickstart](https://github.com/junyang0412/OSTAR-Quickstart) ⑂ — —
 - [OVAL-Assets](https://github.com/junyang0412/OVAL-Assets) ⑂ — OVAL Marketplace
 - [p3com](https://github.com/junyang0412/p3com) ⑂ — p3com
-- [packages](https://github.com/junyang0412/packages) ⑂ — packages index repository for rt-thread
 - [pamy2](https://github.com/junyang0412/pamy2) ⑂ — —
 - [PandaWiki](https://github.com/junyang0412/PandaWiki) ⑂ — PandaWiki 是一款 AI 大模型驱动的开源知识库搭建系统，帮助你快速构建智能化的 产品文档、技术文档、FAQ、博客系统，借助大模型的力量为你提供 AI 创作、AI 问答、AI 搜索等能力。
 - [ParkingE2E](https://github.com/junyang0412/ParkingE2E) ⑂ — —
@@ -2394,7 +2361,6 @@
 - [RFlySimSafe](https://github.com/junyang0412/RFlySimSafe) ⑂ — —
 - [ridiflo](https://github.com/junyang0412/ridiflo) ⑂ — —
 - [Ring-Log](https://github.com/junyang0412/Ring-Log) ⑂ — Ring-Log是一个高效简洁的C++异步日志， 其特点是效率高（每秒支持至少125万+日志写入）、易拓展，尤其适用于频繁写日志的场景
-- [RIOT](https://github.com/junyang0412/RIOT) ⑂ — RIOT -  The friendly OS for IoT
 - [RiskMV-DPO](https://github.com/junyang0412/RiskMV-DPO) ⑂ — —
 - [rmf_demos](https://github.com/junyang0412/rmf_demos) ⑂ — Demonstrations of the OpenRMF software
 - [RoadBEV](https://github.com/junyang0412/RoadBEV) ⑂ — Codes for RoadBEV: road surface reconstruction in Bird's Eye View

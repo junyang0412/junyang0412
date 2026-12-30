@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1157 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1192 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -667,26 +667,27 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（269）
+## SDV平台软件（304）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
 | 4.1 中间件 · 应用层接口 | 3 |
-| 4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 120 |
-| 4.3 中间件 · S-CORE 软件栈 | 8 |
-| 4.4 中间件 · 数据抽象层（KUKSA / VSS） | 21 |
-| 4.5 中间件 · 运行时与编排 | 16 |
-| 4.6 MBSE 与建模 | 5 |
-| 4.7 车规 Hypervisor 与虚拟化 | 28 |
-| 4.8 标定与诊断 | 22 |
-| 4.9 SDV 虚拟验证平台 | 6 |
-| 4.10 基于 AI 的 Dark Factory | 4 |
-| 4.11 Rust 生态与车规 Rust | 10 |
-| 4.12 云端平台与 AI 编排 | 4 |
-| 4.13 SDV 项目与参考栈 | 11 |
-| 4.14 商用车 SDV 平台 | 0 |
-| 4.15 自动测试软件 | 0 |
-| 4.16 其他 SDV 资源 | 11 |
+| 4.2 操作系统 OS / Operating systems & RTOS | 45 |
+| 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 119 |
+| 4.4 中间件 · S-CORE 软件栈 | 8 |
+| 4.5 中间件 · 数据抽象层（KUKSA / VSS） | 21 |
+| 4.6 中间件 · 运行时与编排 | 16 |
+| 4.7 MBSE 与建模 | 5 |
+| 4.8 车规 Hypervisor 与虚拟化 | 20 |
+| 4.9 标定与诊断 | 22 |
+| 4.10 SDV 虚拟验证平台 | 6 |
+| 4.11 基于 AI 的 Dark Factory | 4 |
+| 4.12 Rust 生态与车规 Rust | 10 |
+| 4.13 云端平台与 AI 编排 | 4 |
+| 4.14 SDV 项目与参考栈 | 10 |
+| 4.15 商用车 SDV 平台 | 0 |
+| 4.16 自动测试软件 | 0 |
+| 4.17 其他 SDV 资源 | 11 |
 
 ### 4.1 中间件 · 应用层接口（3）
 
@@ -696,7 +697,57 @@
 | [application-framework](https://github.com/junyang0412/application-framework) ⑂ | — |
 | [vehicle-api](https://github.com/junyang0412/vehicle-api) ⑂ | — |
 
-### 4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）（120）
+### 4.2 操作系统 OS / Operating systems & RTOS（45）
+
+| 仓库 / Repo | 说明 |
+| --- | --- |
+| [aos-miosix](https://github.com/junyang0412/aos-miosix) ⑂ | AOS course: embedded and real-time OS examples with Miosix |
+| [aos_core_zephyr](https://github.com/junyang0412/aos_core_zephyr) ⑂ | Aos core application for Zephyr RTOS |
+| [ariel-os](https://github.com/junyang0412/ariel-os) ⑂ | Ariel OS is a library operating system for secure, memory-safe, low-power Internet of Things, written in Rust |
+| [challenge-threadx-and-beyond](https://github.com/junyang0412/challenge-threadx-and-beyond) ⑂ | Eclipse ThreadX is the first and only open source Real-Time Operating System (RTOS) certified for safety-critical appli… |
+| [contiki](https://github.com/junyang0412/contiki) ⑂ | The official git repository for Contiki, the open source OS for the Internet of Things |
+| [cyberQNX](https://github.com/junyang0412/cyberQNX) ⑂ | — |
+| [edge-impulse-sdk-zephyr](https://github.com/junyang0412/edge-impulse-sdk-zephyr) ⑂ | Edge Impulse SDK Zephyr module |
+| [Embedded-AI](https://github.com/junyang0412/Embedded-AI) ⑂ | A hands-on learning project demonstrating Embedded AI (TinyML) deployment on STM32F4 microcontrollers. Combines FreeRTO… |
+| [erika3](https://github.com/junyang0412/erika3) ⑂ | ERIKA Enterprise v3 RTOS |
+| [fprime-zephyr](https://github.com/junyang0412/fprime-zephyr) ⑂ | Zephyr RTOS package |
+| [FreeACT](https://github.com/junyang0412/FreeACT) ⑂ | FreeACT is a minimal Active Object (Actor) framework for FreeRTOS |
+| [FreeRTOS](https://github.com/junyang0412/FreeRTOS) ⑂ | 'Classic' FreeRTOS distribution.  Started as Git clone of FreeRTOS SourceForge SVN repo.  Submodules the kernel. |
+| [FreeRTOS-Kernel](https://github.com/junyang0412/FreeRTOS-Kernel) ⑂ | FreeRTOS kernel files only, submoduled into https://github.com/FreeRTOS/FreeRTOS and various other repos. |
+| [FreeRTOS-Kernel-Book](https://github.com/junyang0412/FreeRTOS-Kernel-Book) ⑂ | — |
+| [FreeRTOS-Plus-TCP](https://github.com/junyang0412/FreeRTOS-Plus-TCP) ⑂ | FreeRTOS-Plus-TCP library repository. +TCP files only. Submoduled into https://github.com/FreeRTOS/FreeRTOS and various… |
+| [genode](https://github.com/junyang0412/genode) ⑂ | Genode OS Framework |
+| [Lab-Project-FreeRTOS-POSIX](https://github.com/junyang0412/Lab-Project-FreeRTOS-POSIX) ⑂ | This repository contains FreeRTOS+POSIX source code, which could be consumed as a submodule. |
+| [levelx](https://github.com/junyang0412/levelx) ⑂ | Eclipse ThreadX - LevelX Provides Flash Wear Leveling for FileX and Stand Alone purposes. |
+| [linuxqvmguestshmdriver](https://github.com/junyang0412/linuxqvmguestshmdriver) ⑂ | Linux kernel driver to access QNX Hypervisor shared memory |
+| [lionsos](https://github.com/junyang0412/lionsos) ⑂ | A secure, fast, and adaptable OS based on the seL4 microkernel |
+| [microkit](https://github.com/junyang0412/microkit) ⑂ | Microkit - A simple operating system framework for the seL4 microkernel |
+| [netxduo](https://github.com/junyang0412/netxduo) ⑂ | Eclipse ThreadX - NetXDuo is an advanced, industrial-grade TCP/IP network stack designed specifically for deeply embedd… |
+| [nuttx](https://github.com/junyang0412/nuttx) ⑂ | Apache NuttX is a mature, real-time embedded operating system (RTOS) |
+| [nuttx_openamp_open-amp](https://github.com/junyang0412/nuttx_openamp_open-amp) ⑂ | — |
+| [openthread-Google](https://github.com/junyang0412/openthread-Google) ⑂ | openthread module for Zephyr, not a mirror of the official openthread repository |
+| [packages](https://github.com/junyang0412/packages) ⑂ | packages index repository for rt-thread |
+| [phoenix-rtos-kernel](https://github.com/junyang0412/phoenix-rtos-kernel) ⑂ | Phoenix-RTOS microkernel repository |
+| [plo](https://github.com/junyang0412/plo) ⑂ | Phoenix-RTOS loader |
+| [qpcpp-zephyr-app](https://github.com/junyang0412/qpcpp-zephyr-app) ⑂ | Example project and starting point for creating QP/C++-Zephyr applications. |
+| [RIOT](https://github.com/junyang0412/RIOT) ⑂ | RIOT -  The friendly OS for IoT |
+| [rt-thread](https://github.com/junyang0412/rt-thread) ⑂ | RT-Thread is an open source IoT Real-Time Operating System (RTOS). |
+| [rtos-docs](https://github.com/junyang0412/rtos-docs) ⑂ | — |
+| [rust-sel4](https://github.com/junyang0412/rust-sel4) ⑂ | Rust support for seL4 userspace |
+| [sddf](https://github.com/junyang0412/sddf) ⑂ | A collection of interfaces, libraries and tools for writing device drivers for seL4 that allow accessing devices secure… |
+| [seL4](https://github.com/junyang0412/seL4) ⑂ | The seL4 microkernel |
+| [seL4-nix-utils](https://github.com/junyang0412/seL4-nix-utils) ⑂ | Nix tooling for the seL4 microkernel & ecosystem |
+| [Super-Simple-Tasker](https://github.com/junyang0412/Super-Simple-Tasker) ⑂ | Event-driven, preemptive, priority-based, hardware RTOS for ARM Cortex-M. |
+| [threadx](https://github.com/junyang0412/threadx) ⑂ | Azure RTOS ThreadX is an advanced real-time operating system (RTOS) designed specifically for deeply embedded applicati… |
+| [threadx-experiments](https://github.com/junyang0412/threadx-experiments) ⑂ | Demo code for Rust on ThreadX |
+| [threadx-rust](https://github.com/junyang0412/threadx-rust) ⑂ | — |
+| [trampoline](https://github.com/junyang0412/trampoline) ⑂ | Trampoline is a static RTOS for small embedded systems. Its API is aligned with OSEK/VDX OS and AUTOSAR OS 4.2 standard… |
+| [uC-OS3](https://github.com/junyang0412/uC-OS3) ⑂ | µC/OS-III is a preemptive, highly portable, and scalable real-time kernel. Designed for ease of use on a huge number of… |
+| [zephyr](https://github.com/junyang0412/zephyr) ⑂ | Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multipl… |
+| [zephyr-ci](https://github.com/junyang0412/zephyr-ci) ⑂ | Docker Image used to build the EtherCAT Master Stack Software EC-Master for Zephyr. |
+| [zephyr-samples-builder](https://github.com/junyang0412/zephyr-samples-builder) ⑂ | — |
+
+### 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）（119）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -782,7 +833,6 @@
 | [ssas-public](https://github.com/junyang0412/ssas-public) ⑂ | Simple AUTOSAR Basic Software |
 | [STM32_AUTOSAR](https://github.com/junyang0412/STM32_AUTOSAR) ⑂ | STM32F407 AUTOSAR CAN Communication Stack Demo with DBC Generator and UDS Diagnostics |
 | [Time-Sensitive-Network-Verification-via-TTTech-Evaluation-Board](https://github.com/junyang0412/Time-Sensitive-Network-Verification-via-TTTech-Evaluation-Board) ⑂ | A real testbed for TSN |
-| [trampoline](https://github.com/junyang0412/trampoline) ⑂ | Trampoline is a static RTOS for small embedded systems. Its API is aligned with OSEK/VDX OS and AUTOSAR OS 4.2 standard… |
 | [TSN-DRL-TAS](https://github.com/junyang0412/TSN-DRL-TAS) ⑂ | Deep-Reinforcement-Learning-based Scheduler for Time-Aware Shaper in In-Vehicle Networks |
 | [TSN-INSIM](https://github.com/junyang0412/TSN-INSIM) ⑂ | INSIM: A Modular Simulation Platform for TSN-based In-Vehicle Networks |
 | [tsnkit](https://github.com/junyang0412/tsnkit) ⑂ | A scheduling and benchmark toolkit for Time-Sensitive Networking in Python |
@@ -821,7 +871,7 @@
 | [zenohex](https://github.com/junyang0412/zenohex) ⑂ | Elixir API for Zenoh |
 | [zsomeip](https://github.com/junyang0412/zsomeip) ⑂ | Zserio services and publish-subscribe over SOME/IP |
 
-### 4.3 中间件 · S-CORE 软件栈（8）
+### 4.4 中间件 · S-CORE 软件栈（8）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -834,7 +884,7 @@
 | [TCK](https://github.com/junyang0412/TCK) ⑂ | Eclipse S-CORE Verified - Technology Compatibily Kit (TCK) |
 | [tooling](https://github.com/junyang0412/tooling) ⑂ | Tooling for Eclipse S-CORE |
 
-### 4.4 中间件 · 数据抽象层（KUKSA / VSS）（21）
+### 4.5 中间件 · 数据抽象层（KUKSA / VSS）（21）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -860,7 +910,7 @@
 | [vss-gui-tool](https://github.com/junyang0412/vss-gui-tool) ⑂ | — |
 | [vss-tools](https://github.com/junyang0412/vss-tools) ⑂ | Software for working with VSS (https://github.com/COVESA/vehicle_signal_specification) |
 
-### 4.5 中间件 · 运行时与编排（16）
+### 4.6 中间件 · 运行时与编排（16）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -881,7 +931,7 @@
 | [timpani26](https://github.com/junyang0412/timpani26) ⑂ | Eclipse timpani provides Distributed real-time scheduling system with time-triggered execution capabilities  with AI Wo… |
 | [vision_pilot_model_recipes](https://github.com/junyang0412/vision_pilot_model_recipes) ⑂ | Inference, containerization and middleware recipes for Vision Pilot related AI models |
 
-### 4.6 MBSE 与建模（5）
+### 4.7 MBSE 与建模（5）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -891,7 +941,7 @@
 | [sdv_experiments](https://github.com/junyang0412/sdv_experiments) ⑂ | — |
 | [SoftwareDefinedVehicleModelingLanguage](https://github.com/junyang0412/SoftwareDefinedVehicleModelingLanguage) ⑂ | a simple DSL for SDV understandable timing Analysis |
 
-### 4.7 车规 Hypervisor 与虚拟化（28）
+### 4.8 车规 Hypervisor 与虚拟化（20）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -907,24 +957,16 @@
 | [jailhouse](https://github.com/junyang0412/jailhouse) ⑂ | Linux-based partitioning hypervisor |
 | [l4_virtio-net-switch](https://github.com/junyang0412/l4_virtio-net-switch) ⑂ | Virtual network switch for multiple VIRTIO network devices. |
 | [lib-coqoshv-smevent](https://github.com/junyang0412/lib-coqoshv-smevent) ⑂ | COQOS Hypervisor State Manager Event Library |
-| [linuxqvmguestshmdriver](https://github.com/junyang0412/linuxqvmguestshmdriver) ⑂ | Linux kernel driver to access QNX Hypervisor shared memory |
-| [lionsos](https://github.com/junyang0412/lionsos) ⑂ | A secure, fast, and adaptable OS based on the seL4 microkernel |
 | [M3](https://github.com/junyang0412/M3) ⑂ | Microkernel-based system for heterogeneous manycores |
-| [microkit](https://github.com/junyang0412/microkit) ⑂ | Microkit - A simple operating system framework for the seL4 microkernel |
 | [NOVA](https://github.com/junyang0412/NOVA) ⑂ | NOVA Microhypervisor |
-| [phoenix-rtos-kernel](https://github.com/junyang0412/phoenix-rtos-kernel) ⑂ | Phoenix-RTOS microkernel repository |
 | [qemu-gzvm](https://github.com/junyang0412/qemu-gzvm) ⑂ | MediaTek GenieZone Hypervisor for QEMU |
 | [remote-virtio-gpu](https://github.com/junyang0412/remote-virtio-gpu) ⑂ | A UnifiedHMI project to provide a client-server based rendering engine. |
 | [rtshyper](https://github.com/junyang0412/rtshyper) ⑂ | An embedded hypervisor for mixed-critical system based on Rust |
-| [rust-sel4](https://github.com/junyang0412/rust-sel4) ⑂ | Rust support for seL4 userspace |
 | [safeg-auto](https://github.com/junyang0412/safeg-auto) ⑂ | Hypervisor for Automotive Control Systems |
-| [sddf](https://github.com/junyang0412/sddf) ⑂ | A collection of interfaces, libraries and tools for writing device drivers for seL4 that allow accessing devices secure… |
-| [seL4](https://github.com/junyang0412/seL4) ⑂ | The seL4 microkernel |
-| [seL4-nix-utils](https://github.com/junyang0412/seL4-nix-utils) ⑂ | Nix tooling for the seL4 microkernel & ecosystem |
 | [vdds](https://github.com/junyang0412/vdds) ⑂ | VDDS - The Virtio Ring Buffer & Shared Memory based DDS |
 | [xen](https://github.com/junyang0412/xen) ⑂ | Xen Hypervisor |
 
-### 4.8 标定与诊断（22）
+### 4.9 标定与诊断（22）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -951,7 +993,7 @@
 | [xcp-studio](https://github.com/junyang0412/xcp-studio) ⑂ | — |
 | [XCPlite](https://github.com/junyang0412/XCPlite) ⑂ | Simple implementation of the ASAM XCP on Ethernet (UDP) protocol |
 
-### 4.9 SDV 虚拟验证平台（6）
+### 4.10 SDV 虚拟验证平台（6）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -962,7 +1004,7 @@
 | [taktflow-embedded-production](https://github.com/junyang0412/taktflow-embedded-production) ⑂ | Taktflow Embedded Production — ARXML architecture, codegen tooling, production configs |
 | [V-DriveTwin-Virtual-ECU-Digital-Twin-ADAS-Software-in-the-Loop-Platform](https://github.com/junyang0412/V-DriveTwin-Virtual-ECU-Digital-Twin-ADAS-Software-in-the-Loop-Platform) ⑂ | V-DriveTwin is a software-defined vehicle simulation platform featuring Virtual ECUs, virtual CAN communication, digita… |
 
-### 4.10 基于 AI 的 Dark Factory（4）
+### 4.11 基于 AI 的 Dark Factory（4）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -971,7 +1013,7 @@
 | [attractor-software-factory](https://github.com/junyang0412/attractor-software-factory) ⑂ | Attractor software factory - clone of strongdm/attractor with implementation, 5 new DOT pipelines, and extensive docume… |
 | [forge-c](https://github.com/junyang0412/forge-c) ⑂ | — |
 
-### 4.11 Rust 生态与车规 Rust（10）
+### 4.12 Rust 生态与车规 Rust（10）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -986,7 +1028,7 @@
 | [uds_stack](https://github.com/junyang0412/uds_stack) ⑂ | Workspace repository for the MicroVision UDS Stack |
 | [veecle-os](https://github.com/junyang0412/veecle-os) ⑂ | Veecle Operating System for system development. |
 
-### 4.12 云端平台与 AI 编排（4）
+### 4.13 云端平台与 AI 编排（4）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -995,14 +1037,13 @@
 | [ocx-fiftyshades](https://github.com/junyang0412/ocx-fiftyshades) ⑂ | OCX26 Fity |
 | [symphony](https://github.com/junyang0412/symphony) ⑂ | Symphony project |
 
-### 4.13 SDV 项目与参考栈（11）
+### 4.14 SDV 项目与参考栈（10）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [aaos-sdv-demos](https://github.com/junyang0412/aaos-sdv-demos) ⑂ | — |
 | [aaos-sdv-telemetry-simulator](https://github.com/junyang0412/aaos-sdv-telemetry-simulator) ⑂ | — |
 | [challenge-sdv-coding-companion](https://github.com/junyang0412/challenge-sdv-coding-companion) ⑂ | — |
-| [challenge-threadx-and-beyond](https://github.com/junyang0412/challenge-threadx-and-beyond) ⑂ | Eclipse ThreadX is the first and only open source Real-Time Operating System (RTOS) certified for safety-critical appli… |
 | [eclipse-sdv-projects-landscape2](https://github.com/junyang0412/eclipse-sdv-projects-landscape2) ⑂ | Eclipse SDV Projects laid out using the Landscape2 project |
 | [horizon-sdv](https://github.com/junyang0412/horizon-sdv) ⑂ | — |
 | [nexus-sdv](https://github.com/junyang0412/nexus-sdv) ⑂ | — |
@@ -1011,15 +1052,15 @@
 | [SDV-oridori](https://github.com/junyang0412/SDV-oridori) ⑂ | — |
 | [valiants_TracingAndDebugging](https://github.com/junyang0412/valiants_TracingAndDebugging) ⑂ | team repository for tracing and debugging SDV Hackathon Challenge |
 
-### 4.14 商用车 SDV 平台（0）
+### 4.15 商用车 SDV 平台（0）
 
 _暂无_
 
-### 4.15 自动测试软件（0）
+### 4.16 自动测试软件（0）
 
 _暂无_
 
-### 4.16 其他 SDV 资源（11）
+### 4.17 其他 SDV 资源（11）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
