@@ -41,14 +41,6 @@ def count(path: str) -> int:
 
 
 def main() -> None:
-    try:
-        import fix_24_scope as _f24  # 一次性迁移钩子（应用后删除）
-
-        with open(README, encoding="utf-8") as fh:
-            _f24.apply(fh.read())
-    except ImportError:
-        pass
-
     lines = ["| 索引 | 收录 | 覆盖主题 |", "| --- | --- | --- |"]
     total = 0
     for filename, name, note in FILES:
