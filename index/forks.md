@@ -1,13 +1,13 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2542 个未进入汽车 / 机器人索引的公开仓库（其中 2529 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2539 个未进入汽车 / 机器人索引的公开仓库（其中 2526 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 315 |
+| 车载生态、SDV 与 V2X | 312 |
 | 仿真、渲染与 3D | 296 |
 | AI、LLM 与智能体 | 253 |
 | 嵌入式、内核与虚拟化 | 123 |
@@ -19,7 +19,7 @@
 | 教程、数据集与学习资料 | 92 |
 | 其他 / 未分类 | 808 |
 
-## 车载生态、SDV 与 V2X（315）
+## 车载生态、SDV 与 V2X（312）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -72,7 +72,6 @@
 - [automotive-dev-operator](https://github.com/junyang0412/automotive-dev-operator) ⑂ — —
 - [automotive-skills-suite](https://github.com/junyang0412/automotive-skills-suite) ⑂ — 100+ installable Claude skills covering Engineering areas such as, ISO 26262 functional safety, ISO…
 - [automotive-software-developer-workbench](https://github.com/junyang0412/automotive-software-developer-workbench) ⑂ — —
-- [automotive-viss2](https://github.com/junyang0412/automotive-viss2) ⑂ — —
 - [Automotive-WG](https://github.com/junyang0412/Automotive-WG) ⑂ — This is the repo for the Automotive Work Group.
 - [automotive_data_transformer_support](https://github.com/junyang0412/automotive_data_transformer_support) ⑂ — Documentation/Getting Started for the Automotive Data Transformer
 - [Autonomous-Drive-Human-Machine-Interface-AD-HMI](https://github.com/junyang0412/Autonomous-Drive-Human-Machine-Interface-AD-HMI) ⑂ — This application was developed on iOS and Windows to use data tagging in conjunction with the data…
@@ -307,7 +306,6 @@
 - [vehicle-app-python-sdk](https://github.com/junyang0412/vehicle-app-python-sdk) ⑂ — vehicle-app-python-sdk
 - [vehicle-dynamics](https://github.com/junyang0412/vehicle-dynamics) ⑂ — Python Package that makes Vehicle Dynamics Calculation for cars.
 - [Vehicle-Dynamics-Simulator](https://github.com/junyang0412/Vehicle-Dynamics-Simulator) ⑂ — TORCS-based Vehicle Dynamics Simulator with Supporting CAN
-- [vehicle-information-service](https://github.com/junyang0412/vehicle-information-service) ⑂ — This is an implementation of the W3C Vehicle Information Service standard.
 - [vehicle-information-service-specification](https://github.com/junyang0412/vehicle-information-service-specification) ⑂ — —
 - [vehicle-model-generator](https://github.com/junyang0412/vehicle-model-generator) ⑂ — vehicle-model-generator
 - [vehicle-models](https://github.com/junyang0412/vehicle-models) ⑂ — —
@@ -318,7 +316,6 @@
 - [VehicleInterfaces](https://github.com/junyang0412/VehicleInterfaces) ⑂ — Free (standard conforming) library for interface definitions and architectures for vehicle system m…
 - [VideoActionModel](https://github.com/junyang0412/VideoActionModel) ⑂ — VaViM and VaVAM: Autonomous Driving through Video Generative Modeling (official repository).
 - [view-of-delft-dataset](https://github.com/junyang0412/view-of-delft-dataset) ⑂ — This repository shares the documentation and development kit of the View of Delft automotive datase…
-- [vissr-integration](https://github.com/junyang0412/vissr-integration) ⑂ — A proof-of-concept application demonstrating real-time synchronization between the Vehicle Informat…
 - [vista](https://github.com/junyang0412/vista) ⑂ — Data-driven simulation for training and evaluating full-scale autonomous vehicles.
 - [vista-evaluation](https://github.com/junyang0412/vista-evaluation) ⑂ — Evaluating Steering Models using VISTA Driving Simulator
 - [Vista2](https://github.com/junyang0412/Vista2) ⑂ — [NeurIPS 2024] A Generalizable World Model for Autonomous Driving

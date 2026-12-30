@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1154 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1157 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -667,14 +667,14 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（266）
+## SDV平台软件（269）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
 | 4.1 中间件 · 应用层接口 | 3 |
 | 4.2 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 120 |
 | 4.3 中间件 · S-CORE 软件栈 | 8 |
-| 4.4 中间件 · 数据抽象层（KUKSA / VSS） | 18 |
+| 4.4 中间件 · 数据抽象层（KUKSA / VSS） | 21 |
 | 4.5 中间件 · 运行时与编排 | 16 |
 | 4.6 MBSE 与建模 | 5 |
 | 4.7 车规 Hypervisor 与虚拟化 | 28 |
@@ -834,10 +834,11 @@
 | [TCK](https://github.com/junyang0412/TCK) ⑂ | Eclipse S-CORE Verified - Technology Compatibily Kit (TCK) |
 | [tooling](https://github.com/junyang0412/tooling) ⑂ | Tooling for Eclipse S-CORE |
 
-### 4.4 中间件 · 数据抽象层（KUKSA / VSS）（18）
+### 4.4 中间件 · 数据抽象层（KUKSA / VSS）（21）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
+| [automotive-viss2](https://github.com/junyang0412/automotive-viss2) ⑂ | — |
 | [companion-application](https://github.com/junyang0412/companion-application) ⑂ | The companion application is an example to showcase how to create a vehicle application which senses and actuates signa… |
 | [forza-udp-databroker-proxy](https://github.com/junyang0412/forza-udp-databroker-proxy) ⑂ | Sample for publishing Forza telemetry to kuksa.val databroker |
 | [ifex](https://github.com/junyang0412/ifex) ⑂ | The Interface Exchange Framework.   Tools for processing interface/API descriptions in different formats, including the… |
@@ -852,7 +853,9 @@
 | [sdv-ivi-cpd-app](https://github.com/junyang0412/sdv-ivi-cpd-app) ⑂ | Open-source web-based IVI application for child presence detection using VSS for standardized vehicle data access and s… |
 | [Unreal-car-simulation-demo](https://github.com/junyang0412/Unreal-car-simulation-demo) ⑂ | Mirrorred repo of car simulation inside Unreal engine using VSS data. |
 | [vdm](https://github.com/junyang0412/vdm) ⑂ | The Vehicle Data Model (VDM) contains the specification of vehicle-related data. It is inspired by the work done in the… |
+| [vehicle-information-service](https://github.com/junyang0412/vehicle-information-service) ⑂ | This is an implementation of the W3C Vehicle Information Service standard. |
 | [vehicle_signal_specification](https://github.com/junyang0412/vehicle_signal_specification) ⑂ | Vehicle Signal Specification - standardized way to describe automotive data |
+| [vissr-integration](https://github.com/junyang0412/vissr-integration) ⑂ | A proof-of-concept application demonstrating real-time synchronization between the Vehicle Information Service Specific… |
 | [vll-can-provider](https://github.com/junyang0412/vll-can-provider) ⑂ | DSL-based CAN provider for Eclipse KUKSA: write CAN-to-VSS mapping rules in VLL (VSS Logic Language) on VSS overlays an… |
 | [vss-gui-tool](https://github.com/junyang0412/vss-gui-tool) ⑂ | — |
 | [vss-tools](https://github.com/junyang0412/vss-tools) ⑂ | Software for working with VSS (https://github.com/COVESA/vehicle_signal_specification) |
