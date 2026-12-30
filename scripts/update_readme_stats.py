@@ -28,6 +28,23 @@ FILES = [
 ]
 
 
+# === 一次性迁移：新增 4.13 SDV 项目与参考栈 参考块 ===
+README_4_13_ANCHOR = "#### 4.14 商用车 SDV 平台 / Commercial-vehicle SDV platforms"
+README_4_13_BLOCK = '#### 4.13 SDV 项目与参考栈 / SDV projects & reference stacks\n\n> 本组 10 个仓库在索引里列出；下面另附 Eclipse SDV Hackathon 各届的 GitHub 组织作为参考（这些仓库都不在本账号下，不进索引）。\n\n- [Eclipse-SDV-Hackathon-Chapter-Two](https://github.com/Eclipse-SDV-Hackathon-Chapter-Two) — 第二届（25 个仓库）：官方赛题 + 参赛作品，如 challenge-maestro、challenge-play-by-wire、maestro\n- [Eclipse-SDV-Hackathon-Chapter-Three](https://github.com/Eclipse-SDV-Hackathon-Chapter-Three) — 第三届（32 个仓库）：赛题、SolutionPlan 模板与各队作品\n- [Eclipse-SDV-Hackathon-Chapter-Four](https://github.com/Eclipse-SDV-Hackathon-Chapter-Four) — 第四届（26 个仓库）：含 OpenSOVD-CDA、commercial-sdv-stack、opendut 等赛题与作品\n- [Eclipse-SDV-Hackathon-Accenture](https://github.com/Eclipse-SDV-Hackathon-Accenture) — Accenture 主办的场次（21 个仓库）：HackTheCar 系列、FleetFlow、fleet-management 等\n\n'
+README_4_13_OLD_STAT = "（4.14 与 4.15 小节只列外部参考链接）"
+README_4_13_NEW_STAT = "（4.13–4.15 小节另附外部参考链接）"
+
+
+def patch_4_13(text: str) -> str:
+    if "#### 4.13 SDV 项目与参考栈" in text:
+        return text
+    if README_4_13_ANCHOR not in text:
+        return text
+    text = text.replace(README_4_13_ANCHOR, README_4_13_BLOCK + README_4_13_ANCHOR, 1)
+    text = text.replace(README_4_13_OLD_STAT, README_4_13_NEW_STAT, 1)
+    return text
+# === 迁移段结束 ===
+
 def count(path: str) -> int:
     if not os.path.exists(path):
         return 0
@@ -55,6 +72,7 @@ def main() -> None:
         print("README 缺少 STATS 标记，跳过")
         return
     new = re.sub(re.escape(START) + r".*?" + re.escape(END), block, text, flags=re.S)
+    new = patch_4_13(new)
     if new != text:
         with open(README, "w", encoding="utf-8") as fh:
             fh.write(new)
