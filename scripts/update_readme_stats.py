@@ -39,21 +39,14 @@ def count(path: str) -> int:
     return 0
 
 
-# --- 一次性迁移：nexum-e2e-sandbox 补入 8.3 表格 -------------------------------------
-SDLC_COUNT_OLD = "索引当前收录 10 个（含原 4.11「基于 AI 的 Dark Factory」整组并入）。"
-SDLC_COUNT_NEW = "索引当前收录 11 个（含原 4.11「基于 AI 的 Dark Factory」整组并入）。"
-
-NEXUM_ANCHOR = "| [forge-c](https://github.com/junyang0412/forge-c) ⑂ | jnsagai/forge-c 的上游 fork（Python，仓库本身没写描述），Dark Factory 整组并入 8.3 时随之迁来 | Fork of jnsagai/forge-c (no description upstream) |\n"
-NEXUM_ROW = "| [nexum-e2e-sandbox](https://github.com/junyang0412/nexum-e2e-sandbox) ⑂ | nexum-next/nexum-e2e-sandbox 的 fork：Hub + Client 端到端验收沙箱，`node scripts/verify.mjs` 跑完全部 e2e 用例，为代理编排链路的交付做验收兜底 | Sandbox repository for Hub + Client end-to-end acceptance |\n"
+# --- 一次性迁移：nexum-e2e-sandbox 行英文说明对齐仓库原文 -------------------------------
+NEXUM_EN_OLD = "| Sandbox repository for Hub + Client end-to-end acceptance |"
+NEXUM_EN_NEW = "| Nexum Hub + Client end-to-end acceptance sandbox |"
 
 
 def patch_nexum(text: str) -> str:
-    if "nexum-e2e-sandbox](https://github.com/junyang0412/nexum-e2e-sandbox)" in text:
-        return text
-    if SDLC_COUNT_OLD in text:
-        text = text.replace(SDLC_COUNT_OLD, SDLC_COUNT_NEW)
-    if NEXUM_ANCHOR in text:
-        text = text.replace(NEXUM_ANCHOR, NEXUM_ANCHOR + NEXUM_ROW)
+    if NEXUM_EN_OLD in text:
+        text = text.replace(NEXUM_EN_OLD, NEXUM_EN_NEW)
     return text
 
 
