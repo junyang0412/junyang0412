@@ -666,7 +666,7 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（312）
+## SDV平台软件（311）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
@@ -679,7 +679,7 @@
 | 4.7 MBSE 与建模 | 5 |
 | 4.8 车规 Hypervisor 与虚拟化 | 25 |
 | 4.9 标定与诊断 | 22 |
-| 4.10 SDV 虚拟验证平台 | 6 |
+| 4.10 SDV 虚拟验证平台 | 5 |
 | 4.11 Rust 生态与车规 Rust | 10 |
 | 4.12 云端平台与 AI 编排 | 3 |
 | 4.13 SDV 项目与参考栈 | 10 |
@@ -1004,11 +1004,10 @@
 | [xcp-studio](https://github.com/junyang0412/xcp-studio) ⑂ | — |
 | [XCPlite](https://github.com/junyang0412/XCPlite) ⑂ | Simple implementation of the ASAM XCP on Ethernet (UDP) protocol |
 
-### 4.10 SDV 虚拟验证平台（6）
+### 4.10 SDV 虚拟验证平台（5）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
-| [CANdevStudio](https://github.com/junyang0412/CANdevStudio) ⑂ | Development tool for CAN bus simulation |
 | [Masonry](https://github.com/junyang0412/Masonry) ⑂ | Multibody simulation of masonry structures using Chono::Engine middleware |
 | [sdv_lab](https://github.com/junyang0412/sdv_lab) ⑂ | Simulate a realistic, modular, and cyber-physical Software-Defined Vehicle (SDV) development environment where teams ca… |
 | [taktflow-eclipsesdv-testing](https://github.com/junyang0412/taktflow-eclipsesdv-testing) ⑂ | Eclipse SDV testing framework for Taktflow Systems - QNX-based Pi platform testing with Eclipse SDV toolchain |
@@ -1077,7 +1076,7 @@ _暂无_
 | [stoetzms-can2x](https://github.com/junyang0412/stoetzms-can2x) ⑂ | can2x is a simple utility for connecting a CAN bus bidirectional with one or multiple CAN busses over the network using… |
 | [trellis](https://github.com/junyang0412/trellis) ⑂ | General purpose middleware framework for distributed applications |
 
-## 标准与工具链（82）
+## 标准与工具链（83）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1095,6 +1094,7 @@ _暂无_
 | [BeamNG-MATLAB-Simulink-integration](https://github.com/junyang0412/BeamNG-MATLAB-Simulink-integration) ⑂ | — |
 | [BeamNG-Simulink_generic_interface](https://github.com/junyang0412/BeamNG-Simulink_generic_interface) ⑂ | — |
 | [calibration-framework](https://github.com/junyang0412/calibration-framework) ⑂ | The net:cal calibration framework is a Python 3 library for measuring and mitigating miscalibration of uncertainty esti… |
+| [CANdevStudio](https://github.com/junyang0412/CANdevStudio) ⑂ | Development tool for CAN bus simulation |
 | [casadi](https://github.com/junyang0412/casadi) ⑂ | CasADi is a symbolic framework for numeric optimization implementing automatic differentiation in forward and reverse m… |
 | [coselica](https://github.com/junyang0412/coselica) ⑂ | Standard Modelica Library in Xcos |
 | [crml-compiler](https://github.com/junyang0412/crml-compiler) ⑂ | Implementation of the CRML to Modelica compiler supported by the ITEA3 EMBRACE project. |
