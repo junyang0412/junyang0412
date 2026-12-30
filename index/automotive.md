@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1308 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1316 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -401,12 +401,12 @@
 | [vtd_interface](https://github.com/junyang0412/vtd_interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |
 
-## 场景生成与传感器仿真（306）
+## 场景生成与传感器仿真（314）
 
 | 子类（按仿真范式（传统 / 生成式 / 传感器模型 / 混合 / 动力学）） | 数量 |
 | --- | --- |
 | 2.1 传统仿真引擎（UE / Unreal） | 12 |
-| 2.2 生成式仿真（世界模型 / 3DGS） | 56 |
+| 2.2 生成式仿真（世界模型 / 3DGS） | 64 |
 | 2.3 传感器仿真模型 | 14 |
 | 2.4 传统和生成式仿真结合 | 8 |
 | 2.5 车辆动力学仿真 | 20 |
@@ -429,7 +429,7 @@
 | [Sumo2Unreal](https://github.com/junyang0412/Sumo2Unreal) ⑂ | Convert Sumo .net.xml road network files into road geometry inside Unreal |
 | [ue_esmini_feature](https://github.com/junyang0412/ue_esmini_feature) ⑂ | GEMSTAR: Unreal Engine esmini Feature by DLR |
 
-### 2.2 生成式仿真（世界模型 / 3DGS）（56）
+### 2.2 生成式仿真（世界模型 / 3DGS）（64）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -438,6 +438,14 @@
 | [3DGStream](https://github.com/junyang0412/3DGStream) ⑂ | Official repository for the CVPR 2024 paper "3DGStream: On-the-fly Training of 3D Gaussians for Efficient Streaming of… |
 | [4d-gaussian-splatting](https://github.com/junyang0412/4d-gaussian-splatting) ⑂ | [ICLR 2024] Real-time Photorealistic Dynamic Scene Representation and Rendering with 4D Gaussian Splatting |
 | [4DGaussians](https://github.com/junyang0412/4DGaussians) ⑂ | 4D Gaussian Splatting for Real-Time Dynamic Scene Rendering |
+| [alpagym](https://github.com/junyang0412/alpagym) ⑂ | AlpaGym is a reinforcement-learning framework for end-to-end autonomous-driving policies. |
+| [alpamayo](https://github.com/junyang0412/alpamayo) ⑂ | — |
+| [alpamayo-coc-autolabeler](https://github.com/junyang0412/alpamayo-coc-autolabeler) ⑂ | NVIDIA CoC Autolabeler is an open autolabeling pipeline for autonomous vehicles that generates Chain-of-Causation reaso… |
+| [alpamayo-recipes](https://github.com/junyang0412/alpamayo-recipes) ⑂ | Developer Hub for NVIDIA Alpamayo, containing ready-to-use recipes for fine-tuning, reinforcement-learning post-trainin… |
+| [alpamayo1.5](https://github.com/junyang0412/alpamayo1.5) ⑂ | — |
+| [alpamayo2](https://github.com/junyang0412/alpamayo2) ⑂ | NVIDIA Alpamayo 2 Super is an open 34B multi-task foundation model designed to supercharge autonomous vehicle developme… |
+| [alpamayo2-edge](https://github.com/junyang0412/alpamayo2-edge) ⑂ | NVIDIA Alpamayo 2 Edge is a 2B-parameter in-vehicle reasoning vision-language-action model using adaptive reasoning to… |
+| [alpasim](https://github.com/junyang0412/alpasim) ⑂ | — |
 | [Block-NeRF](https://github.com/junyang0412/Block-NeRF) ⑂ | This project is the non-official PyTorch implementation of Block-NeRF. |
 | [CityGaussian](https://github.com/junyang0412/CityGaussian) ⑂ | [ECCV`24&ICLR`25] CityGaussian Series for High-quality Large-Scale Scene Reconstruction with Gaussians |
 | [cosmos-av-sample-toolkits](https://github.com/junyang0412/cosmos-av-sample-toolkits) ⑂ | Cosmos-Transfer1-7B-Sample-AV Toolkits |

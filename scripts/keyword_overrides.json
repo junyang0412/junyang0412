@@ -615,14 +615,14 @@
     "3d-road-geometry-coupling": "2.5 车辆动力学仿真",
     "gptireukf": "2.5 车辆动力学仿真",
     "tire_parameter_and_uncertainty_estimation": "2.5 车辆动力学仿真",
-    "alpasim": "2.2 生成式仿真",
-    "alpagym": "2.2 生成式仿真",
-    "alpamayo": "2.2 生成式仿真",
-    "alpamayo1.5": "2.2 生成式仿真",
-    "alpamayo2": "2.2 生成式仿真",
-    "alpamayo2-edge": "2.2 生成式仿真",
-    "alpamayo-recipes": "2.2 生成式仿真",
-    "alpamayo-coc-autolabeler": "2.2 生成式仿真"
+    "alpasim": "2.2 生成式仿真（世界模型 / 3DGS）",
+    "alpagym": "2.2 生成式仿真（世界模型 / 3DGS）",
+    "alpamayo": "2.2 生成式仿真（世界模型 / 3DGS）",
+    "alpamayo1.5": "2.2 生成式仿真（世界模型 / 3DGS）",
+    "alpamayo2": "2.2 生成式仿真（世界模型 / 3DGS）",
+    "alpamayo2-edge": "2.2 生成式仿真（世界模型 / 3DGS）",
+    "alpamayo-recipes": "2.2 生成式仿真（世界模型 / 3DGS）",
+    "alpamayo-coc-autolabeler": "2.2 生成式仿真（世界模型 / 3DGS）"
   },
   "test_force": {
     "opensbt-core": "3.1 测试验证框架",

@@ -1,13 +1,13 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2405 个未进入汽车 / 机器人索引的公开仓库（其中 2393 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2397 个未进入汽车 / 机器人索引的公开仓库（其中 2385 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 294 |
+| 车载生态、SDV 与 V2X | 290 |
 | 仿真、渲染与 3D | 267 |
 | AI、LLM 与智能体 | 248 |
 | 嵌入式、内核与虚拟化 | 101 |
@@ -16,10 +16,10 @@
 | 编程语言与基础库 | 277 |
 | 数学、算法与建模 | 27 |
 | 前端、应用与工具链 | 182 |
-| 教程、数据集与学习资料 | 89 |
-| 其他 / 未分类 | 775 |
+| 教程、数据集与学习资料 | 88 |
+| 其他 / 未分类 | 772 |
 
-## 车载生态、SDV 与 V2X（294）
+## 车载生态、SDV 与 V2X（290）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -40,10 +40,6 @@
 - [ADS-Workshop](https://github.com/junyang0412/ADS-Workshop) ⑂ — Autonomous Driving Systems Workshop at SEA:ME Hackathon
 - [AirMobiSim](https://github.com/junyang0412/AirMobiSim) ⑂ — AirMobiSim The open-source unmanned aerial vehicle simulation framework
 - [akm](https://github.com/junyang0412/akm) ⑂ — Automotive Knowledge Model
-- [alpagym](https://github.com/junyang0412/alpagym) ⑂ — AlpaGym is a reinforcement-learning framework for end-to-end autonomous-driving policies.
-- [alpamayo-coc-autolabeler](https://github.com/junyang0412/alpamayo-coc-autolabeler) ⑂ — NVIDIA CoC Autolabeler is an open autolabeling pipeline for autonomous vehicles that generates Chai…
-- [alpamayo2](https://github.com/junyang0412/alpamayo2) ⑂ — NVIDIA Alpamayo 2 Super is an open 34B multi-task foundation model designed to supercharge autonomo…
-- [alpamayo2-edge](https://github.com/junyang0412/alpamayo2-edge) ⑂ — NVIDIA Alpamayo 2 Edge is a 2B-parameter in-vehicle reasoning vision-language-action model using ad…
 - [amod](https://github.com/junyang0412/amod) ⑂ — Autonomous Vehicles Intelligence Analysis
 - [androidVehicleConnectApp](https://github.com/junyang0412/androidVehicleConnectApp) ⑂ — ECSP Android VehicleConnect App
 - [androidVehicleConnectSDK](https://github.com/junyang0412/androidVehicleConnectSDK) ⑂ — ECSP Android VehicleConnect SDK
@@ -1587,11 +1583,10 @@
 - [ZenUml](https://github.com/junyang0412/ZenUml) ⑂ — ZenUml is an online tool turning TEXT into UML sequence diagrams. This repository is used to track…
 - [zs-editor-imgui](https://github.com/junyang0412/zs-editor-imgui) ⑂ — —
 
-## 教程、数据集与学习资料（89）
+## 教程、数据集与学习资料（88）
 
 - [ai-hub-models](https://github.com/junyang0412/ai-hub-models) ⑂ — The Qualcomm® AI Hub Models are a collection of state-of-the-art machine learning models optimized…
 - [aimrt_samples](https://github.com/junyang0412/aimrt_samples) ⑂ — —
-- [alpamayo-recipes](https://github.com/junyang0412/alpamayo-recipes) ⑂ — Developer Hub for NVIDIA Alpamayo, containing ready-to-use recipes for fine-tuning, reinforcement-l…
 - [Arcade-Learning-Environment](https://github.com/junyang0412/Arcade-Learning-Environment) ⑂ — The Arcade Learning Environment (ALE) -- a platform for AI research.
 - [ArmArHudChallenge](https://github.com/junyang0412/ArmArHudChallenge) ⑂ — —
 - [awesome](https://github.com/junyang0412/awesome) ⑂ — 😎 Awesome lists about all kinds of interesting topics
@@ -1679,7 +1674,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（775）
+## 其他 / 未分类（772）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -1708,9 +1703,6 @@
 - [AixOCAT](https://github.com/junyang0412/AixOCAT) ⑂ — A repository combining OSCAT community with sophisticated automation communication structures
 - [aktualizr](https://github.com/junyang0412/aktualizr) ⑂ — Fork of aktualizr, a C++ SOTA client
 - [aloha](https://github.com/junyang0412/aloha) ⑂ — —
-- [alpamayo](https://github.com/junyang0412/alpamayo) ⑂ — —
-- [alpamayo1.5](https://github.com/junyang0412/alpamayo1.5) ⑂ — —
-- [alpasim](https://github.com/junyang0412/alpasim) ⑂ — —
 - [amadeus](https://github.com/junyang0412/amadeus) ⑂ — —
 - [AML-IP](https://github.com/junyang0412/AML-IP) ⑂ — —
 - [anyopt](https://github.com/junyang0412/anyopt) ⑂ — —
