@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2483 个未进入汽车 / 机器人索引的公开仓库（其中 2470 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2475 个未进入汽车 / 机器人索引的公开仓库（其中 2462 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -12,12 +12,12 @@
 | AI、LLM 与智能体 | 251 |
 | 嵌入式、内核与虚拟化 | 101 |
 | 通信与网络 | 62 |
-| 云原生、数据与基础设施 | 84 |
-| 编程语言与基础库 | 282 |
-| 数学、算法与建模 | 29 |
-| 前端、应用与工具链 | 185 |
+| 云原生、数据与基础设施 | 83 |
+| 编程语言与基础库 | 281 |
+| 数学、算法与建模 | 28 |
+| 前端、应用与工具链 | 184 |
 | 教程、数据集与学习资料 | 92 |
-| 其他 / 未分类 | 793 |
+| 其他 / 未分类 | 789 |
 
 ## 车载生态、SDV 与 V2X（310）
 
@@ -1052,13 +1052,12 @@
 - [xviz](https://github.com/junyang0412/xviz) ⑂ — A protocol for real-time transfer and visualization of autonomy data
 - [ZLMediaKit](https://github.com/junyang0412/ZLMediaKit) ⑂ — WebRTC/RTSP/RTMP/HTTP/HLS/HTTP-FLV/WebSocket-FLV/HTTP-TS/HTTP-fMP4/WebSocket-TS/WebSocket-fMP4/GB28…
 
-## 云原生、数据与基础设施（84）
+## 云原生、数据与基础设施（83）
 
 - [3dhd_devkit](https://github.com/junyang0412/3dhd_devkit) ⑂ — The DevKit of the 3DHD CityScenes dataset providing a deep learning pipeline for map element recogn…
 - [anonymous_github](https://github.com/junyang0412/anonymous_github) ⑂ — Anonymous Github is a proxy server to support anonymous browsing of Github repositories for open-sc…
 - [api-gateway](https://github.com/junyang0412/api-gateway) ⑂ — A Spring cloud gateway based API Gateway that serves as a single entry point for microservices
 - [appwrite](https://github.com/junyang0412/appwrite) ⑂ — Appwrite® - complete cloud infrastructure for your web, mobile and AI apps. Including Auth, Databas…
-- [capella-dockerimages](https://github.com/junyang0412/capella-dockerimages) ⑂ — Collection of Docker images for MBSE. Most images are based on Eclipse Capella.
 - [CDash](https://github.com/junyang0412/CDash) ⑂ — An open source, web-based software testing server
 - [CppMicroServices](https://github.com/junyang0412/CppMicroServices) ⑂ — An OSGi-like C++ dynamic module system and service registry
 - [CSM-TCP-Router-App](https://github.com/junyang0412/CSM-TCP-Router-App) ⑂ — Application Example to show how to setup a TCP Server and Client using CSM and JKI TCP Server.
@@ -1139,7 +1138,7 @@
 - [zsvirt](https://github.com/junyang0412/zsvirt) ⑂ — Core IaaS engine and cloud infrastructure foundation of ZSvirt
 - [zvec](https://github.com/junyang0412/zvec) ⑂ — A lightweight, lightning-fast, in-process vector database
 
-## 编程语言与基础库（282）
+## 编程语言与基础库（281）
 
 - [abp](https://github.com/junyang0412/abp) ⑂ — Open Source Web Application Framework for ASP.NET Core. Offers an opinionated architecture to build…
 - [ACMSimPy](https://github.com/junyang0412/ACMSimPy) ⑂ — AC Machine Simulation in Python
@@ -1325,7 +1324,6 @@
 - [Phoenix](https://github.com/junyang0412/Phoenix) ⑂ — wxPython's Project Phoenix.  A new implementation of wxPython, better, stronger, faster than he was…
 - [ppo.cpp](https://github.com/junyang0412/ppo.cpp) ⑂ — —
 - [PROJ](https://github.com/junyang0412/PROJ) ⑂ — PROJ - Cartographic Projections and Coordinate Transformations Library
-- [py-capellambse](https://github.com/junyang0412/py-capellambse) ⑂ — A Python 3 headless implementation of the Capella modeling tool.
 - [py-motmetrics](https://github.com/junyang0412/py-motmetrics) ⑂ — :bar_chart: Benchmark multiple object trackers (MOT) in Python
 - [py_canoe](https://github.com/junyang0412/py_canoe) ⑂ — Python 🐍 Package for controlling Vector CANoe 🛶 Tool
 - [pyaedt](https://github.com/junyang0412/pyaedt) ⑂ — AEDT Python Client Package
@@ -1424,7 +1422,7 @@
 - [zod1-sdk](https://github.com/junyang0412/zod1-sdk) ⑂ — Software Development Kit for the first version of Zenseact Open Dataset (ZOD) released in 2022
 - [zserio-tutorial-cpp](https://github.com/junyang0412/zserio-tutorial-cpp) ⑂ — C++ tutorial for the zserio serialization mechanism
 
-## 数学、算法与建模（29）
+## 数学、算法与建模（28）
 
 - [4DNeX](https://github.com/junyang0412/4DNeX) ⑂ — 4DNeX: Feed-Forward 4D Generative Modeling Made Easy
 - [blt](https://github.com/junyang0412/blt) ⑂ — Lattice-based integer linear programming solver
@@ -1444,7 +1442,6 @@
 - [macos](https://github.com/junyang0412/macos) ⑂ — Modeling and Analysis for Controlled Optical Systems
 - [map2building](https://github.com/junyang0412/map2building) ⑂ — Generate building geometry from shape and height files.
 - [MatrixCity](https://github.com/junyang0412/MatrixCity) ⑂ — —
-- [mbse-handbook](https://github.com/junyang0412/mbse-handbook) ⑂ — Documentation for modeling with Eclipse Capella (MBSE)
 - [Modia.jl](https://github.com/junyang0412/Modia.jl) ⑂ — Modeling and simulation of multidomain engineering systems
 - [openmp-offloading-analysis](https://github.com/junyang0412/openmp-offloading-analysis) ⑂ — Code and results for matrix multiplication using OpenMP
 - [OpenRadioss](https://github.com/junyang0412/OpenRadioss) ⑂ — OpenRadioss is a powerful, industry-proven finite element solver for dynamic event analysis
@@ -1456,7 +1453,7 @@
 - [Tire_Parameter_and_Uncertainty_Estimation](https://github.com/junyang0412/Tire_Parameter_and_Uncertainty_Estimation) ⑂ — Tire Parameter and Uncertainty Estimation for Real-World Data with Bayesian Optimization
 - [WelSimAutoTests](https://github.com/junyang0412/WelSimAutoTests) ⑂ — Regression test cases for WELSIM
 
-## 前端、应用与工具链（185）
+## 前端、应用与工具链（184）
 
 - [algorithm-visualizer](https://github.com/junyang0412/algorithm-visualizer) ⑂ — :fireworks:Interactive Online Platform that Visualizes Algorithms from Code
 - [allure3](https://github.com/junyang0412/allure3) ⑂ — Allure Report is a flexible multi-language test report tool to show you a detailed representation o…
@@ -1478,7 +1475,6 @@
 - [bt_tools](https://github.com/junyang0412/bt_tools) ⑂ — —
 - [busmaster](https://github.com/junyang0412/busmaster) ⑂ — BUSMASTER is an Open Source Software tool to simulate, analyze and test data bus systems such as CA…
 - [canopy-cli](https://github.com/junyang0412/canopy-cli) ⑂ — Canopy Simulations Command Line Interface
-- [capella-collab-manager](https://github.com/junyang0412/capella-collab-manager) ⑂ — A web app for collaboration on Capella (MBSE) projects
 - [capicxx-core-tools](https://github.com/junyang0412/capicxx-core-tools) ⑂ — Common API C++ core tools
 - [capicxx-dbus-tools](https://github.com/junyang0412/capicxx-dbus-tools) ⑂ — Common API C++ dbus tooling
 - [carisma-tool](https://github.com/junyang0412/carisma-tool) ⑂ — Implementation of the CARiSMA Tool
@@ -1739,7 +1735,7 @@
 - [xrdslam](https://github.com/junyang0412/xrdslam) ⑂ — Platform for Deep Learning based SLAM
 - [zod](https://github.com/junyang0412/zod) ⑂ — Software Development Kit for the Zenseact Open Dataset (ZOD)
 
-## 其他 / 未分类（793）
+## 其他 / 未分类（789）
 
 - [.github](https://github.com/junyang0412/.github) ⑂ — —
 - [016_UEMathExpression_Public](https://github.com/junyang0412/016_UEMathExpression_Public) ⑂ — —
@@ -1842,10 +1838,6 @@
 - [canis-she](https://github.com/junyang0412/canis-she) ⑂ — Software emulated SHE
 - [CanYouSeeMeNow](https://github.com/junyang0412/CanYouSeeMeNow) ⑂ — —
 - [Capability-Based-Routing](https://github.com/junyang0412/Capability-Based-Routing) ⑂ — All issues, discussions etc. on mirror: https://gitlab.com/tuda-fzd/scenery-representations-and-map…
-- [capella](https://github.com/junyang0412/capella) ⑂ — Open Source Solution for Model-Based Systems Engineering
-- [capella-context-diagrams-demonstrator](https://github.com/junyang0412/capella-context-diagrams-demonstrator) ⑂ — —
-- [capella-model-explorer](https://github.com/junyang0412/capella-model-explorer) ⑂ — —
-- [capella-polarion](https://github.com/junyang0412/capella-polarion) ⑂ — Capella-Polarion Bridge - bi-directional integration of the 2 things based on REST API
 - [capl_analysis](https://github.com/junyang0412/capl_analysis) ⑂ — Static analysis for capl code by translation to C
 - [caret_analyze](https://github.com/junyang0412/caret_analyze) ⑂ — Scripts for analyzing trace with CARET
 - [caret_report](https://github.com/junyang0412/caret_report) ⑂ — Scripts to create analysis report using CARET trace data

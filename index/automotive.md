@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1216 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1224 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -663,7 +663,7 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（320）
+## SDV平台软件（328）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
@@ -673,7 +673,7 @@
 | 4.4 中间件 · S-CORE 软件栈 | 8 |
 | 4.5 中间件 · 数据抽象层（KUKSA / VSS） | 22 |
 | 4.6 中间件 · 车端运行时与编排 | 22 |
-| 4.7 MBSE 与建模 | 5 |
+| 4.7 MBSE 与建模 | 13 |
 | 4.8 车规 Hypervisor 与虚拟化 | 25 |
 | 4.9 标定与诊断 | 22 |
 | 4.10 SDV 虚拟验证平台 | 11 |
@@ -933,13 +933,21 @@
 | [symphony-target-example-rust](https://github.com/junyang0412/symphony-target-example-rust) ⑂ | Example implementation of Eclipse Symphony Target using Rust |
 | [timpani26](https://github.com/junyang0412/timpani26) ⑂ | Eclipse timpani provides Distributed real-time scheduling system with time-triggered execution capabilities  with AI Wo… |
 
-### 4.7 MBSE 与建模（5）
+### 4.7 MBSE 与建模（13）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [ascet](https://github.com/junyang0412/ascet) | ASCET-DEVELOPER Community Discussions |
 | [ascet-workflows-demo](https://github.com/junyang0412/ascet-workflows-demo) | Demonstration of how to use ASCET-DEVELOPER in a CI/CD pipeline. |
+| [capella](https://github.com/junyang0412/capella) ⑂ | Open Source Solution for Model-Based Systems Engineering |
+| [capella-collab-manager](https://github.com/junyang0412/capella-collab-manager) ⑂ | A web app for collaboration on Capella (MBSE) projects |
+| [capella-context-diagrams-demonstrator](https://github.com/junyang0412/capella-context-diagrams-demonstrator) ⑂ | — |
+| [capella-dockerimages](https://github.com/junyang0412/capella-dockerimages) ⑂ | Collection of Docker images for MBSE. Most images are based on Eclipse Capella. |
+| [capella-model-explorer](https://github.com/junyang0412/capella-model-explorer) ⑂ | — |
+| [capella-polarion](https://github.com/junyang0412/capella-polarion) ⑂ | Capella-Polarion Bridge - bi-directional integration of the 2 things based on REST API |
+| [mbse-handbook](https://github.com/junyang0412/mbse-handbook) ⑂ | Documentation for modeling with Eclipse Capella (MBSE) |
 | [mrtccsl](https://github.com/junyang0412/mrtccsl) ⑂ | — |
+| [py-capellambse](https://github.com/junyang0412/py-capellambse) ⑂ | A Python 3 headless implementation of the Capella modeling tool. |
 | [sdv_experiments](https://github.com/junyang0412/sdv_experiments) ⑂ | — |
 | [SoftwareDefinedVehicleModelingLanguage](https://github.com/junyang0412/SoftwareDefinedVehicleModelingLanguage) ⑂ | a simple DSL for SDV understandable timing Analysis |
 
