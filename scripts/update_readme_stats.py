@@ -41,6 +41,19 @@ def count(path: str) -> int:
 
 
 def main() -> None:
+    try:
+        import add_thinkingcars_ref as _tc  # 一次性迁移钩子（应用后删除）
+
+        with open(README, encoding="utf-8") as fh:
+            _t = fh.read()
+        _n = _tc.apply(_t)
+        if _n != _t:
+            with open(README, "w", encoding="utf-8") as fh:
+                fh.write(_n)
+            print("README 3.1 已补 thinking-cars 数据板块链接")
+    except ImportError:
+        pass
+
     lines = ["| 索引 | 收录 | 覆盖主题 |", "| --- | --- | --- |"]
     total = 0
     for filename, name, note in FILES:
