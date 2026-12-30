@@ -1,7 +1,7 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2428 个未进入汽车 / 机器人索引的公开仓库（其中 2415 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2429 个未进入汽车 / 机器人索引的公开仓库（其中 2416 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -11,7 +11,7 @@
 | 仿真、渲染与 3D | 277 |
 | AI、LLM 与智能体 | 250 |
 | 嵌入式、内核与虚拟化 | 101 |
-| 通信与网络 | 60 |
+| 通信与网络 | 61 |
 | 云原生、数据与基础设施 | 83 |
 | 编程语言与基础库 | 278 |
 | 数学、算法与建模 | 28 |
@@ -958,7 +958,7 @@
 - [winboat](https://github.com/junyang0412/winboat) ⑂ — Run Windows apps on 🐧 Linux with ✨ seamless integration
 - [Xilinx-FPGA-PCIe-XDMA-Tutorial](https://github.com/junyang0412/Xilinx-FPGA-PCIe-XDMA-Tutorial) ⑂ — Xilinx FPGA PCIe 保姆级教程 ——基于 PCIe XDMA IP核
 
-## 通信与网络（60）
+## 通信与网络（61）
 
 - [ADS](https://github.com/junyang0412/ADS) ⑂ — Beckhoff protocol to communicate with TwinCAT devices.
 - [Async-BSD-Socket-Lib](https://github.com/junyang0412/Async-BSD-Socket-Lib) ⑂ — Non-blocking BSD (POSIX) network socket library over TCP/IP for Liunx
@@ -1004,6 +1004,7 @@
 - [QuickQanava](https://github.com/junyang0412/QuickQanava) ⑂ — :link: C++17 network / graph visualization library - Qt6 / QML node editor.
 - [raspberry-pi-wireless-bootstrap](https://github.com/junyang0412/raspberry-pi-wireless-bootstrap) ⑂ — Easily configure your Raspberry Pi from scratch via WiFi hotspot.
 - [rustycan4docker](https://github.com/junyang0412/rustycan4docker) ⑂ — Docker plugin for managing CAN networks (virtual and physical), utilizing vxcan tunnels and CANgw
+- [simforge-toolkit](https://github.com/junyang0412/simforge-toolkit) ⑂ — Apache-2.0 SimForge CLI, protocol clients and reinforcement-learning toolkit; closed runtime distri…
 - [sl-5-3-osmp-network-proxy](https://github.com/junyang0412/sl-5-3-osmp-network-proxy) ⑂ — ZeroMQ TCP/IP Network Proxy for OSMP
 - [socket.io](https://github.com/junyang0412/socket.io) ⑂ — Realtime application framework (Node.JS server)
 - [socketcan-isotp](https://github.com/junyang0412/socketcan-isotp) ⑂ — ISO-TP socketcan library for Rust

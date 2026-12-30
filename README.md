@@ -13,8 +13,8 @@
 | --- | --- | --- |
 | [汽车 / Automotive](index/automotive.md) | 1276 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真（2.1–2.4）、测试验证、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
 | [机器人 / Robotics](index/robotics.md) | 316 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
-| [其余 / Others](index/forks.md) | 2428 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
-| **合计** | **4020** | 全部公开仓库（含 fork），自动归类、每周重建 |
+| [其余 / Others](index/forks.md) | 2429 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
+| **合计** | **4021** | 全部公开仓库（含 fork），自动归类、每周重建 |
 <!-- STATS:END -->
 
 This page curates the **50 original repos**; all remaining public repos (incl. forks) are auto-classified into the three index files above and rebuilt weekly.
@@ -156,8 +156,11 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [halos-data-science](https://github.com/junyang0412/halos-data-science) ⑂ | NVIDIA Halos Data Science：把仿真与验证数据结合的统计分析工具 | NVIDIA Halos Data Science — statistical tools combining simulation and validation data |
 | [autonomy_evaluation](https://github.com/junyang0412/autonomy_evaluation) ⑂ | Autonomy.Evaluation：Autonomy.Benchmarks 里的指标驱动评测——对任意 ROS 被测系统（数据集回放 / 闭环仿真 / 实车）按场景算出 3D 检测、轨迹偏差、临界度（TTC / THW / PET）、规则符合度、进度与舒适度等指标，产出基准证据 | Metrics-based evidence generation for benchmarking automated driving deployments on arbitrary ROS systems under test |
 | [autonomy_datasets](https://github.com/junyang0412/autonomy_datasets) ⑂ | Autonomy.Datasets：把 Waymo、nuScenes、MAN TruckScenes、NVIDIA Alpamayo、Zenseact、TUM Traffic、FZI-AURA 等异构驾驶数据集统一成 ROS 2 接口（预切 Rosbag），供 Autonomy.Evaluation 直接评测 | Unified ROS 2 interface making heterogeneous automated driving datasets available for evaluation |
+| [simfusion](https://github.com/junyang0412/simfusion) ⑂ | SimFusion：低保真度（LoFi）与高保真度（HiFi）仿真协同的自动驾驶测试框架——训练一个预测器来编排测试在不同保真度仿真器上的执行，在保持结果质量的同时压低测试成本（fortiss / TUM AST 组，ICSE'27 论文复现包） | Multi-fidelity simulation-based testing of automated driving systems: a predictor orchestrates test execution across LoFi and HiFi simulators |
 
 > 上游参考：thinking-cars 的 [autonomy_evaluation](https://github.com/thinking-cars/autonomy_evaluation)（指标驱动的 AD 基准评测）与 [autonomy_datasets](https://github.com/thinking-cars/autonomy_datasets)（异构数据集统一 ROS 2 接口），本页两个同名仓库均为其 fork；该组织另有 4 个仓（autoware_multi_object_tracker、autoware_lidar_centerpoint、focalformer3d_detector、alpamayo2_foundation_model）尚未 fork，暂作参考。
+
+> 上游参考：[ast-fortiss-tum/simfusion](https://github.com/ast-fortiss-tum/simfusion) — fortiss 与 TUM 自动化软件测试组（AST）的 SimFusion 复现包，论文见 ICSE'27。
 
 ### 4. SDV 平台软件 / SDV platform software
 
