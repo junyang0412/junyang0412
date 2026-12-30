@@ -130,7 +130,8 @@
     "halos-data-science": "测试验证与数据记录",
     "CyberLLM": "AI 安全与测评",
     "SDV": "AI 安全与测评",
-    "SDMetrics": "AI 安全与测评"
+    "SDMetrics": "AI 安全与测评",
+    "vision_pilot_model_recipes": "感知与融合"
   },
   "sim_force": {
     "vecu-core": "1.1 SIL 平台",
