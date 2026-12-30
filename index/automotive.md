@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1224 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1225 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -663,13 +663,13 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（328）
+## SDV平台软件（329）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
 | 4.1 中间件 · 应用层接口 | 3 |
 | 4.2 操作系统 OS / Operating systems & RTOS | 45 |
-| 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 119 |
+| 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 120 |
 | 4.4 中间件 · S-CORE 软件栈 | 8 |
 | 4.5 中间件 · 数据抽象层（KUKSA / VSS） | 22 |
 | 4.6 中间件 · 车端运行时与编排 | 22 |
@@ -742,7 +742,7 @@
 | [zephyr-ci](https://github.com/junyang0412/zephyr-ci) ⑂ | Docker Image used to build the EtherCAT Master Stack Software EC-Master for Zephyr. |
 | [zephyr-samples-builder](https://github.com/junyang0412/zephyr-samples-builder) ⑂ | — |
 
-### 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）（119）
+### 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）（120）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -780,6 +780,7 @@
 | [fastdds-visualizer-plugin](https://github.com/junyang0412/fastdds-visualizer-plugin) ⑂ | Plot Juggler plugin for Fast DDS |
 | [FibexConverter](https://github.com/junyang0412/FibexConverter) ⑂ | Convert SOME/IP config in FIBEX 4 to different configuration formats (e.g. Wireshark). |
 | [FIWARE-DDS-Enabler](https://github.com/junyang0412/FIWARE-DDS-Enabler) ⑂ | — |
+| [FLYNC](https://github.com/junyang0412/FLYNC) ⑂ | — |
 | [FOTA-and-Remote-Diagnostics](https://github.com/junyang0412/FOTA-and-Remote-Diagnostics) ⑂ | Enhancing Autosar-Based Firmware Over-the-Air updates in Automotive Industry: Implementing Delta Updating and Security… |
 | [franca_ara_tools](https://github.com/junyang0412/franca_ara_tools) ⑂ | Translation between Franca Interface Description Language and AUTOSAR XML interface description language |
 | [GenAVB_TSN](https://github.com/junyang0412/GenAVB_TSN) ⑂ | NXP AVB/TSN stack |
