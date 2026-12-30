@@ -321,7 +321,10 @@
     "agentic-hil": "8.3 AI Native SDLC",
     "simulink-agentic-toolkit": "8.3 AI Native SDLC",
     "dse.agents": "8.3 AI Native SDLC",
-    "agents.md": "8.3 AI Native SDLC"
+    "agents.md": "8.3 AI Native SDLC",
+    "attractor": "8.3 AI Native SDLC",
+    "attractor-software-factory": "8.3 AI Native SDLC",
+    "forge-c": "8.3 AI Native SDLC"
   },
   "sim_sub": {
     "1.2 HIL 平台": [

@@ -106,31 +106,27 @@ SDV_SUB: Dict[str, List[str]] = {
         "taktflow", "v-drivetwin", "virtual ecu", "vecu", "hephaestus", "xverse", "x-verse",
         "sil", "hil", "simulat",
     ],
-    "4.11 基于 AI 的 Dark Factory": [
-        "attractor", "dark factory", "adlc", "software factory", "forge-c", "sw_fabric",
-        "agentic", "strongdm",
-    ],
-    "4.12 Rust 生态与车规 Rust": [
+    "4.11 Rust 生态与车规 Rust": [
         "rust", "bindgen", "bevy", "egui", "rune", "veecle", "tokio", "embassy", "robius", "ssam",
     ],
-    "4.13 云端平台与 AI 编排": [
+    "4.12 云端平台与 AI 编排": [
         "symphony", "adaptive-apps", "enclave", "ocx", "aep", "cloud", "telemetry", "fleet management",
     ],
-    "4.14 SDV 项目与参考栈": [
+    "4.13 SDV 项目与参考栈": [
         "sdv", "aaos", "horizon", "nexus", "agl", "automotive grade", "automotive-grade",
         "challenge", "hackathon", "demo", "reference", "sdv_lab", "racer", "landscape",
     ],
-    "4.15 商用车 SDV 平台": [
+    "4.14 商用车 SDV 平台": [
         "vamus", "coretura", "traton", "commercial vehicle", "truck",
     ],
-    "4.16 自动测试软件": [
+    "4.15 自动测试软件": [
         "testrigor", "jelly", "testmanagement", "gtms", "test case", "testing", "tck",
     ],
     "4.7 MBSE 与建模": [
         "mbse", "ascet", "osate", "visure", "sysml", "model-based",
     ],
 }
-SDV_FALLBACK = "4.17 其他 SDV 资源"
+SDV_FALLBACK = "4.16 其他 SDV 资源"
 
 SDLC_CAT = "软件生命周期管理（SDLC）"
 
@@ -166,15 +162,18 @@ SDLC_FORCE: Dict[str, str] = {
     "simulink-agentic-toolkit": "8.3 AI Native SDLC",
     "dse.agents": "8.3 AI Native SDLC",
     "agents.md": "8.3 AI Native SDLC",
+    "attractor": "8.3 AI Native SDLC",
+    "attractor-software-factory": "8.3 AI Native SDLC",
+    "forge-c": "8.3 AI Native SDLC",
 }
 
 # 综述明确提到的仓库 → 直接指定子类（键为小写仓库名）
 SDV_FORCE: Dict[str, str] = {
-    "aaos-sdv-demos": "4.14 SDV 项目与参考栈",
-    "aaos-sdv-telemetry-simulator": "4.14 SDV 项目与参考栈",
-    "horizon-sdv": "4.14 SDV 项目与参考栈",
-    "nexus-sdv": "4.14 SDV 项目与参考栈",
-    "proposed-buildingblocks": "4.14 SDV 项目与参考栈",
+    "aaos-sdv-demos": "4.13 SDV 项目与参考栈",
+    "aaos-sdv-telemetry-simulator": "4.13 SDV 项目与参考栈",
+    "horizon-sdv": "4.13 SDV 项目与参考栈",
+    "nexus-sdv": "4.13 SDV 项目与参考栈",
+    "proposed-buildingblocks": "4.13 SDV 项目与参考栈",
     "vehicle-api": "4.1 中间件 · 应用层接口",
     "application-framework": "4.1 中间件 · 应用层接口",
     "common-api-vhal": "4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2）",
@@ -200,23 +199,20 @@ SDV_FORCE: Dict[str, str] = {
     "taktflow-embedded-production": "4.10 SDV 虚拟验证平台",
     "taktflow-eclipsesdv-testing": "4.10 SDV 虚拟验证平台",
     "v-drivetwin-virtual-ecu-digital-twin-adas-software-in-the-loop-platform": "4.10 SDV 虚拟验证平台",
-    "attractor": "4.11 基于 AI 的 Dark Factory",
-    "attractor-software-factory": "4.11 基于 AI 的 Dark Factory",
-    "forge-c": "4.11 基于 AI 的 Dark Factory",
-    "rust-bindgen": "4.12 Rust 生态与车规 Rust",
-    "egui": "4.12 Rust 生态与车规 Rust",
-    "bevy": "4.12 Rust 生态与车规 Rust",
-    "rune": "4.12 Rust 生态与车规 Rust",
-    "veecle-os": "4.12 Rust 生态与车规 Rust",
-    "uds_stack": "4.12 Rust 生态与车规 Rust",
-    "adlt": "4.12 Rust 生态与车规 Rust",
-    "bw-r-drivers-tc37x": "4.12 Rust 生态与车规 Rust",
-    "ace": "4.12 Rust 生态与车规 Rust",
-    "ssam": "4.12 Rust 生态与车规 Rust",
-    "symphony": "4.13 云端平台与 AI 编排",
-    "adaptive-apps": "4.13 云端平台与 AI 编排",
-    "enclave": "4.13 云端平台与 AI 编排",
-    "ocx-fiftyshades": "4.13 云端平台与 AI 编排",
+    "rust-bindgen": "4.11 Rust 生态与车规 Rust",
+    "egui": "4.11 Rust 生态与车规 Rust",
+    "bevy": "4.11 Rust 生态与车规 Rust",
+    "rune": "4.11 Rust 生态与车规 Rust",
+    "veecle-os": "4.11 Rust 生态与车规 Rust",
+    "uds_stack": "4.11 Rust 生态与车规 Rust",
+    "adlt": "4.11 Rust 生态与车规 Rust",
+    "bw-r-drivers-tc37x": "4.11 Rust 生态与车规 Rust",
+    "ace": "4.11 Rust 生态与车规 Rust",
+    "ssam": "4.11 Rust 生态与车规 Rust",
+    "symphony": "4.12 云端平台与 AI 编排",
+    "adaptive-apps": "4.12 云端平台与 AI 编排",
+    "enclave": "4.12 云端平台与 AI 编排",
+    "ocx-fiftyshades": "4.12 云端平台与 AI 编排",
     "ascet": "4.7 MBSE 与建模",
     "ascet-workflows-demo": "4.7 MBSE 与建模",
 }
@@ -250,7 +246,7 @@ SIM_SUB: Dict[str, List[str]] = {
         "openhtf", "testbench", "test bench", "test rig", "kvaser", "kria",
         "radar test bench", "rtbessential",
         # 第 1 章实时可视化 / 数据记录
-        "nominal", "instro", "daqi̇ri",
+        "nominal", "instro", "daqiri",
         # 第 3 章 RDMA 与远程 IO
         "rdma", "metaroce", "open-rdma",
     ],
