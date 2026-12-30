@@ -1,7 +1,7 @@
 # 机器人相关仓库索引 / Robotics index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 314 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 315 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -220,7 +220,7 @@
 | [xronos](https://github.com/junyang0412/xronos) ⑂ | Xronos revolutionizes robotics software — enabling reproducible behavior, timing control, and rapid root cause analysis… |
 | [yarp](https://github.com/junyang0412/yarp) ⑂ | YARP - Yet Another Robot Platform |
 
-## 2. 机器人动力学仿真（8）
+## 2. 机器人动力学仿真（9）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -232,6 +232,7 @@
 | [pinocchio](https://github.com/junyang0412/pinocchio) ⑂ | A fast and flexible implementation of Rigid Body Dynamics algorithms and their analytical derivatives |
 | [simbody](https://github.com/junyang0412/simbody) ⑂ | High-performance C++ multibody dynamics/physics library for simulating articulated biomechanical and mechanical systems… |
 | [UniLab](https://github.com/junyang0412/UniLab) ⑂ | UniLab: Contract-driven infrastructure for robot learning across physics backends and hardware |
+| [warp](https://github.com/junyang0412/warp) ⑂ | A Python framework for accelerated simulation, data generation and spatial computing. |
 
 ## 3. 场景仿真（46）
 
