@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1280 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1282 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -403,14 +403,14 @@
 | [vtd_interface](https://github.com/junyang0412/vtd_interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |
 
-## 场景生成与传感器仿真（282）
+## 场景生成与传感器仿真（280）
 
 | 子类（按仿真范式（传统引擎 / 生成式 / 传感器模型）） | 数量 |
 | --- | --- |
 | 2.1 传统仿真引擎（UE / Unreal） | 11 |
 | 2.2 生成式仿真（世界模型 / 3DGS） | 57 |
 | 2.3 传感器仿真模型 | 14 |
-| 2.4 其他场景、交通与地图工具 | 200 |
+| 2.4 其他场景、交通与地图工具 | 198 |
 
 ### 2.1 传统仿真引擎（UE / Unreal）（11）
 
@@ -509,7 +509,7 @@
 | [SMSIWTDemo](https://github.com/junyang0412/SMSIWTDemo) ⑂ | Sensor Model SIWT Demo: Access Control Management using Tezos NFTs |
 | [Vecosim](https://github.com/junyang0412/Vecosim) ⑂ | Vehicle Co-Simulation Tool with Orchestration, Sensor Models and Visualization |
 
-### 2.4 其他场景、交通与地图工具（200）
+### 2.4 其他场景、交通与地图工具（198）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -546,7 +546,6 @@
 | [crash2scenario](https://github.com/junyang0412/crash2scenario) ⑂ | Codebase for NeuS 2026 paper, "Scenario Generation for Testing of Autonomous Driving Systems Using Real-World Failure R… |
 | [cruise_scenario_concept](https://github.com/junyang0412/cruise_scenario_concept) ⑂ | Scenario concept for driving scenarios |
 | [cshargextcap](https://github.com/junyang0412/cshargextcap) ⑂ | [Edgeshark] Wireshark extcap plugin for container traffic capture live streaming. |
-| [databeam](https://github.com/junyang0412/databeam) ⑂ | A DAQ framework to enable complex measurement scenarios. |
 | [DeepScenario](https://github.com/junyang0412/DeepScenario) ⑂ | DeepScenario: An Open Driving Scenario Dataset for Autonomous Driving System Testing |
 | [ditto-clients](https://github.com/junyang0412/ditto-clients) ⑂ | Eclipse Ditto™: Digital Twin framework - Client SDKs for Java and JavaScript |
 | [dora-benchmark](https://github.com/junyang0412/dora-benchmark) ⑂ | Benchmarking tool to evaluate dora-rs speed of communication witihin different scenarios  ⚡🚀💨🏃 |
@@ -604,7 +603,6 @@
 | [odr2lanelet2](https://github.com/junyang0412/odr2lanelet2) ⑂ | OpenDRIVE to Lanelet2 converter |
 | [odrSpiral](https://github.com/junyang0412/odrSpiral) ⑂ | Exemplary implementation of Euler spirals as used for clothoids in OpenDRIVE |
 | [off_highway_sensor_drivers](https://github.com/junyang0412/off_highway_sensor_drivers) ⑂ | This project provides ROS drivers for Bosch Off-Highway sensor systems. (Radar Off-Highway Premium, Radar OHW, General… |
-| [omega-prime](https://github.com/junyang0412/omega-prime) ⑂ | Omega-Prime: Data Model, Data Format and Python Library for Handling Ground Truth Traffic Data |
 | [open-simulation-interface](https://github.com/junyang0412/open-simulation-interface) ⑂ | A generic interface for the environmental perception of automated driving functions in virtual scenarios. |
 | [Open-SymuVia](https://github.com/junyang0412/Open-SymuVia) ⑂ | A microscopic traffic simulator |
 | [OpenDRIVE](https://github.com/junyang0412/OpenDRIVE) ⑂ | A parser and interface to query OpenDRIVE (1.4 / 1.6). |
@@ -714,13 +712,13 @@
 | [xodr2nxgpd](https://github.com/junyang0412/xodr2nxgpd) ⑂ | A converter from OpenDRIVE to NetworkX and GeoPandas |
 | [xweather-agent-skills](https://github.com/junyang0412/xweather-agent-skills) ⑂ | Agent skills for the Xweather developer platform when working with Xweather services. |
 
-## 测试验证与数据记录（29）
+## 测试验证与数据记录（37）
 
 | 子类（按验证环节（测试框架 / 功能安全 / 数据采集）） | 数量 |
 | --- | --- |
 | 3.1 测试验证框架 | 9 |
 | 3.2 功能安全与预期功能安全 | 10 |
-| 3.3 数据采集 | 10 |
+| 3.3 数据采集 | 18 |
 
 ### 3.1 测试验证框架（9）
 
@@ -751,18 +749,26 @@
 | [PyTorchALFI](https://github.com/junyang0412/PyTorchALFI) ⑂ | Application Level Fault Injection for Pytorch |
 | [SeeUnsafe](https://github.com/junyang0412/SeeUnsafe) ⑂ | Integrate language and vision for traffic accident identification, reasoning, and visual grounding |
 
-### 3.3 数据采集（10）
+### 3.3 数据采集（18）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [dssad-host](https://github.com/junyang0412/dssad-host) | DSSAD 数据提取及分析软件 - 基于 GB 44497-2024 标准的 L3+ 自动驾驶数据记录系统上位机 |
+| [ASAM-CMP-Modules](https://github.com/junyang0412/ASAM-CMP-Modules) ⑂ | ASAM CMP Capture Module and Data Sink openDAQ function blocks |
 | [asammdf](https://github.com/junyang0412/asammdf) ⑂ | Fast Python reader and editor for ASAM MDF / MF4 (Measurement Data Format) files |
 | [autonomy_datasets](https://github.com/junyang0412/autonomy_datasets) ⑂ | Unified ROS 2 Interface for automated driving datasets |
+| [databeam](https://github.com/junyang0412/databeam) ⑂ | A DAQ framework to enable complex measurement scenarios. |
+| [event_detector_db_recording](https://github.com/junyang0412/event_detector_db_recording) ⑂ | Action plugin for the ROS 2 event detector framework that allows to write data from buffer to a database |
+| [event_detector_examples](https://github.com/junyang0412/event_detector_examples) ⑂ | Examples for using the ROS 2 event detector framework |
+| [event_detector_recording_trigger](https://github.com/junyang0412/event_detector_recording_trigger) ⑂ | Action plugin for the ROS 2 event detector framework that allows to trigger the recording of a ROS 2 bag on one or more… |
 | [Fast-DDS-statistics-backend](https://github.com/junyang0412/Fast-DDS-statistics-backend) ⑂ | eProsima Fast DDS Statistics Backend is a C++ library that provides collection and procession the statistics measuremen… |
 | [FrequencyResponseAutomation](https://github.com/junyang0412/FrequencyResponseAutomation) ⑂ | Minimal example on how to use the TAM API to automate the frequency response measurement |
 | [halos-data-science](https://github.com/junyang0412/halos-data-science) ⑂ | NVIDIA Halos Data Science provides statistical tools that combine simulation and validation data to reduce uncertainty… |
+| [jblambda](https://github.com/junyang0412/jblambda) ⑂ | Edge‑deployed ROS 2 lambdas for smart, event‑based data recording in autonomous driving |
+| [kura](https://github.com/junyang0412/kura) ⑂ | — |
 | [mdflib](https://github.com/junyang0412/mdflib) ⑂ | Implementation of the ASAM MDF data file. |
 | [MimicNow](https://github.com/junyang0412/MimicNow) ⑂ | MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula |
+| [omega-prime](https://github.com/junyang0412/omega-prime) ⑂ | Omega-Prime: Data Model, Data Format and Python Library for Handling Ground Truth Traffic Data |
 | [OpenXCP](https://github.com/junyang0412/OpenXCP) ⑂ | An open source XCP based measurement and calibration system for automotive ECUs |
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 
@@ -1193,7 +1199,7 @@ _暂无_
 | [stoetzms-can2x](https://github.com/junyang0412/stoetzms-can2x) ⑂ | can2x is a simple utility for connecting a CAN bus bidirectional with one or multiple CAN busses over the network using… |
 | [trellis](https://github.com/junyang0412/trellis) ⑂ | General purpose middleware framework for distributed applications |
 
-## 标准与工具链（83）
+## 标准与工具链（82）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1204,7 +1210,6 @@ _暂无_
 | [ADMA_MDF4_Converter](https://github.com/junyang0412/ADMA_MDF4_Converter) ⑂ | This tool provides the following features:  ASCII ADMA Data (.gsda) to MDF4 (.mf4) and MDF4 (.mf4) to Matlab (.mat) con… |
 | [AMrotor](https://github.com/junyang0412/AMrotor) ⑂ | AMrotor - A MATLAB Toolbox for the Simulation of Rotating Machinery |
 | [ASAM-CMP-Library](https://github.com/junyang0412/ASAM-CMP-Library) ⑂ | ASAM Capture Module Protocol implementation |
-| [ASAM-CMP-Modules](https://github.com/junyang0412/ASAM-CMP-Modules) ⑂ | ASAM CMP Capture Module and Data Sink openDAQ function blocks |
 | [ASAM-OpenMATERIAL-3D-Blender-Add-on](https://github.com/junyang0412/ASAM-OpenMATERIAL-3D-Blender-Add-on) ⑂ | Blender Add-on to create and export ASAM OpenMATERIAL 3D assets |
 | [asam-osi-converter](https://github.com/junyang0412/asam-osi-converter) ⑂ | Lichtblick extension which visualizes data following the standard of the ASAM Open Simulation Interface (ASAM OSI) usin… |
 | [BCILAB](https://github.com/junyang0412/BCILAB) ⑂ | MATLAB Toolbox for Brain-Computer Interface Research |
@@ -1281,7 +1286,7 @@ _暂无_
 | [Wireshark-iLinkRT](https://github.com/junyang0412/Wireshark-iLinkRT) ⑂ | The iLinkRT_Proto.lua dissector enables Wireshark to dissect ASAM iLinkRT frames.  By this it is easy possible to inter… |
 | [YALMIP](https://github.com/junyang0412/YALMIP) ⑂ | MATLAB toolbox for optimization modeling |
 
-## 感知与融合（140）
+## 感知与融合（137）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1334,9 +1339,6 @@ _暂无_
 | [Eco_Driving_Toolbox_for_BEVs](https://github.com/junyang0412/Eco_Driving_Toolbox_for_BEVs) ⑂ | Eco-driving toolbox for battery electric vehicles using detailed loss models |
 | [engineai_rl_lab](https://github.com/junyang0412/engineai_rl_lab) ⑂ | This project provides a set of reinforcement learning environments based on Isaac Lab. It currently supports EngineAI P… |
 | [event_detector1](https://github.com/junyang0412/event_detector1) ⑂ | Modular and generic event detection software framework for ROS 2 |
-| [event_detector_db_recording](https://github.com/junyang0412/event_detector_db_recording) ⑂ | Action plugin for the ROS 2 event detector framework that allows to write data from buffer to a database |
-| [event_detector_examples](https://github.com/junyang0412/event_detector_examples) ⑂ | Examples for using the ROS 2 event detector framework |
-| [event_detector_recording_trigger](https://github.com/junyang0412/event_detector_recording_trigger) ⑂ | Action plugin for the ROS 2 event detector framework that allows to trigger the recording of a ROS 2 bag on one or more… |
 | [Fast-BEV](https://github.com/junyang0412/Fast-BEV) ⑂ | Fast-BEV: A Fast and Strong Bird’s-Eye View Perception Baseline |
 | [FlexCloud](https://github.com/junyang0412/FlexCloud) ⑂ | Georeferencing of Point Cloud Maps |
 | [FMCW-Radar-Simulator](https://github.com/junyang0412/FMCW-Radar-Simulator) ⑂ | This is a RF Radar Simulator. It generates FMCW radar data for close handwave chirp level signal data. Your can try dev… |

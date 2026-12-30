@@ -1,7 +1,7 @@
 # 机器人相关仓库索引 / Robotics index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 316 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 315 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -308,22 +308,21 @@ _暂无_
 | [skills-nvidia](https://github.com/junyang0412/skills-nvidia) ⑂ | Agent Skills for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotic… |
 | [timor-python](https://github.com/junyang0412/timor-python) ⑂ | The Toolbox for Industrial Modular Robotics (Timor) is a python library for model generation and simulation of modular… |
 
-## 4. 数据闭环（17）
+## 4. 数据闭环（16）
 
 | 子类（按《机器人应用综述》第 4 章） | 数量 |
 | --- | --- |
-| 4.1 仿真训练部署平台 | 6 |
+| 4.1 仿真训练部署平台 | 5 |
 | 4.2 数据层（标注与展示） | 1 |
 | 4.3 数据资产 | 9 |
 | 4.4 模型生成工具与其他 | 1 |
 
-### 4.1 仿真训练部署平台（6）
+### 4.1 仿真训练部署平台（5）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [argus](https://github.com/junyang0412/argus) ⑂ | Argus is an open source dataset-and-format-agnostic harness for the densest annotation of robot learning data. |
 | [deepen-grade](https://github.com/junyang0412/deepen-grade) ⑂ | Free local CLI to grade robot-learning datasets (rosbag/MCAP/LeRobot) — is your data training-grade? |
-| [jblambda](https://github.com/junyang0412/jblambda) ⑂ | Edge‑deployed ROS 2 lambdas for smart, event‑based data recording in autonomous driving |
 | [lerobot](https://github.com/junyang0412/lerobot) ⑂ | 🤗 LeRobot: State-of-the-art Machine Learning for Real-World Robotics in Pytorch |
 | [robomimic](https://github.com/junyang0412/robomimic) ⑂ | robomimic: A Modular Framework for Robot Learning from Demonstration |
 | [RoboVerse](https://github.com/junyang0412/RoboVerse) ⑂ | RoboVerse: Towards a Unified Platform, Dataset and Benchmark for Scalable and Generalizable Robot Learning |
