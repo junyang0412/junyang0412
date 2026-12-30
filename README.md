@@ -359,6 +359,6 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 - This page is a hand-curated list of 50 original projects plus 51 key forks. All other public repos (mostly forks) are auto-classified under [`index/`](index/) by `scripts/build_index.py`.
 - 上表的统计数字由 `scripts/update_readme_stats.py` 在每次工作流运行时写回，不需要手改。
 - 改分类不需要改文档，只需调整脚本里的关键词表，下一次工作流运行会自动重建。
-- To reclassify, edit the keyword tables in the script; the next workflow run rebuates the index and the stats above.
+- To reclassify, edit the keyword tables in the script; the next workflow run rebuilds the index and the stats above.
 
 _Last updated: 2026-12-30_
