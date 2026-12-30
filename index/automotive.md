@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1205 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
+> 收录 1210 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -666,7 +666,7 @@
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 | [TestCases](https://github.com/junyang0412/TestCases) ⑂ | Test cases for SU2 |
 
-## SDV平台软件（308）
+## SDV平台软件（313）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
@@ -675,7 +675,7 @@
 | 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 119 |
 | 4.4 中间件 · S-CORE 软件栈 | 8 |
 | 4.5 中间件 · 数据抽象层（KUKSA / VSS） | 22 |
-| 4.6 中间件 · 运行时与编排 | 19 |
+| 4.6 中间件 · 运行时与编排 | 24 |
 | 4.7 MBSE 与建模 | 5 |
 | 4.8 车规 Hypervisor 与虚拟化 | 25 |
 | 4.9 标定与诊断 | 22 |
@@ -909,12 +909,16 @@
 | [vss-gui-tool](https://github.com/junyang0412/vss-gui-tool) ⑂ | — |
 | [vss-tools](https://github.com/junyang0412/vss-tools) ⑂ | Software for working with VSS (https://github.com/COVESA/vehicle_signal_specification) |
 
-### 4.6 中间件 · 运行时与编排（19）
+### 4.6 中间件 · 运行时与编排（24）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [edms-examples](https://github.com/junyang0412/edms-examples) | This repository contains tutorials to help you get started with the ETAS Deterministic Middleware Solution. |
 | [TIMPANI](https://github.com/junyang0412/TIMPANI) | Time Triggered workload Scheduler |
+| [ank-sdk-python](https://github.com/junyang0412/ank-sdk-python) ⑂ | Eclipse Ankaios Python SDK - provides a convenient Python interface for interacting with the Ankaios platform. |
+| [ank-sdk-rust](https://github.com/junyang0412/ank-sdk-rust) ⑂ | Eclipse Ankaios Rust SDK - provides a convenient Rust interface for interacting with the Ankaios platform. |
+| [ankaios](https://github.com/junyang0412/ankaios) ⑂ | Eclipse Ankaios provides workload and container orchestration for automotive High Performance Computing (HPC) software. |
+| [ankaios-dashboard2](https://github.com/junyang0412/ankaios-dashboard2) ⑂ | Eclipse Ankaios Dashboard - provides a convenient user interface for managing and debugging applications running on the… |
 | [blueprints-website](https://github.com/junyang0412/blueprints-website) ⑂ | Website for the Eclipse SDV Blueprints Project |
 | [challenge-shift-to-sdv](https://github.com/junyang0412/challenge-shift-to-sdv) ⑂ | Forget the conventional-shift to SDV: Treat a vehicle as an innovative software platform enabling features via third-pa… |
 | [commercial-sdv-stack](https://github.com/junyang0412/commercial-sdv-stack) ⑂ | This blueprint is to become an engagement opportunity for identifying, aligning on and collaboratively implementing Com… |
@@ -927,6 +931,7 @@
 | [leda-example-applications](https://github.com/junyang0412/leda-example-applications) ⑂ | Vehicle application examples and use cases for Eclipse Leda, Velocitas, Kuksa |
 | [leda-utils](https://github.com/junyang0412/leda-utils) ⑂ | Convenience scripts for Eclipse Leda quickstart tutorials |
 | [pullpiri](https://github.com/junyang0412/pullpiri) ⑂ | Eclipse Pullpiri provides efficient vehicle service orchestrator framework to realize the potential benefits of cloud n… |
+| [pullpiri-dashboard](https://github.com/junyang0412/pullpiri-dashboard) ⑂ | The Pullpiri Dashboard is a UI interface for Pullpiri project. |
 | [sdv-runtime](https://github.com/junyang0412/sdv-runtime) ⑂ | — |
 | [symphony](https://github.com/junyang0412/symphony) ⑂ | Symphony project |
 | [symphony-target-example-rust](https://github.com/junyang0412/symphony-target-example-rust) ⑂ | Example implementation of Eclipse Symphony Target using Rust |

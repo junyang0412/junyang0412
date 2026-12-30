@@ -1,25 +1,25 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2494 个未进入汽车 / 机器人索引的公开仓库（其中 2481 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2489 个未进入汽车 / 机器人索引的公开仓库（其中 2476 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 312 |
+| 车载生态、SDV 与 V2X | 311 |
 | 仿真、渲染与 3D | 296 |
 | AI、LLM 与智能体 | 251 |
 | 嵌入式、内核与虚拟化 | 102 |
 | 通信与网络 | 62 |
 | 云原生、数据与基础设施 | 84 |
-| 编程语言与基础库 | 284 |
+| 编程语言与基础库 | 282 |
 | 数学、算法与建模 | 29 |
-| 前端、应用与工具链 | 187 |
+| 前端、应用与工具链 | 185 |
 | 教程、数据集与学习资料 | 92 |
 | 其他 / 未分类 | 795 |
 
-## 车载生态、SDV 与 V2X（312）
+## 车载生态、SDV 与 V2X（311）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -50,7 +50,6 @@
 - [amod](https://github.com/junyang0412/amod) ⑂ — Autonomous Vehicles Intelligence Analysis
 - [androidVehicleConnectApp](https://github.com/junyang0412/androidVehicleConnectApp) ⑂ — ECSP Android VehicleConnect App
 - [androidVehicleConnectSDK](https://github.com/junyang0412/androidVehicleConnectSDK) ⑂ — ECSP Android VehicleConnect SDK
-- [ankaios](https://github.com/junyang0412/ankaios) ⑂ — Eclipse Ankaios provides workload and container orchestration for automotive High Performance Compu…
 - [apollo](https://github.com/junyang0412/apollo) ⑂ — An open autonomous driving platform
 - [application-core](https://github.com/junyang0412/application-core) ⑂ — A project with all Apollo open source package
 - [arche](https://github.com/junyang0412/arche) ⑂ — ArchE: Set of domain specific languages to support modeling automotive electronics and software arc…
@@ -1144,7 +1143,7 @@
 - [zsvirt](https://github.com/junyang0412/zsvirt) ⑂ — Core IaaS engine and cloud infrastructure foundation of ZSvirt
 - [zvec](https://github.com/junyang0412/zvec) ⑂ — A lightweight, lightning-fast, in-process vector database
 
-## 编程语言与基础库（284）
+## 编程语言与基础库（282）
 
 - [abp](https://github.com/junyang0412/abp) ⑂ — Open Source Web Application Framework for ASP.NET Core. Offers an opinionated architecture to build…
 - [ACMSimPy](https://github.com/junyang0412/ACMSimPy) ⑂ — AC Machine Simulation in Python
@@ -1153,8 +1152,6 @@
 - [altair](https://github.com/junyang0412/altair) ⑂ — Declarative visualization library for Python
 - [alure](https://github.com/junyang0412/alure) ⑂ — Alure is a utility library for OpenAL, providing a C++ API and managing common tasks that include f…
 - [amrex](https://github.com/junyang0412/amrex) ⑂ — AMReX: Software Framework for Block Structured AMR
-- [ank-sdk-python](https://github.com/junyang0412/ank-sdk-python) ⑂ — Eclipse Ankaios Python SDK - provides a convenient Python interface for interacting with the Ankaio…
-- [ank-sdk-rust](https://github.com/junyang0412/ank-sdk-rust) ⑂ — Eclipse Ankaios Rust SDK - provides a convenient Rust interface for interacting with the Ankaios pl…
 - [aos_core_common_cpp](https://github.com/junyang0412/aos_core_common_cpp) ⑂ — —
 - [aos_core_cpp](https://github.com/junyang0412/aos_core_cpp) ⑂ — —
 - [aos_core_lib_cpp](https://github.com/junyang0412/aos_core_lib_cpp) ⑂ — Aos identity and access manager library
@@ -1463,12 +1460,11 @@
 - [Tire_Parameter_and_Uncertainty_Estimation](https://github.com/junyang0412/Tire_Parameter_and_Uncertainty_Estimation) ⑂ — Tire Parameter and Uncertainty Estimation for Real-World Data with Bayesian Optimization
 - [WelSimAutoTests](https://github.com/junyang0412/WelSimAutoTests) ⑂ — Regression test cases for WELSIM
 
-## 前端、应用与工具链（187）
+## 前端、应用与工具链（185）
 
 - [algorithm-visualizer](https://github.com/junyang0412/algorithm-visualizer) ⑂ — :fireworks:Interactive Online Platform that Visualizes Algorithms from Code
 - [allure3](https://github.com/junyang0412/allure3) ⑂ — Allure Report is a flexible multi-language test report tool to show you a detailed representation o…
 - [analyze](https://github.com/junyang0412/analyze) ⑂ — NaiveSystems Analyze is a static analysis tool for code security and compliance.
-- [ankaios-dashboard2](https://github.com/junyang0412/ankaios-dashboard2) ⑂ — Eclipse Ankaios Dashboard - provides a convenient user interface for managing and debugging applica…
 - [App-LabRecorder](https://github.com/junyang0412/App-LabRecorder) ⑂ — An application for streaming one or more LSL streams to disk in XDF file format.
 - [Arxml-Editor](https://github.com/junyang0412/Arxml-Editor) ⑂ — Similar to Artop editor example. View, add and delete element in arxml.
 - [arxml-viewer](https://github.com/junyang0412/arxml-viewer) ⑂ — This tool aims to visualize ARXML files in human readable form with easy search operations.
@@ -1595,7 +1591,6 @@
 - [PolyVerif](https://github.com/junyang0412/PolyVerif) ⑂ — PolyVerif AV Validation Suite
 - [portal-frontend](https://github.com/junyang0412/portal-frontend) ⑂ — Portal Frontend
 - [project-nomad](https://github.com/junyang0412/project-nomad) ⑂ — Project N.O.M.A.D, is a self-contained, offline survival computer packed with critical tools, knowl…
-- [pullpiri-dashboard](https://github.com/junyang0412/pullpiri-dashboard) ⑂ — The Pullpiri Dashboard is a UI interface for Pullpiri project.
 - [pyqtgraph](https://github.com/junyang0412/pyqtgraph) ⑂ — Fast data visualization and GUI tools for scientific / engineering applications
 - [pytest-assist](https://github.com/junyang0412/pytest-assist) ⑂ — Pytest Assist (PA) is an extension of pytest
 - [railway-route-generator](https://github.com/junyang0412/railway-route-generator) ⑂ — —
