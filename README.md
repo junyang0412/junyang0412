@@ -307,7 +307,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [attractor](https://github.com/junyang0412/attractor) ⑂ | StrongDM 思路的 AI 驱动软件工厂：把规格、流水线与校验点写成可执行图（DOT），代理按图产出代码，人只看结果与校验点 | A Software Factory for AI-driven development, based on StrongDM's approach |
 | [attractor-software-factory](https://github.com/junyang0412/attractor-software-factory) ⑂ | strongdm/attractor 的克隆，外加 5 条新 DOT 流水线蓝图与成套文档，用来讲清「软件工厂」怎么搭、怎么验收 | Clone of strongdm/attractor with 5 new DOT pipelines and extensive documentation |
 | [forge-c](https://github.com/junyang0412/forge-c) ⑂ | jnsagai/forge-c 的上游 fork（Python，仓库本身没写描述），Dark Factory 整组并入 8.3 时随之迁来 | Fork of jnsagai/forge-c (no description upstream) |
-| [nexum-e2e-sandbox](https://github.com/junyang0412/nexum-e2e-sandbox) ⑂ | nexum-next/nexum-e2e-sandbox 的 fork：Hub + Client 端到端验收沙箱，`node scripts/verify.mjs` 跑完全部 e2e 用例，为代理编排链路的交付做验收兜底 | Sandbox repository for Hub + Client end-to-end acceptance |
+| [nexum-e2e-sandbox](https://github.com/junyang0412/nexum-e2e-sandbox) ⑂ | nexum-next/nexum-e2e-sandbox 的 fork：Hub + Client 端到端验收沙箱，`node scripts/verify.mjs` 跑完全部 e2e 用例，为代理编排链路的交付做验收兜底 | Nexum Hub + Client end-to-end acceptance sandbox |
 
 > 索引里另有「8.4 其他生命周期工具」作为兜底子类（当前 0 个），用于承接 ASPICE、进程与发布管理等暂未细分的内容。
 
