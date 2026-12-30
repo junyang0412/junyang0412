@@ -227,6 +227,10 @@
       "nexosim",
       "virtual engineering workbench",
       "determion"
+    ],
+    "4.7 MBSE 与建模": [
+      "capella",
+      "capellambse"
     ]
   },
   "sdv_force": {
@@ -345,7 +349,15 @@
     "nexosim": "4.10 SDV 虚拟验证平台",
     "virtual-engineering-workbench": "4.10 SDV 虚拟验证平台",
     "hephaestus": "4.10 SDV 虚拟验证平台",
-    "openvehicle-api": "4.1 中间件 · 应用层接口"
+    "openvehicle-api": "4.1 中间件 · 应用层接口",
+    "capella": "4.7 MBSE 与建模",
+    "py-capellambse": "4.7 MBSE 与建模",
+    "capella-collab-manager": "4.7 MBSE 与建模",
+    "capella-dockerimages": "4.7 MBSE 与建模",
+    "capella-model-explorer": "4.7 MBSE 与建模",
+    "capella-context-diagrams-demonstrator": "4.7 MBSE 与建模",
+    "capella-polarion": "4.7 MBSE 与建模",
+    "mbse-handbook": "4.7 MBSE 与建模"
   },
   "exclude_auto": [
     "FluidSystemComponents",

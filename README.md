@@ -201,6 +201,14 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [SoftwareDefinedVehicleModelingLanguage](https://github.com/junyang0412/SoftwareDefinedVehicleModelingLanguage) ⑂ | SDVML：面向 SDV 的时序建模 DSL（EPL-2.0），把功能链与 HAL 的时序约束写成可分析的规范 | SDVML — a simple DSL for SDV understandable timing analysis |
 | [mrtccsl](https://github.com/junyang0412/mrtccsl) ⑂ | MRTCCSL 工具链（OCaml）：CCSL 及其随机 / 模块化 / 实时扩展的解析、仿真出 trace、符号分析与行为调试 | MRTCCSL toolset (OCaml) — CCSL with stochastic, modular and real-time extensions: parsing, simulation, symbolic analysis |
 | [sdv_experiments](https://github.com/junyang0412/sdv_experiments) ⑂ | HAL / SDV 时序实验：CADP 概率查询算 deadline miss 风险、从 trace 抽反应时间，用例为 AEB | Timing experiments for HAL / SDV: CADP probabilistic queries, reaction-time extraction from traces (AEBS use case) |
+| [capella](https://github.com/junyang0412/capella) ⑂ | Eclipse Capella：基于 Arcadia 方法的开源 MBSE 建模工具（模型、图与属性全在平台内） | Eclipse Capella — open-source MBSE modeling workbench based on Arcadia |
+| [py-capellambse](https://github.com/junyang0412/py-capellambse) ⑂ | Capella 模型的 Python 无界面（headless）读写库：不开客户端也能遍历 / 校验 / 导出模型 | Python-Capellambse — headless access to Capella models |
+| [capella-collab-manager](https://github.com/junyang0412/capella-collab-manager) ⑂ | Capella 项目多人协作平台：模型库 + 按需会话容器 + 权限管理 | Capella Collaboration Manager — web app for collaborating on Capella projects |
+| [capella-dockerimages](https://github.com/junyang0412/capella-dockerimages) ⑂ | Capella 及配套工具的 Docker 镜像集合，一键搭出可复现的建模 / CI 环境 | Docker images for MBSE tooling around Capella |
+| [capella-model-explorer](https://github.com/junyang0412/capella-model-explorer) ⑂ | 把 Capella 模型渲染成「文档式」文本与图形视图的 Web 应用，给非 MBSE 干系人看模型 | Web app exposing Capella models through auto-generated textual and graphical views |
+| [capella-context-diagrams-demonstrator](https://github.com/junyang0412/capella-context-diagrams-demonstrator) ⑂ | Capella 上下文图（Context Diagram）生成的演示器，Docker 一键起服务 | Demonstrator for Capella context diagrams |
+| [capella-polarion](https://github.com/junyang0412/capella-polarion) ⑂ | capella2polarion：Capella 模型与 Polarion 需求工作项的双向同步 | capella2polarion — bi-directional integration of Capella and Polarion |
+| [mbse-handbook](https://github.com/junyang0412/mbse-handbook) ⑂ | DBS 的 MBSE 手册：用 Eclipse Capella 做建模的方法与工程实践 | DBS MBSE Handbook — modeling with Eclipse Capella |
 
 #### 4.8 车规 Hypervisor 与虚拟化 / Automotive hypervisors & virtualization
 
