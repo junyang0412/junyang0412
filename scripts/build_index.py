@@ -375,8 +375,8 @@ SCENE_SUB: Dict[str, List[str]] = {
         "weather model", "isp", "cmos", "sensor coverage", "capacitive", "sensor interface",
     ],
     "2.4 传统和生成式仿真结合": [
-        "real2sim", "real-to-sim", "digital twin", "digital-twin", "photorealistic",
-        "photo-realistic", "hybrid simulation", "splat + carla", "closed-loop render",
+        "real2sim", "real-to-sim", "photorealistic", "photo-realistic",
+        "hybrid simulation", "splat + carla", "closed-loop render",
     ],
 }
 SCENE_FALLBACK = "2.5 其他场景、交通与地图工具"
