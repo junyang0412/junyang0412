@@ -145,7 +145,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 > 外部参考——**虚拟雷达 ECU / 数字孪生传感器**：[TwinRadar（GitLab · GSA/UTFPR）](https://gitlab.com/GSA-UTFPR/twinradar) — 虚拟雷达 ECU（vECU）：FMCW 物理模型 + DBSCAN 聚类 + EKF 多目标跟踪 + DBC 的 CAN 接口 + FCW / AEB / ACC 闭环控制器，跑在 CARLA 与 NVIDIA DRIVE SIM 上做 MIL / SIL 回放。同项目软件发布归档见 [Zenodo 10.5281/zenodo.23578729](https://zenodo.org/records/23578729)。
 >
-> 外部参考——**光线追踪雷达仿真**：上表 `aurasim` 的原仓 [Wangzhaoze/aurasim](https://github.com/Wangzhaoze/aurasim)（基于光红追踪的汽车雷达仿真器）。
+> 外部参考——**光线追踪雷达仿真**：上表 `aurasim` 的原仓 [Wangzhaoze/aurasim](https://github.com/Wangzhaoze/aurasim)（基于光线追踪的汽车雷达仿真器）。
 
 #### 2.4 传统和生成式仿真结合 / Hybrid simulation (traditional + generative)
 
