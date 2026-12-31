@@ -13,8 +13,8 @@
 | --- | --- | --- |
 | [汽车 / Automotive](index/automotive.md) | 1316 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真（2.1–2.6）、测试验证（3.1–3.3）、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
 | [机器人 / Robotics](index/robotics.md) | 315 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
-| [其余 / Others](index/forks.md) | 2397 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
-| **合计** | **4028** | 全部公开仓库（含 fork），自动归类、每周重建 |
+| [其余 / Others](index/forks.md) | 2398 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
+| **合计** | **4029** | 全部公开仓库（含 fork），自动归类、每周重建 |
 <!-- STATS:END -->
 
 This page curates the **50 original repos**; all remaining public repos (incl. forks) are auto-classified into the three index files above and rebuilt weekly.
@@ -120,6 +120,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [alpamayo-coc-autolabeler](https://github.com/junyang0412/alpamayo-coc-autolabeler) ⑂ | CoC 自动标注流水线：从原始驾驶片段生成因果推理标签与 meta-action | CoC Autolabeler — autolabeling pipeline for CoC reasoning |
 | [cosmos-data-factory](https://github.com/junyang0412/cosmos-data-factory) ⑂ | 面向 Physical AI 的合成数据生成工作流 | Synthetic data generation workflows for Physical AI |
 | [cosmos-evaluator](https://github.com/junyang0412/cosmos-evaluator) ⑂ | 对生成视频做自动评测与打分的系统 | Automated evaluation and grading for synthetic video |
+| [WorldEngine](https://github.com/junyang0412/WorldEngine) ⑂ | OpenDriveLab 的 Physical AI 后训练框架：用 3DGS 将真实日志里的长尾场景重建为可交互实时仿真，行为世界模型 BWM 扩增场景，SimEngine / AlgEngine 支撑闭环 RL 后训练（arXiv 2606.19836） | WorldEngine — post-training framework for AD with 3DGS closed-loop simulation |
 | [gaussian-splatting](https://github.com/junyang0412/gaussian-splatting) ⑂ | 3DGS 原始参考实现：实时辐射场渲染 | Original reference implementation of 3D Gaussian Splatting |
 | [gsplat](https://github.com/junyang0412/gsplat) ⑂ | CUDA 加速的高斯泼溅光栅化库（工程界最常用的 3DGS 内核） | CUDA accelerated rasterization of gaussian splatting |
 | [3dgrut](https://github.com/junyang0412/3dgrut) ⑂ | 3DGRT / 3DGRUT：高斯粒子的光线追踪与混合光栅化 | Ray tracing and hybrid rasterization of Gaussian particles |
@@ -135,6 +136,8 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [FM-for-Scenario-Generation-Analysis](https://github.com/junyang0412/FM-for-Scenario-Generation-Analysis) | 用基础模型做驾驶场景生成与分析的论文清单 | Foundation models for driving-scenario generation (paper list) |
 
 > 上游参考——**AlpaSim / Alpamayo 生成式闭环**：AlpaSim 是外壳（微服务 + gRPC，渲染器可插：默认 [NuRec](https://docs.nvidia.com/nurec/) 神经重建，可切 OmniDreams / Cosmos3 Sim-Auto 视频模型）；Alpamayo 1 → 1.5 → 2 / 2-Edge 是被驱动的 VLA 策略（10B 推理 → RL 增强推理 + 导航 / 问答 → 34B 多任务 → 2B 车端）；AlpaGym 用 AlpaSim 当环境、Cosmos-RL 当训练器把 RL 闭环接起来；[alpamayo-recipes](https://github.com/NVlabs/alpamayo-recipes) 是这几代的微调 / RFT / 量化 / 部署 recipe 集，[alpamayo-coc-autolabeler](https://github.com/NVlabs/alpamayo-coc-autolabeler) 产 CoC 标注喂训练。AlpaSim 除 Alpamayo 系外还支持 VaVAM、LTFv6 等外部策略；与 2.4 的 [autowarefoundation/alpamayo-autoware](https://github.com/autowarefoundation/alpamayo-autoware) 是同一策略在 ROS 2 / Autoware 侧的落地。
+
+> 上游参考——**WorldEngine**：[OpenDriveLab/WorldEngine](https://github.com/OpenDriveLab/WorldEngine)，Apache 2.0，论文 arXiv 2606.19836，数据集发布在 [Hugging Face](https://huggingface.co/datasets/OpenDriveLab/WorldEngine) 与 ModelScope。它把「长尾发现（预训代理自动挖失败场景）→ 3DGS 重建（MTGS）→ BWM 行为世界模型扩增 → 闭环 RL 后训练」串成流水线，官方称在 8 万小时实车日志训练的量产 ADAS 平台上把仿真碰撞率降低 45.5%，并做到 200 km 实车零接管。
 
 #### 2.3 传感器仿真模型 / Sensor simulation models
 

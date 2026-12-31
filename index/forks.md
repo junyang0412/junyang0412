@@ -1,13 +1,13 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2397 个未进入汽车 / 机器人索引的公开仓库（其中 2385 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-30
+> 收录 2398 个未进入汽车 / 机器人索引的公开仓库（其中 2386 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-31
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 290 |
+| 车载生态、SDV 与 V2X | 291 |
 | 仿真、渲染与 3D | 267 |
 | AI、LLM 与智能体 | 248 |
 | 嵌入式、内核与虚拟化 | 101 |
@@ -19,7 +19,7 @@
 | 教程、数据集与学习资料 | 88 |
 | 其他 / 未分类 | 772 |
 
-## 车载生态、SDV 与 V2X（290）
+## 车载生态、SDV 与 V2X（291）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -305,6 +305,7 @@
 - [waymax](https://github.com/junyang0412/waymax) ⑂ — A JAX-based simulator for autonomous driving research.
 - [WayWise](https://github.com/junyang0412/WayWise) ⑂ — A rapid prototyping library for connected, autonomous vehicles developed at RISE Dependable Transpo…
 - [WiLabV2Xsim](https://github.com/junyang0412/WiLabV2Xsim) ⑂ — V2X simulator
+- [WorldEngine](https://github.com/junyang0412/WorldEngine) ⑂ — WorldEngine: Towards the Era of Post-Training for Autonomous Driving
 - [WorldLens](https://github.com/junyang0412/WorldLens) ⑂ — [CVPR 2026 Oral] WorldLens: Full-Spectrum Evaluations of Driving World Models in Real World
 - [x4val](https://github.com/junyang0412/x4val) ⑂ — X4Val is a statistical method for leveraging auxiliary validation evidence to reduce uncertainty in…
 - [x_multi_agent](https://github.com/junyang0412/x_multi_agent) ⑂ — Fork of x library for collaborative decentralized visual-inertial odometry
