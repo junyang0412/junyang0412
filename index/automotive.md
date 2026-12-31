@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1316 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-31
+> 收录 1317 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-31
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -401,12 +401,12 @@
 | [vtd_interface](https://github.com/junyang0412/vtd_interface) ⑂ | — |
 | [zenoh_carla_bridge](https://github.com/junyang0412/zenoh_carla_bridge) ⑂ | Bridge Autoware and Carla with Zenoh |
 
-## 场景生成与传感器仿真（314）
+## 场景生成与传感器仿真（315）
 
 | 子类（按仿真范式（传统 / 生成式 / 传感器模型 / 混合 / 动力学）） | 数量 |
 | --- | --- |
 | 2.1 传统仿真引擎（UE / Unreal） | 12 |
-| 2.2 生成式仿真（世界模型 / 3DGS） | 64 |
+| 2.2 生成式仿真（世界模型 / 3DGS） | 65 |
 | 2.3 传感器仿真模型 | 14 |
 | 2.4 传统和生成式仿真结合 | 8 |
 | 2.5 车辆动力学仿真 | 20 |
@@ -429,7 +429,7 @@
 | [Sumo2Unreal](https://github.com/junyang0412/Sumo2Unreal) ⑂ | Convert Sumo .net.xml road network files into road geometry inside Unreal |
 | [ue_esmini_feature](https://github.com/junyang0412/ue_esmini_feature) ⑂ | GEMSTAR: Unreal Engine esmini Feature by DLR |
 
-### 2.2 生成式仿真（世界模型 / 3DGS）（64）
+### 2.2 生成式仿真（世界模型 / 3DGS）（65）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -495,6 +495,7 @@
 | [TrafficBots](https://github.com/junyang0412/TrafficBots) ⑂ | TrafficBots: Towards World Models for Autonomous Driving Simulation and Motion Prediction. ICRA 2023. |
 | [UE4-NeRF](https://github.com/junyang0412/UE4-NeRF) ⑂ | The code for the UE4-NeRF. |
 | [UnboundedNeRFPytorch](https://github.com/junyang0412/UnboundedNeRFPytorch) ⑂ | State-of-the-art, simple, fast unbounded / large-scale NeRFs. |
+| [WorldEngine](https://github.com/junyang0412/WorldEngine) ⑂ | WorldEngine: Towards the Era of Post-Training for Autonomous Driving |
 | [worldsplat](https://github.com/junyang0412/worldsplat) ⑂ | WorldSplat: Gaussian-Centric Feed-Forward 4D Scene Generation for Autonomous Driving |
 | [XV3DGS-UEPlugin](https://github.com/junyang0412/XV3DGS-UEPlugin) ⑂ | A Unreal Engine 5 (UE5) based plugin aiming to provide real-time visulization, management, editing, and scalable hybrid… |
 
