@@ -1,19 +1,19 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1317 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-31
+> 收录 1319 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-31
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（373）
+## 仿真与 SIL/HIL 平台（375）
 
 | 子类（按《基于VECU的SIL开发综述》《HIL Farm》章节） | 数量 |
 | --- | --- |
-| 1.1 SIL 平台 | 101 |
+| 1.1 SIL 平台 | 103 |
 | 1.2 HIL 平台 | 26 |
 | 1.3 其他仿真与场景工具 | 246 |
 
-### 1.1 SIL 平台（101）
+### 1.1 SIL 平台（103）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -54,6 +54,7 @@
 | [GUI-VP_Kit](https://github.com/junyang0412/GUI-VP_Kit) ⑂ | Quick-to-create and easy-to-use platform for experimentation with Linux on the open-source SystemC RISC-V based virtual… |
 | [GVM-qemu](https://github.com/junyang0412/GVM-qemu) ⑂ | — |
 | [gvsoc](https://github.com/junyang0412/gvsoc) ⑂ | — |
+| [hsil-lib](https://github.com/junyang0412/hsil-lib) ⑂ | Lightweight C library for Co-Simulation in SIL and HIL environments implementing the HSIL Co-Simulation specification |
 | [kvaser-remotivebus-plugin](https://github.com/junyang0412/kvaser-remotivebus-plugin) ⑂ | Remotivebus plugin for Kvaser hydra devices |
 | [Level4-vECU](https://github.com/junyang0412/Level4-vECU) ⑂ | Virtual ECU with Renode |
 | [m5threads](https://github.com/junyang0412/m5threads) ⑂ | Light weight threading library for gem5 syscall emulator (git mirror) |
@@ -115,6 +116,7 @@
 | [VDA-SiL-Standard](https://github.com/junyang0412/VDA-SiL-Standard) ⑂ | — |
 | [vecu-core](https://github.com/junyang0412/vecu-core) ⑂ | — |
 | [vendor_openvela_boards_sil](https://github.com/junyang0412/vendor_openvela_boards_sil) ⑂ | — |
+| [veos-cosim-client2](https://github.com/junyang0412/veos-cosim-client2) ⑂ | Repository containing the client for the Co Simulation client for dSPACE VEOS simulator |
 | [viper](https://github.com/junyang0412/viper) ⑂ | An Eclipse 4 RCP based GUI to interact with SystemC simulators |
 | [VPSim](https://github.com/junyang0412/VPSim) ⑂ | VPSim is a digital architecture design environment used to speed up design space exploration (DSE) through simulation a… |
 | [vsp](https://github.com/junyang0412/vsp) ⑂ | VCML Session C++ API |

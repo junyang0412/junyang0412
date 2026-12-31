@@ -1,25 +1,25 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2397 个未进入汽车 / 机器人索引的公开仓库（其中 2385 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-31
+> 收录 2400 个未进入汽车 / 机器人索引的公开仓库（其中 2388 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2026-12-31
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 290 |
+| 车载生态、SDV 与 V2X | 291 |
 | 仿真、渲染与 3D | 267 |
-| AI、LLM 与智能体 | 248 |
+| AI、LLM 与智能体 | 249 |
 | 嵌入式、内核与虚拟化 | 101 |
 | 通信与网络 | 62 |
 | 云原生、数据与基础设施 | 83 |
-| 编程语言与基础库 | 277 |
+| 编程语言与基础库 | 278 |
 | 数学、算法与建模 | 27 |
 | 前端、应用与工具链 | 182 |
 | 教程、数据集与学习资料 | 88 |
 | 其他 / 未分类 | 772 |
 
-## 车载生态、SDV 与 V2X（290）
+## 车载生态、SDV 与 V2X（291）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -228,6 +228,7 @@
 - [PreMAT-Vehicle-Models](https://github.com/junyang0412/PreMAT-Vehicle-Models) ⑂ — A repository for evaluating different dynamic vehicle models
 - [pt2matsim](https://github.com/junyang0412/pt2matsim) ⑂ — Package to create a multi-modal MATSim network and schedule from public transit data (GTFS or HAFAS…
 - [py123d](https://github.com/junyang0412/py123d) ⑂ — 123D: A Unified Library for Multi-Modal Autonomous Driving Data
+- [py123d_garage](https://github.com/junyang0412/py123d_garage) ⑂ — py123d_garage: Unifying Open-loop Training of End-to-End Driving Policies at Scale
 - [python-matsim](https://github.com/junyang0412/python-matsim) ⑂ — A simple python API to interact with the MATSim simulation
 - [Qwen-Drive-1.0](https://github.com/junyang0412/Qwen-Drive-1.0) ⑂ — An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving
 - [ramses-citymodel-demo](https://github.com/junyang0412/ramses-citymodel-demo) ⑂ — City model (3D-navigation demo) for the RAMSES distributed graphics framework
@@ -582,7 +583,7 @@
 - [ZeroEngine](https://github.com/junyang0412/ZeroEngine) ⑂ — Renderer based on DX12 from zero.
 - [zpc](https://github.com/junyang0412/zpc) ⑂ — zenus parallel computing library for zenus physics-based simulations
 
-## AI、LLM 与智能体（248）
+## AI、LLM 与智能体（249）
 
 - [ADSafetyPilot](https://github.com/junyang0412/ADSafetyPilot) ⑂ — AI-Powered AD Safety Engineering Copilot — FuSa + SOTIF + CyberSec + China Standards + DFM Data
 - [ag-ui](https://github.com/junyang0412/ag-ui) ⑂ — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
@@ -721,6 +722,7 @@
 - [LMCache](https://github.com/junyang0412/LMCache) ⑂ — LMCache: Supercharge Your LLM with the Fastest KV Cache Layer
 - [lmos-runtime](https://github.com/junyang0412/lmos-runtime) ⑂ — The LMOS Runtime facilitates dynamic agent routing and conversation handling in a multi-tenant, mul…
 - [lobehub](https://github.com/junyang0412/lobehub) ⑂ — 🤯 LobeHub is your Chief Agent Operator, organizing your agents into 7×24 operations by hiring, sche…
+- [LoopForge](https://github.com/junyang0412/LoopForge) ⑂ — Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with…
 - [MAgent2](https://github.com/junyang0412/MAgent2) ⑂ — An engine for high performance multi-agent environments with very large numbers of agents, along wi…
 - [magentic-ui](https://github.com/junyang0412/magentic-ui) ⑂ — MagenticLite is an experimental agent that works across the browser and local file system
 - [mamcts](https://github.com/junyang0412/mamcts) ⑂ — Multi-agent Monte Carlo Tree Search implementation in C++
@@ -1088,7 +1090,7 @@
 - [zsvirt](https://github.com/junyang0412/zsvirt) ⑂ — Core IaaS engine and cloud infrastructure foundation of ZSvirt
 - [zvec](https://github.com/junyang0412/zvec) ⑂ — A lightweight, lightning-fast, in-process vector database
 
-## 编程语言与基础库（277）
+## 编程语言与基础库（278）
 
 - [abp](https://github.com/junyang0412/abp) ⑂ — Open Source Web Application Framework for ASP.NET Core. Offers an opinionated architecture to build…
 - [ACMSimPy](https://github.com/junyang0412/ACMSimPy) ⑂ — AC Machine Simulation in Python
@@ -1312,6 +1314,7 @@
 - [sami2py](https://github.com/junyang0412/sami2py) ⑂ — Python wrapper to run, read, and plot the SAMI2 ionospheric model
 - [scientific-app-framework-for-python](https://github.com/junyang0412/scientific-app-framework-for-python) ⑂ — Scientific Application Framework for Python [Prototype]
 - [sdfstudio](https://github.com/junyang0412/sdfstudio) ⑂ — A Unified Framework for Surface Reconstruction
+- [self_play_cpp](https://github.com/junyang0412/self_play_cpp) ⑂ — OpenGigaflow 2.0 development repo
 - [serde](https://github.com/junyang0412/serde) ⑂ — Serialization framework for Rust
 - [SFML](https://github.com/junyang0412/SFML) ⑂ — Simple and Fast Multimedia Library
 - [silo](https://github.com/junyang0412/silo) ⑂ — SILO Model Java Code

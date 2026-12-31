@@ -11,10 +11,10 @@
 <!-- STATS:START -->
 | 索引 | 收录 | 覆盖主题 |
 | --- | --- | --- |
-| [汽车 / Automotive](index/automotive.md) | 1317 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真（2.1–2.6）、测试验证（3.1–3.3）、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
+| [汽车 / Automotive](index/automotive.md) | 1319 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真（2.1–2.6）、测试验证（3.1–3.3）、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
 | [机器人 / Robotics](index/robotics.md) | 315 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
-| [其余 / Others](index/forks.md) | 2397 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
-| **合计** | **4029** | 全部公开仓库（含 fork），自动归类、每周重建 |
+| [其余 / Others](index/forks.md) | 2400 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
+| **合计** | **4034** | 全部公开仓库（含 fork），自动归类、每周重建 |
 <!-- STATS:END -->
 
 This page curates the **50 original repos**; all remaining public repos (incl. forks) are auto-classified into the three index files above and rebuilt weekly.
@@ -34,6 +34,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [openxilenv](https://github.com/junyang0412/openxilenv) | Eclipse OpenXilEnv 的 XIL 环境（vECU + 残余总线仿真） | Eclipse OpenXilEnv (XIL) workspace for vECU / residual-bus simulation |
 | [openxilenv-2](https://github.com/junyang0412/openxilenv-2) ⑂ | OpenXilEnv 工作分支 | OpenXilEnv working copy |
 | [veos-cosim-client](https://github.com/junyang0412/veos-cosim-client) | dSPACE VEOS 联合仿真客户端库 | Shared library for dSPACE VEOS co-simulation clients |
+| [hsil-lib](https://github.com/junyang0412/hsil-lib) ⑂ | dSPACE 的轻量 C 语言联合仿真库：实现 HSIL 联合仿真规范，用于 SIL / HIL 环境 | Lightweight C library for Co-Simulation in SIL and HIL (HSIL spec) |
 | [sil-backend](https://github.com/junyang0412/sil-backend) | SIL 云端仿真后端（FastAPI + PostgreSQL + MinIO） | SIL cloud simulation backend (FastAPI + PostgreSQL + MinIO) |
 | [dongxin-sil-platform](https://github.com/junyang0412/dongxin-sil-platform) | SIL 平台前端 | SIL platform front-end |
 | [vecu-core](https://github.com/junyang0412/vecu-core) ⑂ | 确定性 vECU 运行时：AUTOSAR ECU 的 C 代码编成共享库，在 tick 驱动的 Rust 运行时里执行，自带 24 个 BSW 模块桩 | Deterministic virtual ECU runtime — runs AUTOSAR ECU C-code as a shared library inside a tick-based Rust runtime |
