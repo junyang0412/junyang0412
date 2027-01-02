@@ -15,31 +15,24 @@
 
 ### 1.1 SIL 平台（104）
 
+| 子类 | 数量 |
+| --- | --- |
+| 1.1.1 SIL 闭环框架 | 36 |
+| 1.1.2 座舱虚拟化 | 19 |
+| 1.1.3 虚拟 ECU | 38 |
+| 1.1.4 其他 SIL 工具 | 11 |
+
+#### 1.1.1 SIL 闭环框架（36）
+
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [dongxin-sil-platform](https://github.com/junyang0412/dongxin-sil-platform) | — |
 | [openxilenv](https://github.com/junyang0412/openxilenv) | Eclipse OpenXilEnv repository |
 | [sil-backend](https://github.com/junyang0412/sil-backend) | SIL cloud simulation backend (FastAPI + PostgreSQL + MinIO) |
 | [veos-cosim-client](https://github.com/junyang0412/veos-cosim-client) | Implementation of a shared library used to create co-simulation clients for dSPACE VEOS |
-| [aosp-app-framework-standardizatiion](https://github.com/junyang0412/aosp-app-framework-standardizatiion) ⑂ | AOSP App Framework Standardization |
-| [aosp_device_covesa_emulator](https://github.com/junyang0412/aosp_device_covesa_emulator) ⑂ | — |
-| [aosp_vhal_server_mock](https://github.com/junyang0412/aosp_vhal_server_mock) ⑂ | — |
-| [apksim](https://github.com/junyang0412/apksim) ⑂ | Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM. |
-| [artemis](https://github.com/junyang0412/artemis) ⑂ | ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captur… |
-| [autra](https://github.com/junyang0412/autra) ⑂ | Open-source Classic AUTOSAR R24-11 configuration tool & visual configurator, C99 BSW/MCAL stack (38 modules + RTE), ARX… |
-| [avp64](https://github.com/junyang0412/avp64) ⑂ | An ARMv8 virtual platform based on QEMU and VCML |
-| [barebox](https://github.com/junyang0412/barebox) ⑂ | The barebox bootloader - Official Github Mirror |
-| [Bochs](https://github.com/junyang0412/Bochs) ⑂ | Bochs - Cross Platform x86 Emulator Project |
-| [c1t2x-emulator](https://github.com/junyang0412/c1t2x-emulator) ⑂ | Repository for code related to the CARMA 1tenth's V2X (C1T2X) radio, which emulates the operation of a full-scale V2X r… |
-| [cci](https://github.com/junyang0412/cci) ⑂ | SystemC Configuration, Control and Inspection (CCI) |
 | [cosim-cli](https://github.com/junyang0412/cosim-cli) ⑂ | Command-line interface for libcosim |
 | [cosim-demo-app](https://github.com/junyang0412/cosim-demo-app) ⑂ | Application demonstrating libcosim features |
 | [cosim-gen](https://github.com/junyang0412/cosim-gen) ⑂ | Turns a device tree and RTL into a configurable QEMU/RTL co-simulation, where you choose which components run as RTL. |
-| [covesa-aosp-sdk](https://github.com/junyang0412/covesa-aosp-sdk) ⑂ | — |
-| [cpp-vcd-tracer](https://github.com/junyang0412/cpp-vcd-tracer) ⑂ | VCD  (Value Change Dump) Tracing for C++ |
-| [cuttlefish-wearables](https://github.com/junyang0412/cuttlefish-wearables) ⑂ | Patches and tools for running Android's Cuttlefish natively on macOS and Apple silicon. |
-| [DBT-RISE-RISCV](https://github.com/junyang0412/DBT-RISE-RISCV) ⑂ | An instruction set simulator based on DBT-RISE implementing the RISC-V ISA |
-| [docker-android](https://github.com/junyang0412/docker-android) ⑂ | Android in docker solution with noVNC supported and video recording |
 | [dse.agents](https://github.com/junyang0412/dse.agents) ⑂ | Agentic tools and MCP servers of the Dynamic Simulation Environment (DSE) Core Platform. |
 | [dse.clib](https://github.com/junyang0412/dse.clib) ⑂ | C Library of the Dynamic Simulation Environment Core Platform. |
 | [dse.doc](https://github.com/junyang0412/dse.doc) ⑂ | Documentation of the Dynamic Simulation Environment Core Platform. |
@@ -51,21 +44,64 @@
 | [dse.sdp](https://github.com/junyang0412/dse.sdp) ⑂ | Simulation Development Platform of the Dynamic Simulation Environment Core Platform. |
 | [dse.standards](https://github.com/junyang0412/dse.standards) ⑂ | Standards Extensions supporting the Dynamic Simulation Environment Core Platform. |
 | [external_vector-sil_sil-kit-adapters-vcan](https://github.com/junyang0412/external_vector-sil_sil-kit-adapters-vcan) ⑂ | — |
+| [hsil-lib](https://github.com/junyang0412/hsil-lib) ⑂ | Lightweight C library for Co-Simulation in SIL and HIL environments implementing the HSIL Co-Simulation specification |
+| [omniverse-sil-bridge](https://github.com/junyang0412/omniverse-sil-bridge) ⑂ | Omniverse gRPC bridge samples that show how to expose OV libraries via OVSimDataAPI for multi-process/multi-node workfl… |
+| [openxilenv-2](https://github.com/junyang0412/openxilenv-2) ⑂ | openxilenv |
+| [rslcpp](https://github.com/junyang0412/rslcpp) ⑂ | Deterministic Simulation using ROS 2 |
+| [sil-kit](https://github.com/junyang0412/sil-kit) ⑂ | Vector SIL Kit – Open-Source Library for Connecting Software-in-the-Loop Environments |
+| [sil-kit-adapters-common](https://github.com/junyang0412/sil-kit-adapters-common) ⑂ | — |
+| [sil-kit-adapters-generic-linux-io](https://github.com/junyang0412/sil-kit-adapters-generic-linux-io) ⑂ | A collection of software to connect generic Linux IO devices to the Vector SIL Kit |
+| [sil-kit-adapters-qemu](https://github.com/junyang0412/sil-kit-adapters-qemu) ⑂ | A collection of software to connect QEMU images to the Vector SIL Kit |
+| [sil-kit-adapters-tap](https://github.com/junyang0412/sil-kit-adapters-tap) ⑂ | A collection of software to connect TAP devices under Linux to the Vector SIL Kit |
+| [sil-kit-adapters-vcan](https://github.com/junyang0412/sil-kit-adapters-vcan) ⑂ | A collection of software to connect virtual CAN devices under Linux to the Vector SIL Kit |
+| [sil-kit-fmu-importer](https://github.com/junyang0412/sil-kit-fmu-importer) ⑂ | C#-based FMU Importer for SIL Kit |
+| [sil-wheel](https://github.com/junyang0412/sil-wheel) ⑂ | SIL-Wheel is a one-stop shop for the data-related tooling for working on large-scale video model training. |
+| [SilKit_py](https://github.com/junyang0412/SilKit_py) ⑂ | Python bindings for Vector SIL Kit, providing high-level access to participants, lifecycle, time sync, and pub/sub data… |
+| [SilKit_py_scenario_runner](https://github.com/junyang0412/SilKit_py_scenario_runner) ⑂ | A lightweight, ECU-independent Python framework for SIL Kit scenario execution, scheduling, signal simulation, and auto… |
+| [vcml-silkit](https://github.com/junyang0412/vcml-silkit) ⑂ | An integration of VCML and Vector SIL Kit |
+| [VDA-SiL-Standard](https://github.com/junyang0412/VDA-SiL-Standard) ⑂ | — |
+| [veos-cosim-client2](https://github.com/junyang0412/veos-cosim-client2) ⑂ | Repository containing the client for the Co Simulation client for dSPACE VEOS simulator |
+| [VPSim](https://github.com/junyang0412/VPSim) ⑂ | VPSim is a digital architecture design environment used to speed up design space exploration (DSE) through simulation a… |
+
+#### 1.1.2 座舱虚拟化（19）
+
+| 仓库 / Repo | 说明 |
+| --- | --- |
+| [aosp-app-framework-standardizatiion](https://github.com/junyang0412/aosp-app-framework-standardizatiion) ⑂ | AOSP App Framework Standardization |
+| [aosp_device_covesa_emulator](https://github.com/junyang0412/aosp_device_covesa_emulator) ⑂ | — |
+| [aosp_vhal_server_mock](https://github.com/junyang0412/aosp_vhal_server_mock) ⑂ | — |
+| [apksim](https://github.com/junyang0412/apksim) ⑂ | Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM. |
+| [artemis](https://github.com/junyang0412/artemis) ⑂ | ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captur… |
+| [covesa-aosp-sdk](https://github.com/junyang0412/covesa-aosp-sdk) ⑂ | — |
+| [cuttlefish-wearables](https://github.com/junyang0412/cuttlefish-wearables) ⑂ | Patches and tools for running Android's Cuttlefish natively on macOS and Apple silicon. |
+| [docker-android](https://github.com/junyang0412/docker-android) ⑂ | Android in docker solution with noVNC supported and video recording |
+| [kvaser-remotivebus-plugin](https://github.com/junyang0412/kvaser-remotivebus-plugin) ⑂ | Remotivebus plugin for Kvaser hydra devices |
+| [megler-w10m](https://github.com/junyang0412/megler-w10m) ⑂ | Megler: Android apps on Windows 10 Mobile / Desktop / Xbox - native ARM code, Google Play, Chromium WebView and drawing… |
+| [remotive-broker-android-client-protos](https://github.com/junyang0412/remotive-broker-android-client-protos) ⑂ | — |
+| [remotivelabs-android-emulator](https://github.com/junyang0412/remotivelabs-android-emulator) ⑂ | Android AAOS Emulator integration, VHAL GNSS and SENSORS |
+| [remotivelabs-android-vhal](https://github.com/junyang0412/remotivelabs-android-vhal) ⑂ | Android AAOS VHAL integration |
+| [remotivelabs-apis](https://github.com/junyang0412/remotivelabs-apis) ⑂ | All available RemotiveLabs APIs. |
+| [remotivelabs-protopie](https://github.com/junyang0412/remotivelabs-protopie) ⑂ | RemotiveBroker integration using Protopie connect |
+| [remotivelabs-remotive-car](https://github.com/junyang0412/remotivelabs-remotive-car) ⑂ | RemotiveCar: a larger RemotiveTopology example with 14 ECUs, Android, an instrument cluster, a 3D car and Jupyter. |
+| [remotivelabs-samples](https://github.com/junyang0412/remotivelabs-samples) ⑂ | Open source, samples and other good stuff |
+| [remotivelabs-topology-examples](https://github.com/junyang0412/remotivelabs-topology-examples) ⑂ | — |
+| [sil-kit-android-bridge](https://github.com/junyang0412/sil-kit-android-bridge) ⑂ | Connect SIL KIT networks to the Android Cuttlefish APIs |
+
+#### 1.1.3 虚拟 ECU（38）
+
+| 仓库 / Repo | 说明 |
+| --- | --- |
+| [autra](https://github.com/junyang0412/autra) ⑂ | Open-source Classic AUTOSAR R24-11 configuration tool & visual configurator, C99 BSW/MCAL stack (38 modules + RTE), ARX… |
+| [avp64](https://github.com/junyang0412/avp64) ⑂ | An ARMv8 virtual platform based on QEMU and VCML |
+| [cci](https://github.com/junyang0412/cci) ⑂ | SystemC Configuration, Control and Inspection (CCI) |
+| [DBT-RISE-RISCV](https://github.com/junyang0412/DBT-RISE-RISCV) ⑂ | An instruction set simulator based on DBT-RISE implementing the RISC-V ISA |
 | [GUI-VP_Kit](https://github.com/junyang0412/GUI-VP_Kit) ⑂ | Quick-to-create and easy-to-use platform for experimentation with Linux on the open-source SystemC RISC-V based virtual… |
 | [GVM-qemu](https://github.com/junyang0412/GVM-qemu) ⑂ | — |
 | [gvsoc](https://github.com/junyang0412/gvsoc) ⑂ | — |
-| [hsil-lib](https://github.com/junyang0412/hsil-lib) ⑂ | Lightweight C library for Co-Simulation in SIL and HIL environments implementing the HSIL Co-Simulation specification |
-| [kvaser-remotivebus-plugin](https://github.com/junyang0412/kvaser-remotivebus-plugin) ⑂ | Remotivebus plugin for Kvaser hydra devices |
 | [Level4-vECU](https://github.com/junyang0412/Level4-vECU) ⑂ | Virtual ECU with Renode |
-| [m5threads](https://github.com/junyang0412/m5threads) ⑂ | Light weight threading library for gem5 syscall emulator (git mirror) |
-| [megler-w10m](https://github.com/junyang0412/megler-w10m) ⑂ | Megler: Android apps on Windows 10 Mobile / Desktop / Xbox - native ARM code, Google Play, Chromium WebView and drawing… |
-| [OBD-II-Emulator](https://github.com/junyang0412/OBD-II-Emulator) ⑂ | Linux ODB-II Emulator to interact with OBD2 Scanners via CAN |
 | [ocx](https://github.com/junyang0412/ocx) ⑂ | The OpenCpuX API |
 | [ocx-qemu-arm](https://github.com/junyang0412/ocx-qemu-arm) ⑂ | OpenCpuX wrapper for a Unicorn/QEMU ARM core ISS |
-| [omniverse-sil-bridge](https://github.com/junyang0412/omniverse-sil-bridge) ⑂ | Omniverse gRPC bridge samples that show how to expose OV libraries via OVSimDataAPI for multi-process/multi-node workfl… |
-| [openxilenv-2](https://github.com/junyang0412/openxilenv-2) ⑂ | openxilenv |
 | [or1kmvp](https://github.com/junyang0412/or1kmvp) ⑂ | An OpenRISC 1000 multi-core virtual platform based on SystemC/TLM |
-| [ota-client](https://github.com/junyang0412/ota-client) ⑂ | OTA client |
 | [pyvp](https://github.com/junyang0412/pyvp) ⑂ | A Python framework to interact with VCML-based Virtual Platforms |
 | [qbox](https://github.com/junyang0412/qbox) ⑂ | Qbox |
 | [qbox2](https://github.com/junyang0412/qbox2) ⑂ | NVDLA modifications for GreenSocs qbox (https://git.greensocs.com/qemu/qbox) |
@@ -75,52 +111,40 @@
 | [qemu-wearables](https://github.com/junyang0412/qemu-wearables) ⑂ | A QEMU fork hosting patches to support emulation of Meta Wearables devices. |
 | [qemu1](https://github.com/junyang0412/qemu1) ⑂ | Official QEMU mirror. Please see https://www.qemu.org/contribute/ for how to submit changes to QEMU. Pull Requests are… |
 | [qemu_edu_driver](https://github.com/junyang0412/qemu_edu_driver) ⑂ | — |
-| [rauc](https://github.com/junyang0412/rauc) ⑂ | Safe and secure software updates for embedded Linux |
-| [remotive-broker-android-client-protos](https://github.com/junyang0412/remotive-broker-android-client-protos) ⑂ | — |
-| [remotivelabs-android-emulator](https://github.com/junyang0412/remotivelabs-android-emulator) ⑂ | Android AAOS Emulator integration, VHAL GNSS and SENSORS |
-| [remotivelabs-android-vhal](https://github.com/junyang0412/remotivelabs-android-vhal) ⑂ | Android AAOS VHAL integration |
-| [remotivelabs-apis](https://github.com/junyang0412/remotivelabs-apis) ⑂ | All available RemotiveLabs APIs. |
-| [remotivelabs-protopie](https://github.com/junyang0412/remotivelabs-protopie) ⑂ | RemotiveBroker integration using Protopie connect |
-| [remotivelabs-remotive-car](https://github.com/junyang0412/remotivelabs-remotive-car) ⑂ | RemotiveCar: a larger RemotiveTopology example with 14 ECUs, Android, an instrument cluster, a 3D car and Jupyter. |
-| [remotivelabs-samples](https://github.com/junyang0412/remotivelabs-samples) ⑂ | Open source, samples and other good stuff |
-| [remotivelabs-topology-examples](https://github.com/junyang0412/remotivelabs-topology-examples) ⑂ | — |
 | [renode](https://github.com/junyang0412/renode) ⑂ | Renode - Antmicro's open source simulation and virtual development framework for complex embedded systems |
 | [renode-infrastructure](https://github.com/junyang0412/renode-infrastructure) ⑂ | — |
-| [riscv-isa-sim](https://github.com/junyang0412/riscv-isa-sim) ⑂ | Spike, a RISC-V ISA Simulator |
-| [rslcpp](https://github.com/junyang0412/rslcpp) ⑂ | Deterministic Simulation using ROS 2 |
 | [sdv-ota-platform](https://github.com/junyang0412/sdv-ota-platform) ⑂ | Cloud-Based Automotive OTA Framework with Virtual ECU Simulation on Linux |
 | [sil-ecu-virtualization](https://github.com/junyang0412/sil-ecu-virtualization) ⑂ | — |
-| [sil-kit](https://github.com/junyang0412/sil-kit) ⑂ | Vector SIL Kit – Open-Source Library for Connecting Software-in-the-Loop Environments |
-| [sil-kit-adapters-common](https://github.com/junyang0412/sil-kit-adapters-common) ⑂ | — |
-| [sil-kit-adapters-generic-linux-io](https://github.com/junyang0412/sil-kit-adapters-generic-linux-io) ⑂ | A collection of software to connect generic Linux IO devices to the Vector SIL Kit |
-| [sil-kit-adapters-qemu](https://github.com/junyang0412/sil-kit-adapters-qemu) ⑂ | A collection of software to connect QEMU images to the Vector SIL Kit |
-| [sil-kit-adapters-tap](https://github.com/junyang0412/sil-kit-adapters-tap) ⑂ | A collection of software to connect TAP devices under Linux to the Vector SIL Kit |
-| [sil-kit-adapters-vcan](https://github.com/junyang0412/sil-kit-adapters-vcan) ⑂ | A collection of software to connect virtual CAN devices under Linux to the Vector SIL Kit |
-| [sil-kit-android-bridge](https://github.com/junyang0412/sil-kit-android-bridge) ⑂ | Connect SIL KIT networks to the Android Cuttlefish APIs |
-| [sil-kit-fmu-importer](https://github.com/junyang0412/sil-kit-fmu-importer) ⑂ | C#-based FMU Importer for SIL Kit |
-| [sil-wheel](https://github.com/junyang0412/sil-wheel) ⑂ | SIL-Wheel is a one-stop shop for the data-related tooling for working on large-scale video model training. |
-| [SilKit_py](https://github.com/junyang0412/SilKit_py) ⑂ | Python bindings for Vector SIL Kit, providing high-level access to participants, lifecycle, time sync, and pub/sub data… |
-| [SilKit_py_scenario_runner](https://github.com/junyang0412/SilKit_py_scenario_runner) ⑂ | A lightweight, ECU-independent Python framework for SIL Kit scenario execution, scheduling, signal simulation, and auto… |
 | [simics](https://github.com/junyang0412/simics) ⑂ | — |
 | [SymSysC](https://github.com/junyang0412/SymSysC) ⑂ | Symbolic Execution of SystemC TLM Peripherals |
 | [systemc](https://github.com/junyang0412/systemc) ⑂ | SystemC Reference Implementation |
 | [systemc-2.3](https://github.com/junyang0412/systemc-2.3) ⑂ | New release of the systemc libraries |
 | [systemc-common-practices](https://github.com/junyang0412/systemc-common-practices) ⑂ | SystemC Common Practices (SCP) |
 | [TLMBoy](https://github.com/junyang0412/TLMBoy) ⑂ | A Game Boy emulator written in C++/SystemC TLM-2.0 |
-| [unicorn](https://github.com/junyang0412/unicorn) ⑂ | Unicorn CPU emulator framework (ARM, AArch64, M68K, Mips, Sparc, PowerPC, RiscV, S390x, TriCore, X86) |
 | [uvmc](https://github.com/junyang0412/uvmc) ⑂ | Connecting SystemC with SystemVerilog |
 | [vcml](https://github.com/junyang0412/vcml) ⑂ | A modeling library with virtual components for SystemC and TLM simulators |
 | [vcml-cci](https://github.com/junyang0412/vcml-cci) ⑂ | SystemC-CCI Integration for VCML |
 | [vcml-cci-example](https://github.com/junyang0412/vcml-cci-example) ⑂ | A small example on how to use SystemC CCI with VCML |
 | [vcml-nvdla](https://github.com/junyang0412/vcml-nvdla) ⑂ | VCML integration of Nvidia's NVDLA SystemC model |
-| [vcml-silkit](https://github.com/junyang0412/vcml-silkit) ⑂ | An integration of VCML and Vector SIL Kit |
-| [VDA-SiL-Standard](https://github.com/junyang0412/VDA-SiL-Standard) ⑂ | — |
 | [vecu-core](https://github.com/junyang0412/vecu-core) ⑂ | — |
-| [vendor_openvela_boards_sil](https://github.com/junyang0412/vendor_openvela_boards_sil) ⑂ | — |
-| [veos-cosim-client2](https://github.com/junyang0412/veos-cosim-client2) ⑂ | Repository containing the client for the Co Simulation client for dSPACE VEOS simulator |
 | [viper](https://github.com/junyang0412/viper) ⑂ | An Eclipse 4 RCP based GUI to interact with SystemC simulators |
-| [VPSim](https://github.com/junyang0412/VPSim) ⑂ | VPSim is a digital architecture design environment used to speed up design space exploration (DSE) through simulation a… |
 | [vsp](https://github.com/junyang0412/vsp) ⑂ | VCML Session C++ API |
+
+#### 1.1.4 其他 SIL 工具（11）
+
+| 仓库 / Repo | 说明 |
+| --- | --- |
+| [barebox](https://github.com/junyang0412/barebox) ⑂ | The barebox bootloader - Official Github Mirror |
+| [Bochs](https://github.com/junyang0412/Bochs) ⑂ | Bochs - Cross Platform x86 Emulator Project |
+| [c1t2x-emulator](https://github.com/junyang0412/c1t2x-emulator) ⑂ | Repository for code related to the CARMA 1tenth's V2X (C1T2X) radio, which emulates the operation of a full-scale V2X r… |
+| [cpp-vcd-tracer](https://github.com/junyang0412/cpp-vcd-tracer) ⑂ | VCD  (Value Change Dump) Tracing for C++ |
+| [m5threads](https://github.com/junyang0412/m5threads) ⑂ | Light weight threading library for gem5 syscall emulator (git mirror) |
+| [OBD-II-Emulator](https://github.com/junyang0412/OBD-II-Emulator) ⑂ | Linux ODB-II Emulator to interact with OBD2 Scanners via CAN |
+| [ota-client](https://github.com/junyang0412/ota-client) ⑂ | OTA client |
+| [rauc](https://github.com/junyang0412/rauc) ⑂ | Safe and secure software updates for embedded Linux |
+| [riscv-isa-sim](https://github.com/junyang0412/riscv-isa-sim) ⑂ | Spike, a RISC-V ISA Simulator |
+| [unicorn](https://github.com/junyang0412/unicorn) ⑂ | Unicorn CPU emulator framework (ARM, AArch64, M68K, Mips, Sparc, PowerPC, RiscV, S390x, TriCore, X86) |
+| [vendor_openvela_boards_sil](https://github.com/junyang0412/vendor_openvela_boards_sil) ⑂ | — |
 
 ### 1.2 HIL 平台（26）
 

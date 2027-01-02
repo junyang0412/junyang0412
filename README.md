@@ -42,7 +42,6 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [rslcpp](https://github.com/junyang0412/rslcpp) ⑂ | TUMFTM 的 ROS 2 确定性仿真库：把一组常规 `rclcpp::Node` 放进单线程仿真循环 + 显式仿真时钟跑，现有节点零改造，时序可复现；支持快于 / 慢于实时的时间缩放、CSV 注入确定性网络时延与抖动，适合 CI 与 RL / Gym 原子步进 | rslcpp — deterministic simulations using ROS 2 |
 | [sil-backend](https://github.com/junyang0412/sil-backend) | SIL 云端仿真后端（FastAPI + PostgreSQL + MinIO） | SIL cloud simulation backend (FastAPI + PostgreSQL + MinIO) |
 | [dongxin-sil-platform](https://github.com/junyang0412/dongxin-sil-platform) | SIL 平台前端 | SIL platform front-end |
-| [sil-ecu-virtualization](https://github.com/junyang0412/sil-ecu-virtualization) ⑂ | 纯开源 SIL ECU 虚拟化栈：桩 RTE → 队列 RTE → 真实 CAN → FMI 3.0 / FMU 联合仿真七级演进 | Open-source SIL ECU virtualization stack: stub RTE → queue RTE → real CAN → FMI 3.0 / FMU co-simulation |
 | [SilKit_py](https://github.com/junyang0412/SilKit_py) ⑂ | Vector SIL Kit 的 Python 绑定（pybind11）：用 Python 写仿真参与者、交换数据、跑自动化仿真测试 | Python bindings for Vector SIL Kit via pybind11 |
 | [SilKit_py_scenario_runner](https://github.com/junyang0412/SilKit_py_scenario_runner) ⑂ | 基于 SilKit_py 的场景运行器：仿真时间调度 + pytest 断言校验参与者行为（ECU 无关） | ECU-independent Python scenario runner for SIL Kit on top of SilKit_py, with pytest assertions |
 | [dse.sdp](https://github.com/junyang0412/dse.sdp) ⑂ | DSE 的仿真开发平台：把模型、网络与工具链组装成一体化的系统级仿真 | Simulation Development Platform of the Dynamic Simulation Environment Core Platform |
@@ -68,6 +67,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 
 | 仓库 / Repo | 说明（中） | Description (EN) |
 | --- | --- | --- |
+| [sil-ecu-virtualization](https://github.com/junyang0412/sil-ecu-virtualization) ⑂ | 纯开源 SIL ECU 虚拟化栈：桩 RTE → 队列 RTE → 真实 CAN → FMI 3.0 / FMU 联合仿真七级演进 | Open-source SIL ECU virtualization stack: stub RTE → queue RTE → real CAN → FMI 3.0 / FMU co-simulation |
 | [vecu-core](https://github.com/junyang0412/vecu-core) ⑂ | 确定性 vECU 运行时：AUTOSAR ECU 的 C 代码编成共享库，在 tick 驱动的 Rust 运行时里执行，自带 24 个 BSW 模块桩 | Deterministic virtual ECU runtime — runs AUTOSAR ECU C-code as a shared library inside a tick-based Rust runtime |
 
 > 外部参考——**rslcpp（TUMFTM）**：上游 [TUMFTM/rslcpp](https://github.com/TUMFTM/rslcpp)，Apache 2.0，ROS 2 Jazzy / C++17 / Ubuntu 24.04，论文 DOI [10.1109/RAP.2026.3704080](https://doi.org/10.1109/RAP.2026.3704080)、软件归档 [10.5281/zenodo.21894045](https://doi.org/10.5281/zenodo.21894045)。它的做法是把整张 ROS 2 节点图收进单进程、单线程步进：显式仿真时钟 + 确定性调度保证同一场景每次跑出同一结果（本机 / CI 一致），且不用改代码就能给通信注入固定或概率化的时延与抖动；与 1.1 里的 vECU / SIL Kit / OpenXilEnv 是同一层的问题——一个管「虚拟 ECU」，它管「ROS 2 节点图的确定性时间」。
