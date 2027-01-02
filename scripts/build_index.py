@@ -407,6 +407,26 @@ TEST_SUB: Dict[str, List[str]] = {
 TEST_FALLBACK = "3.1 测试验证框架"
 TEST_FORCE: Dict[str, str] = {}
 
+# 「1.1 SIL 平台」下一级：闭环框架 / 座舱虚拟化 / 虚拟 ECU
+SIL_SUB: Dict[str, List[str]] = {
+    "1.1.2 座舱虚拟化": [
+        "aaos", "aosp", "android", "cuttlefish", "vhal", "cockpit", "ivi", "座舱",
+        "megler", "apksim", "waydroid", "protopie", "remotivelabs", "remotive",
+    ],
+    "1.1.1 SIL 闭环框架": [
+        "sil-kit", "silkit", "sil kit", "vda-sil", "xilenv", "cosim", "co-simulation",
+        "联合仿真", "rslcpp", "hsil", "veos", "sil-backend", "sil-platform", "sil platform",
+        "sil-wheel", "omniverse-sil", "scenario_runner", "synchron", "dse",
+    ],
+    "1.1.3 虚拟 ECU": [
+        "vecu", "v-ecu", "virtual ecu", "ecu virtualization", "virtualization",
+        "renode", "qemu", "qbox", "systemc", "simics", "vcml", "ocx", "pyvp", "gvsoc",
+        "vpsim", "or1k", "avp64", "virtual platform", "instruction set simulator", "level4",
+    ],
+}
+SIL_FALLBACK = "1.1.4 其他 SIL 工具"
+SIL_FORCE: Dict[str, str] = {}
+
 # 某组内部再分二级子类的统一登记：组名 -> (子类规则, 兜底子类, 依据文档)
 SUB_GROUPS: Dict[str, Tuple[Dict[str, List[str]], str, str]] = {
     SDV_CAT: (SDV_SUB, SDV_FALLBACK, "《SDV平台软件综述》章节"),
@@ -417,6 +437,7 @@ SUB_GROUPS: Dict[str, Tuple[Dict[str, List[str]], str, str]] = {
     "4. 数据闭环": (ROBO_DATA_SUB, ROBO_DATA_FALLBACK, "《机器人应用综述》第 4 章"),
     SCENE_CAT: (SCENE_SUB, SCENE_FALLBACK, "仿真范式（传统 / 生成式 / 传感器模型 / 混合 / 动力学）"),
     TEST_CAT: (TEST_SUB, TEST_FALLBACK, "验证环节（测试框架 / 功能安全 / 数据采集）"),
+    "1.1 SIL 平台": (SIL_SUB, SIL_FALLBACK, "SIL 闭环框架 / 座舱虚拟化 / 虚拟 ECU"),
 }
 SUB_FORCE: Dict[str, Dict[str, str]] = {
     SDV_CAT: SDV_FORCE,
@@ -427,6 +448,7 @@ SUB_FORCE: Dict[str, Dict[str, str]] = {
     "4. 数据闭环": {},
     SCENE_CAT: SCENE_FORCE,
     TEST_CAT: TEST_FORCE,
+    "1.1 SIL 平台": SIL_FORCE,
 }
 
 # 按仓库名强制归入指定汽车主分类（优先级高于所有关键词匹配，避免被前序组抢先命中）
@@ -581,6 +603,8 @@ def apply_overrides() -> None:
         SCENE_FORCE[(name or "").lower()] = sub
     for name, sub in (data.get("test_force") or {}).items():
         TEST_FORCE[(name or "").lower()] = sub
+    for name, sub in (data.get("sil_force") or {}).items():
+        SIL_FORCE[(name or "").lower()] = sub
     for name, cat in (data.get("automotive_force") or {}).items():
         AUTO_FORCE[(name or "").lower()] = cat
     for name, cat in (data.get("robotics_force") or {}).items():
@@ -716,10 +740,10 @@ def repo_table(items: List[dict], limit: int = 120) -> List[str]:
 
 
 def _sub_order(cat: str):
-    m = re.match(r"^(\d+)(?:\.(\d+))?", cat)
+    m = re.match(r"^(\d+)(?:\.(\d+))?(?:\.(\d+))?", cat)
     if not m:
-        return (1, 0, 0)
-    return (0, int(m.group(1)), int(m.group(2) or 0))
+        return (1, 0, 0, 0)
+    return (0, int(m.group(1)), int(m.group(2) or 0), int(m.group(3) or 0))
 
 
 def sub_buckets(items: List[dict], cat: str) -> Dict[str, List[dict]]:
@@ -768,6 +792,17 @@ def build_domain(name: str, title: str, rules: Dict[str, List[str]], repos: List
             for s, v in subs.items():
                 v.sort(key=lambda r: (r.get("fork", False), (r.get("name") or "").lower()))
                 lines += [f"### {s}（{len(v)}）", ""]
+                if s in SUB_GROUPS:  # 三级子类（1.1 SIL 平台）
+                    subs2 = sub_buckets(v, s)
+                    lines += ["| 子类 | 数量 |", "| --- | --- |"]
+                    lines += [f"| {s2} | {len(v2)} |" for s2, v2 in subs2.items()]
+                    lines.append("")
+                    for s2, v2 in subs2.items():
+                        v2.sort(key=lambda r: (r.get("fork", False), (r.get("name") or "").lower()))
+                        lines += [f"#### {s2}（{len(v2)}）", ""]
+                        lines += repo_table(v2)
+                        lines.append("")
+                    continue
                 lines += repo_table(v)
                 lines.append("")
             continue
