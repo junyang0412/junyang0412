@@ -42,15 +42,15 @@ def count(path: str) -> int:
 
 def main() -> None:
     try:
-        import sil_split as _ss  # 一次性钩子（应用后删除）
+        import fix_sil11_row as _fr  # 一次性钩子（应用后删除）
 
         with open(README, encoding="utf-8") as fh:
             _t = fh.read()
-        _n = _ss.apply(_t)
+        _n = _fr.apply(_t)
         if _n != _t:
             with open(README, "w", encoding="utf-8") as fh:
                 fh.write(_n)
-            print("README 1.1 已按三级子类重组")
+            print("README 已把 sil-ecu-virtualization 移到 1.1.3")
     except ImportError:
         pass
 
