@@ -1,19 +1,19 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1320 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2027-01-02
+> 收录 1321 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2027-01-02
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 仿真与 SIL/HIL 平台（375）
+## 仿真与 SIL/HIL 平台（376）
 
 | 子类（按《基于VECU的SIL开发综述》《HIL Farm》章节） | 数量 |
 | --- | --- |
-| 1.1 SIL 平台 | 103 |
+| 1.1 SIL 平台 | 104 |
 | 1.2 HIL 平台 | 26 |
 | 1.3 其他仿真与场景工具 | 246 |
 
-### 1.1 SIL 平台（103）
+### 1.1 SIL 平台（104）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -87,6 +87,7 @@
 | [renode](https://github.com/junyang0412/renode) ⑂ | Renode - Antmicro's open source simulation and virtual development framework for complex embedded systems |
 | [renode-infrastructure](https://github.com/junyang0412/renode-infrastructure) ⑂ | — |
 | [riscv-isa-sim](https://github.com/junyang0412/riscv-isa-sim) ⑂ | Spike, a RISC-V ISA Simulator |
+| [rslcpp](https://github.com/junyang0412/rslcpp) ⑂ | Deterministic Simulation using ROS 2 |
 | [sdv-ota-platform](https://github.com/junyang0412/sdv-ota-platform) ⑂ | Cloud-Based Automotive OTA Framework with Virtual ECU Simulation on Linux |
 | [sil-ecu-virtualization](https://github.com/junyang0412/sil-ecu-virtualization) ⑂ | — |
 | [sil-kit](https://github.com/junyang0412/sil-kit) ⑂ | Vector SIL Kit – Open-Source Library for Connecting Software-in-the-Loop Environments |

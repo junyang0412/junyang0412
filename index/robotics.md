@@ -1,7 +1,7 @@
 # 机器人相关仓库索引 / Robotics index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 317 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2027-01-02
+> 收录 316 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2027-01-02
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -235,14 +235,14 @@
 | [UniLab](https://github.com/junyang0412/UniLab) ⑂ | UniLab: Contract-driven infrastructure for robot learning across physics backends and hardware |
 | [warp](https://github.com/junyang0412/warp) ⑂ | A Python framework for accelerated simulation, data generation and spatial computing. |
 
-## 3. 场景仿真（46）
+## 3. 场景仿真（45）
 
 | 子类（按《机器人应用综述》第 3 章） | 数量 |
 | --- | --- |
 | 3.1 传统物理仿真平台 | 35 |
 | 3.2 基于世界模型生成式仿真平台 | 1 |
 | 3.3 传感器仿真 | 0 |
-| 3.4 其他场景仿真 | 10 |
+| 3.4 其他场景仿真 | 9 |
 
 ### 3.1 传统物理仿真平台（35）
 
@@ -294,7 +294,7 @@
 
 _暂无_
 
-### 3.4 其他场景仿真（10）
+### 3.4 其他场景仿真（9）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -304,7 +304,6 @@ _暂无_
 | [robosuite](https://github.com/junyang0412/robosuite) ⑂ | robosuite: A Modular Simulation Framework and Benchmark for Robot Learning |
 | [ros-v2x-benchmarking-suite](https://github.com/junyang0412/ros-v2x-benchmarking-suite) ⑂ | ROS V2X Benchmarking Suite |
 | [ROSCon2023Demo](https://github.com/junyang0412/ROSCon2023Demo) ⑂ | Large-scale, multi-robot simulation of a teeming warehouse in Open 3D Engine (O3DE), to be presented at ROSCon2023 |
-| [rslcpp](https://github.com/junyang0412/rslcpp) ⑂ | Deterministic Simulation using ROS 2 |
 | [simulation_management_ros_tool](https://github.com/junyang0412/simulation_management_ros_tool) ⑂ | — |
 | [skills-nvidia](https://github.com/junyang0412/skills-nvidia) ⑂ | Agent Skills for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotic… |
 | [timor-python](https://github.com/junyang0412/timor-python) ⑂ | The Toolbox for Industrial Modular Robotics (Timor) is a python library for model generation and simulation of modular… |
