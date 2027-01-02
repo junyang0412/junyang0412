@@ -1,13 +1,13 @@
 # 其余仓库分类索引 / Others (mostly forks)
 
 > 由 `scripts/build_index.py` 自动生成，请勿手工编辑。
-> 收录 2398 个未进入汽车 / 机器人索引的公开仓库（其中 2386 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2027-01-02
+> 收录 2397 个未进入汽车 / 机器人索引的公开仓库（其中 2385 个为 fork，⑂ 标记），按仓库名 / 描述 / topics 关键词分为 10 组。上次更新：2027-01-02
 
 [← 返回主页 / Back to profile](../README.md)
 
 | 分组 | 数量 |
 | --- | --- |
-| 车载生态、SDV 与 V2X | 289 |
+| 车载生态、SDV 与 V2X | 288 |
 | 仿真、渲染与 3D | 267 |
 | AI、LLM 与智能体 | 249 |
 | 嵌入式、内核与虚拟化 | 101 |
@@ -19,7 +19,7 @@
 | 教程、数据集与学习资料 | 88 |
 | 其他 / 未分类 | 772 |
 
-## 车载生态、SDV 与 V2X（289）
+## 车载生态、SDV 与 V2X（288）
 
 - [3DTrans](https://github.com/junyang0412/3DTrans) ⑂ — An open-source codebase for exploring autonomous driving pre-training
 - [ACCV-Lab](https://github.com/junyang0412/ACCV-Lab) ⑂ — Accelerated Computer Vision Lab (ACCV-Lab) is a systematic collection of packages with the common g…
@@ -43,7 +43,6 @@
 - [amod](https://github.com/junyang0412/amod) ⑂ — Autonomous Vehicles Intelligence Analysis
 - [apollo](https://github.com/junyang0412/apollo) ⑂ — An open autonomous driving platform
 - [application-core](https://github.com/junyang0412/application-core) ⑂ — A project with all Apollo open source package
-- [arche](https://github.com/junyang0412/arche) ⑂ — ArchE: Set of domain specific languages to support modeling automotive electronics and software arc…
 - [ardep](https://github.com/junyang0412/ardep) ⑂ — Software and Hardware Production Files of the Automotive Rapid DEvelopment Platform (ARDEP)
 - [artery](https://github.com/junyang0412/artery) ⑂ — OMNeT++ V2X simulation framework for ETSI ITS-G5
 - [asc23](https://github.com/junyang0412/asc23) ⑂ — Automotive Simulation Standard Compliance Check Container

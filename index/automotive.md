@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1323 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2027-01-02
+> 收录 1324 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2027-01-02
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -845,7 +845,7 @@
 | [OpenXCP](https://github.com/junyang0412/OpenXCP) ⑂ | An open source XCP based measurement and calibration system for automotive ECUs |
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 
-## SDV平台软件（331）
+## SDV平台软件（332）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
@@ -855,7 +855,7 @@
 | 4.4 中间件 · S-CORE 软件栈 | 8 |
 | 4.5 中间件 · 数据抽象层（KUKSA / VSS） | 22 |
 | 4.6 中间件 · 车端运行时与编排 | 23 |
-| 4.7 MBSE 与建模 | 13 |
+| 4.7 MBSE 与建模 | 14 |
 | 4.8 车规 Hypervisor 与虚拟化 | 25 |
 | 4.9 标定与诊断 | 22 |
 | 4.10 SDV 虚拟验证平台 | 11 |
@@ -1118,12 +1118,13 @@
 | [symphony-target-example-rust](https://github.com/junyang0412/symphony-target-example-rust) ⑂ | Example implementation of Eclipse Symphony Target using Rust |
 | [timpani26](https://github.com/junyang0412/timpani26) ⑂ | Eclipse timpani provides Distributed real-time scheduling system with time-triggered execution capabilities  with AI Wo… |
 
-### 4.7 MBSE 与建模（13）
+### 4.7 MBSE 与建模（14）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [ascet](https://github.com/junyang0412/ascet) | ASCET-DEVELOPER Community Discussions |
 | [ascet-workflows-demo](https://github.com/junyang0412/ascet-workflows-demo) | Demonstration of how to use ASCET-DEVELOPER in a CI/CD pipeline. |
+| [arche](https://github.com/junyang0412/arche) ⑂ | ArchE: Set of domain specific languages to support modeling automotive electronics and software architecture. |
 | [capella](https://github.com/junyang0412/capella) ⑂ | Open Source Solution for Model-Based Systems Engineering |
 | [capella-collab-manager](https://github.com/junyang0412/capella-collab-manager) ⑂ | A web app for collaboration on Capella (MBSE) projects |
 | [capella-context-diagrams-demonstrator](https://github.com/junyang0412/capella-context-diagrams-demonstrator) ⑂ | — |
