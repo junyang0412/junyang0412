@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1321 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2027-01-02
+> 收录 1323 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2027-01-02
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -845,11 +845,11 @@
 | [OpenXCP](https://github.com/junyang0412/OpenXCP) ⑂ | An open source XCP based measurement and calibration system for automotive ECUs |
 | [pytrace](https://github.com/junyang0412/pytrace) ⑂ | Python SDK for SEGGER J-Link and J-Trace: ETM instruction trace, code coverage, RTT, SWO and target control |
 
-## SDV平台软件（329）
+## SDV平台软件（331）
 
 | 子类（按《SDV平台软件综述》章节） | 数量 |
 | --- | --- |
-| 4.1 中间件 · 应用层接口 | 3 |
+| 4.1 中间件 · 应用层接口 | 5 |
 | 4.2 操作系统 OS / Operating systems & RTOS | 45 |
 | 4.3 中间件 · 通信（SOME/IP / AUTOSAR / DDS / ROS 2） | 119 |
 | 4.4 中间件 · S-CORE 软件栈 | 8 |
@@ -866,11 +866,13 @@
 | 4.15 自动测试软件 | 0 |
 | 4.16 其他 SDV 资源 | 11 |
 
-### 4.1 中间件 · 应用层接口（3）
+### 4.1 中间件 · 应用层接口（5）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
 | [mifsa](https://github.com/junyang0412/mifsa) | A middleware framework for SOA-based automotive |
+| [androidVehicleConnectApp](https://github.com/junyang0412/androidVehicleConnectApp) ⑂ | ECSP Android VehicleConnect App |
+| [androidVehicleConnectSDK](https://github.com/junyang0412/androidVehicleConnectSDK) ⑂ | ECSP Android VehicleConnect SDK |
 | [application-framework](https://github.com/junyang0412/application-framework) ⑂ | — |
 | [openvehicle-api](https://github.com/junyang0412/openvehicle-api) ⑂ | Project API |
 
