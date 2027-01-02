@@ -1,7 +1,7 @@
 # 汽车相关仓库索引 / Automotive index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 1319 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-31
+> 收录 1320 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2027-01-02
 
 [← 返回主页 / Back to profile](../README.md)
 
@@ -1249,7 +1249,7 @@ _暂无_
 | [stoetzms-can2x](https://github.com/junyang0412/stoetzms-can2x) ⑂ | can2x is a simple utility for connecting a CAN bus bidirectional with one or multiple CAN busses over the network using… |
 | [trellis](https://github.com/junyang0412/trellis) ⑂ | General purpose middleware framework for distributed applications |
 
-## 标准与工具链（81）
+## 标准与工具链（82）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -1272,6 +1272,7 @@ _暂无_
 | [crml-compiler](https://github.com/junyang0412/crml-compiler) ⑂ | Implementation of the CRML to Modelica compiler supported by the ITEA3 EMBRACE project. |
 | [cymoca](https://github.com/junyang0412/cymoca) ⑂ | A Modelica compiler written in modern C++ with Python bindings. |
 | [dataset_creator_OSI](https://github.com/junyang0412/dataset_creator_OSI) ⑂ | This package aims to facilitate the creation of datasets, from ROSBAGS to ASAM OSI |
+| [devops-integration-guide](https://github.com/junyang0412/devops-integration-guide) ⑂ | This guide explains how to integrate MATLAB® and Simulink® workflows into CI/CD pipelines. |
 | [ecal-toolbox](https://github.com/junyang0412/ecal-toolbox) ⑂ | eCAL Toolbox for Simulink |
 | [ecu-test-execution-plugin](https://github.com/junyang0412/ecu-test-execution-plugin) ⑂ | This plugin enables a platform-independent test execution. It integrates ECU-TEST and TRACE-CHECK with Jenkins and allo… |
 | [ecu-test_custom-checks](https://github.com/junyang0412/ecu-test_custom-checks) ⑂ | — |

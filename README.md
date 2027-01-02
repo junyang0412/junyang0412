@@ -11,10 +11,10 @@
 <!-- STATS:START -->
 | 索引 | 收录 | 覆盖主题 |
 | --- | --- | --- |
-| [汽车 / Automotive](index/automotive.md) | 1319 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真（2.1–2.6）、测试验证（3.1–3.3）、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
-| [机器人 / Robotics](index/robotics.md) | 315 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
+| [汽车 / Automotive](index/automotive.md) | 1320 | 仿真与 SIL/HIL（SIL 平台 / HIL 平台 / 其他）、场景生成与传感器仿真（2.1–2.6）、测试验证（3.1–3.3）、SDV 平台软件（16 个子类）、标准与工具链、感知与融合、出行原型、软件生命周期管理（8.1–8.4）、AI 安全与测评 |
+| [机器人 / Robotics](index/robotics.md) | 317 | 按《机器人应用综述》分 7 章：算法、动力学仿真、场景仿真、数据闭环、功能安全、控制器、电机 |
 | [其余 / Others](index/forks.md) | 2400 | 车载生态与 V2X、仿真渲染与 3D、AI/LLM、嵌入式与虚拟化、通信网络、云原生、基础库、数学算法、前端工具、教程资料（10 组） |
-| **合计** | **4034** | 全部公开仓库（含 fork），自动归类、每周重建 |
+| **合计** | **4037** | 全部公开仓库（含 fork），自动归类、每周重建 |
 <!-- STATS:END -->
 
 This page curates the **50 original repos**; all remaining public repos (incl. forks) are auto-classified into the three index files above and rebuilt weekly.
@@ -35,6 +35,7 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [openxilenv-2](https://github.com/junyang0412/openxilenv-2) ⑂ | OpenXilEnv 工作分支 | OpenXilEnv working copy |
 | [veos-cosim-client](https://github.com/junyang0412/veos-cosim-client) | dSPACE VEOS 联合仿真客户端库 | Shared library for dSPACE VEOS co-simulation clients |
 | [hsil-lib](https://github.com/junyang0412/hsil-lib) ⑂ | dSPACE 的轻量 C 语言联合仿真库：实现 HSIL 联合仿真规范，用于 SIL / HIL 环境 | Lightweight C library for Co-Simulation in SIL and HIL (HSIL spec) |
+| [rslcpp](https://github.com/junyang0412/rslcpp) ⑂ | TUMFTM 的 ROS 2 确定性仿真库：把一组常规 `rclcpp::Node` 放进单线程仿真循环 + 显式仿真时钟跑，现有节点零改造，时序可复现；支持快于 / 慢于实时的时间缩放、CSV 注入确定性网络时延与抖动，适合 CI 与 RL / Gym 原子步进 | rslcpp — deterministic simulations using ROS 2 |
 | [sil-backend](https://github.com/junyang0412/sil-backend) | SIL 云端仿真后端（FastAPI + PostgreSQL + MinIO） | SIL cloud simulation backend (FastAPI + PostgreSQL + MinIO) |
 | [dongxin-sil-platform](https://github.com/junyang0412/dongxin-sil-platform) | SIL 平台前端 | SIL platform front-end |
 | [vecu-core](https://github.com/junyang0412/vecu-core) ⑂ | 确定性 vECU 运行时：AUTOSAR ECU 的 C 代码编成共享库，在 tick 驱动的 Rust 运行时里执行，自带 24 个 BSW 模块桩 | Deterministic virtual ECU runtime — runs AUTOSAR ECU C-code as a shared library inside a tick-based Rust runtime |
@@ -51,6 +52,8 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 | [dse.schemas](https://github.com/junyang0412/dse.schemas) ⑂ | DSE 配置与模型描述文件的 schema 定义 | Schemas of the Dynamic Simulation Environment Core Platform |
 | [dse.agents](https://github.com/junyang0412/dse.agents) ⑂ | DSE 的代理工具与 MCP 服务器：用 AI 代理驱动仿真环境的运维 | Agentic tools and MCP servers of the Dynamic Simulation Environment (DSE) Core Platform |
 | [dse.doc](https://github.com/junyang0412/dse.doc) ⑂ | DSE 的官方文档 | Documentation of the Dynamic Simulation Environment Core Platform |
+
+> 外部参考——**rslcpp（TUMFTM）**：上游 [TUMFTM/rslcpp](https://github.com/TUMFTM/rslcpp)，Apache 2.0，ROS 2 Jazzy / C++17 / Ubuntu 24.04，论文 DOI [10.1109/RAP.2026.3704080](https://doi.org/10.1109/RAP.2026.3704080)、软件归档 [10.5281/zenodo.21894045](https://doi.org/10.5281/zenodo.21894045)。它的做法是把整张 ROS 2 节点图收进单进程、单线程步进：显式仿真时钟 + 确定性调度保证同一场景每次跑出同一结果（本机 / CI 一致），且不用改代码就能给通信注入固定或概率化的时延与抖动；与 1.1 里的 vECU / SIL Kit / OpenXilEnv 是同一层的问题——一个管「虚拟 ECU」，它管「ROS 2 节点图的确定性时间」。
 
 #### 1.2 HIL 平台 / Hardware-in-the-loop platforms
 
@@ -213,6 +216,8 @@ This page curates the **50 original repos**; all remaining public repos (incl. f
 >
 > 外部参考——**TUMFTM 车辆动力学与轮胎工具链**：[Open-Car-Dynamics](https://github.com/TUMFTM/Open-Car-Dynamics)、[3d-road-geometry-coupling](https://github.com/TUMFTM/3d-road-geometry-coupling)、[3DVehicleDynamicsStateEstimation](https://github.com/TUMFTM/3DVehicleDynamicsStateEstimation)（三维车辆动力学状态估计，本账号暂无 fork）、[GPTireUKF](https://github.com/TUMFTM/GPTireUKF)、[Tire_Parameter_and_Uncertainty_Estimation](https://github.com/TUMFTM/Tire_Parameter_and_Uncertainty_Estimation)。这一组的配套关系：Open-Car-Dynamics 出多体车辆模型，3d-road-geometry-coupling 给三维路面几何，GPTireUKF / Tire_Parameter 给轮胎力与参数不确定性，3DVehicleDynamicsStateEstimation 做状态估计。
 >
+> 外部参考——**MVSim（MRPT）**：[MRPT/mvsim](https://github.com/MRPT/mvsim)（本账号暂无 fork），BSD-3-Clause，2.5D 动力学多车 / 多机器人仿真器，C++ / Python API，可独立运行或走 ROS 1 / ROS 2。车型含差速与滑移转向、Ackermann、帶机械差速器（开式 / Torsen，2WD / 4WD）的 Ackermann 传动系；控制器有原始力矩、twist PID、理想 twist 与轨迹跟踪（路径完全可复现）；摩擦模型有 Coulomb、Ward-Iagnemma（越野）、椭圆（滑移角 + 滑移率），并有隨位置变化的摩擦区；传感器含 2D LiDAR（含 RPLidar A2）与可选 GPU 3D 光线追踪。自带交互式 GUI，也可 headless 跑 CI 与 Docker，文档在 [mvsimulator.readthedocs.io](https://mvsimulator.readthedocs.io)。
+
 > 外部参考——**降阶模型 ROM / 代理模型 / PINN**：[DeepXDE](https://github.com/lululxvi/deepxde)（PINN、fPINN、DeepONet 等物理知情神经网络的库，`lululxvi`）。
 >
 > 外部参考——**可微仿真**：[JAX](https://github.com/jax-ml/jax)（可微、可 JIT、可自动并行的数值底座，Waymax / jax-md / jax-cfd 都建在它上面）；NVIDIA Warp 收录在[机器人索引 · 2. 机器人动力学仿真](index/robotics.md)。

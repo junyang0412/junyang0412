@@ -1,18 +1,18 @@
 # 机器人相关仓库索引 / Robotics index
 
 > 由 `scripts/build_index.py` 自动生成（按仓库名 / 描述 / topics 关键词归类），请勿手工编辑。
-> 收录 315 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2026-12-31
+> 收录 317 个公开仓库，其中 fork 以 ⑂ 标记。上次更新：2027-01-02
 
 [← 返回主页 / Back to profile](../README.md)
 
-## 1. 算法（186）
+## 1. 算法（187）
 
 | 子类（按《机器人应用综述》第 1 章） | 数量 |
 | --- | --- |
 | 1.1 嵌入式 LINUX 与实时系统 | 14 |
 | 1.2 中间件与 ROS 生态 | 107 |
 | 1.3 AI 与边缘基础设施 | 34 |
-| 1.4 其他算法 | 31 |
+| 1.4 其他算法 | 32 |
 
 ### 1.1 嵌入式 LINUX 与实时系统（14）
 
@@ -184,7 +184,7 @@
 | [vis4d_cuda_ops](https://github.com/junyang0412/vis4d_cuda_ops) ⑂ | — |
 | [yalm](https://github.com/junyang0412/yalm) ⑂ | Yet Another Language Model: LLM inference in C++/CUDA, no libraries except for I/O |
 
-### 1.4 其他算法（31）
+### 1.4 其他算法（32）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -208,6 +208,7 @@
 | [remroc](https://github.com/junyang0412/remroc) ⑂ | This repository contains the code for the Realistic Multi-Robot Coordination (ReMRoC) Framework. |
 | [rmagine](https://github.com/junyang0412/rmagine) ⑂ | A robot wants to simulate too |
 | [rmcl](https://github.com/junyang0412/rmcl) ⑂ | Mobile Robot Localization in 3D Triangle Meshes |
+| [robosimstudio](https://github.com/junyang0412/robosimstudio) ⑂ | An open agentic toolkit for physics-based Real2Sim of Robot Manipulation Tasks |
 | [robotframework-tutorial](https://github.com/junyang0412/robotframework-tutorial) ⑂ | Code that corresponds to a walk-through tutorial of robot-framework. |
 | [scapy](https://github.com/junyang0412/scapy) ⑂ | Scapy: the Python-based interactive packet manipulation program & library. |
 | [scene_synthesizer](https://github.com/junyang0412/scene_synthesizer) ⑂ | Python package to create manipulation scenes. |
@@ -357,7 +358,7 @@ _暂无_
 
 _暂无_
 
-## 6. 机器人控制器（58）
+## 6. 机器人控制器（59）
 
 | 仓库 / Repo | 说明 |
 | --- | --- |
@@ -407,6 +408,7 @@ _暂无_
 | [planning_interfaces](https://github.com/junyang0412/planning_interfaces) ⑂ | This repository provides a set of ROS packages (ROS and ROS 2) with common messages and tools relating to the behavior… |
 | [python-can](https://github.com/junyang0412/python-can) ⑂ | The can package provides controller area network support for Python developers |
 | [qcom-test-automation-controller](https://github.com/junyang0412/qcom-test-automation-controller) ⑂ | Perform power off, power on, EDL, UEFI and more on Qualcomm devices remotely using debug board |
+| [qfoc](https://github.com/junyang0412/qfoc) ⑂ | Its a very easy to use foc controller framwark, this framwark supply a basic foc control logic, you can define every lo… |
 | [ros2_control](https://github.com/junyang0412/ros2_control) ⑂ | Generic and simple controls framework for ROS 2 |
 | [ros2_controllers](https://github.com/junyang0412/ros2_controllers) ⑂ | Generic robotic controllers to accompany ros2_control |
 | [roscon2023_control_workshop](https://github.com/junyang0412/roscon2023_control_workshop) ⑂ | Data, sources and mauals used for ros2_control workshop @ ROSCon 2023, in New Orleans, USA. |
