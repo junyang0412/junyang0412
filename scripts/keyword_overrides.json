@@ -251,7 +251,8 @@
     "hsil-lib": "仿真与 SIL/HIL 平台",
     "rslcpp": "仿真与 SIL/HIL 平台",
     "androidVehicleConnectApp": "SDV平台软件",
-    "androidVehicleConnectSDK": "SDV平台软件"
+    "androidVehicleConnectSDK": "SDV平台软件",
+    "arche": "SDV平台软件"
   },
   "sim_force": {
     "vecu-core": "1.1 SIL 平台",
@@ -494,7 +495,8 @@
     "ssam": "4.6 中间件 · 车端运行时与编排",
     "eathlete-matsim": "4.14 商用车 SDV 平台",
     "androidVehicleConnectApp": "4.1 中间件 · 应用层接口",
-    "androidVehicleConnectSDK": "4.1 中间件 · 应用层接口"
+    "androidVehicleConnectSDK": "4.1 中间件 · 应用层接口",
+    "arche": "4.7 MBSE 与建模"
   },
   "exclude_auto": [
     "FluidSystemComponents",
