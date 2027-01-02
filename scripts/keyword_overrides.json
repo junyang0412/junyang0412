@@ -669,6 +669,7 @@
     "cread": "3.1 测试验证框架"
   },
   "sil_force": {
-    "riscv-isa-sim": "1.1.3 虚拟 ECU"
+    "riscv-isa-sim": "1.1.3 虚拟 ECU",
+    "unicorn": "1.1.3 虚拟 ECU"
   }
 }
